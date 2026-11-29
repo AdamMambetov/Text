@@ -2,8 +2,6 @@
 created: 2023-09-29T16:24:46+03:00
 aliases:
   - "Unravel"
-  - "Tokyo Ghoul OP 1"
-  - "Токийский гуль OP 1"
 Cover: "[[Jackie-O - Unravel.jpg]]"
 Year: 2014
 Album: ""

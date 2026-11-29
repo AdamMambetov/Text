@@ -13,6 +13,9 @@ CoverOf: "[[ANIMA - ReoNa]]"
 Creators:
   - "[[Sati Akura (🎙️ 355)]]"
 ListenInSec: 281
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: https://www.youtube.com/watch?v=zjSoEFD20LU

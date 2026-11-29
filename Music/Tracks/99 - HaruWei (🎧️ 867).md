@@ -2,8 +2,6 @@
 created: 2023-11-11T11:04:11+03:00
 aliases:
   - "99"
-  - "Mob Psycho 100 OP 1"
-  - "Моб Психо 100 OP 1"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2018
 Album: ""

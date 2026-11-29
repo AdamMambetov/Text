@@ -2,8 +2,6 @@
 created: 2024-10-05T15:42:48+03:00
 aliases:
   - "Irokousui"
-  - "Horimiya OP 1"
-  - "Хоримия OP 1"
 Cover: "[[Jackie-O - Irokousui.jpg]]"
 Year: 2022
 Album: ""

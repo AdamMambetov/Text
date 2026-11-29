@@ -2,7 +2,6 @@
 created: 2023-09-29T16:26:14+03:00
 aliases:
   - "Rick and Morty Theme"
-  - "Рик и Морти OP 1"
 Cover: "[[Rick and Morty.jpg]]"
 Year: 2018
 Album: "[[Rick and Morty OST (📀 23)]]"
@@ -17,6 +16,8 @@ NumberInAlbum: 1
 related: []
 source: ""
 SourceFile: "[[Rick and Morty OST - Main Theme.mp3]]"
+sources:
+  - "[[Rick and Morty (🇺🇸📺 1229)|Rick and Morty|opening:1]]"
 ---
 
 # Rick and Morty OST - Main Theme

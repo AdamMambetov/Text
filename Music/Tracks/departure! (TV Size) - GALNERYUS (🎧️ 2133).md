@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 763
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[departure! - GALNERYUS (🎧️ 2134)]]"
 source: ""
 SourceFile: "[[GALNERYUS - departure! (TV Size).opus]]"
 sources:

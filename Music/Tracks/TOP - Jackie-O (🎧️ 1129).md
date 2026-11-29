@@ -11,6 +11,9 @@ CoverOf: "[[TOP - Stray Kids]]"
 Creators:
   - "[[Jackie-O (🎙️ 337)]]"
 ListenInSec: 564
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

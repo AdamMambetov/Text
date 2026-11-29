@@ -10,11 +10,12 @@ Creators:
   - "[[ViViD (🎙️ 860)]]"
 ListenInSec: 509
 Marks:
-  - "[[Anime]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[ViViD - HIKARI (TV Size).mp3]]"
+sources:
+  - "[[Magi. The Labyrinth of Magic (🇯🇵📺 580)|Magi: The Labyrinth of Magic|opening:4]]"
 ---
 
 # ViViD - HIKARI (TV Size)

@@ -11,6 +11,9 @@ CoverOf: ""
 Creators:
   - "[[Игорь Куликов (🎙️ 71)]]"
 ListenInSec: 184
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

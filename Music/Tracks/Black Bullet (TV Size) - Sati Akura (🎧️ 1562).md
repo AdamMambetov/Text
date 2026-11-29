@@ -2,11 +2,10 @@
 created: 2025-01-08T19:59:56+03:00
 aliases:
   - "Black Bullet (TV Size)"
-  - "Чёрная пуля OP 1"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: "[[Black Bullet - fripSide (🎧️ 1563)]]"
+CoverOf: "[[Black Bullet (TV Size) - fripSide (🎧️ 399)]]"
 Creators:
   - "[[Sati Akura (🎙️ 355)]]"
 ListenInSec: 630

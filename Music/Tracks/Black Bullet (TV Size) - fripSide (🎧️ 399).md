@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 1381
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Black Bullet - fripSide (🎧️ 1563)]]"
 source: ""
 SourceFile: "[[fripSide - black bullet (TV Size).mp3]]"
 sources:

@@ -11,9 +11,11 @@ CoverOf: ""
 Creators:
   - "[[DiWilliam (🎙️ 60)]]"
 ListenInSec: 264
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 1
 related:
-  - "[[V.I.P - SID (🎧️ 1588)]]"
 source: ""
 SourceFile: "[[DiWilliam - V.I.P.mp3]]"
 ---

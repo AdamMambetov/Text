@@ -15,7 +15,7 @@
       "try-to-escape-single-line-arrays": false
     },
     "force-yaml-escape": {
-      "enabled": false,
+      "enabled": true,
       "force-yaml-escape-keys": []
     },
     "format-tags-in-yaml": {

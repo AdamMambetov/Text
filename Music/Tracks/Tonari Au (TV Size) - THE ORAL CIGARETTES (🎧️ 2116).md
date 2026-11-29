@@ -2,9 +2,6 @@
 created: 2026-06-26T15:31:08+03:00
 aliases:
   - "Tonari Au (TV Size)"
-  - "Перезапуск Сакурады ED 1"
-  - "Sakurada Reset ED 1"
-  - "Sagrada Reset ED 1"
 Cover: "[[THE ORAL CIGARETTES - Tonari Au (TV Size).jpg]]"
 Year: 2017
 Album: ""
@@ -13,11 +10,13 @@ Creators:
   - "[[THE ORAL CIGARETTES (🎙️ 823)]]"
 ListenInSec: 2131
 Marks:
-  - "[[Anime]]"
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Tonari Au - THE ORAL CIGARETTES (🎧️ 2117)]]"
 source: ""
 SourceFile: "[[THE ORAL CIGARETTES - Tonari Au (TV Size).mp3]]"
+sources:
+  - "[[Sakurada Reset (🇯🇵📺 1224)|Sakurada Reset|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

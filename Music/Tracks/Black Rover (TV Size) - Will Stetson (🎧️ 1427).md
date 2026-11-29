@@ -2,8 +2,6 @@
 created: 2025-01-07T23:47:46+03:00
 aliases:
   - "Black Rover (TV Size)"
-  - "Black Clover OP 3"
-  - "Чёрный клевер OP 3"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

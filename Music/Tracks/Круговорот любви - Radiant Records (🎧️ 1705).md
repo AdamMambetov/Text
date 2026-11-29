@@ -3,8 +3,6 @@ created: 2025-06-30T07:42:50+03:00
 aliases:
   - "Круговорот любви"
   - "Renai Circulation"
-  - "Bakemonogatari OP 4"
-  - "Истории монстров OP 4"
 Cover: "[[Radiant Records - Летний сон.jpg]]"
 Year: 2010
 Album: "[[Летний сон (📀 37)]]"

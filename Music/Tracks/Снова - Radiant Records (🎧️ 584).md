@@ -4,9 +4,6 @@ aliases:
   - "Снова"
   - "Re:Re:"
   - "ReRe"
-  - "Boku Dake ga Inai Machi OP 1"
-  - "Erased OP 1"
-  - "Город в котором меня нет OP 1"
 Cover: "[[Radiant Records - ПЕРЕПУТЬЕ.jpg]]"
 Year: 2017
 Album: "[[ПЕРЕПУТЬЕ (📀 33)]]"

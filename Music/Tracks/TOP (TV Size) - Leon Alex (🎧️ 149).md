@@ -11,6 +11,9 @@ CoverOf: ""
 Creators:
   - "[[Leon Alex (🎙️ 359)]]"
 ListenInSec: 217
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

@@ -11,6 +11,9 @@ CoverOf: ""
 Creators:
   - "[[Dom1no (🎙️ 671)]]"
 ListenInSec: 226
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

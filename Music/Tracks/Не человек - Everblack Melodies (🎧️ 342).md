@@ -3,8 +3,6 @@ created: 2022-04-28T13:44:46+03:00
 aliases:
   - "Не человек"
   - "Unravel"
-  - "tokyo ghoul op 1"
-  - "Токийский гуль OP 1"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2019
 Album: ""

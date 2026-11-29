@@ -3,8 +3,6 @@ created: 2024-06-21T05:22:25+03:00
 aliases:
   - "Синяя птица"
   - "Blue Bird"
-  - "Naruto Shippuuden OP 3"
-  - "Наруто Ураганные хроники OP 3"
 Cover: "[[Radiant Records - ПЕРЕПУТЬЕ.jpg]]"
 Year: 2017
 Album: "[[ПЕРЕПУТЬЕ (📀 33)]]"

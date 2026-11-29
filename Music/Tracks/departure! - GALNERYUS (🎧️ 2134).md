@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 3098
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[departure! (TV Size) - GALNERYUS (🎧️ 2133)]]"
 SourceFile: "[[GALNERYUS - departure!.opus]]"
 sources:
   - "[[Охотник х Охотник (2011) (🇯🇵📺 819)|Охотник х Охотник (2011)|opening:1]]"

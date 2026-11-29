@@ -15,6 +15,9 @@ Creators:
   - "[[Felya (🎙️ 58)]]"
   - "[[Jully (🎙️ 42)]]"
 ListenInSec: 5863
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Radiant Records - Ты принёс мечту.mp3]]"

@@ -2,8 +2,6 @@
 created: 2024-10-23T15:26:28+03:00
 aliases:
   - "the WORLD"
-  - "Death Note OP 1"
-  - "Тетрадь смерти OP 1"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2022
 Album: ""

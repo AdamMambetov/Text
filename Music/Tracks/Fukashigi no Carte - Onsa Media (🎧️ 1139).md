@@ -2,7 +2,6 @@
 created: 2024-10-08T15:34:02+03:00
 aliases:
   - "Fukashigi no Carte"
-  - "Этот глупый свин не понимает мечту девочки-зайки ED"
 Cover: "[[Onsa Media - Fukashigi no Carte.png]]"
 Year: 2021
 Album: ""

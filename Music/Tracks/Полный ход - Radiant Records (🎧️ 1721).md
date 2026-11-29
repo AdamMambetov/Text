@@ -3,8 +3,6 @@ created: 2025-06-30T18:54:30+03:00
 aliases:
   - "Полный ход"
   - "EASY GO"
-  - "Katekyou Hitman Reborn OP 6"
-  - "Репетитор-киллер Реборн OP 6"
 Cover: "[[Radiant Records - ПЕРЕПУТЬЕ.jpg]]"
 Year: 2017
 Album: "[[ПЕРЕПУТЬЕ (📀 33)]]"

@@ -3,8 +3,6 @@ created: 2022-04-22T22:09:30+03:00
 aliases:
   - "Бесчувственный"
   - "MUKANJYO"
-  - "Vinland Saga OP 1"
-  - "Сага о Винланде OP 1"
 Cover: "[[Everblack Melodies.jpg]]"
 Year: 2020
 Album: ""

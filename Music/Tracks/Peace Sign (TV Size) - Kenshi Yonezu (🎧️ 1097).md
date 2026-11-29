@@ -14,11 +14,11 @@ Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
-SourceFile: "[[Kenshi Yonezu - Peace Sign (TV Size).mp3]]"
+SourceFile: "[[Kenshi Yonezu - Peace Sign (TV Size).opus]]"
 sources:
   - "[[Моя геройская академия (🇯🇵📺 483)|Моя геройская академия|opening:2]]"
 ---
 
 # Kenshi Yonezu - Peace Sign (TV Size)
 
-![[Kenshi Yonezu - Peace Sign (TV Size).mp3]]
+![[Kenshi Yonezu - Peace Sign (TV Size).opus]]

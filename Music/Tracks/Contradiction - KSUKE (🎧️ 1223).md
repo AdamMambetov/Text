@@ -2,7 +2,6 @@
 created: 2024-10-13T23:02:54+03:00
 aliases:
   - "Contradiction"
-  - "Бог старшей школы OP 1"
 Cover: "[[Ksuke - Contradiction.jpg]]"
 Year: 2020
 Album: ""

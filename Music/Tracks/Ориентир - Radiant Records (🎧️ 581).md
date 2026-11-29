@@ -2,9 +2,7 @@
 created: 2023-07-09T17:57:12+03:00
 aliases:
   - "Ориентир"
-  - "Tsukiakari No Michishirube (TV Size)"
-  - "Darker than Black OP 3"
-  - "Темнее чёрного OP 3"
+  - "Tsukiakari No Michishirube"
 Cover: "[[Radiant Records - Солнце.jpg]]"
 Year: 2014
 Album: "[[Солнце (📀 34)]]"

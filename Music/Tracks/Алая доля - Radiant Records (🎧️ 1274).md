@@ -3,8 +3,6 @@ created: 2024-10-23T14:15:00+03:00
 aliases:
   - "Алая доля"
   - "Red Fraction"
-  - "Black Lagoon OP 1"
-  - "Пираты Чёрной лагуны OP 1"
 Cover: "[[Radiant Records - Магия.jpg]]"
 Year: 2013
 Album: "[[Магия (📀 35)]]"

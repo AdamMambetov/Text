@@ -2,21 +2,21 @@
 created: 2022-04-22T20:46:54+03:00
 aliases:
   - "Hikarunara"
-  - "My April Lie OP 1"
-  - "Моя апрельская ложь OP 1"
 Cover: "[[Goose House - Milk.jpg]]"
-Year: 2015
+Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
   - "[[Goose House (🎙️ 316)]]"
 ListenInSec: 721
 Marks:
-  - "[[Anime]]"
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Hikarunara (TV Size) - Goose House (🎧️ 417)]]"
 source: ""
 SourceFile: "[[Goose House - Hikarunara.mp3]]"
+sources:
+  - "[[Твоя апрельская ложь (🇯🇵📺 760)|Твоя апрельская ложь|opening:1]]"
 ---
 
 # Goose House - Hikarunara

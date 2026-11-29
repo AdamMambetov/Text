@@ -18,6 +18,9 @@ Creators:
   - "[[Lord_D (🎙️ 62)]]"
   - "[[Misato (🎙️ 63)]]"
 ListenInSec: 527
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

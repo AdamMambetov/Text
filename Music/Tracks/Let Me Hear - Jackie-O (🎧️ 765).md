@@ -11,6 +11,9 @@ CoverOf: ""
 Creators:
   - "[[Jackie-O (🎙️ 337)]]"
 ListenInSec: 3681
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Jackie-O - Let Me Hear.m4a]]"

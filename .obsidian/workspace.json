@@ -4,23 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "5e128c96d0266cbf",
+        "id": "90aa76de39783cf5",
         "type": "tabs",
         "children": [
           {
-            "id": "68ff8de9d1bf964c",
+            "id": "59880b8c19e65afc",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Art/art.base",
-                "viewName": "View 2"
+                "file": "Music/Playlists/Нет второй версии (💿 17).md",
+                "mode": "preview",
+                "source": true
               },
-              "icon": "lucide-layout-grid",
-              "title": "art"
+              "icon": "lucide-file",
+              "title": "Нет второй версии (💿 17)"
+            }
+          },
+          {
+            "id": "50e098303fea00ee",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Music/Tracks/Drawing Days - Jackie-O (🎧️ 37).md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Drawing Days - Jackie-O (🎧️ 37)"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -88,7 +104,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Art/art.base",
+                "file": "Music/Tracks/Drawing Days - Jackie-O (🎧️ 37).md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -111,7 +127,7 @@
                   "repelStrength": 20,
                   "linkStrength": 1,
                   "linkDistance": 250,
-                  "scale": 0.31214753848498666,
+                  "scale": 0.46822130772748,
                   "close": true
                 }
               },
@@ -157,7 +173,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Music/Tracks/Greetings - VINXIS (🎧️ 38).md",
+                "file": "Music/Tracks/Drawing Days - Jackie-O (🎧️ 37).md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -176,7 +192,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Music/Tracks/Greetings - VINXIS (🎧️ 38).md",
+                "file": "Music/Tracks/Drawing Days - Jackie-O (🎧️ 37).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
@@ -297,53 +313,53 @@
       "obsidian-local-images-plus:Local Images Plus  0.17.1\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "68ff8de9d1bf964c",
+  "active": "a6c210ff56e0c069",
   "lastOpenFiles": [
-    "Art/content/Гарри Поттер и Дары смерти (🇬🇧🎞 225).md",
+    "Music/Playlists/Нет второй версии (💿 17).md",
+    "Music/Tracks/Drawing Days - Jackie-O (🎧️ 37).md",
+    "Music/Tracks/Drawing Days - SPLAY (🎧️ 1977).md",
+    "Music/Tracks/Dororo - ASIAN KUNG-FU GENERATION (🎧️ 1582).md",
+    "Music/Tracks/Dororo (TV Size) - DiWilliam (🎧️ 1267).md",
+    "Music/Tracks/departure! - Игорь Куликов (🎧️ 1253).md",
+    "Music/Tracks/departure! (TV Size) - GALNERYUS (🎧️ 2133).md",
+    "Music/Tracks/departure! - GALNERYUS (🎧️ 2134).md",
+    "Music/Tracks/Courage - Marie Bibika (🎧️ 1261).md",
+    "Music/Tracks/Complication - Jackie-O (🎧️ 1460).md",
+    "Music/Tracks/Complication (TV Size) - ROOKiEZ is PUNK'D (🎧️ 1693).md",
+    "Music/Tracks/Colors of the Heart - Jackie-O (🎧️ 762).md",
+    "Music/Tracks/CHOIR JAIL - Nika Lenina (🎧️ 1556).md",
+    "Music/Tracks/CHOIR JAIL (TV Size) - Nika Lenina (🎧️ 1557).md",
+    "Music/Tracks/Chitty Chitty Bang Bang - Onsa Media (🎧️ 1603).md",
+    "Music/Tracks/Chitty Chitty Bang Bang - QUEENDOM (🎧️ 1601).md",
+    "Music/Tracks/Chitty Chitty Bang Bang (TV Size) - QUEENDOM (🎧️ 1602).md",
+    "Music/Tracks/Black Rover (TV Size) - Vickeblanka (🎧️ 1066).md",
+    "Music/Tracks/Black Rover (TV Size) - Leon Alex (🎧️ 1184).md",
+    "Music/Tracks/Black Rover (TV Size) - Will Stetson (🎧️ 1427).md",
+    "Music/Tracks/ANIMA - Sati Akura (🎧️ 1158).md",
+    "Music/Tracks/Ты принёс мечту - Radiant Records (🎧️ 1725).md",
+    "Music/Tracks/Синяя птица (TV Size) - Radiant Records (🎧️ 636).md",
+    "Music/Tracks/Синяя птица - Radiant Records (🎧️ 1062).md",
+    "Music/Tracks/Blue Bird - Ikimonogakari (🎧️ 1471).md",
+    "Music/Tracks/Полный ход - Radiant Records (🎧️ 1721).md",
+    "Art/covers/rick_and_morty_cartoon_series_cover.jpg",
+    "Music/Covers/Neko no Ongaeshi OST.jpg",
     "Art/art.base",
-    "Art/content/Гарри Поттер 7 ч2 (🇬🇧🎞️ 1030).md",
-    "Art/content/Zombeavers (🇺🇸🎞 1201).md",
-    "Art/content/WALL-E (🇺🇸🎞 175).md",
-    "Art/content/Space Jam (🇺🇸🎞 1000).md",
-    "Art/content/Finding Nemo (🇺🇸🎞 197).md",
-    "Art/content/Bee Movie (🇺🇸🎞 195).md",
-    "Art/content/Avatar (🇺🇸🎞 248).md",
-    "Art/content/Шрэк (🇺🇸🎞 238).md",
-    "Art/content/Человек-паук. Через вселенные (🇺🇸🎞 241).md",
-    "Art/content/Питер Пэн (🇺🇸🎞 217).md",
-    "Art/content/Мулан (🇺🇸🎞 214).md",
-    "Art/content/Монстры на каникулах (🇺🇸🎞 179).md",
-    "Art/content/Лило и Стич (🇺🇸🎞 210).md",
-    "Art/content/Ледниковый период (🇺🇸🎞 209).md",
-    "Art/content/Кунг-Фу Панда (🇺🇸🎞 208).md",
-    "Art/content/Золушка (🇺🇸🎞 177).md",
-    "Art/content/Звёздные собаки Белка и Стрелка (🇷🇺🎞 1169).md",
-    "Art/content/Джон Генри (🇺🇸🎞 60).md",
-    "Art/content/Приключения поросёнка Фунтика (🇷🇺📺 1176).md",
-    "Art/content/Первобытный (🇺🇸📺 1159).md",
-    "Art/content/Ну, погоди! (🇷🇺📺 1153).md",
-    "Art/content/Маша и Медведь (🇷🇺📺 1173).md",
-    "Art/content/Лунтик и его друзья (🇷🇺📺 1175).md",
-    "Art/content/Курьер (🇷🇺📺 996).md",
-    "Art/content/Котёнок по имени Гав (🇷🇺📺 1174).md",
-    "Music/bases/tracks.base",
-    "Music/Covers/Wii Music Collection.png",
-    "Music/Covers/TES V Skyrim OST.jpg",
-    "Music/Covers/Bad Piggies OST.jpg",
-    "Music/Covers/Rhythm Tengoku OST.jpg",
-    "Music/Covers/Angry Birds OST.png",
-    "Music/Covers/Spider-Man 2000 OST.jpg",
-    "Music/Covers/Geometry Dash OST.png",
-    "Music/Covers/Minecraft OST Alpha.jpg",
-    "Music/Covers/Heroes of Might and Magic V OST.jpg",
-    "Music/Covers/Your Turn To Die OST.jpg",
-    "file:/home/adamm/Downloads/Your.Turn.To.Die.Death.Game.By.Majority.v22.08.2023/yttd/Artbook/Artbook_en.pdf.pdf",
-    "Books/«6+ способов доп.заработка .pdf",
-    "Books/2026-10_sbornik-30-reshenij_magnit.pdf",
-    "2026-10_sbornik-30-reshenij_magnit.pdf",
-    "Music/bases",
-    "Music/bases/related tracks.base",
-    "Music/bases/albums.base",
-    "Music/Genres"
+    "Art/covers/rokumon_tengai_mon_colle_knights_anime_cover.jpg",
+    "Art/covers/toujima_tanzaburou_wa_kamen_rider_ni_naritai_anime_cover.jpg",
+    "Art/covers/mato_seihei_no_slave_2_anime_cover.jpg",
+    "Art/covers/mato_seihei_no_slave_anime_cover.jpg",
+    "Art/covers/sakurada_reset_anime_cover.jpg",
+    "Music/Covers/Chi_exe - Happy! Lucky! Dochy! (Full Version).jpg",
+    "Art/covers/free_anime_cover.jpg",
+    "Music/Covers/Stereopony - Tsukiakari No Michishirube (TV Size).jpg",
+    "Text/Art/covers",
+    "Text/Art",
+    "Text",
+    "Books/Вводный курс для участников молодежной команды.pdf",
+    "Books/Niklas Luhmann’s Card Index.pdf",
+    "Personal/Snake.pdf",
+    "Books/cpp_lectures.pdf",
+    "Personal/Инструкция к стиральной машине Zanussi ZWY 1100.pdf",
+    "Books/davechild_regular-expressions.pdf"
   ]
 }

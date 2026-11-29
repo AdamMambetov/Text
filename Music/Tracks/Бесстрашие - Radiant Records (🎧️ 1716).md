@@ -3,8 +3,6 @@ created: 2025-06-30T18:54:25+03:00
 aliases:
   - "Бесстрашие"
   - "Bravely You"
-  - "Charlotte OP 1"
-  - "Шарлотта OP 1"
 Cover: "[[Radiant Records - ПЕРЕПУТЬЕ.jpg]]"
 Year: 2017
 Album: "[[ПЕРЕПУТЬЕ (📀 33)]]"

@@ -2,8 +2,6 @@
 created: 2025-01-08T23:07:02+03:00
 aliases:
   - "Danzai no Hana ~Guilty Sky~"
-  - "Claymore ED 1"
-  - "Клеймор ED 1"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

@@ -12,10 +12,11 @@ Creators:
   - "[[Horie Yui (🎙️ 330)]]"
 ListenInSec: 3113
 Marks:
-  - "[[Anime]]"
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Happy! Lucky! Dochy!.mp3]]"
+sources:
+  - "[[Когда плачут цикады (🇯🇵📺 36)|Когда плачут цикады|opening:4]]"
 ---
 
 Трек «Happy! Lucky! Dochy!» в исполнении Юкари Тамуры (в роли Рики Фуруде), Мики Канаи (в роли Сатоко Ходзё) и Юи Хориэ (в роли Ханю) был выпущен 22 сентября 2011 года .

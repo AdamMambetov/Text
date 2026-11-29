@@ -11,9 +11,11 @@ CoverOf: ""
 Creators:
   - "[[AVIAND (🎙️ 1057)]]"
 ListenInSec: 430
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related:
-  - "[[Colors - FLOW (🎧️ 1339)]]"
 source: ""
 SourceFile: "[[AVIAND - Colors (Orchestral Version).mp3]]"
 ---

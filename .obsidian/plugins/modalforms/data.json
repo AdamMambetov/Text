@@ -152,7 +152,7 @@
           "input": {
             "type": "image",
             "filenameTemplate": "image-{{datetime}}",
-            "saveLocation": "Text/Art/covers"
+            "saveLocation": "Art/covers"
           }
         },
         {
@@ -229,7 +229,8 @@
               "[[®️16|16+]]",
               "[[®️18|18+]]"
             ],
-            "allowUnknownValues": false
+            "allowUnknownValues": false,
+            "query": ""
           }
         },
         {
@@ -241,7 +242,8 @@
             "type": "multiselect",
             "source": "fixed",
             "multi_select_options": [],
-            "allowUnknownValues": true
+            "allowUnknownValues": true,
+            "query": ""
           }
         },
         {
@@ -266,7 +268,7 @@
           "isRequired": false,
           "input": {
             "type": "note",
-            "folder": "Text/Art"
+            "folder": "Art/content"
           }
         },
         {
@@ -276,7 +278,7 @@
           "isRequired": false,
           "input": {
             "type": "note",
-            "folder": "Text/Art"
+            "folder": "Art/content"
           }
         },
         {
@@ -286,7 +288,7 @@
           "isRequired": false,
           "input": {
             "type": "note",
-            "folder": "Text/Art"
+            "folder": "Art/content"
           }
         }
       ],

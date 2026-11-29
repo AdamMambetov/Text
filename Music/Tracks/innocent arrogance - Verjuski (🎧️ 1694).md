@@ -2,7 +2,6 @@
 created: 2025-06-05T00:03:29+03:00
 aliases:
   - "innocent arrogance"
-  - "Иллюзия рая OP 1"
 Cover: "[[Verjuski & Marie Bibika - innocent arrogance.jpg]]"
 Year: 0
 Album: ""

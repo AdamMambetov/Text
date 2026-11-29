@@ -2,10 +2,6 @@
 created: 2024-10-23T13:38:14+03:00
 aliases:
   - "Crossing Field"
-  - "Sword Art Online OP 1"
-  - "SAO OP 1"
-  - "Мастера меча онлайн OP 1"
-  - "САО OP 1"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

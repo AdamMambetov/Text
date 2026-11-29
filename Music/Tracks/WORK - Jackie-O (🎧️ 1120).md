@@ -2,7 +2,6 @@
 created: 2024-10-05T15:25:04+03:00
 aliases:
   - "WORK"
-  - "Адский рай OP 1"
 Cover: "[[Jackie-O - Work.jpg]]"
 Year: 2023
 Album: ""

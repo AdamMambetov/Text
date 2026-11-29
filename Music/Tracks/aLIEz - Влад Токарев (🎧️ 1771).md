@@ -2,8 +2,6 @@
 created: 2025-10-28T21:11:32+03:00
 aliases:
   - "aLIEz"
-  - "Aldnoah.Zero ED 2"
-  - "Альдноа.Зеро ED 2"
 Cover: "[[Влад Токарев - aLIEz.jpg]]"
 Year: 0
 Album: ""

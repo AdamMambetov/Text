@@ -2,8 +2,6 @@
 created: 2024-10-30T19:13:46+03:00
 aliases:
   - "Fire (TV Size)"
-  - "Dororo OP 1"
-  - "Дороро OP 1"
 Cover: "[[Leon Alex - Fire.jpg]]"
 Year: 2019
 Album: ""

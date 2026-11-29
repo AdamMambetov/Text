@@ -10,11 +10,12 @@ Creators:
   - "[[LiSA (🎙️ 65)]]"
 ListenInSec: 710
 Marks:
-  - "[[Anime]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[LiSA - Datte Atashino Hero.mp3]]"
+sources:
+  - "[[Моя геройская академия (🇯🇵📺 483)|Моя геройская академия|ending:3]]"
 ---
 
 # LiSA - Datte Atashino Hero

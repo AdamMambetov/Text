@@ -2,7 +2,6 @@
 created: 2024-07-21T15:57:40+03:00
 aliases:
   - "Fukashigi no Carte (TV Size)"
-  - "Этот глупый свин не понимает мечту девочки-зайки ED 2"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

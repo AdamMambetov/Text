@@ -2,8 +2,6 @@
 created: 2026-06-23T13:59:12+03:00
 aliases:
   - "I Wanna be"
-  - "Soul Eater ED 1"
-  - "Пожиратель душ ED 1"
 Cover: "[[STANCE PUNKS - I Wanna be.jpg]]"
 Year: 2008
 Album: ""

@@ -6,11 +6,14 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: "[[Если в сердце живёт любовь - Юлия Савичева (🎧️ 2007)]]"
+CoverOf:
 Creators:
   - "[[Rikani (🎙️ 799)]]"
   - "[[Sati Akura (🎙️ 355)]]"
 ListenInSec: 370
+Marks:
+  - "[[Series]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

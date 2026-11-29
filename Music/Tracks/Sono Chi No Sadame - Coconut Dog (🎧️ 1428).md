@@ -11,6 +11,9 @@ CoverOf: ""
 Creators:
   - "[[Coconut Dog (🎙️ 436)]]"
 ListenInSec: 272
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

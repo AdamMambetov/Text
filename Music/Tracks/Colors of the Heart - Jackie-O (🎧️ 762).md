@@ -2,8 +2,6 @@
 created: 2023-09-29T16:24:42+03:00
 aliases:
   - "Colors of the Heart"
-  - "Blood+ OP 3"
-  - "Кровь+ OP 3"
 Cover: "[[Jackie-O - Colors of the Heart.jpg]]"
 Year: 2020
 Album: ""

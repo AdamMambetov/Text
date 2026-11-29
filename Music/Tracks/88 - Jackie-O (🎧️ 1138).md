@@ -2,8 +2,6 @@
 created: 2024-10-08T15:32:38+03:00
 aliases:
   - "88"
-  - "Katekyou Hitman Reborn OP 4"
-  - "Репетитор-киллер Реборн OP 4"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2010
 Album: ""

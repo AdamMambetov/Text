@@ -2,8 +2,6 @@
 created: 2025-06-04T23:59:43+03:00
 aliases:
   - "Complication (TV Size)"
-  - "Durarara OP 2"
-  - "Дюрарара OP 2"
 Cover: "[[ROOKiEZ is PUNK'D - Complication.jpg]]"
 Year: 0
 Album: ""

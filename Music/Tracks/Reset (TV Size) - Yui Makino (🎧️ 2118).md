@@ -2,9 +2,6 @@
 created: 2026-06-26T15:38:10+03:00
 aliases:
   - "Reset (TV Size)"
-  - "Перезапуск Сакурады OP 1"
-  - "Sakurada Reset OP 1"
-  - "Sagrada Reset OP 1"
 Cover: "[[Yui Makino - Reset.jpg]]"
 Year: 2017
 Album: ""
@@ -13,11 +10,13 @@ Creators:
   - "[[Yui Makino (🎙️ 824)]]"
 ListenInSec: 828
 Marks:
-  - "[[Anime]]"
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Reset - Yui Makino (🎧️ 2119)]]"
 source: ""
 SourceFile: "[[Yui Makino - Reset (TV Size).mp3]]"
+sources:
+  - "[[Sakurada Reset (🇯🇵📺 1224)|Sakurada Reset|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

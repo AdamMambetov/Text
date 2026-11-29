@@ -1,9 +1,9 @@
 ---
 created: 2025-01-07T20:37:15+03:00
 aliases:
-  - "Renai Circulation (TV Size)"
+  - Renai Circulation (TV Size)
 Cover: "[[Kana Hanazawa - Renai Circulation.jpg]]"
-Year: 2017
+Year: 0
 Album: ""
 CoverOf: ""
 Creators:

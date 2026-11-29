@@ -2,9 +2,6 @@
 created: 2026-09-10T15:44:40+03:00
 aliases:
   - "Wa -cycle- (TV Size)"
-  - "Невеста чародея ED 1"
-  - "Mahoutsukai no Yome ED 1"
-  - "The Ancient Magus' Bride ED 1"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2017
 Album: ""

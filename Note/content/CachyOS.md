@@ -80,6 +80,7 @@ CachyOS - [[Linux]] дистрибутив на основе [[Arch Linux]]. У 
 - Steam Store
 - Heroic Games Launcher (for Epic Games Launcher)
 - emoji toolbar
+- yazi (Terminal File Explorer)
 
 ## Как поставить emoji toolbar
 

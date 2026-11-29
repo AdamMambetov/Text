@@ -51,6 +51,12 @@ source: https://git-scm.com/
 > git clone --depth=1 repo.git
 > ```
 
+> [!NOTE]- Клонирование без истории коммитов с конкретной веткой или тэгом (релизом)
+> ```bash
+> git clone --depth 1 -b branch_name <url>
+> ```
+> where `branch_name` is the name of either a branch or a tag.
+
 > [!NOTE]- Включить отображение русских букв
 > ```bash
 > git config --global core.quotepath false
