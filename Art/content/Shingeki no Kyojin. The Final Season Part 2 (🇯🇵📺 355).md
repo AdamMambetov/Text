@@ -17,7 +17,7 @@ Year: 2022
 Episode: 12
 Views: 1
 Предыстория: "[[Shingeki no Kyojin. The Final Season (🇯🇵📺 354)]]"
-Продолжение: "[[Атака титанов. Заключительная глава — Последняя атака (🇯🇵📺 813)]]"
+Продолжение: "[[Shingeki no Kyojin Movie. Kanketsu-hen - The Last Attack (🇯🇵📺 812)]]"
 ---
 
 # Атака титанов: Финал. Часть 2

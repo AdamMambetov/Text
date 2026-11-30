@@ -18,7 +18,7 @@ related: []
 source: https://youtu.be/0YF8vecQWYs?si=tcYQxPSXtQYL6Lye
 SourceFile: "[[Minami - Kawaki wo Ameku.mp3]]"
 sources:
-  - "[[Домашняя девушка (🇯🇵📺 424)|Домашняя девушка|opening:1]]"
+  - "[[Domestic na Kanojo (🇯🇵📺 424)|Домашняя девушка|opening:1]]"
 ---
 
 # Minami - Kawaki wo Ameku

@@ -15,5 +15,5 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[GALNERYUS - A FAR-OFF DISTANCE.opus]]"
 sources:
-  - "[[Радуга. Семеро из шестой камеры второго блока (🇯🇵📺 817)|Радуга: Семеро из шестой камеры второго блока|ending:1]]"
+  - "[[Rainbow. Nisha Rokubou no Shichinin (🇯🇵📺 816)|Радуга: Семеро из шестой камеры второго блока|ending:1]]"
 ---

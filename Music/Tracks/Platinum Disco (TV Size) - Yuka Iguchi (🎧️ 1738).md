@@ -18,7 +18,7 @@ related:
 source: ""
 SourceFile: "[[Yuka Iguchi - Platinum Disco (TV Size).mp3]]"
 sources:
-  - "[[Bakemonogatari (🇯🇵📺 680)|Bakemonogatari|opening:8]]"
+  - "[[Bakemonogatari (🇯🇵📺 679)|Bakemonogatari|opening:8]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

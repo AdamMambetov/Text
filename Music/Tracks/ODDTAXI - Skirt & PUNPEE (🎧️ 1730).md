@@ -16,6 +16,6 @@ related:
   - "[[ODDTAXI (TV Size) - Skirt & PUNPEE (🎧️ 1729)]]"
 SourceFile: "[[Skirt & PUNPEE - ODDTAXI.mp3]]"
 sources:
-  - "[[Случайное такси (🇯🇵📺 696)|Случайное такси|opening:1]]"
+  - "[[Odd Taxi (🇯🇵📺 695)|Случайное такси|opening:1]]"
 ---
 

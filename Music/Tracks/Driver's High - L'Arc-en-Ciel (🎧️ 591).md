@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[L'Arc-en-Ciel - Driver's High.mp3]]"
 sources:
-  - "[[Крутой учитель Онидзука (🇯🇵📺 454)|Крутой учитель Онидзука|opening:1]]"
+  - "[[Great Teacher Onizuka (🇯🇵📺 454)|Крутой учитель Онидзука|opening:1]]"
 ---
 

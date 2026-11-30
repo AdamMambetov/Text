@@ -15,7 +15,7 @@ related:
 source: ""
 SourceFile: "[[AKINO from bless4 - MIIRO.mp3]]"
 sources:
-  - "[[Kantai Collection (🇯🇵📺 1218)|Kantai Collection|opening:1]]"
+  - "[[Kantai Collection (🇯🇵📺 1217)|Kantai Collection|opening:1]]"
 ---
 
 # AKINO from bless4 - MIIRO

@@ -14,7 +14,7 @@ Episode: 24
 Views: 2
 tags:
   - "❤"
-Адаптация: "[[Steins;Gate (🇯🇵🎮 994)]]"
+Адаптация: "[[Steins;Gate (🇯🇵🎮 993)]]"
 Продолжение: "[[Steins;Gate Movie. Load Region of Déjà Vu (🇯🇵📺 346)]]"
 ---
 

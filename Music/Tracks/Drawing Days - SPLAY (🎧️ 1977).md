@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[SPLAY - Drawing Days.mp3]]"
 sources:
-  - "[[Репетитор-киллер Реборн! (🇯🇵📺 531)|Репетитор-киллер Реборн!|opening:1]]"
+  - "[[Katekyou Hitman Reborn! (🇯🇵📺 531)|Репетитор-киллер Реборн!|opening:1]]"
 ---
 

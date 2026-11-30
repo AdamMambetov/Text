@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Tominaga Tommy Hiroaki - Sono Chi no Sadame (TV Size).mp3]]"
 sources:
-  - "[[Невероятное приключение ДжоДжо 1-2. Призрачная кровьСтремление к бою (🇯🇵📺 485)|Невероятное приключение ДжоДжо 1-2: Призрачная кровь/Стремление к бою|opening:1]]"
+  - "[[JoJo's Bizarre Adventure 1-2. Phantom BloodBattle Tendency (🇯🇵📺 485)|Невероятное приключение ДжоДжо 1-2: Призрачная кровь/Стремление к бою|opening:1]]"
 ---
 
 # Tominaga Tommy Hiroaki - Sono Chi no Sadame (TV Size)

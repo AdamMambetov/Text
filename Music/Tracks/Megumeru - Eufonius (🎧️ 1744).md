@@ -16,6 +16,6 @@ related:
   - "[[Megumeru (TV Size) - Eufonius (🎧️ 1742)]]"
 SourceFile: "[[Eufonius - Megumeru.mp3]]"
 sources:
-  - "[[Кланнад (🇯🇵📺 150)|Кланнад|opening:1]]"
+  - "[[Clannad (🇯🇵📺 150)|Кланнад|opening:1]]"
 ---
 

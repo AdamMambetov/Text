@@ -16,7 +16,7 @@ related:
 source: ""
 SourceFile: "[[Zwei - Inanna no Mita Yume (off vocal).mp3]]"
 sources:
-  - "[[Когда Плачут Чайки (🇯🇵🎮 254)|Когда Плачут Чайки|opening:2]]"
+  - "[[Umineko no Naku Koro ni (🇯🇵🎮 254)|Когда Плачут Чайки|opening:2]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -14,7 +14,7 @@ Year: 2024
 Episode: 25
 Views: 1
 Альтернативная история: "[[Spice and Wolf (🇯🇵📺 386)]]"
-Продолжение: "[[Spice and Wolf. Merchant Meets the Wise Wolf 2 (🇯🇵📺 822)]]"
+Продолжение: "[[Spice and Wolf. Merchant Meets the Wise Wolf 2 (🇯🇵📺 821)]]"
 ---
 
 # Волчица и пряности: Торговец встречает мудрую волчицу

@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Miyavi - Flashback.mp3]]"
 sources:
-  - "[[Миг за мигом (🇯🇵📺 650)|Миг за мигом|opening:1]]"
+  - "[[Kokkoku (🇯🇵📺 649)|Миг за мигом|opening:1]]"
 ---
 
 # Miyavi - Flashback

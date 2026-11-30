@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[no3b - Answer (TV Size).mp3]]"
 sources:
-  - "[[Beelzebub (🇯🇵📺 708)|Beelzebub|ending:1]]"
+  - "[[Beelzebub (🇯🇵📺 707)|Beelzebub|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

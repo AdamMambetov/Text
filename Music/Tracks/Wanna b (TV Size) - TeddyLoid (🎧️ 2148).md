@@ -15,7 +15,7 @@ related: []
 source: ""
 SourceFile: "[[TeddyLoid - Wanna b (TV Size).mp3]]"
 sources:
-  - "[[Toujima Tanzaburou wa Kamen Rider ni Naritai (🇯🇵📺 1227)|Toujima Tanzaburou wa Kamen Rider ni Naritai|opening:1]]"
+  - "[[Toujima Tanzaburou wa Kamen Rider ni Naritai (🇯🇵📺 1226)|Toujima Tanzaburou wa Kamen Rider ni Naritai|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

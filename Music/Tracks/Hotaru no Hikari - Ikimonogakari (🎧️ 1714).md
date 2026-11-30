@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Ikimonogakari - Hotaru no Hikari.mp3]]"
 sources:
-  - "[[Наруто. Ураганные хроники (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:5]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:5]]"
 ---
 
 # Hotaru no Hikari

@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[TK from Ling tosite sigure - Chou no Tobu Suisou.mp3]]"
 sources:
-  - "[[Питомец (🇯🇵📺 665)|Питомец|opening:1]]"
+  - "[[Питомец (🇯🇵📺 664)|Питомец|opening:1]]"
 ---
 
 # TK from Ling tosite sigure - Chou no Tobu Suisou

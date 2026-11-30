@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[fripSide - black bullet (TV Size).mp3]]"
 sources:
-  - "[[Чëрная пуля (🇯🇵📺 105)|Чëрная пуля|opening:1]]"
+  - "[[Black Bullet (🇯🇵📺 105)|Чëрная пуля|opening:1]]"
 ---
 
 # fripSide - Black Bullet (TV Size)

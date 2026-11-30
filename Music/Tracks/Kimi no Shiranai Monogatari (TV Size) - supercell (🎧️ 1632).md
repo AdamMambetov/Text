@@ -16,6 +16,6 @@ related:
   - "[[Kimi no Shiranai Monogatari - supercell (🎧️ 1634)]]"
 SourceFile: "[[supercell - Kimi no Shiranai (TV Size).mp3]]"
 sources:
-  - "[[Bakemonogatari (🇯🇵📺 680)|Bakemonogatari|ending:1]]"
+  - "[[Bakemonogatari (🇯🇵📺 679)|Bakemonogatari|ending:1]]"
 ---
 

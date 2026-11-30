@@ -16,6 +16,8 @@ NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Kansas - Carry on Wayward Son.mp3]]"
+sources:
+  - "[[Supernatural (🇺🇸🎬 1155)|Supernatural|ending:1]]"
 ---
 
 # Kansas - Carry on Wayward Son

@@ -15,7 +15,7 @@ related:
 source: ""
 SourceFile: "[[MUCC - Nirvana.mp3]]"
 sources:
-  - "[[Inu x Boku SS (🇯🇵📺 850)|Inu x Boku SS|opening:1]]"
+  - "[[Inu x Boku SS (🇯🇵📺 849)|Inu x Boku SS|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

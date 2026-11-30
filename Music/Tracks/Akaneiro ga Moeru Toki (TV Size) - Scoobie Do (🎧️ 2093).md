@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Gungrave OST - Akaneiro ga Moeru Toki (TV Size).mp3]]"
 sources:
-  - "[[Гангрейв. Убийца с того света (🇯🇵📺 892)|Гангрейв: Убийца с того света|ending:1]]"
+  - "[[Gungrave (🇯🇵📺 891)|Гангрейв: Убийца с того света|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

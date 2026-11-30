@@ -37,4 +37,5 @@ for (let i = 0; i < files.length; i++) {
 		`Art/content/${title}.md`
 	)
 }
+new Notice("Finish", 50000)
 %>

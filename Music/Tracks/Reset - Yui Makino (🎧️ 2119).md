@@ -15,6 +15,6 @@ related:
   - "[[Reset (TV Size) - Yui Makino (🎧️ 2118)]]"
 SourceFile: "[[Yui Makino - Reset.mp3]]"
 sources:
-  - "[[Sakurada Reset (🇯🇵📺 1224)|Sakurada Reset|opening:1]]"
+  - "[[Sakurada Reset (🇯🇵📺 1223)|Sakurada Reset|opening:1]]"
 ---
 

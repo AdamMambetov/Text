@@ -14,7 +14,7 @@ related: []
 source: ""
 SourceFile: "[[Danganronpa 2 OST - Welcome to DANGAN IsLand!!.mp3]]"
 sources:
-  - "[[Danganronpa 2. Goodbye Despair (🇯🇵🎮 1234)|Danganronpa 2: Goodbye Despair|opening:1]]"
+  - "[[Danganronpa 2. Goodbye Despair (🇯🇵🎮 1233)|Danganronpa 2: Goodbye Despair|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

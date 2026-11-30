@@ -13,7 +13,7 @@ Year: 2018
 Views: 1
 tags:
   - "❤"
-Продолжение: "[[Venom 2. Let There Be Carnage (🇺🇸🎞 1023)]]"
+Продолжение: "[[Venom 2. Let There Be Carnage (🇺🇸🎞 1022)]]"
 ---
 
 # Веном 1

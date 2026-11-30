@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[supercell - My Dearest (TV Size).mp3]]"
 sources:
-  - "[[Корона грешника (🇯🇵📺 451)|Корона грешника|opening:1]]"
+  - "[[Guilty Crown (🇯🇵📺 451)|Корона грешника|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -15,7 +15,7 @@ tags:
   - "❤"
 related:
   - "https://shikimori.one/mangas/146751-shotgun-boy"
-Продолжение: "[[Милый дом (🇰🇷📗 140)]]"
+Продолжение: "[[Sweet Home (🇰🇷📗 140)]]"
 ---
 
 # Мальчик с ружьëм

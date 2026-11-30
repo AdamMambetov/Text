@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Tommy heavenly6 - PAPERMOON (TV Size).mp3]]"
 sources:
-  - "[[Пожиратель душ (🇯🇵📺 647)|Пожиратель душ|opening:2]]"
+  - "[[Soul Eater (🇯🇵📺 646)|Пожиратель душ|opening:2]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

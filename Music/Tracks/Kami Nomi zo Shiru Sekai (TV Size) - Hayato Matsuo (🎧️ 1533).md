@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[The World God Only Knows OST - 02 Kami Nomi zo Shiru Sekai.mp3]]"
 sources:
-  - "[[Одному лишь Богу ведомый мир (🇯🇵📺 191)|Одному лишь Богу ведомый мир|opening:1]]"
+  - "[[Kami nomi zo Shiru Sekai (🇯🇵📺 191)|Одному лишь Богу ведомый мир|opening:1]]"
 ---
 
 # The World God Only Knows OST - 02 Kami Nomi zo Shiru Sekai

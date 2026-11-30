@@ -14,7 +14,7 @@ Cover: "[[mahoutsukai_reimeiki_anime_cover.png]]"
 Year: 2022
 Episode: 12
 Views: 1
-Предыстория: "[[Grimoire of Zero (🇯🇵📺 620)]]"
+Предыстория: "[[Grimoire of Zero (🇯🇵📺 619)]]"
 ---
 
 # Восхождение чародея

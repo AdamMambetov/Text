@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[STANCE PUNKS - I Wanna be.mp3]]"
 sources:
-  - "[[Пожиратель душ (🇯🇵📺 647)|Пожиратель душ|ending:1]]"
+  - "[[Soul Eater (🇯🇵📺 646)|Пожиратель душ|ending:1]]"
 ---
 

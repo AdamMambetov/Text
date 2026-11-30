@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Kroi - Hyper.mp3]]"
 sources:
-  - "[[Низкоквалифицированный ниндзя (🇯🇵📺 134)|Низкоквалифицированный ниндзя|opening:1]]"
+  - "[[Under Ninja (🇯🇵📺 134)|Низкоквалифицированный ниндзя|opening:1]]"
 ---
 
 # Kroi - Hyper

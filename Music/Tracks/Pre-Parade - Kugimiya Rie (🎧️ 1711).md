@@ -17,6 +17,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Kugimiya Rie, Horie Yui, Kitamura Eri - Pre-Parade.mp3]]"
 sources:
-  - "[[Торадора! (🇯🇵📺 528)|Торадора!|opening:1]]"
+  - "[[Toradora! (🇯🇵📺 528)|Торадора!|opening:1]]"
 ---
 

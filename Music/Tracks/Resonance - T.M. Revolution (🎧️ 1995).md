@@ -16,6 +16,6 @@ related:
   - "[[Resonance (TV Size) - T.M. Revolution (🎧️ 1421)]]"
 SourceFile: "[[The Darkesttarget - Soul Eater   OP 1 Resonance Full HD.mp3]]"
 sources:
-  - "[[Пожиратель душ (🇯🇵📺 647)|Пожиратель душ|opening:1]]"
+  - "[[Soul Eater (🇯🇵📺 646)|Пожиратель душ|opening:1]]"
 ---
 

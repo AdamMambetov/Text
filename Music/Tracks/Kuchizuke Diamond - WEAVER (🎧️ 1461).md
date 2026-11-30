@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[WEAVER - Kuchizuke Diamond.mp3]]"
 sources:
-  - "[[Ямада-кун и семь ведьм (🇯🇵📺 839)|Ямада-кун и семь ведьм|opening:1]]"
+  - "[[Ямада-кун и семь ведьм (🇯🇵📺 838)|Ямада-кун и семь ведьм|opening:1]]"
 ---
 
 # WEAVER - Kuchizuke Diamond

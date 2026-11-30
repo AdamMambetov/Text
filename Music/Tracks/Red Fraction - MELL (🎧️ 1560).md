@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[MELL - Red Fraction.mp3]]"
 sources:
-  - "[[Пираты «Чëрной лагуны» (🇯🇵📺 171)|Пираты «Чëрной лагуны»|opening:1]]"
+  - "[[Black Lagoon (🇯🇵📺 171)|Пираты «Чëрной лагуны»|opening:1]]"
 ---
 
 # MELL - Red Fraction

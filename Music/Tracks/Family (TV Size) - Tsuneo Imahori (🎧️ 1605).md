@@ -16,7 +16,7 @@ related: []
 source:
 SourceFile: "[[Gungrave OST - Family.mp3]]"
 sources:
-  - "[[Гангрейв. Убийца с того света (🇯🇵📺 892)|Гангрейв: Убийца с того света|opening:1]]"
+  - "[[Gungrave (🇯🇵📺 891)|Гангрейв: Убийца с того света|opening:1]]"
 ---
 
 # Gungrave OST - Family

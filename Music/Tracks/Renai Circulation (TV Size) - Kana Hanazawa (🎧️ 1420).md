@@ -18,7 +18,7 @@ related:
 source: ""
 SourceFile: "[[Kana Hanazawa - Renai Circulation (TV Size).mp3]]"
 sources:
-  - "[[Bakemonogatari (🇯🇵📺 680)|Bakemonogatari|opening:4]]"
+  - "[[Bakemonogatari (🇯🇵📺 679)|Bakemonogatari|opening:4]]"
 ---
 
 # Kana Hanazawa - Renai Circulation (TV Size)

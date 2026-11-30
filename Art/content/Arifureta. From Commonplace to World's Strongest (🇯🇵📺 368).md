@@ -12,7 +12,7 @@ Cover: "[[arifureta_anime_cover.png]]"
 Year: 2019
 Episode: 13
 Views: 1
-Продолжение: "[[Arifureta. From Commonplace to World's Strongest 2 (🇯🇵📺 705)]]"
+Продолжение: "[[Arifureta. From Commonplace to World's Strongest 2 (🇯🇵📺 704)]]"
 ---
 
 # Арифурэта: Сильнейший ремесленник в мире

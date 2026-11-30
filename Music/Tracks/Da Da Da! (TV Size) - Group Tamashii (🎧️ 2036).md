@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Gabriel Tozzi - Beelzebub Opening 1 - HD.mp3]]"
 sources:
-  - "[[Beelzebub (🇯🇵📺 708)|Beelzebub|opening:1]]"
+  - "[[Beelzebub (🇯🇵📺 707)|Beelzebub|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -22,6 +22,6 @@ related:
   - "[[Tomadoi→Recipe (TV Size) - Mikakuning! (🎧️ 1615)]]"
 SourceFile: "[[Mikakuning! - Tomadoi Recipe.mp3]]"
 sources:
-  - "[[Помолвлена с незнакомцем (🇯🇵📺 622)|Помолвлена с незнакомцем|opening:1]]"
+  - "[[Mikakunin de Shinkoukei (🇯🇵📺 621)|Помолвлена с незнакомцем|opening:1]]"
 ---
 

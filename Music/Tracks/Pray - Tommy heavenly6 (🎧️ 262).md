@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Tommy heavenly6 - Pray.mp3]]"
 sources:
-  - "[[Гинтама (🇯🇵📺 480)|Гинтама|opening:1]]"
+  - "[[Gintama (🇯🇵📺 480)|Гинтама|opening:1]]"
 ---
 
 # Tommy heavenly6 - Pray

@@ -16,7 +16,7 @@ Episode: 13
 Views: 2
 Адаптация: "[[Tate no Yuusha no Nariagari (🇯🇵📘 326)]]"
 Предыстория: "[[Tate no Yuusha no Nariagari (🇯🇵📺 9)]]"
-Продолжение: "[[Tate no Yuusha no Nariagari Season 3 (🇯🇵📺 881)]]"
+Продолжение: "[[Tate no Yuusha no Nariagari Season 3 (🇯🇵📺 880)]]"
 ---
 
 # Восхождение героя щита 2

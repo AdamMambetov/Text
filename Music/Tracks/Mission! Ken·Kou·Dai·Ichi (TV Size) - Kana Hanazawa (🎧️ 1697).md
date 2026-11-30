@@ -19,7 +19,7 @@ related: []
 source: ""
 SourceFile: "[[Kana Hanazawa, Tomoaki Maeno, Daisuke Ono, Kikuko Inoue - Mission! Ken·Kou·Dai·Ichi.mp3]]"
 sources:
-  - "[[Клетки за работой (🇯🇵📺 444)|Клетки за работой|opening:1]]"
+  - "[[Hataraku Saibou (🇯🇵📺 444)|Клетки за работой|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

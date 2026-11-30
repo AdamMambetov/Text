@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[BOOM BOOM SATELLITES – LAY YOUR HANDS ON ME.mp3]]"
 sources:
-  - "[[Кизнайвер (🇯🇵📺 442)|Кизнайвер|opening:1]]"
+  - "[[Kiznaiver (🇯🇵📺 442)|Кизнайвер|opening:1]]"
 ---
 

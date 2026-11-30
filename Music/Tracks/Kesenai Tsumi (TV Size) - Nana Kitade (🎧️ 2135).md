@@ -16,6 +16,6 @@ related:
   - "[[Kesenai Tsumi - Nana Kitade (🎧️ 2146)]]"
 SourceFile: "[[Nana Kitade - Kesenai Tsumi (TV Size).opus]]"
 sources:
-  - "[[Стальной алхимик (🇯🇵📺 983)|Стальной алхимик|ending:1]]"
+  - "[[Fullmetal Alchemist (🇯🇵📺 982)|Стальной алхимик|ending:1]]"
 ---
 

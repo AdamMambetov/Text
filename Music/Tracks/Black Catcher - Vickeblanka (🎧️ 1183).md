@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Vickeblanka - Black Catcher.mp3]]"
 sources:
-  - "[[Чёрный клевер (🇯🇵📺 106)|Чёрный клевер|opening:10]]"
+  - "[[Black Clover (🇯🇵📺 106)|Чёрный клевер|opening:10]]"
 ---
 
 # Vickeblanka - Black Catcher

@@ -16,6 +16,6 @@ related:
   - "[[Sakuramitsutsuki (TV Size) - SPYAIR (🎧️ 2089)]]"
 SourceFile: "[[SPYAIR - Sakuramitsutsuki.mp3]]"
 sources:
-  - "[[Гинтама (🇯🇵📺 480)|Гинтама|opening:13]]"
+  - "[[Gintama (🇯🇵📺 480)|Гинтама|opening:13]]"
 ---
 

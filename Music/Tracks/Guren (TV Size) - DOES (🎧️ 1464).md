@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[DOES - Guren (TV Size).mp3]]"
 sources:
-  - "[[Наруто. Ураганные хроники (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:15]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:15]]"
 ---
 
 # DOES - Guren (TV Size)

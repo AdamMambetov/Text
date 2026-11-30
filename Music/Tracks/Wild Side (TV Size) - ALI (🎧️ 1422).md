@@ -15,7 +15,7 @@ related: []
 source: ""
 SourceFile: "[[ALI - Wild Side (TV Size).mp3]]"
 sources:
-  - "[[Beastars (🇯🇵📺 1219)|Beastars|opening:1]]"
+  - "[[Beastars (🇯🇵📺 1218)|Beastars|opening:1]]"
 ---
 
 # ALI - Wild Side (TV Size)

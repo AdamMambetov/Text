@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Creepy Nuts - DATEN.mp3]]"
 sources:
-  - "[[Песнь ночных сов (🇯🇵📺 58)|Песнь ночных сов|opening:1]]"
+  - "[[Yofukashi no Uta (🇯🇵📺 58)|Песнь ночных сов|opening:1]]"
 ---
 

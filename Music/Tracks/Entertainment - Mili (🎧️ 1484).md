@@ -18,8 +18,8 @@ related: []
 source: ""
 SourceFile: "[[Mili - Entertainment.mp3]]"
 sources:
-  - "[[Убийца Гоблинов 2 (🇯🇵📺 27)|Убийца Гоблинов 2|opening:1]]"
-  - "[[Убийца гоблинов (🇯🇵📺 343)|Убийца гоблинов|opening:2]]"
+  - "[[Goblin Slayer 2 (🇯🇵📺 27)|Убийца Гоблинов 2|opening:1]]"
+  - "[[Goblin Slayer (🇯🇵📺 343)|Убийца гоблинов|opening:2]]"
 ---
 
 # Mili - Entertainment

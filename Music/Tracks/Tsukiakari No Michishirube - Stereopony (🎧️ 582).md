@@ -16,7 +16,7 @@ related:
 source: ""
 SourceFile: "[[Stereopony - Tsukiakari No Michishirube.mp3]]"
 sources:
-  - "[[Darker than Black (🇯🇵📺 1222)|Darker than Black|opening:3]]"
+  - "[[Darker than Black (🇯🇵📺 1221)|Darker than Black|opening:3]]"
 ---
 
 # Tsukiakari No Michishirube

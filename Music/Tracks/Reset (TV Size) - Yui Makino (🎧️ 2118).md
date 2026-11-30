@@ -16,7 +16,7 @@ related:
 source: ""
 SourceFile: "[[Yui Makino - Reset (TV Size).mp3]]"
 sources:
-  - "[[Sakurada Reset (🇯🇵📺 1224)|Sakurada Reset|opening:1]]"
+  - "[[Sakurada Reset (🇯🇵📺 1223)|Sakurada Reset|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[GALNERYUS - HUNTING FOR YOUR DREAM.mp3]]"
 sources:
-  - "[[Охотник х Охотник (2011) (🇯🇵📺 819)|Охотник х Охотник (2011)|ending:2]]"
+  - "[[Hunter x Hunter (2011) (🇯🇵📺 818)|Охотник х Охотник (2011)|ending:2]]"
 ---
 
 # GALNERYUS - HUNTING FOR YOUR DREAM

@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[ClariS - Hitorigoto.mp3]]"
 sources:
-  - "[[Эроманга-сэнсэй (🇯🇵📺 550)|Эроманга-сэнсэй|opening:1]]"
+  - "[[Eromanga-sensei (🇯🇵📺 550)|Эроманга-сэнсэй|opening:1]]"
 ---
 
 # ClariS - Hitorigoto

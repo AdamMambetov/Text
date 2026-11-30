@@ -15,7 +15,7 @@ related: []
 source: ""
 SourceFile: "[[BLUE ENCOUNT - Polaris (TV Size).mp3]]"
 sources:
-  - "[[Моя геройская академия (🇯🇵📺 483)|Моя геройская академия|opening:6]]"
+  - "[[Boku no Hero Academia (🇯🇵📺 483)|Моя геройская академия|opening:6]]"
 ---
 
 # BLUE ENCOUNT - Polaris (TV Size)

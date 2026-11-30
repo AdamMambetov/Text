@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[MYTH & ROID - HYDRA.mp3]]"
 sources:
-  - "[[Повелитель (🇯🇵📺 441)|Повелитель|ending:2]]"
+  - "[[Overlord (🇯🇵📺 441)|Повелитель|ending:2]]"
 ---
 
 # MYTH & ROID - HYDRA

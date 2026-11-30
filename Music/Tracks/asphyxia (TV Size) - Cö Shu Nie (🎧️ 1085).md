@@ -16,8 +16,8 @@ related: []
 source: ""
 SourceFile: "[[Co shu Nie - asphyxia (TV Size).mp3]]"
 sources:
-  - "[[Токийский гуль √A (🇯🇵📺 552)|Токийский гуль √A|opening:1]]"
-  - "[[Токийский гуль (🇯🇵📺 534)|Токийский гуль|opening:3]]"
+  - "[[Tokyo Ghoul √A (🇯🇵📺 552)|Токийский гуль √A|opening:1]]"
+  - "[[Tokyo Ghoul (🇯🇵📺 534)|Токийский гуль|opening:3]]"
 ---
 
 # Co shu Nie - asphyxia (TV Size)

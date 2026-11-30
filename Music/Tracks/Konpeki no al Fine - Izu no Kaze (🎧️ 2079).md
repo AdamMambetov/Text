@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Grand Blue Full Ending.mp3]]"
 sources:
-  - "[[Необъятный океан (🇯🇵📺 47)|Необъятный океан|ending:1]]"
+  - "[[Grand Blue (🇯🇵📺 47)|Необъятный океан|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -16,6 +16,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[ASIAN KUNG-FU GENERATION - ReRe.mp3]]"
 sources:
-  - "[[Город, в котором меня нет (🇯🇵📺 327)|Город, в котором меня нет|opening:1]]"
+  - "[[Boku dake ga Inai Machi (🇯🇵📺 327)|Город, в котором меня нет|opening:1]]"
 ---
 

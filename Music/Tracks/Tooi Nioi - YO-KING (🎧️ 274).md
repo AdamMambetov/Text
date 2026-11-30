@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[YO-KING - Tooi Nioi.mp3]]"
 sources:
-  - "[[Гинтама (🇯🇵📺 480)|Гинтама|opening:2]]"
+  - "[[Gintama (🇯🇵📺 480)|Гинтама|opening:2]]"
 ---
 
 # YO-KING - Tooi Nioi

@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Yasushi Ishii - THE WORLD WITHOUT LOGOS.mp3]]"
 sources:
-  - "[[Хеллсинг. Война с нечистью (🇯🇵📺 340)|Хеллсинг: Война с нечистью|opening:1]]"
+  - "[[Hellsing (🇯🇵📺 340)|Хеллсинг: Война с нечистью|opening:1]]"
 ---
 

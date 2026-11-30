@@ -18,7 +18,7 @@ related:
 source: ""
 SourceFile: "[[Lia - Tori no Uta.mp3]]"
 sources:
-  - "[[Высь (🇯🇵📺 1027)|Высь|opening:1]]"
+  - "[[Air (🇯🇵📺 1026)|Высь|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

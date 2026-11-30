@@ -15,7 +15,7 @@ related: []
 source: ""
 SourceFile: "[[Akari Kito - Yume no Ito.mp3]]"
 sources:
-  - "[[Mato Seihei no Slave (🇯🇵📺 1225)|Mato Seihei no Slave|opening:1]]"
+  - "[[Mato Seihei no Slave (🇯🇵📺 1224)|Mato Seihei no Slave|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

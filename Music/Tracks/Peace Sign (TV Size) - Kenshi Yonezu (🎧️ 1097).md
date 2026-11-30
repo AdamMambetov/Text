@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Kenshi Yonezu - Peace Sign (TV Size).opus]]"
 sources:
-  - "[[Моя геройская академия (🇯🇵📺 483)|Моя геройская академия|opening:2]]"
+  - "[[Boku no Hero Academia (🇯🇵📺 483)|Моя геройская академия|opening:2]]"
 ---
 
 # Kenshi Yonezu - Peace Sign (TV Size)

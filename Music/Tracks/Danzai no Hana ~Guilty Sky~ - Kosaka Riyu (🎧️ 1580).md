@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Kosaka Riyu - Danzai no Hana ~Guilty Sky~.mp3]]"
 sources:
-  - "[[Клеймор (🇯🇵📺 291)|Клеймор|ending:1]]"
+  - "[[Claymore (🇯🇵📺 291)|Клеймор|ending:1]]"
 ---
 

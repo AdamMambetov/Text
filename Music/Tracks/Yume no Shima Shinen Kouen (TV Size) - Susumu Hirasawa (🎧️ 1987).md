@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Paranoia Agent OP.mp3]]"
 sources:
-  - "[[Paranoia Agent (🇯🇵📺 840)|Paranoia Agent|opening:1]]"
+  - "[[Paranoia Agent (🇯🇵📺 839)|Paranoia Agent|opening:1]]"
 ---
 

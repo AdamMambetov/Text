@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Kanon Kanon - Calendula Requiem.mp3]]"
 sources:
-  - "[[Усопшие (🇯🇵📺 53)|Усопшие|opening:2]]"
+  - "[[Shiki (🇯🇵📺 53)|Усопшие|opening:2]]"
 ---
 

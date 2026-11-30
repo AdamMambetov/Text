@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Survive Said the Prophet - MUKANJYO.mp3]]"
 sources:
-  - "[[Сага о Винланде (🇯🇵📺 698)|Сага о Винланде|opening:1]]"
+  - "[[Vinland Saga (🇯🇵📺 697)|Сага о Винланде|opening:1]]"
 ---
 
 # Survive Said the Prophet - MUKANJYO

@@ -16,6 +16,6 @@ related:
   - "[[Unravel (TV Size) - TK from Ling tosite sigure (🎧️ 1081)]]"
 SourceFile: "[[TK from Ling tosite sigure - Unravel.mp3]]"
 sources:
-  - "[[Токийский гуль (🇯🇵📺 534)|Токийский гуль|opening:1]]"
+  - "[[Tokyo Ghoul (🇯🇵📺 534)|Токийский гуль|opening:1]]"
 ---
 

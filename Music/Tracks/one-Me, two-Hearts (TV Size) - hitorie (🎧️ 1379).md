@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[hitorie - one-Me, two-Hearts (TV Size).mp3]]"
 sources:
-  - "[[Divine Gate (🇯🇵📺 578)|Divine Gate|opening:1]]"
+  - "[[Divine Gate (🇯🇵📺 577)|Divine Gate|opening:1]]"
 ---
 
 # hitorie - one-Me, two-Hearts (TV Size)

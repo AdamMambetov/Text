@@ -16,6 +16,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Kawada Mami - Hishoku no Sora.mp3]]"
 sources:
-  - "[[Пламенный взор Шаны (🇯🇵📺 644)|Пламенный взор Шаны|opening:1]]"
+  - "[[Shakugan no Shana (🇯🇵📺 643)|Пламенный взор Шаны|opening:1]]"
 ---
 

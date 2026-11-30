@@ -12,7 +12,7 @@ Cover: "[[kizumonogatari_1_anime_film_cover.jpeg]]"
 Year: 2016
 Views: 1
 related:
-  - "[[Bakemonogatari (🇯🇵📺 680)]]"
+  - "[[Bakemonogatari (🇯🇵📺 679)]]"
 Продолжение: "[[Kizumonogatari 2 (🇯🇵📺 568)]]"
 ---
 

@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[OxT - Clattanoia.mp3]]"
 sources:
-  - "[[Повелитель (🇯🇵📺 441)|Повелитель|opening:1]]"
+  - "[[Overlord (🇯🇵📺 441)|Повелитель|opening:1]]"
 ---
 
 # OxT - Clattanoia

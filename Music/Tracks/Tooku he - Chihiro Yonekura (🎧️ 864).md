@@ -15,7 +15,7 @@ related: []
 source: ""
 SourceFile: "[[Chihiro Yonekura - Tooku he.mp3]]"
 sources:
-  - "[[Rokumon Tengai Mon Colle Knights (🇯🇵📺 1228)|Rokumon Tengai Mon Colle Knights|ending:1]]"
+  - "[[Rokumon Tengai Mon Colle Knights (🇯🇵📺 1227)|Rokumon Tengai Mon Colle Knights|ending:1]]"
 ---
 
 # Chihiro Yonekura - Tooku he

@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[LM.C - BOYS & GIRLS.mp3]]"
 sources:
-  - "[[Репетитор-киллер Реборн! (🇯🇵📺 531)|Репетитор-киллер Реборн!|opening:2]]"
+  - "[[Katekyou Hitman Reborn! (🇯🇵📺 531)|Репетитор-киллер Реборн!|opening:2]]"
 ---
 

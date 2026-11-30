@@ -15,7 +15,7 @@ related: []
 source: ""
 SourceFile: "[[YUI - Again.mp3]]"
 sources:
-  - "[[Fullmetal Alchemist. Brotherhood (🇯🇵📺 1221)|Fullmetal Alchemist: Brotherhood|opening:1]]"
+  - "[[Fullmetal Alchemist. Brotherhood (🇯🇵📺 1220)|Fullmetal Alchemist: Brotherhood|opening:1]]"
 ---
 
 # YUI - Again

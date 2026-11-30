@@ -14,6 +14,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Free! Opening 1.mp3]]"
 sources:
-  - "[[Free! (🇯🇵📺 1223)|Free!|opening:1]]"
+  - "[[Free! (🇯🇵📺 1222)|Free!|opening:1]]"
 ---
 

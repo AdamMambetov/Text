@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[SennaRin - KONTINUUM.mp3]]"
 sources:
-  - "[[To Be Hero X (🇨🇳📺 1021)|To Be Hero X|ending:1]]"
+  - "[[To Be Hero X (🇨🇳📺 1020)|To Be Hero X|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

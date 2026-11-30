@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Release - Don't say ＂lazy＂.mp3]]"
 sources:
-  - "[[Кэйон! (🇯🇵📺 618)|Кэйон!|ending:1]]"
+  - "[[K-ON! (🇯🇵📺 617)|Кэйон!|ending:1]]"
 ---
 

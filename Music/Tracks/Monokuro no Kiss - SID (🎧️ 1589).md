@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[SID -Monokuro no Kiss.mp3]]"
 sources:
-  - "[[Тёмный дворецкий (🇯🇵📺 617)|Тёмный дворецкий|opening:1]]"
+  - "[[Kuroshitsuji (🇯🇵📺 616)|Тёмный дворецкий|opening:1]]"
 ---
 
 # SID - Monokuro no Kiss

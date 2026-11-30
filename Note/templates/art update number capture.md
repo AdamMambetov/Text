@@ -1,16 +1,41 @@
 <%*
 dv = app.plugins.plugins.dataview.api
 
-const files = dv.pages('"Text/Art/content"').sort(f => f.created, "asc")
+const files = dv.pages('"Art/content"')
+	.sort(f => f.created, "asc")
 
-let title = tp.file.title
+let file = dv.page(`Art/content/${tp.file.title}.md`)
+let title = file.file.name
 let num = files.findIndex(f => f.file.name === title)
 if (num == -1) return
 num++
-title = title.substring(0, title.lastIndexOf(" "))
-title = `Text/Art/content/${title} ${num}).md`
+
+let name = file.aliases[0]
+	.replaceAll("?", "")
+	.replaceAll("#", "")
+	.replaceAll(" / ", " - ")
+	.replaceAll("/", "")
+	.replaceAll("\\", "")
+	.replaceAll("\"", "'")
+	.replaceAll("[", "(")
+	.replaceAll("]", ")")
+	.replaceAll(":", ".")
+	.replaceAll("*", "_")
+	.replaceAll("<", "(")
+	.replaceAll(">", ")")
+if (name[0] === ".")
+	name = name.replace(".", "")
+
+title = title.substring(
+  title.lastIndexOf(" (") + 2,
+  title.lastIndexOf(" ")
+)
+title = `${name} (${title} ${num})`
+if (title === file.file.name)
+	return
+
 await tp.app.fileManager.renameFile(
-	files[num-1].file,
-	title
+	file.file,
+	`Art/content/${title}.md`
 )
 %>

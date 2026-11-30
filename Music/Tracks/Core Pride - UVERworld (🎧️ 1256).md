@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[UVERworld - Core Pride.mp3]]"
 sources:
-  - "[[Синий экзорцист (🇯🇵📺 855)|Синий экзорцист|opening:1]]"
+  - "[[Ao no Exorcist (🇯🇵📺 854)|Синий экзорцист|opening:1]]"
 ---
 
 # UVERworld - Core Pride

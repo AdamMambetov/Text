@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Co Shu Nie - Zettai Zetsumei (TV Size).mp3]]"
 sources:
-  - "[[Обещанный Неверленд (🇯🇵📺 497)|Обещанный Неверленд|ending:1]]"
+  - "[[Yakusoku no Neverland (🇯🇵📺 497)|Обещанный Неверленд|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

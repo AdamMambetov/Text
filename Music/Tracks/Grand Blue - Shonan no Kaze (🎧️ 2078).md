@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Shonan no Kaze - Grand Blue.mp3]]"
 sources:
-  - "[[Необъятный океан (🇯🇵📺 47)|Необъятный океан|opening:1]]"
+  - "[[Grand Blue (🇯🇵📺 47)|Необъятный океан|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

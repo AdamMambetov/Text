@@ -16,6 +16,6 @@ related:
   - "[[Connect (TV Size) - ClariS (🎧️ 1090)]]"
 SourceFile: "[[ClariS - Connect.mp3]]"
 sources:
-  - "[[Девочка-волшебница Мадока★Волшебство (🇯🇵📺 410)|Девочка-волшебница Мадока★Волшебство|opening:1]]"
+  - "[[Mahou Shoujo Madoka★Magica (🇯🇵📺 410)|Девочка-волшебница Мадока★Волшебство|opening:1]]"
 ---
 

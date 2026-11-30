@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Haruka Tomatsu - Courage (TV Size).mp3]]"
 sources:
-  - "[[Мастера Меча Онлайн (🇯🇵📺 463)|Мастера Меча Онлайн|opening:4]]"
+  - "[[Sword Art Online (🇯🇵📺 463)|Мастера Меча Онлайн|opening:4]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

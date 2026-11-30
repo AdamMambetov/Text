@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[SPYAIR - Sakuramitsutsuki (TV Size).mp3]]"
 sources:
-  - "[[Гинтама (🇯🇵📺 480)|Гинтама|opening:13]]"
+  - "[[Gintama (🇯🇵📺 480)|Гинтама|opening:13]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -13,7 +13,7 @@ Views: 1
 related:
   - "[[3qoOiKH-JJM.jpg]]"
   - "[[ozoZJyEYiuU.jpg]]"
-Предыстория: "[[Dark Souls 2 (🇯🇵🎮 919)]]"
+Предыстория: "[[Dark Souls 2 (🇯🇵🎮 918)]]"
 ---
 
 # Dark Souls 3

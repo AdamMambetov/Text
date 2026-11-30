@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[coldrain - VENGEANCE.mp3]]"
 sources:
-  - "[[Ниндзя Камуи (🇯🇵📺 793)|Ниндзя Камуи|opening:1]]"
+  - "[[Ninja Kamui (🇯🇵📺 792)|Ниндзя Камуи|opening:1]]"
 ---
 

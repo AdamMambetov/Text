@@ -16,6 +16,6 @@ related:
   - "[[Skyreach - Sora Amamiya (🎧️ 2139)]]"
 SourceFile: "[[Sora Amamiya - Skyreach (TV Size).opus]]"
 sources:
-  - "[[Убийца Акамэ! (🇯🇵📺 836)|Убийца Акамэ!|opening:1]]"
+  - "[[Akame ga Kill! (🇯🇵📺 835)|Убийца Акамэ!|opening:1]]"
 ---
 

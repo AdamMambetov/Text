@@ -17,7 +17,7 @@ related: []
 source: ""
 SourceFile: "[[Detroit Metal City OST - SATSUGAI.mp3]]"
 sources:
-  - "[[Детройт, город металла (🇯🇵📺 64)|Детройт, город металла|opening:1]]"
+  - "[[Detroit Metal City (🇯🇵📺 64)|Детройт, город металла|opening:1]]"
 ---
 
 # Detroit Metal City OST - SATSUGAI

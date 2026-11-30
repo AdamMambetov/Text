@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[ROOKiEZ is PUNK'D - In My World.mp3]]"
 sources:
-  - "[[Синий экзорцист (🇯🇵📺 855)|Синий экзорцист|opening:2]]"
+  - "[[Ao no Exorcist (🇯🇵📺 854)|Синий экзорцист|opening:2]]"
 ---
 
 # ROOKiEZ is PUNK'D - In My World

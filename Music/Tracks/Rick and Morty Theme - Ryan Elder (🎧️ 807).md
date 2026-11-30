@@ -17,7 +17,7 @@ related: []
 source: ""
 SourceFile: "[[Rick and Morty OST - Main Theme.mp3]]"
 sources:
-  - "[[Rick and Morty (🇺🇸📺 1229)|Rick and Morty|opening:1]]"
+  - "[[Rick and Morty (🇺🇸📺 1228)|Rick and Morty|opening:1]]"
 ---
 
 # Rick and Morty OST - Main Theme

@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[coldrain - We're not alone (TV Size).opus]]"
 sources:
-  - "[[Радуга. Семеро из шестой камеры второго блока (🇯🇵📺 817)|Радуга: Семеро из шестой камеры второго блока|opening:1]]"
+  - "[[Rainbow. Nisha Rokubou no Shichinin (🇯🇵📺 816)|Радуга: Семеро из шестой камеры второго блока|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

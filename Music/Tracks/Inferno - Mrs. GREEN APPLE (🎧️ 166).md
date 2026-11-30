@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Mrs. GREEN APPLE - Inferno.mp3]]"
 sources:
-  - "[[Пламенная бригада пожарных (🇯🇵📺 1109)|Пламенная бригада пожарных|opening:1]]"
+  - "[[Enen no Shouboutai (🇯🇵📺 1108)|Пламенная бригада пожарных|opening:1]]"
 ---
 
 # Mrs. GREEN APPLE - Inferno

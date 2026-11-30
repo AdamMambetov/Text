@@ -17,7 +17,7 @@ related: []
 source: ""
 SourceFile: "[[Ksuke - Contradiction.mp3]]"
 sources:
-  - "[[The God of High School (🇯🇵📺 842)|The God of High School|opening:1]]"
+  - "[[The God of High School (🇯🇵📺 841)|The God of High School|opening:1]]"
 ---
 
 # Ksuke - Contradiction

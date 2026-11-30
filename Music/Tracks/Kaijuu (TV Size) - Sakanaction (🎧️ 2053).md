@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Sakanaction - Kaijuu (TV Size).mp3]]"
 sources:
-  - "[[О движении Земли (🇯🇵📺 828)|О движении Земли|opening:1]]"
+  - "[[Chi. Chikyuu no Undou ni Tsuite (🇯🇵📺 827)|О движении Земли|opening:1]]"
 ---
 

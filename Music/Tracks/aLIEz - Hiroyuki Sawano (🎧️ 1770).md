@@ -17,7 +17,7 @@ related: []
 source: ""
 SourceFile: "[[SawanoHiroyuki_nZk_mizuki - aLIEz.mp3]]"
 sources:
-  - "[[Aldnoah.Zero (🇯🇵📺 1110)|Aldnoah.Zero|ending:2]]"
+  - "[[Aldnoah.Zero (🇯🇵📺 1109)|Aldnoah.Zero|ending:2]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST_ - Occultics no Majo (Short Version).ogg]]"
 sources:
-  - "[[Когда Плачут Чайки (🇯🇵🎮 254)|Когда Плачут Чайки|opening:5]]"
+  - "[[Umineko no Naku Koro ni (🇯🇵🎮 254)|Когда Плачут Чайки|opening:5]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

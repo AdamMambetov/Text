@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[FUNKIST - Snow fairy.mp3]]"
 sources:
-  - "[[Хвост Феи (🇯🇵📺 536)|Хвост Феи|opening:1]]"
+  - "[[Fairy Tail (🇯🇵📺 536)|Хвост Феи|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

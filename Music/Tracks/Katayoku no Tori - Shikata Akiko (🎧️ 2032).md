@@ -15,7 +15,7 @@ related: []
 source: ""
 SourceFile: "[[Shikata Akiko - Katayoku no Tori.mp3]]"
 sources:
-  - "[[Когда плачут чайки (🇯🇵📺 266)|Когда плачут чайки|opening:1]]"
+  - "[[Umineko no Naku Koro ni (🇯🇵📺 266)|Когда плачут чайки|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[FLOW - Steppin' Out.mp3]]"
 sources:
-  - "[[Дюрарара!! (🇯🇵📺 572)|Дюрарара!!|opening:4]]"
+  - "[[Durarara!! (🇯🇵📺 572)|Дюрарара!!|opening:4]]"
 ---
 
 # FLOW - Steppin' Out

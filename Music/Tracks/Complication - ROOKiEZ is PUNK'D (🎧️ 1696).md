@@ -18,7 +18,7 @@ related:
 source: ""
 SourceFile: "[[ROOKiEZ is PUNK'D - Complication.mp3]]"
 sources:
-  - "[[Дюрарара!! (🇯🇵📺 572)|Дюрарара!!|opening:2]]"
+  - "[[Durarara!! (🇯🇵📺 572)|Дюрарара!!|opening:2]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

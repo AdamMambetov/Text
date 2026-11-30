@@ -17,7 +17,7 @@ related: []
 source: ""
 SourceFile: "[[heeno Mirin feat. Aile The Shota - Kenou (TV Size).opus]]"
 sources:
-  - "[[Запрещённый крот (🇯🇵📺 1195)|Запрещённый крот|ending:1]]"
+  - "[[Dekin no Mogura (🇯🇵📺 1194)|Запрещённый крот|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -18,7 +18,7 @@ related: []
 source: ""
 SourceFile: "[[Harada Hitomi, Kayano Ai & Ogura Yui - Maware! Setsugekka (TV Size).mp3]]"
 sources:
-  - "[[Несокрушимая механическая кукла (🇯🇵📺 606)|Несокрушимая механическая кукла|ending:1]]"
+  - "[[Несокрушимая механическая кукла (🇯🇵📺 605)|Несокрушимая механическая кукла|ending:1]]"
 ---
 
 # Harada Hitomi, Kayano Ai & Ogura Yui - Maware! Setsugekka (TV Size)

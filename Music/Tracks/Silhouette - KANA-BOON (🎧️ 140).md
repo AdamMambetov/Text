@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[KANA-BOON - Silhouette.mp3]]"
 sources:
-  - "[[Наруто. Ураганные хроники (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:16]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:16]]"
 ---
 
 # KANA-BOON - Silhouette

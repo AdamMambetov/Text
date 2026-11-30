@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[FLOW - Colors.mp3]]"
 sources:
-  - "[[Code Geass. Hangyaku no Lelouch (🇯🇵📺 621)|Code Geass: Hangyaku no Lelouch|opening:1]]"
+  - "[[Code Geass. Hangyaku no Lelouch (🇯🇵📺 620)|Code Geass: Hangyaku no Lelouch|opening:1]]"
 ---
 
 # FLOW - Colors

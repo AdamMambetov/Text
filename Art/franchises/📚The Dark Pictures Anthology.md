@@ -4,10 +4,10 @@ aliases:
   - The Dark Pictures Anthology
   - Тëмные картинки
 франшиза:
-  - "[[Man of Medan (🇬🇧🎮 941)]]"
-  - "[[Little Hope (🇬🇧🎮 942)]]"
-  - "[[House of Ashes (🇬🇧🎮 939)]]"
-  - "[[The Devil in Me (🇬🇧🎮 943)]]"
+  - "[[Man of Medan (🇬🇧🎮 940)]]"
+  - "[[Little Hope (🇬🇧🎮 941)]]"
+  - "[[House of Ashes (🇬🇧🎮 938)]]"
+  - "[[The Devil in Me (🇬🇧🎮 942)]]"
 ---
 
 # The Dark Pictures Anthology

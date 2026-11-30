@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Coda - BLOODY STREAM.mp3]]"
 sources:
-  - "[[Невероятное приключение ДжоДжо 1-2. Призрачная кровьСтремление к бою (🇯🇵📺 485)|Невероятное приключение ДжоДжо 1-2: Призрачная кровь/Стремление к бою|opening:2]]"
+  - "[[JoJo's Bizarre Adventure 1-2. Phantom BloodBattle Tendency (🇯🇵📺 485)|Невероятное приключение ДжоДжо 1-2: Призрачная кровь/Стремление к бою|opening:2]]"
 ---
 
 # Coda - BLOODY STREAM

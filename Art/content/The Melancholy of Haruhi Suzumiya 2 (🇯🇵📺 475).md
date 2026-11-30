@@ -14,7 +14,7 @@ Year: 2009
 Episode: 14
 Views: 1
 Предыстория: "[[The Melancholy of Haruhi Suzumiya (🇯🇵📺 474)]]"
-Продолжение: "[[Исчезновение Харухи Судзумии (🇯🇵📺 476)]]"
+Продолжение: "[[Suzumiya Haruhi no Shoushitsu (🇯🇵📺 476)]]"
 ---
 
 # Меланхолия Харухи Судзумии 2

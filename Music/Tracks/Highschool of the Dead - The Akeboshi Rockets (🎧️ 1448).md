@@ -17,7 +17,7 @@ related: []
 source: ""
 SourceFile: "[[The Akeboshi Rockets - Highschool of the Dead.mp3]]"
 sources:
-  - "[[Школа мертвецов (🇯🇵📺 743)|Школа мертвецов|opening:1]]"
+  - "[[Школа мертвецов (🇯🇵📺 742)|Школа мертвецов|opening:1]]"
 ---
 
 # Highschool of the Dead

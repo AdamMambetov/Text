@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Sayaka Sasaki - Never the Fever!!.mp3]]"
 sources:
-  - "[[Развращённая гильдия (🇯🇵📺 286)|Развращённая гильдия|opening:1]]"
+  - "[[Futoku no Guild (🇯🇵📺 286)|Развращённая гильдия|opening:1]]"
 ---
 
 # Sayaka Sasaki - Never the Fever!!

@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[NIGHTMARE - Raison d'etre.mp3]]"
 sources:
-  - "[[Клеймор (🇯🇵📺 291)|Клеймор|opening:1]]"
+  - "[[Claymore (🇯🇵📺 291)|Клеймор|opening:1]]"
 ---
 
 # Nightmare - Raison d'etre

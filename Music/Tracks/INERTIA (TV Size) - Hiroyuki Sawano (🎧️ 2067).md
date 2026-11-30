@@ -18,7 +18,7 @@ related:
 source: ""
 SourceFile: "[[Hiroyuki Sawano - INTERTIA (TV Size).mp3]]"
 sources:
-  - "[[To Be Hero X (🇨🇳📺 1021)|To Be Hero X|opening:1]]"
+  - "[[To Be Hero X (🇨🇳📺 1020)|To Be Hero X|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -16,6 +16,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[SID - V.I.P.mp3]]"
 sources:
-  - "[[Magi. The Labyrinth of Magic (🇯🇵📺 580)|Magi: The Labyrinth of Magic|opening:1]]"
+  - "[[Magi. The Labyrinth of Magic (🇯🇵📺 579)|Magi: The Labyrinth of Magic|opening:1]]"
 ---
 

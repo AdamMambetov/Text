@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[UNISON SQUARE GARDEN - Sugar Song to Bitter Step.mp3]]"
 sources:
-  - "[[Фронт кровавой блокады (🇯🇵📺 575)|Фронт кровавой блокады|ending:1]]"
+  - "[[Kekkai Sensen (🇯🇵📺 575)|Фронт кровавой блокады|ending:1]]"
 ---
 
 # UNISON SQUARE GARDEN - Sugar Song to Bitter Step

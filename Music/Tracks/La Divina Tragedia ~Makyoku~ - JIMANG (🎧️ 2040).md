@@ -17,7 +17,7 @@ related: []
 source: ""
 SourceFile: "[[tradedgy - La Divina Tragedia Makyoku--Jimang (WITH LYRICS!).mp3]]"
 sources:
-  - "[[Когда плачут чайки (🇯🇵📺 266)|Когда плачут чайки|ending:1]]"
+  - "[[Umineko no Naku Koro ni (🇯🇵📺 266)|Когда плачут чайки|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

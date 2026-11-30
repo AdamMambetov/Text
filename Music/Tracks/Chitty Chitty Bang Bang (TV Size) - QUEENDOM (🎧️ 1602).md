@@ -18,7 +18,7 @@ related:
 source: ""
 SourceFile: "[[QUEENDOM - Chitty Chitty Bang Bang (TV Size).mp3]]"
 sources:
-  - "[[Тусовщик Кунмин (🇯🇵📺 896)|Тусовщик Кунмин|opening:1]]"
+  - "[[Paripi Koumei (🇯🇵📺 895)|Тусовщик Кунмин|opening:1]]"
 ---
 
 # QUEENDOM - Chitty Chitty Bang Bang (TV Size)

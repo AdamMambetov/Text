@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Long Shot Party - Distance.mp3]]"
 sources:
-  - "[[Наруто. Ураганные хроники (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:2]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:2]]"
 ---
 
 # Long Shot Party - Distance

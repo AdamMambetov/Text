@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Fear, and Loathing in Las Vegas - Just Awake (TV Size).mp3]]"
 sources:
-  - "[[Охотник х Охотник (2011) (🇯🇵📺 819)|Охотник х Охотник (2011)|ending:1]]"
+  - "[[Hunter x Hunter (2011) (🇯🇵📺 818)|Охотник х Охотник (2011)|ending:1]]"
 ---
 
 # Fear, and Loathing in Las Vegas - Just Awake (TV Size)

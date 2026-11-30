@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Yoh Kamiyama - Irokousui (TV Size).mp3]]"
 sources:
-  - "[[Хоримия (🇯🇵📺 593)|Хоримия|opening:1]]"
+  - "[[Horimiya (🇯🇵📺 592)|Хоримия|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[PowerRangers Brasil - Mighty Morphin Power Rangers Full Theme Song.mp3]]"
 sources:
-  - "[[Mighty Morphin Power Rangers (🇺🇸🎬 1168)|Mighty Morphin Power Rangers|opening:1]]"
+  - "[[Mighty Morphin Power Rangers (🇺🇸🎬 1167)|Mighty Morphin Power Rangers|opening:1]]"
 ---
 

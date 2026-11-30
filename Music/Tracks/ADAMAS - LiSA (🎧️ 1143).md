@@ -16,8 +16,8 @@ related: []
 source: ""
 SourceFile: "[[LiSA - ADAMAS.mp3]]"
 sources:
-  - "[[Мастера Меча Онлайн. Алисизация (🇯🇵📺 468)|Мастера Меча Онлайн. Алисизация|opening:1]]"
-  - "[[Мастера Меча Онлайн (🇯🇵📺 463)|Мастера Меча Онлайн|opening:5]]"
+  - "[[Sword Art Online. Alicization (🇯🇵📺 468)|Мастера Меча Онлайн. Алисизация|opening:1]]"
+  - "[[Sword Art Online (🇯🇵📺 463)|Мастера Меча Онлайн|opening:5]]"
 ---
 
 # LiSA - ADAMAS

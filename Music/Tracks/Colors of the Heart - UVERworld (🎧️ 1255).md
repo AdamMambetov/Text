@@ -16,7 +16,7 @@ related:
 source: ""
 SourceFile: "[[UVERworld - Colors of the Heart.mp3]]"
 sources:
-  - "[[Blood+ (🇯🇵📺 1220)|Blood+|opening:3]]"
+  - "[[Blood+ (🇯🇵📺 1219)|Blood+|opening:3]]"
 ---
 
 # UVERworld - Colors of the Heart

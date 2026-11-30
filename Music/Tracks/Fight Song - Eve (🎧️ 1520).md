@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Eve - Fight Song.mp3]]"
 sources:
-  - "[[Человек-бензопила (🇯🇵📺 666)|Человек-бензопила|ending:12]]"
+  - "[[Chainsaw Man (🇯🇵📺 665)|Человек-бензопила|ending:12]]"
 ---
 
 # Eve - Fight Song

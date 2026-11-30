@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Creepy Nuts - Yofukashi no Uta.mp3]]"
 sources:
-  - "[[Песнь ночных сов (🇯🇵📺 58)|Песнь ночных сов|ending:1]]"
+  - "[[Yofukashi no Uta (🇯🇵📺 58)|Песнь ночных сов|ending:1]]"
 ---
 

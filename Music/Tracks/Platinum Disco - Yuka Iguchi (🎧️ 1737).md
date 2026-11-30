@@ -16,6 +16,6 @@ related:
   - "[[Platinum Disco (TV Size) - Yuka Iguchi (🎧️ 1738)]]"
 SourceFile: "[[Yuka Iguchi - Platinum Disco.mp3]]"
 sources:
-  - "[[Bakemonogatari (🇯🇵📺 680)|Bakemonogatari|opening:8]]"
+  - "[[Bakemonogatari (🇯🇵📺 679)|Bakemonogatari|opening:8]]"
 ---
 

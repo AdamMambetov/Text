@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[GING NANG BOYS - Shounen Shoujo (TV Size).mp3]]"
 sources:
-  - "[[Сонни Бой (🇯🇵📺 100)|Сонни Бой|ending:1]]"
+  - "[[Sonny Boy (🇯🇵📺 100)|Сонни Бой|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

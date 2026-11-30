@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Boku no Lyric no Bouyomi - Asayake to Nettaigyo (TV Size).mp3]]"
 sources:
-  - "[[Миг за мигом (🇯🇵📺 650)|Миг за мигом|ending:1]]"
+  - "[[Kokkoku (🇯🇵📺 649)|Миг за мигом|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Aoi Eri - INNOCENCE.mp3]]"
 sources:
-  - "[[Мастера Меча Онлайн (🇯🇵📺 463)|Мастера Меча Онлайн|opening:2]]"
+  - "[[Sword Art Online (🇯🇵📺 463)|Мастера Меча Онлайн|opening:2]]"
 ---
 
 # Aoi Eri - INNOCENCE

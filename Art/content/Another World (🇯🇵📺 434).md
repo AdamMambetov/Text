@@ -13,7 +13,7 @@ Year: 2019
 Episode: 3
 Views: 1
 related:
-  - "[[Hello, World (🇯🇵📺 597)]]"
+  - "[[Hello, World (🇯🇵📺 596)]]"
 ---
 
 # Другой мир

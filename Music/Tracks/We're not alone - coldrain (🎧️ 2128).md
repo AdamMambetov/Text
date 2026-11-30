@@ -16,6 +16,6 @@ related:
   - "[[We're not alone (TV Size) - coldrain (🎧️ 2129)]]"
 SourceFile: "[[coldrain - We're not alone.opus]]"
 sources:
-  - "[[Радуга. Семеро из шестой камеры второго блока (🇯🇵📺 817)|Радуга: Семеро из шестой камеры второго блока|opening:1]]"
+  - "[[Rainbow. Nisha Rokubou no Shichinin (🇯🇵📺 816)|Радуга: Семеро из шестой камеры второго блока|opening:1]]"
 ---
 

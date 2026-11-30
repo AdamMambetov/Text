@@ -17,8 +17,8 @@ related:
 source: ""
 SourceFile: "[[Lia - Toki wo Kizamu Uta.mp3]]"
 sources:
-  - "[[Кланнад (🇯🇵📺 150)|Кланнад|opening:2]]"
-  - "[[Кланнад. Продолжение истории (🇯🇵📺 151)|Кланнад: Продолжение истории|opening:1]]"
+  - "[[Clannad (🇯🇵📺 150)|Кланнад|opening:2]]"
+  - "[[Clannad. After Story (🇯🇵📺 151)|Кланнад: Продолжение истории|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

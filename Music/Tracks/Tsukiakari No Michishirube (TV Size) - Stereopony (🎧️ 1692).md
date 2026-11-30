@@ -16,7 +16,7 @@ related:
 source: ""
 SourceFile: "[[Stereopony - Tsukiakari No Michishirube (TV Size).mp3]]"
 sources:
-  - "[[Darker than Black (🇯🇵📺 1222)|Darker than Black|opening:3]]"
+  - "[[Darker than Black (🇯🇵📺 1221)|Darker than Black|opening:3]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

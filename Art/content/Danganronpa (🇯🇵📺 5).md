@@ -18,8 +18,8 @@ tags:
 related:
   - "[[@Дмитрий Кесида]]"
 Stream: 2
-Адаптация: "[[Danganronpa 1. Trigger Happy Havoc (🇯🇵🎮 1233)]]"
-Продолжение: "[[Данганронпа 3. Конец школы надежды - Будущее (🇯🇵📺 18)]]"
+Адаптация: "[[Danganronpa 1. Trigger Happy Havoc (🇯🇵🎮 1232)]]"
+Продолжение: "[[Danganronpa 3 - Future (🇯🇵📺 18)]]"
 ---
 
 # Данганронпа

@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Kana Hanazawa - Renai Circulation.mp3]]"
 sources:
-  - "[[Bakemonogatari (🇯🇵📺 680)|Bakemonogatari|opening:4]]"
+  - "[[Bakemonogatari (🇯🇵📺 679)|Bakemonogatari|opening:4]]"
 ---
 
 # Renai Circulation

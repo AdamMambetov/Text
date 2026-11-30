@@ -17,6 +17,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Mili - Rightfully.mp3]]"
 sources:
-  - "[[Убийца гоблинов (🇯🇵📺 343)|Убийца гоблинов|opening:1]]"
+  - "[[Goblin Slayer (🇯🇵📺 343)|Убийца гоблинов|opening:1]]"
 ---
 

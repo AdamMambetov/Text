@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Oomori Seiko - JUSTadICE (TV Size).mp3]]"
 sources:
-  - "[[Чёрный клевер (🇯🇵📺 106)|Чёрный клевер|opening:7]]"
+  - "[[Black Clover (🇯🇵📺 106)|Чёрный клевер|opening:7]]"
 ---
 
 # Oomori Seiko - JUSTadICE (TV Size)

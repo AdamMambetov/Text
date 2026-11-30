@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[sweet ARMS - Blade of Hope (TV Size).mp3]]"
 sources:
-  - "[[По велению адской сестры (🇯🇵📺 511)|По велению адской сестры|opening:1]]"
+  - "[[The Testament of Sister New Devil (🇯🇵📺 511)|По велению адской сестры|opening:1]]"
 ---
 
 # sweet ARMS - Blade of Hope (TV Size)

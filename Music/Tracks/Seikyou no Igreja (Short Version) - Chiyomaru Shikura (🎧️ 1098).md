@@ -17,7 +17,7 @@ related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - Senkyou no Igreja.ogg]]"
 sources:
-  - "[[Когда Плачут Чайки (🇯🇵🎮 254)|Когда Плачут Чайки|opening:1]]"
+  - "[[Umineko no Naku Koro ni (🇯🇵🎮 254)|Когда Плачут Чайки|opening:1]]"
 ---
 
 # Umineko no Naku Koro ni OST - Senkyou no Igreja

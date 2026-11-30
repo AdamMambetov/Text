@@ -15,7 +15,7 @@ Views: 1
 tags:
   - "❤"
 related:
-  - "[[Лучше звоните Солу (🇺🇸🎬 137)]]"
+  - "[[Better Call Saul (🇺🇸🎬 137)]]"
   - "[[1699084602142747182.jpg]]"
   - "[[dBTOT9LjyU8.jpg]]"
   - "[[f16u0QcIgNQ.jpg]]"
