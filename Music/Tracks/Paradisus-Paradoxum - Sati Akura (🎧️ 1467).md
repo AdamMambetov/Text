@@ -2,8 +2,6 @@
 created: 2025-01-08T01:19:28+03:00
 aliases:
   - "Paradisus-Paradoxum"
-  - "ReZero OP 2"
-  - "РеЗеро OP 2"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

@@ -11,6 +11,9 @@ CoverOf: ""
 Creators:
   - "[[Harmony Team (🎙️ 702)]]"
 ListenInSec: 1031
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

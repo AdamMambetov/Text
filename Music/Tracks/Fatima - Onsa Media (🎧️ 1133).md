@@ -2,8 +2,6 @@
 created: 2024-10-05T17:44:28+03:00
 aliases:
   - "Fatima"
-  - "Steins Gate 0 OP 1"
-  - "Врата Штейна 0 OP 1"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

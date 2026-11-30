@@ -2,8 +2,6 @@
 created: 2025-01-08T19:09:32+03:00
 aliases:
   - "Tabi no Tochuu"
-  - "Spice and Wolf OP 1"
-  - "Волчица и пряности OP 1"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2023
 Album: ""

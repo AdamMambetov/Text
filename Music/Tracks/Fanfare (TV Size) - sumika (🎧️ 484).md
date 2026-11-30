@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T13:57:24+03:00
 aliases:
-  - "Fanfare"
+  - "Fanfare (TV Size)"
 Cover: "[[sumika - Fanfare.jpg]]"
 Year: 2018
 Album: ""

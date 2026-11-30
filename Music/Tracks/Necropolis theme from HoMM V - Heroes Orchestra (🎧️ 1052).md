@@ -5,10 +5,12 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[Town - Necropolis - Paul Romero (🎧️ 1054)]]"
 Creators:
   - "[[Heroes Orchestra (🎙️ 770)]]"
   - "[[Paul Romero (🎙️ 771)]]"
+Genres:
+  - "[[Orchestral]]"
 ListenInSec: 326
 NumberInAlbum: 0
 related: []

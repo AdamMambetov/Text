@@ -40,7 +40,7 @@ tracklist:
   - "[[Yoru Naku Usagi wa Yume o Miru - UNDEAD CORPORATION (🎧️ 487)]]"
   - "[[Dynamite (Extended Mix) - USAO (🎧️ 486)]]"
   - "[[Tear Rain - cYsmix (🎧️ 485)]]"
-  - "[[Fanfare - sumika (🎧️ 484)]]"
+  - "[[Fanfare (TV Size) - sumika (🎧️ 484)]]"
   - "[[The Pressure - Stonebank (🎧️ 483)]]"
   - "[[Stay With Me (TV Size) - Seven Billion Dots (🎧️ 482)]]"
   - "[[Cold Green Eyes - Station Earth (🎧️ 481)]]"

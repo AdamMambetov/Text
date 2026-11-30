@@ -3,8 +3,6 @@ created: 2022-04-22T21:30:56+03:00
 aliases:
   - "Kawaki wo Ameku"
   - "Я кричу о своей жажде"
-  - "Domekano 1 OP"
-  - "Домекано 1 OP"
   - "Crying for Rain"
 Cover: "[[Sati Akura - Kawaki wo Ameku.jpg]]"
 Year: 2021

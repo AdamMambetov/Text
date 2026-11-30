@@ -2,8 +2,6 @@
 created: 2025-06-03T00:45:33+03:00
 aliases:
   - "Liar Mask (TV Size)"
-  - "Akame ga Kill OP 2"
-  - "Убийца Акамэ OP 2"
 Cover: "[[Nika Lenina - Liar Mask (TV Size).jpg]]"
 Year: 0
 Album: ""

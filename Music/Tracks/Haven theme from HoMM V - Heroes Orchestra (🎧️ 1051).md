@@ -5,10 +5,12 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[Town - Haven - Paul Romero (🎧️ 1526)]]"
 Creators:
   - "[[Heroes Orchestra (🎙️ 770)]]"
   - "[[Paul Romero (🎙️ 771)]]"
+Genres:
+  - "[[Orchestral]]"
 ListenInSec: 381
 NumberInAlbum: 0
 related: []

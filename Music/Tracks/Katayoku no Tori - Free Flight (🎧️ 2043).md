@@ -2,12 +2,11 @@
 created: 2026-06-11T23:07:48+03:00
 aliases:
   - "Katayoku no Tori"
-  - "Umineko no Naku Koro ni OP 1"
-  - "Когда плачут чайки OP 1"
+  - "Птица с одним крылом"
 Cover: "[[Free Flight - Katayoku no Tori.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[Katayoku no Tori - Shikata Akiko (🎧️ 2032)]]"
 Creators:
   - "[[Free Flight (🎙️ 834)]]"
   - "[[Delvirta (🎙️ 835)]]"

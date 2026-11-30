@@ -25,6 +25,8 @@ sources: []
 
 ![[Mili - Through Patches of Violet.opus]]
 
+OST из игры Limbus Company. Узнал про этот трек из [разбора](https://youtu.be/i0Z8yz6jihY?si=QZmvpCm_XYgy0tZ5) Faruma Composer.
+
 ## Related Tracks
 
 ![[related tracks.base]]

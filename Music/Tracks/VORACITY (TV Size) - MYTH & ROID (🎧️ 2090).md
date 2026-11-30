@@ -17,6 +17,7 @@ related:
 source: ""
 SourceFile: "[[MYTH & ROID - VORACITY (TV Size).mp3]]"
 sources:
+  - "[[Повелитель 3 (🇯🇵📺 514)|Повелитель 3|opening:1]]"
   - "[[Повелитель (🇯🇵📺 441)|Повелитель|opening:3]]"
 ---
 

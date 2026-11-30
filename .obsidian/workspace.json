@@ -20,23 +20,8 @@
               "icon": "lucide-file",
               "title": "Нет второй версии (💿 17)"
             }
-          },
-          {
-            "id": "50e098303fea00ee",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Music/Tracks/Drawing Days - Jackie-O (🎧️ 37).md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Drawing Days - Jackie-O (🎧️ 37)"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -104,7 +89,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Music/Tracks/Drawing Days - Jackie-O (🎧️ 37).md",
+                "file": "Music/Playlists/Нет второй версии (💿 17).md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -156,7 +141,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 394.40625
+    "width": 371.58203125
   },
   "right": {
     "id": "fa85d1514c56552d",
@@ -173,7 +158,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Music/Tracks/Drawing Days - Jackie-O (🎧️ 37).md",
+                "file": "Music/Playlists/Нет второй версии (💿 17).md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -315,43 +300,43 @@
   },
   "active": "a6c210ff56e0c069",
   "lastOpenFiles": [
+    "Music/Tracks/Yura Yura - MUSEN (🎧️ 1273).md",
     "Music/Playlists/Нет второй версии (💿 17).md",
-    "Music/Tracks/Drawing Days - Jackie-O (🎧️ 37).md",
-    "Music/Tracks/Drawing Days - SPLAY (🎧️ 1977).md",
-    "Music/Tracks/Dororo - ASIAN KUNG-FU GENERATION (🎧️ 1582).md",
-    "Music/Tracks/Dororo (TV Size) - DiWilliam (🎧️ 1267).md",
-    "Music/Tracks/departure! - Игорь Куликов (🎧️ 1253).md",
-    "Music/Tracks/departure! (TV Size) - GALNERYUS (🎧️ 2133).md",
-    "Music/Tracks/departure! - GALNERYUS (🎧️ 2134).md",
-    "Music/Tracks/Courage - Marie Bibika (🎧️ 1261).md",
-    "Music/Tracks/Complication - Jackie-O (🎧️ 1460).md",
-    "Music/Tracks/Complication (TV Size) - ROOKiEZ is PUNK'D (🎧️ 1693).md",
-    "Music/Tracks/Colors of the Heart - Jackie-O (🎧️ 762).md",
-    "Music/Tracks/CHOIR JAIL - Nika Lenina (🎧️ 1556).md",
-    "Music/Tracks/CHOIR JAIL (TV Size) - Nika Lenina (🎧️ 1557).md",
-    "Music/Tracks/Chitty Chitty Bang Bang - Onsa Media (🎧️ 1603).md",
-    "Music/Tracks/Chitty Chitty Bang Bang - QUEENDOM (🎧️ 1601).md",
-    "Music/Tracks/Chitty Chitty Bang Bang (TV Size) - QUEENDOM (🎧️ 1602).md",
-    "Music/Tracks/Black Rover (TV Size) - Vickeblanka (🎧️ 1066).md",
-    "Music/Tracks/Black Rover (TV Size) - Leon Alex (🎧️ 1184).md",
-    "Music/Tracks/Black Rover (TV Size) - Will Stetson (🎧️ 1427).md",
-    "Music/Tracks/ANIMA - Sati Akura (🎧️ 1158).md",
-    "Music/Tracks/Ты принёс мечту - Radiant Records (🎧️ 1725).md",
-    "Music/Tracks/Синяя птица (TV Size) - Radiant Records (🎧️ 636).md",
-    "Music/Tracks/Синяя птица - Radiant Records (🎧️ 1062).md",
-    "Music/Tracks/Blue Bird - Ikimonogakari (🎧️ 1471).md",
-    "Music/Tracks/Полный ход - Radiant Records (🎧️ 1721).md",
+    "Music/Tracks/Welcome to DANGAN IsLand!! - Masafumi Takada (🎧️ 2104).md",
+    "Art/content/Danganronpa 2. Goodbye Despair (🇯🇵🎮 1234).md",
+    "Art/content/Danganronpa 1. Trigger Happy Havoc (🇯🇵🎮 1233).md",
+    "Music/Tracks/VORTEX (TV Size) - DiWilliam (🎧️ 1275).md",
+    "Art/content/Danganronpa (🇯🇵📺 5).md",
+    "Art/content/Данганронпа 3. Конец школы надежды - Будущее (🇯🇵📺 18).md",
+    "Art/content/Данганронпа 3. Конец школы надежды - Отчаяние (🇯🇵📺 268).md",
+    "Art/covers/danganronpa_2_game_cover.jpg",
+    "Art/covers/danganronpa_1_game_cover.png",
+    "Music/Tracks/VORTEX - JAWS (🎧️ 1534).md",
+    "Music/Tracks/VORACITY (TV Size) - Marie Bibika (🎧️ 1438).md",
+    "Music/Tracks/VORACITY (TV Size) - MYTH & ROID (🎧️ 2090).md",
+    "Music/Tracks/VORACITY - MYTH & ROID (🎧️ 638).md",
+    "Music/Tracks/Trip -innocent of D- - Roro Ai (🎧️ 1050).md",
+    "Music/Tracks/Trip -innocent of D- - Larval Stage Planning (🎧️ 621).md",
+    "Music/Tracks/This Game - Onsa Media (🎧️ 1449).md",
+    "Music/Tracks/This Game - Konomi Suzuki (🎧️ 1450).md",
+    "Music/Tracks/The Day (TV Size) - Jonathan Young (🎧️ 1440).md",
+    "Music/Tracks/The Day - Jonathan Young (🎧️ 1439).md",
+    "Music/Tracks/Tabi no Tochuu - Marie Bibika (🎧️ 1537).md",
+    "Music/Tracks/Tabi no Tochuu - Natsumi Kiyoura (🎧️ 1506).md",
+    "Music/Tracks/Steppin' Out - Jackie-O (🎧️ 620).md",
+    "Music/Tracks/Sora ni Utaeba (TV Size) - DiWilliam (🎧️ 1270).md",
+    "Music/Tracks/Sora ni Utaeba (TV Size) - amazarashi (🎧️ 1086).md",
+    "Music/Tracks/Silhouette - Jackie-O (🎧️ 1123).md",
+    "Music/Tracks/Silhouette - PelleK (🎧️ 1374).md",
+    "Art/covers/guimi_zhi_zhu_2_wu_mian_ren_pian.jpg",
+    "Art/covers/guimi_zhi_zhu_ranobe_cover.jpg",
+    "Art/covers/guimi_zhi_zhu_1_xiaochou_pian.jpg",
+    "Music/Covers/PowerRangers Brasil - Mighty Morphin Power Rangers Full Theme Song.jpg",
     "Art/covers/rick_and_morty_cartoon_series_cover.jpg",
     "Music/Covers/Neko no Ongaeshi OST.jpg",
     "Art/art.base",
     "Art/covers/rokumon_tengai_mon_colle_knights_anime_cover.jpg",
     "Art/covers/toujima_tanzaburou_wa_kamen_rider_ni_naritai_anime_cover.jpg",
-    "Art/covers/mato_seihei_no_slave_2_anime_cover.jpg",
-    "Art/covers/mato_seihei_no_slave_anime_cover.jpg",
-    "Art/covers/sakurada_reset_anime_cover.jpg",
-    "Music/Covers/Chi_exe - Happy! Lucky! Dochy! (Full Version).jpg",
-    "Art/covers/free_anime_cover.jpg",
-    "Music/Covers/Stereopony - Tsukiakari No Michishirube (TV Size).jpg",
     "Text/Art/covers",
     "Text/Art",
     "Text",

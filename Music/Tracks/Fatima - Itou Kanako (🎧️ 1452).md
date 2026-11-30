@@ -3,7 +3,7 @@ created: 2025-01-08T00:51:38+03:00
 aliases:
   - "Fatima"
 Cover: "[[_No Album Art.jpg]]"
-Year: 0
+Year: 2018
 Album: ""
 CoverOf: ""
 Creators:

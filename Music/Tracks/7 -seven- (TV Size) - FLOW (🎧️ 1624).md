@@ -17,7 +17,7 @@ related: []
 source: ""
 SourceFile: "[[FLOW - 7 -seven- (TV SIZE).mp3]]"
 sources:
-  - "[[Семь смертных грехов (🇯🇵📺 532)|Семь смертных грехов|ending:1]]"
+  - "[[Nanatsu no Taizai (🇯🇵📺 532)|Nanatsu no Taizai|ending:1]]"
 ---
 
 # FLOW - 7 -seven- (TV SIZE)

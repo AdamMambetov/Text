@@ -1,7 +1,9 @@
 ---
 created: 2024-11-04T14:17:47+03:00
 aliases:
+  - "Nanatsu no Taizai"
   - "Семь смертных грехов"
+  - "The Seven Deadly Sins"
 Status: complete
 Type: anime
 Rating:

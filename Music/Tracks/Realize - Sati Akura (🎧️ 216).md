@@ -2,8 +2,6 @@
 created: 2022-04-22T21:31:12+03:00
 aliases:
   - "Realize"
-  - "ReZero OP 3"
-  - "РеЗеро OP 3"
 Cover: "[[Sati Akura - Realize.jpg]]"
 Year: 2020
 Album: ""

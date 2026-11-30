@@ -13,6 +13,9 @@ CoverOf: ""
 Creators:
   - "[[Marie Bibika (🎙️ 372)]]"
 ListenInSec: 291
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related:
   - "[[IGNITE (TV Size) - Marie Bibika (🎧️ 500)]]"

@@ -13,6 +13,9 @@ Creators:
   - "[[Jackie-O (🎙️ 337)]]"
   - "[[Meira (🎙️ 837)]]"
 ListenInSec: 1052
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

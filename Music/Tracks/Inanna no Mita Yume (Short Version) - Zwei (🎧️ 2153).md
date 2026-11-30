@@ -2,8 +2,6 @@
 created: 2026-09-10T16:46:34+03:00
 aliases:
   - "Inanna no Mita Yume (Short Version)"
-  - "Umineko no Naku Koro ni OP 2 EP"
-  - "Когда плачут чайки OP 2 EP"
   - "tiruop"
 Cover: "[[Umineko no Naku Koro Ni OST 1.jpg]]"
 Year: 2012
@@ -18,6 +16,8 @@ related:
   - "[[Inanna no Mita Yume (off vocal) - Zwei (🎧️ 1905)]]"
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST_ - Inanna no Mita Yume (Short Version).ogg]]"
+sources:
+  - "[[Когда Плачут Чайки (🇯🇵🎮 254)|Когда Плачут Чайки|opening:2]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

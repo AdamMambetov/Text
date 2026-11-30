@@ -2,12 +2,10 @@
 created: 2022-04-28T01:59:06+03:00
 aliases:
   - "Hikarunara"
-  - "My April Lie OP 1"
-  - "Моя апрельская ложь OP 1"
 Cover: "[[Onsa Media - Hikaru Nara.png]]"
 Year: 2022
 Album: ""
-CoverOf: ""
+CoverOf: "[[Hikarunara - Goose House (🎧️ 114)]]"
 Creators:
   - "[[Onsa Media (🎙️ 400)]]"
 ListenInSec: 505

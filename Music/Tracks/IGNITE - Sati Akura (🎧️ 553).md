@@ -13,6 +13,9 @@ CoverOf: ""
 Creators:
   - "[[Sati Akura (🎙️ 355)]]"
 ListenInSec: 260
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

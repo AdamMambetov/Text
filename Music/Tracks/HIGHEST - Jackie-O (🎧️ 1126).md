@@ -2,7 +2,6 @@
 created: 2024-10-05T15:44:08+03:00
 aliases:
   - "HIGHEST"
-  - "Восхождение в тени OP 1"
 Cover: "[[Jackie-O - HIGHEST.jpg]]"
 Year: 2023
 Album: ""

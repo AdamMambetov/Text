@@ -1,9 +1,9 @@
 ---
 created: 2024-07-18T15:53:45
 aliases:
-  - Neko no Ongaeshi OST
-  - The Cat Returns OST
-  - Возвращение кота OST
+  - "Neko no Ongaeshi OST"
+  - "The Cat Returns OST"
+  - "Возвращение кота OST"
 Cover: "[[Neko no Ongaeshi OST.jpg]]"
 Year: 2002
 Creators: []

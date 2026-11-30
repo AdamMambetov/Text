@@ -1,8 +1,8 @@
 ---
 created: 2025-10-23T16:20:23+03:00
 aliases:
+  - "Mighty Morphin Power Rangers"
   - "Могучие Рейнджеры"
-  - "Power Rangers"
 Status: plan
 Type: series
 Cover: "[[power_rangers_1993_series_cover.jpg]]"

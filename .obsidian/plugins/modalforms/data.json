@@ -229,8 +229,7 @@
               "[[®️16|16+]]",
               "[[®️18|18+]]"
             ],
-            "allowUnknownValues": false,
-            "query": ""
+            "allowUnknownValues": false
           }
         },
         {
@@ -242,8 +241,7 @@
             "type": "multiselect",
             "source": "fixed",
             "multi_select_options": [],
-            "allowUnknownValues": true,
-            "query": ""
+            "allowUnknownValues": true
           }
         },
         {

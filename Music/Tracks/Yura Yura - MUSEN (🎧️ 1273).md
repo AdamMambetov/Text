@@ -13,6 +13,9 @@ Creators:
   - "[[ASMO (🎙️ 722)]]"
   - "[[Silentium (🎙️ 724)]]"
 ListenInSec: 955
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

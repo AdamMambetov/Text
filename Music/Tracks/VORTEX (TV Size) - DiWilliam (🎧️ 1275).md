@@ -5,13 +5,15 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: "[[VORTEX - JAWS (🎧️ 1534)]]"
+CoverOf:
 Creators:
   - "[[DiWilliam (🎙️ 60)]]"
 ListenInSec: 1177
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related:
-  - "[[VORTEX - JAWS (🎧️ 1534)]]"
 source: ""
 SourceFile: "[[DiWilliam - VORTEX.mp3]]"
 ---

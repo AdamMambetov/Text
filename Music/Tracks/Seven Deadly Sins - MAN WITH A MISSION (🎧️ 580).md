@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[MAN WITH A MISSION - Seven Deadly Sins.mp3]]"
 sources:
-  - "[[Семь смертных грехов (🇯🇵📺 532)|Семь смертных грехов|opening:2]]"
+  - "[[Nanatsu no Taizai (🇯🇵📺 532)|Nanatsu no Taizai|opening:2]]"
 ---
 
 # MAN WITH A MISSION - Seven Deadly Sins

@@ -2,8 +2,6 @@
 created: 2026-06-11T23:27:57+03:00
 aliases:
   - "KABANERI OF THE IRON FORTRESS"
-  - "Kabaneri of the Iron Fortress OP 1"
-  - "Кабанери железной крепости OP 1"
 Cover: "[[higanbanban - KABANERI OF THE IRON FORTRESS.jpg]]"
 Year: 0
 Album: ""

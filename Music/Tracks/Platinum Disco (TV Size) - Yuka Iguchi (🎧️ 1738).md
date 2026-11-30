@@ -2,8 +2,6 @@
 created: 2025-08-01T15:12:40+03:00
 aliases:
   - "Platinum Disco (TV Size)"
-  - "Bakemonogatari OP 8"
-  - "Истории монстров OP 8"
 Cover: "[[Yuka Iguchi - Platinum Disco.jpg]]"
 Year: 0
 Album: ""

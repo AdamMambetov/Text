@@ -10,6 +10,10 @@ CoverOf: ""
 Creators:
   - "[[Onsa Media (🎙️ 400)]]"
 ListenInSec: 358
+Marks:
+  - "[[Anime]]"
+  - "[[Film]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

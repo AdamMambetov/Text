@@ -4,7 +4,7 @@ aliases:
   - "Douluo Dalu"
   - "Боевой континент"
 Status: complete
-Type: anime
+Type: dunhua
 Cover: "[[douluo_dalu_anime_cover.jpg]]"
 Year: 2018
 Episode: 263

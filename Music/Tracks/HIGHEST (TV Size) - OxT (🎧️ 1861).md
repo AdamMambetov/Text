@@ -2,7 +2,6 @@
 created: 2025-12-13T16:27:09+03:00
 aliases:
   - "HIGHEST (TV Size)"
-  - "Восхождение в тени OP 1"
 Cover: "[[OxT - HIGHEST.jpg]]"
 Year: 2022
 Album: ""

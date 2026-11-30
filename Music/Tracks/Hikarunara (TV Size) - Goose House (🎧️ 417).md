@@ -16,7 +16,7 @@ related:
 source:
 SourceFile: "[[Goose House - Hikarunara (TV Size).mp3]]"
 sources:
-  - "[[Твоя апрельская ложь (🇯🇵📺 760)|Твоя апрельская ложь|opening:1]]"
+  - "[[Shigatsu wa Kimi no Uso (🇯🇵📺 760)|Твоя апрельская ложь|opening:1]]"
 ---
 
 # Goose House - Hikarunara (TV Size)

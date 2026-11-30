@@ -2,8 +2,6 @@
 created: 2022-12-11T05:46:04+03:00
 aliases:
   - "Liar Mask (TV Size)"
-  - "Akame ga Kill OP 2"
-  - "Убийца Акамэ OP 2"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2019
 Album: ""

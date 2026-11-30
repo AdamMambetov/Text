@@ -5,10 +5,12 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[Main Menu Theme - Paul Romero (🎧️ 2346)]]"
 Creators:
   - "[[Heroes Orchestra (🎙️ 770)]]"
   - "[[Paul Romero (🎙️ 771)]]"
+Genres:
+  - "[[Orchestral]]"
 ListenInSec: 786
 NumberInAlbum: 0
 related: []

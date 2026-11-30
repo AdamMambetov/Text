@@ -2,8 +2,6 @@
 created: 2026-07-23T20:00:56+03:00
 aliases:
   - "Skyreach (TV Size)"
-  - "Akame ga Kill OP 1"
-  - "Убийца Акамэ OP 1"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2014
 Album: ""

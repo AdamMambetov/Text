@@ -2,8 +2,6 @@
 created: 2025-01-07T23:44:24+03:00
 aliases:
   - "Hitorigoto"
-  - "Eromanga-sensei OP 1"
-  - "Эроманга-сэнсей OP 1"
 Cover: "[[Sati Akura - Hitorigoto.jpg]]"
 Year: 0
 Album: ""

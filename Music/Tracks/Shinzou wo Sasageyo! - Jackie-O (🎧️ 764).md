@@ -11,6 +11,9 @@ CoverOf: ""
 Creators:
   - "[[Jackie-O (🎙️ 337)]]"
 ListenInSec: 722
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""

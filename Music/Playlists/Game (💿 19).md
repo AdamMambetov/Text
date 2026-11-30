@@ -176,7 +176,7 @@ tracklist:
   - "[[dreamenddischarger - zts (🎧️ 999)]]"
   - "[[discode - sunny (🎧️ 2183)]]"
   - "[[About Face - dai (🎧️ 1017)]]"
-  - "[[Seikyou no Igreja - Chiyomaru Shikura (🎧️ 1098)]]"
+  - "[[Seikyou no Igreja (Short Version) - Chiyomaru Shikura (🎧️ 1098)]]"
   - "[[Deep Blue Jeer - Luck Ganriki (🎧️ 1040)]]"
   - "[[The Great Detective Knows - dai (🎧️ 996)]]"
   - "[[Smile-less Soiree - Luck Ganriki (🎧️ 1015)]]"

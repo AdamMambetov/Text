@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 1631
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Liar Mask (TV Size) - Rika Mayama (🎧️ 1686)]]"
 SourceFile: "[[Rika Mayama - Liar Mask.mp3]]"
 sources:
   - "[[Убийца Акамэ! (🇯🇵📺 836)|Убийца Акамэ!|opening:2]]"

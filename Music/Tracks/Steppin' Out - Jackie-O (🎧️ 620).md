@@ -2,8 +2,6 @@
 created: 2023-07-09T19:45:24+03:00
 aliases:
   - "Steppin' Out"
-  - "Durarara!! OP 4"
-  - "Дюрарара!! OP 4"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

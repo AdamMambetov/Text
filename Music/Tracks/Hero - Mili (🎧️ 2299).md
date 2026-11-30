@@ -25,6 +25,8 @@ sources: []
 
 ![[Mili - Mili - Hero [Limbus Company].opus]]
 
+OST из игры Limbus Company. Узнал про этот трек из [разбора](https://youtu.be/mwUWD2ntipo?si=GvQl89B-xPAhtkU6) Faruma Composer.
+
 ## Related Tracks
 
 ![[related tracks.base]]

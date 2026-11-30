@@ -2,8 +2,6 @@
 created: 2026-07-20T19:22:24+03:00
 aliases:
   - "Extra Magic Hour (TV Size)"
-  - "Amagi Brilliant Park OP 1"
-  - "Великолепный парк Амаги OP 1"
 Cover: "[[AKINO with bless4 - Extra Magic Hour.jpg]]"
 Year: 2014
 Album: ""

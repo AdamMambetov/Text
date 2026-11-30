@@ -2,8 +2,6 @@
 created: 2023-07-09T18:53:00+03:00
 aliases:
   - "Goya no Machiawase"
-  - "Noragami 1 OP"
-  - "Бездомный Бог 1 OP"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

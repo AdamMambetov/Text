@@ -8,6 +8,8 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Heroes Orchestra (🎙️ 770)]]"
+Genres:
+  - "[[Orchestral]]"
 ListenInSec: 306
 NumberInAlbum: 0
 related: []
