@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Skirt & PUNPEE - ODDTAXI (TV Size).mp3]]"
 sources:
-  - "[[Odd Taxi (🇯🇵📺 695)|Случайное такси|opening:1]]"
+  - "[[Odd Taxi (🇯🇵📺 695)|Odd Taxi|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

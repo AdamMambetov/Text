@@ -8,7 +8,8 @@ Status: complete
 Type: anime
 Rating:
   - "[[®️16|R-17]]"
-Cover: ""
+  - "[[®️18|18+]]"
+Cover: "[[zankyou_no_terror_anime_cover.jpeg]]"
 Year: 2014
 Episode: 11
 Views: 1
@@ -16,7 +17,7 @@ Views: 1
 
 # Эхо террора
 
-![](https://nyaa.shikimori.one/uploads/poster/animes/23283/a8ddf0daadd6ff867813632cb3da3421.jpeg)
+![[zankyou_no_terror_anime_cover.jpeg]]
 
 ```button
 name Shikimori

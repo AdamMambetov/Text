@@ -1,5 +1,5 @@
 ---
-created: 2024-11-04T14:19:12+03:00
+created: 2024-11-04T14:19:13+03:00
 aliases:
   - "Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai"
   - "Скучный мир, где не существует самой идеи похабных шуток"
