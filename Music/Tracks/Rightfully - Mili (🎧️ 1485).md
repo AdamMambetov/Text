@@ -11,12 +11,12 @@ Creators:
 Genres:
   - "[[Electronic]]"
   - "[[Pop]]"
-ListenInSec: 9000
+ListenInSec: 9220
 Marks: []
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Mili - Rightfully.mp3]]"
 sources:
-  - "[[Goblin Slayer (🇯🇵📺 343)|Убийца гоблинов|opening:1]]"
+  - "[[Goblin Slayer (🇯🇵📺 343)|Goblin Slayer|opening:1]]"
 ---
 

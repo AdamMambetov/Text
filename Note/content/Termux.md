@@ -48,4 +48,9 @@ pkg update && pkg upgrade
 > bash /storage/48AE-10F5/_Adam/Text/Note/scripts/termux-scripts/git-sync.sh
 > ```
 
----
+## Установленные пакеты
+
+> [!note]- diffhub
+> Позволяет смотреть все диффы на локальном сайте. Выполнять команду надо в папке с инициализированным [[Git]].
+> http://localhost:2047
+

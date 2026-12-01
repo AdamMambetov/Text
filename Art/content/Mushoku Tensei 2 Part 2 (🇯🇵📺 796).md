@@ -3,13 +3,16 @@ created: 2024-11-04T14:23:04+03:00
 aliases:
   - "Mushoku Tensei 2 Part 2"
   - "Реинкарнация безработного: История о приключениях в другом мире 2. Часть 2"
-Status: plan
+Status: complete
 Type: anime
 Rating:
   - "[[®️16|R-17]]"
 Cover: "[[mushoku_tensei_2_part_2_anime_cover.jpg]]"
 Year: 2024
+Episode: 12
+Views: 1
 Предыстория: "[[Mushoku Tensei 2 (🇯🇵📺 724)]]"
+Продолжение: "[[Mushoku Tensei 3 (🇯🇵📺 1243)]]"
 ---
 
 # Реинкарнация безработного: История о приключениях в другом мире 2. Часть 2

@@ -10,7 +10,7 @@ Creators:
   - "[[Mili (🎙️ 699)]]"
 Genres:
   - "[[Pop]]"
-ListenInSec: 3454
+ListenInSec: 3657
 Marks:
   - "[[Indie]]"
 NumberInAlbum: 0
@@ -18,8 +18,8 @@ related: []
 source: ""
 SourceFile: "[[Mili - Entertainment.mp3]]"
 sources:
-  - "[[Goblin Slayer 2 (🇯🇵📺 27)|Убийца Гоблинов 2|opening:1]]"
-  - "[[Goblin Slayer (🇯🇵📺 343)|Убийца гоблинов|opening:2]]"
+  - "[[Goblin Slayer 2 (🇯🇵📺 27)|Goblin Slayer 2|opening:1]]"
+  - "[[Goblin Slayer (🇯🇵📺 343)|Goblin Slayer|opening:2]]"
 ---
 
 # Mili - Entertainment

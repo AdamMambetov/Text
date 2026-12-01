@@ -4,14 +4,14 @@ aliases:
   - "Odd Taxi"
   - "Случайное такси"
   - "Необычное такси"
-Status: watch
+Status: complete
 Type: anime
 Rating:
   - "[[®️12|PG-13]]"
 Cover: "[[odd_taxi_anime_cover.jpeg]]"
 Year: 2021
 Episode: 13
-Views: 1
+Views: 2
 tags:
   - "❤"
 ---
@@ -81,7 +81,7 @@ hidden true
 
 `button-senkuro` `button-reyohoho`
 
-Смотрю записи стримов [[@HellYeahPlay|Сергея HellYeah]].
+Пересмотрел на записи стрима [[@HellYeahPlay|Сергея HellYeah]].
 
 ## Описание
 

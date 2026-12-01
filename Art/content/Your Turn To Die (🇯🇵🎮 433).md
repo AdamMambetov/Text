@@ -4,7 +4,7 @@ aliases:
   - "Your Turn To Die"
   - "YTTD"
   - "Kimi ga Shine"
-Status: defer
+Status: watch
 Type: anime game
 Cover: "[[your_turn_to_die_game_cover.jpg]]"
 Year: 2017
@@ -23,6 +23,7 @@ meta:
 
 ## Описание
 
+[Сайт](https://yourturntodie.fandom.com/wiki/Walkthrough:Your_Turn_to_Die:_Death_Game_By_Majority/Chapter_1,_Part_Two) со спойлерами и с гайдом на прохождение.
 
 ## Главная игра
 

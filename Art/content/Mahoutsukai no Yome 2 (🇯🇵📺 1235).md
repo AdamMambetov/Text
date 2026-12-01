@@ -13,6 +13,7 @@ Year: 2023
 Episode: 12
 Views: 1
 Предыстория: "[[Mahoutsukai no Yome (🇯🇵📺 559)]]"
+Продолжение: "[[Mahoutsukai no Yome 2 Part 2 (🇯🇵📺 1242)]]"
 ---
 
 # Mahoutsukai no Yome 2

@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Mili (🎙️ 699)]]"
 Genres: []
-ListenInSec: 8571
+ListenInSec: 8878
 Marks:
   - "[[Anime]]"
   - "[[Game]]"

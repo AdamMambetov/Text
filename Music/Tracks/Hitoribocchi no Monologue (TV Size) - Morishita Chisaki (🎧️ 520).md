@@ -11,7 +11,7 @@ Creators:
   - "[[Tanaka Minami (🎙️ 626)]]"
   - "[[Kitou Akari (🎙️ 627)]]"
   - "[[Kurose Yuuko (🎙️ 628)]]"
-ListenInSec: 401
+ListenInSec: 418
 NumberInAlbum: 0
 related: []
 source: https://osu.ppy.sh/beatmapsets/1004682#osu/2114475
