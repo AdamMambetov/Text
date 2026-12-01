@@ -13,6 +13,8 @@ NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Seven Billion Dots - Stay With Me (TV Size).mp3]]"
+sources:
+  - "[[Granblue Fantasy The Animation (🇯🇵📺 1245)|Granblue Fantasy The Animation|opening:2]]"
 ---
 
 # Seven Billion Dots - Stay With Me (TV Size)

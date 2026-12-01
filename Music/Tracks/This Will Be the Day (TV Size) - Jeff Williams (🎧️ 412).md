@@ -14,6 +14,8 @@ NumberInAlbum: 1
 related: []
 source:
 SourceFile: "[[Jeff Williams - This Will Be the Day (TV Size).mp3]]"
+sources:
+  - "[[RWBY (🇺🇸📺 1246)|RWBY|opening:1]]"
 ---
 
 # Jeff Williams - This Will Be the Dayundefined (TV Size)

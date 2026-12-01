@@ -13,6 +13,8 @@ NumberInAlbum: 0
 related: []
 source:
 SourceFile: "[[Hanasaka Yui - Harumachi Clover (TV Size).mp3]]"
+sources:
+  - "[[One Room (🇯🇵📺 578)|One Room|ending:1]]"
 ---
 
 # Hanasaka Yui - Harumachi Clover (TV Size)

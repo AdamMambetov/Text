@@ -13,12 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Music/Tracks/88 - LM.C (🎧️ 2081).md",
+                "file": "Music/Playlists/Нет второй версии (💿 17).md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "88 - LM.C (🎧️ 2081)"
+              "title": "Нет второй версии (💿 17)"
+            }
+          },
+          {
+            "id": "d4c1fe4e83284fbe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Music/Tracks/Harumachi Clover (TV Size) - Hanasaka Yui (🎧️ 397).md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Harumachi Clover (TV Size) - Hanasaka Yui (🎧️ 397)"
             }
           }
         ]
@@ -89,7 +103,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Music/Tracks/88 - LM.C (🎧️ 2081).md",
+                "file": "Music/Playlists/Нет второй версии (💿 17).md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -301,6 +315,20 @@
   },
   "active": "e8ba71f4dd2c93b3",
   "lastOpenFiles": [
+    "Music/Tracks/Harumachi Clover (TV Size) - Hanasaka Yui (🎧️ 397).md",
+    "Music/Playlists/Нет второй версии (💿 17).md",
+    "Art/content/One Room (🇯🇵📺 578).md",
+    "Music/Tracks/This Will Be the Day (TV Size) - Jeff Williams (🎧️ 412).md",
+    "Art/content/Hitoribocchi no Marumaru Seikatsu (🇯🇵📺 1244).md",
+    "Art/content/RWBY (🇺🇸📺 1246).md",
+    "Music/Tracks/Stay With Me (TV Size) - Seven Billion Dots (🎧️ 482).md",
+    "Art/content/Granblue Fantasy The Animation (🇯🇵📺 1245).md",
+    "Music/Tracks/Hitoribocchi no Monologue (TV Size) - Morishita Chisaki (🎧️ 520).md",
+    "Art/content/Hitoribocchi no Isekai Kouryaku (🇯🇵📺 790).md",
+    "Art/covers/granblue_fantasy_anime_cover.jpg",
+    "Art/content/}{отт@бь)ч (🇷🇺🎞 1238).md",
+    "Music/Tracks/88 - LM.C (🎧️ 2081).md",
+    "Music/Tracks/99 - Mob Choir (🎧️ 1444).md",
     "Music/Tracks/ODDTAXI (TV Size) - Skirt & PUNPEE (🎧️ 1729).md",
     "Music/Tracks/ODDTAXI - Skirt & PUNPEE (🎧️ 1730).md",
     "Note/Skirt & PUNPEE - ODDTAXI (TV Size).mp3.md",
@@ -322,22 +350,8 @@
     "Art/covers/hitoribocchi_no_marumaru_seikatsu_anime_cover .jpg",
     "Art/covers/dr_katz_cartoon_series_cover.jpg",
     "Art/content/Старик Хоттабыч (🇷🇺🎞 1236).md",
-    "Art/content/}{отт@бь)ч (🇷🇺🎞 1238).md",
     "Art/content/Spider-Noir (🇺🇸🎬 1240).md",
     "Art/content/Spider-Man. Brand New Day (🇺🇸🎞 1239).md",
-    "Art/content/Sarinjaui gieokbeop (🇰🇷🎞 1237).md",
-    "Art/content/Mushoku Tensei 3 (🇯🇵📺 1243).md",
-    "Art/content/Mahoutsukai no Yome 2 Part 2 (🇯🇵📺 1242).md",
-    "Art/content/Hitoribocchi no Marumaru Seikatsu (🇯🇵📺 1244).md",
-    "Art/content/Dr. Katz, Professional Therapist (🇺🇸📺 1241).md",
-    "Art/covers/zankyou_no_terror_anime_cover.jpeg",
-    "Note/Pasted image 20261201130517.png.md",
-    "Art/content/A Sound of Thunder (🇺🇸📘 980).md",
-    "Art/content/Ямада-кун и семь ведьм (🇯🇵📺 838).md",
-    "Art/content/Tenshi no Tamago (🇯🇵📺 1085).md",
-    "Art/content/Shin Samurai-den Yaiba (🇯🇵📺 799).md",
-    "Art/content/Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii (🇯🇵📺 405).md",
-    "Art/content/Я хочу съесть твою поджелудочную (🇯🇵📺 548).md",
     "Text/Art/covers",
     "Text/Art",
     "Text",
