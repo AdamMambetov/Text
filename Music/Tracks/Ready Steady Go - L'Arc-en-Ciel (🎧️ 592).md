@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[L'Arc-en-Ciel - Ready Steady Go.mp3]]"
 sources:
-  - "[[Fullmetal Alchemist (🇯🇵📺 982)|Стальной алхимик|opening:2]]"
+  - "[[Fullmetal Alchemist (🇯🇵📺 982)|Fullmetal Alchemist|opening:2]]"
 ---
 
 # L'Arc-en-Ciel - Ready Steady Go

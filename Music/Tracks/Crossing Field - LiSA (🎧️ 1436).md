@@ -16,6 +16,6 @@ related:
   - "[[Crossing Field (TV Size) - LiSA (🎧️ 1437)]]"
 SourceFile: "[[LiSA - Crossing Field.mp3]]"
 sources:
-  - "[[Sword Art Online (🇯🇵📺 463)|Мастера Меча Онлайн|opening:1]]"
+  - "[[Sword Art Online (🇯🇵📺 463)|Sword Art Online|opening:1]]"
 ---
 

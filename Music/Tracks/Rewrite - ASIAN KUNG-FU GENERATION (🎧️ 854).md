@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[ASIAN KUNG-FU GENERATION - Rewrite.mp3]]"
 sources:
-  - "[[Fullmetal Alchemist (🇯🇵📺 982)|Стальной алхимик|opening:4]]"
+  - "[[Fullmetal Alchemist (🇯🇵📺 982)|Fullmetal Alchemist|opening:4]]"
 ---
 
 # ASIAN KUNG-FU GENERATION - Rewrite

@@ -15,7 +15,7 @@ related: []
 source: ""
 SourceFile: "[[Over the Garden Wall OST - 02 Into the Unknown feat. Jack Jones.mp3]]"
 sources:
-  - "[[Over the Garden Wall (🇺🇸📺 63)|По ту сторону изгороди|opening:1]]"
+  - "[[Over the Garden Wall (🇺🇸📺 63)|Over the Garden Wall|opening:1]]"
 ---
 
 # Over the Garden Wall OST - 02 Into the Unknown feat. Jack Jones

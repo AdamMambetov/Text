@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[ASIAN KUNG-FU GENERATION - Blood Circulator.mp3]]"
 sources:
-  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:19]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Naruto Shippuuden|opening:19]]"
 ---
 
 # ASIAN KUNG-FU GENERATION - Blood Circulator

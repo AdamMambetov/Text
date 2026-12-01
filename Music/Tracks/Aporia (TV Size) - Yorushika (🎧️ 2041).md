@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Yorushika - Aporia (TV Size).mp3]]"
 sources:
-  - "[[Chi. Chikyuu no Undou ni Tsuite (🇯🇵📺 827)|О движении Земли|ending:1]]"
+  - "[[Chi. Chikyuu no Undou ni Tsuite (🇯🇵📺 827)|Chi. Chikyuu no Undou ni Tsuite|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[BUMP OF CHICKEN - Sleep Walking Orchestra.mp3]]"
 sources:
-  - "[[Dungeon Meshi (🇯🇵📺 162)|Подземелье вкусностей|opening:1]]"
+  - "[[Dungeon Meshi (🇯🇵📺 162)|Dungeon Meshi|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

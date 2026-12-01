@@ -16,6 +16,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[SOLIDEMO with Sakuramen - My Song My Days.mp3]]"
 sources:
-  - "[[Black Clover (🇯🇵📺 106)|Чёрный клевер|ending:6]]"
+  - "[[Black Clover (🇯🇵📺 106)|Black Clover|ending:6]]"
 ---
 

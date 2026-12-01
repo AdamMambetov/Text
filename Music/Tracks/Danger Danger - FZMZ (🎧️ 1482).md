@@ -17,7 +17,7 @@ related: []
 source: ""
 SourceFile: "[[FZMZ feat. icy - Danger Danger.mp3]]"
 sources:
-  - "[[Shangri-La Frontier. Kusoge Hunter, Kamige ni Idoman to su (🇯🇵📺 328)|Рубеж Шангри-Ла: Любитель игрошлака бросает вызов топ-игре|opening:2]]"
+  - "[[Shangri-La Frontier. Kusoge Hunter, Kamige ni Idoman to su (🇯🇵📺 328)|Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su|opening:2]]"
 ---
 
 # FZMZ feat. icy - Danger Danger

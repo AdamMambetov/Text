@@ -18,7 +18,7 @@ related:
 source: ""
 SourceFile: "[[BUCK-TICK - Kuchizuke (TV Size).mp3]]"
 sources:
-  - "[[Shiki (🇯🇵📺 53)|Усопшие|opening:1]]"
+  - "[[Shiki (🇯🇵📺 53)|Shiki|opening:1]]"
 ---
 
 # BUCK-TICK - Kuchizuke (TV Size)

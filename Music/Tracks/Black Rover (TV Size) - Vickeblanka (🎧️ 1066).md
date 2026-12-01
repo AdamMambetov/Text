@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Vickeblanka - Black Rover (TV Size).mp3]]"
 sources:
-  - "[[Black Clover (🇯🇵📺 106)|Чёрный клевер|opening:3]]"
+  - "[[Black Clover (🇯🇵📺 106)|Black Clover|opening:3]]"
 ---
 
 # Vickeblanka - Black Rover (TV Size)

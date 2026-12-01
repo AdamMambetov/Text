@@ -16,8 +16,8 @@ related: []
 source: ""
 SourceFile: "[[ASCA - RESISTER.mp3]]"
 sources:
-  - "[[Sword Art Online. Alicization (🇯🇵📺 468)|Мастера Меча Онлайн. Алисизация|opening:2]]"
-  - "[[Sword Art Online (🇯🇵📺 463)|Мастера Меча Онлайн|opening:6]]"
+  - "[[Sword Art Online. Alicization (🇯🇵📺 468)|Sword Art Online: Alicization|opening:2]]"
+  - "[[Sword Art Online (🇯🇵📺 463)|Sword Art Online|opening:6]]"
 ---
 
 # ASCA - RESISTER

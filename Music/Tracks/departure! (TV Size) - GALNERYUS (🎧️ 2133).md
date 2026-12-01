@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[GALNERYUS - departure! (TV Size).opus]]"
 sources:
-  - "[[Hunter x Hunter (2011) (🇯🇵📺 818)|Охотник х Охотник (2011)|opening:1]]"
+  - "[[Hunter x Hunter (2011) (🇯🇵📺 818)|Hunter x Hunter (2011)|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

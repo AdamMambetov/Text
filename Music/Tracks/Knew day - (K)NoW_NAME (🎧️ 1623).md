@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[(K)NoW_NAME - Knew day.mp3]]"
 sources:
-  - "[[Hai to Gensou no Grimgar (🇯🇵📺 11)|Гримгал пепла и иллюзий|opening:1]]"
+  - "[[Hai to Gensou no Grimgar (🇯🇵📺 11)|Hai to Gensou no Grimgar|opening:1]]"
 ---
 
 # (K)NoW_NAME - Knew day

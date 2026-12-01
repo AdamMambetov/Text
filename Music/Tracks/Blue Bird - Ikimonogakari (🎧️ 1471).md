@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Ikimonogakari - Blue Bird.mp3]]"
 sources:
-  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:3]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Naruto Shippuuden|opening:3]]"
 ---
 
 # Blue Bird

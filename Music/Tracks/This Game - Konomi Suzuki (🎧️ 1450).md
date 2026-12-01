@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Konomi Suzuki - This Game.mp3]]"
 sources:
-  - "[[No Game, No Life (🇯🇵📺 496)|Нет игры - нет жизни|opening:1]]"
+  - "[[No Game, No Life (🇯🇵📺 496)|No Game, No Life|opening:1]]"
 ---
 
 # Konomi Suzuki - This Game

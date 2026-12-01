@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Lia - Bravely You (TV Size).mp3]]"
 sources:
-  - "[[Charlotte (🇯🇵📺 107)|Шарлотта|opening:1]]"
+  - "[[Charlotte (🇯🇵📺 107)|Charlotte|opening:1]]"
 ---
 
 # Lia - Bravely You (TV Size)

@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[YOASOBI - Yuusha.mp3]]"
 sources:
-  - "[[Sousou no Frieren (🇯🇵📺 123)|Провожающая в последний путь Фрирен|opening:1]]"
+  - "[[Sousou no Frieren (🇯🇵📺 123)|Sousou no Frieren|opening:1]]"
 ---
 

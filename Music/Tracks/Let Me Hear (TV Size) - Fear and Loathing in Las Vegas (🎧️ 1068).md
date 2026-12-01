@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Fear, and Loathing in Las Vegas - Let Me Hear (TV Size).mp3]]"
 sources:
-  - "[[Kiseijuu. Sei no Kakuritsu (🇯🇵📺 503)|Паразит: Учение о жизни|opening:1]]"
+  - "[[Kiseijuu. Sei no Kakuritsu (🇯🇵📺 503)|Kiseijuu: Sei no Kakuritsu|opening:1]]"
 ---
 
 # Fear, and Loathing in Las Vegas - Let Me Hear (TV Size)

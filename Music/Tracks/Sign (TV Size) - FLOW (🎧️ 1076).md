@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[FLOW - Sign (TV Size).mp3]]"
 sources:
-  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:6]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Naruto Shippuuden|opening:6]]"
 ---
 
 # FLOW - Sign (TV Size)

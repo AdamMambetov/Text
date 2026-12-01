@@ -19,7 +19,7 @@ related: []
 source: ""
 SourceFile: "[[Radiohead - Paranoid Android.mp3]]"
 sources:
-  - "[[Ergo Proxy (🇯🇵📺 399)|Эрго Прокси|ending:1]]"
+  - "[[Ergo Proxy (🇯🇵📺 399)|Ergo Proxy|ending:1]]"
 ---
 
 # Radiohead - Paranoid Android

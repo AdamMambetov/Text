@@ -16,6 +16,6 @@ related:
   - "[[Guren (TV Size) - DOES (🎧️ 1464)]]"
 SourceFile: "[[DOES - Guren.mp3]]"
 sources:
-  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:15]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Naruto Shippuuden|opening:15]]"
 ---
 

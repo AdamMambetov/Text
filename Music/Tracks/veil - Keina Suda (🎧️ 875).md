@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Keina Suda - veil.mp3]]"
 sources:
-  - "[[Enen no Shouboutai (🇯🇵📺 1108)|Пламенная бригада пожарных|ending:1]]"
+  - "[[Enen no Shouboutai (🇯🇵📺 1108)|Enen no Shouboutai|ending:1]]"
 ---
 

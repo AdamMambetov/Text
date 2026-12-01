@@ -16,6 +16,6 @@ related:
   - "[[Courage (TV Size) - Haruka Tomatsu (🎧️ 1685)]]"
 SourceFile: "[[Haruka Tomatsu - Courage.mp3]]"
 sources:
-  - "[[Sword Art Online (🇯🇵📺 463)|Мастера Меча Онлайн|opening:4]]"
+  - "[[Sword Art Online (🇯🇵📺 463)|Sword Art Online|opening:4]]"
 ---
 

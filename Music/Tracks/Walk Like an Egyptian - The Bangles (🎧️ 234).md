@@ -15,7 +15,7 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[The Bangles - Walk Like an Egyptian.mp3]]"
 sources:
-  - "[[JoJo's Bizarre Adventure 3. Stardust Crusaders (🇯🇵📺 486)|Невероятное приключение ДжоДжо 3: Рыцари звёздной пыли|ending:1]]"
-  - "[[JoJo's Bizarre Adventure 1-2. Phantom BloodBattle Tendency (🇯🇵📺 485)|Невероятное приключение ДжоДжо 1-2: Призрачная кровь/Стремление к бою|ending:2]]"
+  - "[[JoJo's Bizarre Adventure 3. Stardust Crusaders (🇯🇵📺 486)|JoJo's Bizarre Adventure 3: Stardust Crusaders|ending:1]]"
+  - "[[JoJo's Bizarre Adventure 1-2. Phantom BloodBattle Tendency (🇯🇵📺 485)|JoJo's Bizarre Adventure 1-2: Phantom Blood/Battle Tendency|ending:2]]"
 ---
 

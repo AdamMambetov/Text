@@ -16,7 +16,7 @@ related: []
 source: https://youtu.be/1tk1pqwrOys?si=9hOP9rt-f0EZnAO1
 SourceFile: "[[Eve - Kaikai Kitan.mp3]]"
 sources:
-  - "[[Jujutsu Kaisen (🇯🇵📺 341)|Магическая битва|opening:1]]"
+  - "[[Jujutsu Kaisen (🇯🇵📺 341)|Jujutsu Kaisen|opening:1]]"
 ---
 
 # Eve - Kaikai Kitan

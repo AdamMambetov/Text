@@ -15,7 +15,7 @@ related: []
 source: ""
 SourceFile: "[[Over the Garden Wall OST - 32 Black Train_End Credits.mp3]]"
 sources:
-  - "[[Over the Garden Wall (🇺🇸📺 63)|По ту сторону изгороди|ending:1]]"
+  - "[[Over the Garden Wall (🇺🇸📺 63)|Over the Garden Wall|ending:1]]"
 ---
 
 # Over the Garden Wall OST - 32 Black Train_End Credits

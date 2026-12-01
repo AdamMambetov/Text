@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Ellie Goulding - Destiny (TV Size).mp3]]"
 sources:
-  - "[[Clevatess. Majuu no Ou to Akago to Shikabane no Yuusha (🇯🇵📺 1069)|Клеватесс: Король демонических зверей, младенец и герой-нежить|ending:1]]"
+  - "[[Clevatess. Majuu no Ou to Akago to Shikabane no Yuusha (🇯🇵📺 1069)|Clevatess: Majuu no Ou to Akago to Shikabane no Yuusha|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

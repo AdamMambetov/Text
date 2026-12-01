@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[ALI PROJECT - Hi no Tsuki.mp3]]"
 sources:
-  - "[[Tsuki to Laika to Nosferatu (🇯🇵📺 455)|Луна, Лайка и Носферату|opening:1]]"
+  - "[[Tsuki to Laika to Nosferatu (🇯🇵📺 455)|Tsuki to Laika to Nosferatu|opening:1]]"
 ---
 
 # ALI PROJECT - Hi no Tsuki

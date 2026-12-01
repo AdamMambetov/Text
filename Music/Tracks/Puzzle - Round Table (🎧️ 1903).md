@@ -16,6 +16,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Round Table - Puzzle.mp3]]"
 sources:
-  - "[[NHK ni Youkoso! (🇯🇵📺 292)|Добро пожаловать в NHK|opening:1]]"
+  - "[[NHK ni Youkoso! (🇯🇵📺 292)|NHK ni Youkoso!|opening:1]]"
 ---
 

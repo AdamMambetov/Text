@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Mayu Maeshima - Ruler (TV Size).mp3]]"
 sources:
-  - "[[Clevatess. Majuu no Ou to Akago to Shikabane no Yuusha (🇯🇵📺 1069)|Клеватесс: Король демонических зверей, младенец и герой-нежить|opening:1]]"
+  - "[[Clevatess. Majuu no Ou to Akago to Shikabane no Yuusha (🇯🇵📺 1069)|Clevatess: Majuu no Ou to Akago to Shikabane no Yuusha|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

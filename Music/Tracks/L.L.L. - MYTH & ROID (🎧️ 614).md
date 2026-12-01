@@ -17,7 +17,7 @@ related: []
 source: ""
 SourceFile: "[[MYTH & ROID - L.L.L.mp3]]"
 sources:
-  - "[[Overlord (🇯🇵📺 441)|Повелитель|ending:1]]"
+  - "[[Overlord (🇯🇵📺 441)|Overlord|ending:1]]"
 ---
 
 # MYTH & ROID - L.L.L

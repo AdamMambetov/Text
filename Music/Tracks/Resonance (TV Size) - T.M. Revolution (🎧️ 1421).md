@@ -17,7 +17,7 @@ related:
 source:
 SourceFile: "[[T.M. Revolution - Resonance (TV Size).mp3]]"
 sources:
-  - "[[Soul Eater (🇯🇵📺 646)|Пожиратель душ|opening:1]]"
+  - "[[Soul Eater (🇯🇵📺 646)|Soul Eater|opening:1]]"
 ---
 
 # T.M. Revolution - Resonance (TV Size)

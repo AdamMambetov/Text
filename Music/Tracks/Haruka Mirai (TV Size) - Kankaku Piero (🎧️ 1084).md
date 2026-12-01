@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Kankaku Piero - Haruka Mirai (TV Size).mp3]]"
 sources:
-  - "[[Black Clover (🇯🇵📺 106)|Чёрный клевер|opening:1]]"
+  - "[[Black Clover (🇯🇵📺 106)|Black Clover|opening:1]]"
 ---
 
 # Kankaku Piero - Haruka Mirai (TV Size)

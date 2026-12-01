@@ -17,7 +17,7 @@ related:
 source:
 SourceFile: "[[flumpool - Chiisana Hibi.mp3]]"
 sources:
-  - "[[Kakushigoto (🇯🇵📺 834)|Скрытые вещи|opening:1]]"
+  - "[[Kakushigoto (🇯🇵📺 834)|Kakushigoto|opening:1]]"
 ---
 
 # flumpool - Chiisana Hibi

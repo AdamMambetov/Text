@@ -17,8 +17,8 @@ related:
 source: ""
 SourceFile: "[[MYTH & ROID - VORACITY (TV Size).mp3]]"
 sources:
-  - "[[Overlord 3 (🇯🇵📺 514)|Повелитель 3|opening:1]]"
-  - "[[Overlord (🇯🇵📺 441)|Повелитель|opening:3]]"
+  - "[[Overlord 3 (🇯🇵📺 514)|Overlord 3|opening:1]]"
+  - "[[Overlord (🇯🇵📺 441)|Overlord|opening:3]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Masami Mitsuoka - last cross.mp3]]"
 sources:
-  - "[[Katekyou Hitman Reborn! (🇯🇵📺 531)|Репетитор-киллер Реборн!|opening:5]]"
+  - "[[Katekyou Hitman Reborn! (🇯🇵📺 531)|Katekyou Hitman Reborn!|opening:5]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

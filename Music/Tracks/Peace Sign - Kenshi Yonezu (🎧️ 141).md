@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Kenshi Yonezu - Peace Sign.mp3]]"
 sources:
-  - "[[Boku no Hero Academia (🇯🇵📺 483)|Моя геройская академия|opening:2]]"
+  - "[[Boku no Hero Academia (🇯🇵📺 483)|Boku no Hero Academia|opening:2]]"
 ---
 
 # Kenshi Yonezu - Peace Sign

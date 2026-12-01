@@ -16,6 +16,6 @@ related:
   - "[[Liar Mask (TV Size) - Rika Mayama (🎧️ 1686)]]"
 SourceFile: "[[Rika Mayama - Liar Mask.mp3]]"
 sources:
-  - "[[Akame ga Kill! (🇯🇵📺 835)|Убийца Акамэ!|opening:2]]"
+  - "[[Akame ga Kill! (🇯🇵📺 835)|Akame ga Kill!|opening:2]]"
 ---
 

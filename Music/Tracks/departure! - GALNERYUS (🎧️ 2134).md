@@ -16,6 +16,6 @@ related:
   - "[[departure! (TV Size) - GALNERYUS (🎧️ 2133)]]"
 SourceFile: "[[GALNERYUS - departure!.opus]]"
 sources:
-  - "[[Hunter x Hunter (2011) (🇯🇵📺 818)|Охотник х Охотник (2011)|opening:1]]"
+  - "[[Hunter x Hunter (2011) (🇯🇵📺 818)|Hunter x Hunter (2011)|opening:1]]"
 ---
 

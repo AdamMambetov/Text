@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[ASIAN KUNG-FU GENERATION - Dororo.mp3]]"
 sources:
-  - "[[Dororo (🇯🇵📺 425)|Дороро|opening:2]]"
+  - "[[Dororo (🇯🇵📺 425)|Dororo|opening:2]]"
 ---
 
 # ASIAN KUNG-FU GENERATION - Dororo

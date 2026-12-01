@@ -18,8 +18,8 @@ related: []
 source: ""
 SourceFile: "[[TOMMY, Coda, JIN - Sono Chi no Kioku end of THE WORLD (TV Size).mp3]]"
 sources:
-  - "[[JoJo's Bizarre Adventure 3. Stardust Crusaders 2 - Battle in Egypt (🇯🇵📺 487)|Невероятное приключение ДжоДжо 3: Рыцари звёздной пыли 2|opening:1]]"
-  - "[[JoJo's Bizarre Adventure 1-2. Phantom BloodBattle Tendency (🇯🇵📺 485)|Невероятное приключение ДжоДжо 1-2: Призрачная кровь/Стремление к бою|opening:4]]"
+  - "[[JoJo's Bizarre Adventure 3. Stardust Crusaders 2 - Battle in Egypt (🇯🇵📺 487)|JoJo's Bizarre Adventure 3: Stardust Crusaders 2 - Battle in Egypt|opening:1]]"
+  - "[[JoJo's Bizarre Adventure 1-2. Phantom BloodBattle Tendency (🇯🇵📺 485)|JoJo's Bizarre Adventure 1-2: Phantom Blood/Battle Tendency|opening:4]]"
 ---
 
 # TOMMY, Coda, JIN - Sono Chi no Kioku end of THE WORLD (TV Size)

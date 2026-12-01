@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[ClariS - Hitorigoto (TV Size).mp3]]"
 sources:
-  - "[[Eromanga-sensei (🇯🇵📺 550)|Эроманга-сэнсэй|opening:1]]"
+  - "[[Eromanga-sensei (🇯🇵📺 550)|Eromanga-sensei|opening:1]]"
 ---
 
 # ClariS - Hitorigoto (TV Size)

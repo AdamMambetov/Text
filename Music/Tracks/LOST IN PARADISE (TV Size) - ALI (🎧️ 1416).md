@@ -17,7 +17,7 @@ related: []
 source: ""
 SourceFile: "[[ALI - LOST IN PARADISE (TV Size).mp3]]"
 sources:
-  - "[[Jujutsu Kaisen (🇯🇵📺 341)|Магическая битва|ending:1]]"
+  - "[[Jujutsu Kaisen (🇯🇵📺 341)|Jujutsu Kaisen|ending:1]]"
 ---
 
 # ALI - LOST IN PARADISE feat. AKLO (TV Size)

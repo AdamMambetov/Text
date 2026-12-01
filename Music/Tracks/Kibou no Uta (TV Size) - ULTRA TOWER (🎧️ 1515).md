@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[ULTRA TOWER - Kibou no Uta (TV Size).mp3]]"
 sources:
-  - "[[Shokugeki no Souma (🇯🇵📺 505)|Повар-боец Сома|opening:1]]"
+  - "[[Shokugeki no Souma (🇯🇵📺 505)|Shokugeki no Souma|opening:1]]"
 ---
 
 # ULTRA TOWER - Kibou no Uta (TV Size)

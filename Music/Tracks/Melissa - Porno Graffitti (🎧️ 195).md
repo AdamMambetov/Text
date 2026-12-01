@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Porno Graffitti - Melissa.mp3]]"
 sources:
-  - "[[Fullmetal Alchemist (🇯🇵📺 982)|Стальной алхимик|opening:1]]"
+  - "[[Fullmetal Alchemist (🇯🇵📺 982)|Fullmetal Alchemist|opening:1]]"
 ---
 
 # Porno Graffitti - Melissa

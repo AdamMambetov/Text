@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[GALNERYUS - A FAR-OFF DISTANCE (TV Size).mp3]]"
 sources:
-  - "[[Rainbow. Nisha Rokubou no Shichinin (🇯🇵📺 816)|Радуга: Семеро из шестой камеры второго блока|ending:1]]"
+  - "[[Rainbow. Nisha Rokubou no Shichinin (🇯🇵📺 816)|Rainbow: Nisha Rokubou no Shichinin|ending:1]]"
 ---
 

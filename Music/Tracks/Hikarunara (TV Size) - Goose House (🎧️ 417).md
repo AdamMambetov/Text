@@ -16,7 +16,7 @@ related:
 source:
 SourceFile: "[[Goose House - Hikarunara (TV Size).mp3]]"
 sources:
-  - "[[Shigatsu wa Kimi no Uso (🇯🇵📺 759)|Твоя апрельская ложь|opening:1]]"
+  - "[[Shigatsu wa Kimi no Uso (🇯🇵📺 759)|Shigatsu wa Kimi no Uso|opening:1]]"
 ---
 
 # Goose House - Hikarunara (TV Size)

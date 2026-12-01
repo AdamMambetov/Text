@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[ZAQ - Dance In The Game.mp3]]"
 sources:
-  - "[[Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e (🇯🇵📺 420)|Добро пожаловать в класс превосходства|opening:2]]"
+  - "[[Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e (🇯🇵📺 420)|Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e|opening:2]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

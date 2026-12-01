@@ -16,5 +16,5 @@ related:
   - "[[My Dearest (TV Size) - supercell (🎧️ 2091)]]"
 SourceFile: "[[supercell - My Dearest.mp3]]"
 sources:
-  - "[[Guilty Crown (🇯🇵📺 451)|Корона грешника|opening:1]]"
+  - "[[Guilty Crown (🇯🇵📺 451)|Guilty Crown|opening:1]]"
 ---

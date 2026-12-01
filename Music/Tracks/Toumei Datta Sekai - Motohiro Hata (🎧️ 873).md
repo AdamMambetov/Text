@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Naruto Shippuden OST - Toumei Datta Sekai.mp3]]"
 sources:
-  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:7]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Naruto Shippuuden|opening:7]]"
 ---
 
 # Naruto Shippuden OST - Toumei Datta Sekai

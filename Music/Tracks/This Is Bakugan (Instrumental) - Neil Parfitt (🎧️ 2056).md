@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Bakugan Ending.mp3]]"
 sources:
-  - "[[Bakugan Battle Brawlers (🇯🇵📺 502)|Отчаянные бойцы Бакуган|ending:1]]"
+  - "[[Bakugan Battle Brawlers (🇯🇵📺 502)|Bakugan Battle Brawlers|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

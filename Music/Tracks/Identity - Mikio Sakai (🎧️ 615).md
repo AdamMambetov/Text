@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Mikio Sakai - Identity.mp3]]"
 sources:
-  - "[[Rakudai Kishi no Cavalry (🇯🇵📺 590)|Доблесть рыцаря-неудачника|opening:1]]"
+  - "[[Rakudai Kishi no Cavalry (🇯🇵📺 590)|Rakudai Kishi no Cavalry|opening:1]]"
 ---
 

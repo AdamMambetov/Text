@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[the peggies - Centimeter.mp3]]"
 sources:
-  - "[[Kanojo, Okarishimasu (🇯🇵📺 683)|Девушка на час|opening:1]]"
+  - "[[Kanojo, Okarishimasu (🇯🇵📺 683)|Kanojo, Okarishimasu|opening:1]]"
 ---
 
 # the peggies - Centimeter

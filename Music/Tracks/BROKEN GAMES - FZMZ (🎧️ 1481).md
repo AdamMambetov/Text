@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[FZMZ - BROKEN GAMES.mp3]]"
 sources:
-  - "[[Shangri-La Frontier. Kusoge Hunter, Kamige ni Idoman to su (🇯🇵📺 328)|Рубеж Шангри-Ла: Любитель игрошлака бросает вызов топ-игре|opening:1]]"
+  - "[[Shangri-La Frontier. Kusoge Hunter, Kamige ni Idoman to su (🇯🇵📺 328)|Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su|opening:1]]"
 ---
 
 # FZMZ - BROKEN GAMES

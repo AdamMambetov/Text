@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Porno Graffitti - The Day.mp3]]"
 sources:
-  - "[[Boku no Hero Academia (🇯🇵📺 483)|Моя геройская академия|opening:1]]"
+  - "[[Boku no Hero Academia (🇯🇵📺 483)|Boku no Hero Academia|opening:1]]"
 ---
 
 # Porno Graffitti - The Day

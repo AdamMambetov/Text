@@ -16,8 +16,8 @@ related: []
 source: ""
 SourceFile: "[[Anonymouz - River (TV Size).mp3]]"
 sources:
-  - "[[Vinland Saga 2 (🇯🇵📺 677)|Сага о Винланде 2|opening:1]]"
-  - "[[Vinland Saga (🇯🇵📺 697)|Сага о Винланде|opening:3]]"
+  - "[[Vinland Saga 2 (🇯🇵📺 677)|Vinland Saga 2|opening:1]]"
+  - "[[Vinland Saga (🇯🇵📺 697)|Vinland Saga|opening:3]]"
 ---
 
 # Anonymouz - River (TV Size)

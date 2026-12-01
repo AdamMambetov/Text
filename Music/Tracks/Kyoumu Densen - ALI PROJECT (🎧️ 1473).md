@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[ALI PROJECT - Kyoumu Densen.mp3]]"
 sources:
-  - "[[Another (🇯🇵📺 435)|Иная|opening:1]]"
+  - "[[Another (🇯🇵📺 435)|Another|opening:1]]"
 ---
 
 # ALI PROJECT - Kyoumu Densen

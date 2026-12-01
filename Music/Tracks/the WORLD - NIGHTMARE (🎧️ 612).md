@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[NIGHTMARE - the WORLD.mp3]]"
 sources:
-  - "[[Death Note (🇯🇵📺 533)|Тетрадь смерти|opening:1]]"
+  - "[[Death Note (🇯🇵📺 533)|Death Note|opening:1]]"
 ---
 

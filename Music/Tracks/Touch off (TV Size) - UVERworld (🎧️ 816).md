@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[UVERworld - Touch off.mp3]]"
 sources:
-  - "[[Yakusoku no Neverland (🇯🇵📺 497)|Обещанный Неверленд|opening:1]]"
+  - "[[Yakusoku no Neverland (🇯🇵📺 497)|Yakusoku no Neverland|opening:1]]"
 ---
 
 # UVERworld - Touch off

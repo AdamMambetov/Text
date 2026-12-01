@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Nogizaka46 - Tsuki no Ookisa (TV Size).mp3]]"
 sources:
-  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:14]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Naruto Shippuuden|opening:14]]"
 ---
 
 # Nogizaka46 - Tsuki no Ookisa (TV Size)

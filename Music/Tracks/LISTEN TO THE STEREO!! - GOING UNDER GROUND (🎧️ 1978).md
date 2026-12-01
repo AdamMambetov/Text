@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[GOING UNDER GROUND - LISTEN TO THE STEREO!!.mp3]]"
 sources:
-  - "[[Katekyou Hitman Reborn! (🇯🇵📺 531)|Репетитор-киллер Реборн!|opening:8]]"
+  - "[[Katekyou Hitman Reborn! (🇯🇵📺 531)|Katekyou Hitman Reborn!|opening:8]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

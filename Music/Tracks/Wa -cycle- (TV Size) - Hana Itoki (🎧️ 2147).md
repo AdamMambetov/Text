@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Hana Itoki - Wa -cycle- (TV Size).mp3]]"
 sources:
-  - "[[Mahoutsukai no Yome (🇯🇵📺 559)|Невеста чародея|ending:1]]"
+  - "[[Mahoutsukai no Yome (🇯🇵📺 559)|Mahoutsukai no Yome|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

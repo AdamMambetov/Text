@@ -16,5 +16,5 @@ related:
   - "[[Be Strong (TV Size) - Kana Yazumi (🎧️ 2123)]]"
 SourceFile: "[[Kana Yazumi - Be Strong.opus]]"
 sources:
-  - "[[Shijou Saikyou no Deshi Kenichi (🇯🇵📺 1027)|Сильнейший в истории ученик Кеничи|opening:1]]"
+  - "[[Shijou Saikyou no Deshi Kenichi (🇯🇵📺 1027)|Shijou Saikyou no Deshi Kenichi|opening:1]]"
 ---

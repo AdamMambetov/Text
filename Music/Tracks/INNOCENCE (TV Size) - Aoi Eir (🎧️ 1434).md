@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Aoi Eri - INNOCENCE (TV Size).mp3]]"
 sources:
-  - "[[Sword Art Online (🇯🇵📺 463)|Мастера Меча Онлайн|opening:2]]"
+  - "[[Sword Art Online (🇯🇵📺 463)|Sword Art Online|opening:2]]"
 ---
 
 # Aoi Eri - INNOCENCE (TV Size)

@@ -16,6 +16,6 @@ related:
   - "[[Akaneiro ga Moeru Toki (TV Size) - Scoobie Do (🎧️ 2093)]]"
 SourceFile: "[[Gungrave OST - Akaneiro ga Moeru Toki.mp3]]"
 sources:
-  - "[[Gungrave (🇯🇵📺 891)|Гангрейв: Убийца с того света|ending:1]]"
+  - "[[Gungrave (🇯🇵📺 891)|Gungrave|ending:1]]"
 ---
 

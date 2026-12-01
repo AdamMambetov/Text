@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[amazarashi - Sora ni Utaeba (TV Size).mp3]]"
 sources:
-  - "[[Boku no Hero Academia (🇯🇵📺 483)|Моя геройская академия|opening:3]]"
+  - "[[Boku no Hero Academia (🇯🇵📺 483)|Boku no Hero Academia|opening:3]]"
 ---
 
 # Sora ni Utaeba (TV Size)

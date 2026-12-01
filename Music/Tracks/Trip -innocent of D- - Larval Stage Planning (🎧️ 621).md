@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Larval Stage Planning - Trip -innocent of D-.opus]]"
 sources:
-  - "[[High School DxD (🇯🇵📺 842)|Старшая школа DxD|opening:1]]"
+  - "[[High School DxD (🇯🇵📺 842)|High School DxD|opening:1]]"
 ---
 
 # Highschool DxD OST - Trip Innocent of D

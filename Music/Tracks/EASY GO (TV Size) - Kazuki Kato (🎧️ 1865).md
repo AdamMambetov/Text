@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Kazuki Kato - EASY GO (TV Size).mp3]]"
 sources:
-  - "[[Katekyou Hitman Reborn! (🇯🇵📺 531)|Репетитор-киллер Реборн!|opening:6]]"
+  - "[[Katekyou Hitman Reborn! (🇯🇵📺 531)|Katekyou Hitman Reborn!|opening:6]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

@@ -15,5 +15,5 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[JUNNA - Here (TV Size).opus]]"
 sources:
-  - "[[Mahoutsukai no Yome (🇯🇵📺 559)|Невеста чародея|opening:1]]"
+  - "[[Mahoutsukai no Yome (🇯🇵📺 559)|Mahoutsukai no Yome|opening:1]]"
 ---

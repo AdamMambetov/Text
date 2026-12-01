@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[TK from Ling tosite sigure - Unravel (TV Size).mp3]]"
 sources:
-  - "[[Tokyo Ghoul (🇯🇵📺 534)|Токийский гуль|opening:1]]"
+  - "[[Tokyo Ghoul (🇯🇵📺 534)|Tokyo Ghoul|opening:1]]"
 ---
 
 # TK from Ling tosite sigure - Unravel (TV Size)

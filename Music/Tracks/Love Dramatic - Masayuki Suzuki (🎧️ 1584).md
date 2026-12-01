@@ -17,6 +17,6 @@ related:
   - "[[Love Dramatic (TV Size) - Masayuki Suzuki (🎧️ 1585)]]"
 SourceFile: "[[Masayuki Suzuki feat. Ihara Rikka - Love Dramatic.mp3]]"
 sources:
-  - "[[Kaguya-sama. Love is War (🇯🇵📺 407)|Госпожа Кагуя: в любви как на войне|opening:1]]"
+  - "[[Kaguya-sama. Love is War (🇯🇵📺 407)|Kaguya-sama: Love is War|opening:1]]"
 ---
 

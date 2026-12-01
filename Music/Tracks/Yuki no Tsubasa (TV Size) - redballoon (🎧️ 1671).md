@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[redballoon - Yuki no Tsubasa (TV Size).mp3]]"
 sources:
-  - "[[Gintama (🇯🇵📺 480)|Гинтама|ending:3]]"
+  - "[[Gintama (🇯🇵📺 480)|Gintama|ending:3]]"
 ---
 

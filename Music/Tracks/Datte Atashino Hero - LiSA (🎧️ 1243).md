@@ -15,7 +15,7 @@ related: []
 source: ""
 SourceFile: "[[LiSA - Datte Atashino Hero.mp3]]"
 sources:
-  - "[[Boku no Hero Academia (🇯🇵📺 483)|Моя геройская академия|ending:3]]"
+  - "[[Boku no Hero Academia (🇯🇵📺 483)|Boku no Hero Academia|ending:3]]"
 ---
 
 # LiSA - Datte Atashino Hero

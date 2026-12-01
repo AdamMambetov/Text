@@ -17,6 +17,6 @@ related:
   - "[[Kuusou Mesorogiwi - Yousei Teikoku (🎧️ 637)]]"
 SourceFile: "[[Yousei Teikoku - Kuusou Mesorogiwi (TV Size).mp3]]"
 sources:
-  - "[[Mirai Nikki (🇯🇵📺 418)|Дневник будущего|opening:1]]"
+  - "[[Mirai Nikki (🇯🇵📺 418)|Mirai Nikki|opening:1]]"
 ---
 

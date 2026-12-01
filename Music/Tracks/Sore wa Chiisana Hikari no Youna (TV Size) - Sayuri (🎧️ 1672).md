@@ -14,7 +14,7 @@ related: []
 source: ""
 SourceFile: "[[Sayuri - Sore wa Chiisana Hikari no Youna (TV Size).mp3]]"
 sources:
-  - "[[Boku dake ga Inai Machi (🇯🇵📺 327)|Город, в котором меня нет|ending:1]]"
+  - "[[Boku dake ga Inai Machi (🇯🇵📺 327)|Boku dake ga Inai Machi|ending:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

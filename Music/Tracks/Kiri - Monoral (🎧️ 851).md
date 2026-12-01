@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Monoral - Kiri.mp3]]"
 sources:
-  - "[[Ergo Proxy (🇯🇵📺 399)|Эрго Прокси|opening:1]]"
+  - "[[Ergo Proxy (🇯🇵📺 399)|Ergo Proxy|opening:1]]"
 ---
 
 # Monoral - Kiri

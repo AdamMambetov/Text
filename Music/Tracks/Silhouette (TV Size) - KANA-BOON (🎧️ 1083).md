@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[KANA-BOON - Silhouette (TV Size).mp3]]"
 sources:
-  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:16]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Naruto Shippuuden|opening:16]]"
 ---
 
 # KANA-BOON - Silhouette (TV Size)

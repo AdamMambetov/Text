@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[nobodyknows+ - Hero's Come Back!!.mp3]]"
 sources:
-  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:1]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Naruto Shippuuden|opening:1]]"
 ---
 

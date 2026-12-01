@@ -18,8 +18,8 @@ related: []
 source: ""
 SourceFile: "[[Sora Amamiya, Rie Takahashi, Ai Kayano - Ano Hi no mama no Bokura.mp3]]"
 sources:
-  - "[[Kono Subarashii Sekai ni Shukufuku wo! 3 (🇯🇵📺 337)|Этот прекрасный мир! 3|ending:1]]"
-  - "[[Kono Subarashii Sekai ni Shukufuku wo! (🇯🇵📺 334)|Этот прекрасный мир!|ending:3]]"
+  - "[[Kono Subarashii Sekai ni Shukufuku wo! 3 (🇯🇵📺 337)|Kono Subarashii Sekai ni Shukufuku wo! 3|ending:1]]"
+  - "[[Kono Subarashii Sekai ni Shukufuku wo! (🇯🇵📺 334)|Kono Subarashii Sekai ni Shukufuku wo!|ending:3]]"
 ---
 
 # Sora Amamiya, Rie Takahashi, Ai Kayano - Ano Hi no mama no Bokura

@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[NICO Touches the Walls - Niwaka Ame ni mo Makezu (TV Size).mp3]]"
 sources:
-  - "[[Naruto Shippuuden (🇯🇵📺 12)|Наруто: Ураганные хроники|opening:13]]"
+  - "[[Naruto Shippuuden (🇯🇵📺 12)|Naruto Shippuuden|opening:13]]"
 ---
 
 # NICO Touches the Walls - Niwaka Ame ni mo Makezu (TV Size)

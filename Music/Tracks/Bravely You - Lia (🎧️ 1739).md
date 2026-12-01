@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Lia - Bravely You.mp3]]"
 sources:
-  - "[[Charlotte (🇯🇵📺 107)|Шарлотта|opening:1]]"
+  - "[[Charlotte (🇯🇵📺 107)|Charlotte|opening:1]]"
 ---
 

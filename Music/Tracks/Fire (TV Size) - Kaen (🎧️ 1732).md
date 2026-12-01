@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Kaen - Fire (TV Size).mp3]]"
 sources:
-  - "[[Dororo (🇯🇵📺 425)|Дороро|opening:1]]"
+  - "[[Dororo (🇯🇵📺 425)|Dororo|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

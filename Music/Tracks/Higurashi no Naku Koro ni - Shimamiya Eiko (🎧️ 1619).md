@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Shimamiya Eiko - Higurashi no Naku Koro ni.mp3]]"
 sources:
-  - "[[Higurashi no Naku Koro ni (🇯🇵📺 36)|Когда плачут цикады|opening:1]]"
+  - "[[Higurashi no Naku Koro ni (🇯🇵📺 36)|Higurashi no Naku Koro ni|opening:1]]"
 ---
 

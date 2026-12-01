@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Eufonius - Megumeru (TV Size).mp3]]"
 sources:
-  - "[[Clannad (🇯🇵📺 150)|Кланнад|opening:1]]"
+  - "[[Clannad (🇯🇵📺 150)|Clannad|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

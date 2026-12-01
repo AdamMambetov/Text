@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Mayu Maeshima - Story.mp3]]"
 sources:
-  - "[[Isekai Ojisan (🇯🇵📺 49)|Перерождение Дяди|opening:1]]"
+  - "[[Isekai Ojisan (🇯🇵📺 49)|Isekai Ojisan|opening:1]]"
 ---
 

@@ -18,7 +18,7 @@ related:
 source: ""
 SourceFile: "[[Mika Nakashima - Kiss of Death.opus]]"
 sources:
-  - "[[Darling in the FranXX (🇯🇵📺 1106)|Милый во Франксе|opening:1]]"
+  - "[[Darling in the FranXX (🇯🇵📺 1106)|Darling in the FranXX|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

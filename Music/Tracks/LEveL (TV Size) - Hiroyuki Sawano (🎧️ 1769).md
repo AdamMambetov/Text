@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Hiroyuki Sawano - LEvel (TV Size).mp3]]"
 sources:
-  - "[[Solo Leveling (🇯🇵📺 279)|Поднятие уровня в одиночку|opening:1]]"
+  - "[[Solo Leveling (🇯🇵📺 279)|Solo Leveling|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

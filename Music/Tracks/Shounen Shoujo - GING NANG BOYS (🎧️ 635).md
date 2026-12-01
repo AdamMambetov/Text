@@ -17,6 +17,6 @@ related:
   - "[[Shounen Shoujo (TV Size) - GING NANG BOYS (🎧️ 2102)]]"
 SourceFile: "[[Sonny Boy OST - Shounen Shoujo.mp3]]"
 sources:
-  - "[[Sonny Boy (🇯🇵📺 100)|Сонни Бой|ending:1]]"
+  - "[[Sonny Boy (🇯🇵📺 100)|Sonny Boy|ending:1]]"
 ---
 

@@ -17,7 +17,7 @@ related:
 source: ""
 SourceFile: "[[Rika Mayama - Liar Mask (TV Size).mp3]]"
 sources:
-  - "[[Akame ga Kill! (🇯🇵📺 835)|Убийца Акамэ!|opening:2]]"
+  - "[[Akame ga Kill! (🇯🇵📺 835)|Akame ga Kill!|opening:2]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

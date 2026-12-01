@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Nanawo Akari - One Room Sugar Life.mp3]]"
 sources:
-  - "[[Happy Sugar Life (🇯🇵📺 870)|Сладкая жизнь|opening:1]]"
+  - "[[Happy Sugar Life (🇯🇵📺 870)|Happy Sugar Life|opening:1]]"
 ---
 
 # Nanawo Akari - One Room Sugar Life

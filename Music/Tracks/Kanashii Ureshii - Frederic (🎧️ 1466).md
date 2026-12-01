@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Frederic - Kanashii Ureshii.mp3]]"
 sources:
-  - "[[Koi to Uso (🇯🇵📺 457)|Любовь и ложь|opening:1]]"
+  - "[[Koi to Uso (🇯🇵📺 457)|Koi to Uso|opening:1]]"
 ---
 

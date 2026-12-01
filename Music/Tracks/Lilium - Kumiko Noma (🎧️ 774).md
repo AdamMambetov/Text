@@ -15,6 +15,6 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Elfen Lied OST - Lilium.mp3]]"
 sources:
-  - "[[Elfen Lied (🇯🇵📺 56)|Эльфийская песнь|opening:1]]"
+  - "[[Elfen Lied (🇯🇵📺 56)|Elfen Lied|opening:1]]"
 ---
 

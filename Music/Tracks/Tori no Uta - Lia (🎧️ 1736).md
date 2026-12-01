@@ -17,6 +17,6 @@ related:
   - "[[Tori no Uta (YT Size) - Lia (🎧️ 1727)]]"
 SourceFile: "[[Lia - Tori no Uta (Full).mp3]]"
 sources:
-  - "[[Air (🇯🇵📺 1026)|Высь|opening:1]]"
+  - "[[Air (🇯🇵📺 1026)|Air|opening:1]]"
 ---
 

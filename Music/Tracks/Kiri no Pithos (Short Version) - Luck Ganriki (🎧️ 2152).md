@@ -18,7 +18,7 @@ related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST_ - Kiri no Pithos (Short Version).ogg]]"
 sources:
-  - "[[Umineko no Naku Koro ni (🇯🇵🎮 254)|Когда Плачут Чайки|opening:7]]"
+  - "[[Umineko no Naku Koro ni (🇯🇵🎮 254)|Umineko no Naku Koro ni|opening:7]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

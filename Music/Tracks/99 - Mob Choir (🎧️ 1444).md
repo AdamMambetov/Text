@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Mob Choir - 99.mp3]]"
 sources:
-  - "[[Mob Psycho 100 (🇯🇵📺 477)|Моб Психо 100|opening:1]]"
+  - "[[Mob Psycho 100 (🇯🇵📺 477)|Mob Psycho 100|opening:1]]"
 ---
 
 # Mob Choir - 99

@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[LiSA - Gurenge.mp3]]"
 sources:
-  - "[[Kimetsu no Yaiba (🇯🇵📺 445)|Клинок, рассекающий демонов|opening:1]]"
+  - "[[Kimetsu no Yaiba (🇯🇵📺 445)|Kimetsu no Yaiba|opening:1]]"
 ---
 
 # LiSA - Gurenge

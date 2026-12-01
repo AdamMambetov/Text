@@ -16,8 +16,8 @@ related: []
 source: ""
 SourceFile: "[[Aoi Eir - IGNITE (TV Size).mp3]]"
 sources:
-  - "[[Sword Art Online 2 (🇯🇵📺 466)|Мастера Меча Онлайн 2|opening:1]]"
-  - "[[Sword Art Online (🇯🇵📺 463)|Мастера Меча Онлайн|opening:3]]"
+  - "[[Sword Art Online 2 (🇯🇵📺 466)|Sword Art Online 2|opening:1]]"
+  - "[[Sword Art Online (🇯🇵📺 463)|Sword Art Online|opening:3]]"
 ---
 
 # Aoi Eir - IGNITE

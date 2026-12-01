@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[DEAN FUJIOKA - History Maker (TV Size).mp3]]"
 sources:
-  - "[[Yuri!!! on Ice (🇯🇵📺 875)|Юри на льду|opening:1]]"
+  - "[[Yuri!!! on Ice (🇯🇵📺 875)|Yuri!!! on Ice|opening:1]]"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

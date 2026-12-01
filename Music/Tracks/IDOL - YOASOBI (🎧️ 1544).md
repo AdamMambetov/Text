@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[YOASOBI - IDOL.mp3]]"
 sources:
-  - "[[Oshi no Ko (🇯🇵📺 828)|Ребёнок идола|opening:1]]"
+  - "[[Oshi no Ko (🇯🇵📺 828)|Oshi no Ko|opening:1]]"
 ---
 
 # YOASOBI - IDOL

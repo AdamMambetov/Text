@@ -16,7 +16,7 @@ related: []
 source: ""
 SourceFile: "[[Kalafina - Magia.mp3]]"
 sources:
-  - "[[Mahou Shoujo Madoka★Magica (🇯🇵📺 410)|Девочка-волшебница Мадока★Волшебство|ending:1]]"
+  - "[[Mahou Shoujo Madoka★Magica (🇯🇵📺 410)|Mahou Shoujo Madoka★Magica|ending:1]]"
 ---
 
 # Kalafina - Magia

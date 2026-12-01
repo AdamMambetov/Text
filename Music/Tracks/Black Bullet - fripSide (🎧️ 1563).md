@@ -16,6 +16,6 @@ related:
   - "[[Black Bullet (TV Size) - fripSide (🎧️ 399)]]"
 SourceFile: "[[fripSide - Black Bullet.mp3]]"
 sources:
-  - "[[Black Bullet (🇯🇵📺 105)|Чëрная пуля|opening:1]]"
+  - "[[Black Bullet (🇯🇵📺 105)|Black Bullet|opening:1]]"
 ---
 

@@ -15,7 +15,7 @@ NumberInAlbum: 0
 related: []
 SourceFile: "[[Egoist - Kabaneri of the Iron Fortress.mp3]]"
 sources:
-  - "[[Kabaneri of the Iron Fortress (🇯🇵📺 662)|Кабанэри железной крепости|opening:1]]"
+  - "[[Kabaneri of the Iron Fortress (🇯🇵📺 662)|Kabaneri of the Iron Fortress|opening:1]]"
 ---
 
 # KABANERI OF THE IRON FORTRESS
