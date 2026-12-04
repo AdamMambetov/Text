@@ -26,33 +26,6 @@ views:
     columnSize:
       note.Year: 93
   - type: table
-    name: Validation
-    filters:
-      or:
-        - aliases.isEmpty()
-        - aliases == null
-        - '!file.hasProperty("aliases")'
-        - Cover.isEmpty()
-    order:
-      - file.name
-    sort:
-      - property: created
-        direction: ASC
-    columnSize:
-      file.name: 983
-  - type: table
-    name: невалидные шедевры
-    filters:
-      and:
-        - valid == null
-        - or:
-            - file("Text/Music/Playlists/100% Шедевр (💿 6)").hasLink(file)
-            - file("Music/Playlists/100% Шедевр (💿 6)").hasLink(file)
-            - file("Playlists/100% Шедевр (💿 6)").hasLink(file)
-    sort:
-      - property: created
-        direction: ASC
-  - type: table
     name: Without album
     filters:
       and:
@@ -67,3 +40,13 @@ views:
         direction: ASC
     columnSize:
       note.ListenInSec: 69
+  - type: list
+    name: View 2
+    filters:
+      and:
+        - "!related.isEmpty()"
+    order:
+      - file.name
+      - related
+    columnSize:
+      file.name: 497

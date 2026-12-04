@@ -1,0 +1,41 @@
+filters:
+  and:
+    - file.folder.endsWith("Creators")
+formulas:
+  tracklist count: file.backlinks.filter(value.asFile().folder.endsWith("Tracks")).length
+  tracklist: file.backlinks.filter(value.asFile().folder.endsWith("Tracks"))
+views:
+  - type: table
+    name: Created Group
+    groupBy:
+      property: created
+      direction: DESC
+    order:
+      - created
+      - file.name
+    sort:
+      - property: created
+        direction: DESC
+    columnSize:
+      note.created: 178
+  - type: table
+    name: View
+    order:
+      - ListenInSec
+      - file.name
+    sort:
+      - property: ListenInSec
+        direction: ASC
+    columnSize:
+      note.ListenInSec: 69
+  - type: table
+    name: View 2
+    order:
+      - formula.tracklist count
+      - file.name
+    sort:
+      - property: formula.tracklist count
+        direction: DESC
+    columnSize:
+      formula.tracklist count: 32
+      file.name: 983

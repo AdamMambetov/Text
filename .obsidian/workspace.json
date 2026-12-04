@@ -22,20 +22,35 @@
             }
           },
           {
-            "id": "d4c1fe4e83284fbe",
+            "id": "2a442ca673d03f28",
+            "type": "leaf",
+            "state": {
+              "type": "split-diff-view",
+              "state": {
+                "aFile": ".obsidian/plugins/obsidian-git/obsidian_askpass.sh",
+                "bFile": ".obsidian/plugins/obsidian-git/obsidian_askpass.sh",
+                "aRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: obsidian_askpass.sh  (Working Tree)"
+            }
+          },
+          {
+            "id": "3725e8c057b9b072",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Music/Tracks/Harumachi Clover (TV Size) - Hanasaka Yui (🎧️ 397).md",
+                "file": "Music/Albums/Магия (📀 35).md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Harumachi Clover (TV Size) - Hanasaka Yui (🎧️ 397)"
+              "title": "Магия (📀 35)"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -103,7 +118,6 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Music/Playlists/Нет второй версии (💿 17).md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -155,8 +169,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 371.58203125,
-    "collapsed": true
+    "width": 371.58203125
   },
   "right": {
     "id": "fa85d1514c56552d",
@@ -291,7 +304,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 610.05078125
+    "width": 423.58984375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -313,33 +326,37 @@
       "obsidian-local-images-plus:Local Images Plus  0.17.1\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "e8ba71f4dd2c93b3",
+  "active": "2a442ca673d03f28",
   "lastOpenFiles": [
-    "Music/Tracks/Harumachi Clover (TV Size) - Hanasaka Yui (🎧️ 397).md",
-    "Music/Playlists/Нет второй версии (💿 17).md",
-    "Art/content/One Room (🇯🇵📺 578).md",
-    "Music/Tracks/This Will Be the Day (TV Size) - Jeff Williams (🎧️ 412).md",
-    "Art/content/Hitoribocchi no Marumaru Seikatsu (🇯🇵📺 1244).md",
-    "Art/content/RWBY (🇺🇸📺 1246).md",
-    "Music/Tracks/Stay With Me (TV Size) - Seven Billion Dots (🎧️ 482).md",
-    "Art/content/Granblue Fantasy The Animation (🇯🇵📺 1245).md",
-    "Music/Tracks/Hitoribocchi no Monologue (TV Size) - Morishita Chisaki (🎧️ 520).md",
-    "Art/content/Hitoribocchi no Isekai Kouryaku (🇯🇵📺 790).md",
-    "Art/covers/granblue_fantasy_anime_cover.jpg",
-    "Art/content/}{отт@бь)ч (🇷🇺🎞 1238).md",
-    "Music/Tracks/88 - LM.C (🎧️ 2081).md",
-    "Music/Tracks/99 - Mob Choir (🎧️ 1444).md",
-    "Music/Tracks/ODDTAXI (TV Size) - Skirt & PUNPEE (🎧️ 1729).md",
-    "Music/Tracks/ODDTAXI - Skirt & PUNPEE (🎧️ 1730).md",
-    "Note/Skirt & PUNPEE - ODDTAXI (TV Size).mp3.md",
-    "Music/Tracks/Occultics no Majo (Short Version) - Sakura Chiyomaru (🎧️ 2151).md",
-    "Music/Tracks/Goya no Machiawase - Jackie-O (🎧️ 608).md",
-    "Music/Tracks/Clattanoia - OxT (🎧️ 1468).md",
-    "Music/Tracks/Maware! Setsugekka (TV Size) - Harada Hitomi (🎧️ 446).md",
-    "Art/content/Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai (🇯🇵📺 606).md",
-    "Art/README.md",
+    "Music/bases/tracks.base",
+    "Music/Albums/Магия (📀 35).md",
+    "Music/Tracks/Яблоки (TV Size) - Reanimedia (🎧️ 1503).md",
+    "Music/Tracks/VORTEX (TV Size) - JAWS (🎧️ 2360).md",
+    "Music/Tracks/Tabi no Tochuu (TV Size) - Reanimedia (🎧️ 2368).md",
+    "Music/Tracks/Super Driver (TV Size) - Reanimedia (🎧️ 2374).md",
+    "Music/Tracks/Soviet Connection (Theme from GTA IV) - Michael Hunter (🎧️ 2371).md",
+    "Music/Tracks/Sono Chi no Kioku. end of THE WORLD - Onsa Media (🎧️ 74).md",
+    "Music/Tracks/Signal (TV Size) - TK from Ling tosite sigure (🎧️ 2361).md",
+    "Music/Tracks/Perfect World (TV Size) - Reanimedia (🎧️ 2366).md",
+    "Music/Tracks/Mr. Fixer (TV Size) - Sou (🎧️ 2362).md",
+    "Music/Tracks/Mitsu no Yoake (TV Size) - Reanimedia (🎧️ 2367).md",
+    "Music/Tracks/Kyouran Hey Kids!! (TV Size) - THE ORAL CIGARETTES (🎧️ 2363).md",
+    "Music/Tracks/Kyouran Hey Kids!! (TV Size) - Reanimedia (🎧️ 2365).md",
+    "Music/Tracks/Katana to Saya (TV Size) - ALI PROJECT (🎧️ 2369).md",
+    "Music/Tracks/Goya no Machiawase (TV Size) - Reanimedia (🎧️ 2364).md",
+    "Music/Tracks/God Knows... - Reanimedia (🎧️ 1596).md",
+    "Music/Tracks/GTA V - Welcome to Los Santos Soundtrack - IntroTheme song - Michael Hunter (🎧️ 2372).md",
+    "Music/Tracks/GTA San Andreas Intro - Michael Hunter (🎧️ 2370).md",
+    "Music/Tracks/Bouken Desho Desho (TV Size) - Reanimedia (🎧️ 2373).md",
+    "Music/TrackBlacklist.md",
+    "Music/PlaybackHistory.md",
+    "Music/Creators/Юлия Савичева (🎙️ 803).md",
+    "Music/Creators/Эпидемия (🎙️ 139).md",
+    "Music/Creators/Эльмира Жерздева (🎙️ 138).md",
+    "Music/Creators/Элизиум (🎙️ 137).md",
+    "Music/bases/creators.base",
     "Art/art.base",
-    "Art/content/Zankyou no Terror (🇯🇵📺 538).md",
+    "Art/covers/granblue_fantasy_anime_cover.jpg",
     "Art/covers/хоттабыч_film_cover.jpg",
     "Art/covers/старик_хоттабыч_film_cover.jpg",
     "Art/covers/spider_noir_series_cover.jpg",
@@ -349,17 +366,12 @@
     "Art/covers/mahoutsukai_no_yome_2_part_2_anime_cover.jpg",
     "Art/covers/hitoribocchi_no_marumaru_seikatsu_anime_cover .jpg",
     "Art/covers/dr_katz_cartoon_series_cover.jpg",
-    "Art/content/Старик Хоттабыч (🇷🇺🎞 1236).md",
-    "Art/content/Spider-Noir (🇺🇸🎬 1240).md",
-    "Art/content/Spider-Man. Brand New Day (🇺🇸🎞 1239).md",
     "Text/Art/covers",
     "Text/Art",
     "Text",
     "Books/Вводный курс для участников молодежной команды.pdf",
     "Books/Niklas Luhmann’s Card Index.pdf",
     "Personal/Snake.pdf",
-    "Books/cpp_lectures.pdf",
-    "Personal/Инструкция к стиральной машине Zanussi ZWY 1100.pdf",
-    "Books/davechild_regular-expressions.pdf"
+    "Books/cpp_lectures.pdf"
   ]
 }
