@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[zts (🎙️ 15)]]"
-ListenInSec: 6845
+ListenInSec: 7416
 Marks:
   - "[[OST]]"
-NumberInAlbum: 85
+NumberInAlbum: 108
 related: []
 SourceFile: "[[Umineko no Naku Koro ni OST - 108 Рассеивающий грезы.ogg]]"
 ---

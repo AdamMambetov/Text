@@ -10,8 +10,8 @@ CoverOf: "[[Wind - Akeboshi (🎧️ 1630)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Nibiru (🎙️ 44)]]"
-ListenInSec: 226
-NumberInAlbum: 0
+ListenInSec: 228
+NumberInAlbum: 15
 related: []
 SourceFile: "[[Radiant Records - Ветер.mp3]]"
 ---

@@ -7,7 +7,7 @@ Year: 1970
 Album: "[[War & Peace]]"
 CoverOf: ""
 Creators:
-  - "[[Edwin Starr (🎙️ 297)]]"
+  - "[[Edwin Starr (🎙️ 296)]]"
 ListenInSec: 362
 Marks:
   - "[[Meme]]"

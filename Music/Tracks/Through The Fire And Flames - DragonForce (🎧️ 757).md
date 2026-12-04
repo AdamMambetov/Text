@@ -7,7 +7,7 @@ Year: 2005
 Album: "[[Inhuman Rampage]]"
 CoverOf: ""
 Creators:
-  - "[[DragonForce (🎙️ 294)]]"
+  - "[[DragonForce (🎙️ 293)]]"
 Genres:
   - "[[Metal]]"
 ListenInSec: 357

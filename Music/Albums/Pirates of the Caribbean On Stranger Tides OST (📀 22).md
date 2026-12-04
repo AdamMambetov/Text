@@ -6,7 +6,7 @@ aliases:
 Cover: "[[Pirates of the Caribbean On Stranger Tides.jpg]]"
 Year: 2011
 Creators:
-  - "[[Hans Zimmer (🎙️ 324)]]"
+  - "[[Hans Zimmer (🎙️ 323)]]"
 tracklist:
   - "[[End Credits - Hans Zimmer (🎧️ 746)]]"
 ---

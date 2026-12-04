@@ -8,7 +8,7 @@ Album: "[[Dark Souls 3 OST (📀 10)]]"
 CoverOf: ""
 Creators:
   - "[[Yuka Kitamura (🎙️ 29)]]"
-ListenInSec: 113
+ListenInSec: 272
 Marks:
   - "[[OST]]"
 NumberInAlbum: 18

@@ -4,12 +4,12 @@ aliases:
   - "Who I Am"
 Cover: "[[The Score - ATLAS.jpg]]"
 Year: 2017
-Album: "[[ATLAS [2017] {The Score}]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Score (🎙️ 461)]]"
-ListenInSec: 207
-NumberInAlbum: 7
+  - "[[The Score (🎙️ 460)]]"
+ListenInSec: 422
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[The Score - Who I Am.mp3]]"

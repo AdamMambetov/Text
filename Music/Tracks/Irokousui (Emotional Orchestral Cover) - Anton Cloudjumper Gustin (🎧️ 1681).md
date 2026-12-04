@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: "[[Irokousui - Yoh Kamiyama (🎧️ 1679)]]"
 Creators:
-  - "[[Anton Cloudjumper Gustin (🎙️ 968)]]"
+  - "[[Anton Cloudjumper Gustin (🎙️ 967)]]"
 ListenInSec: 279
 NumberInAlbum: 0
 related: []

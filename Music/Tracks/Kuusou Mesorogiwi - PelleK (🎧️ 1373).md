@@ -7,8 +7,8 @@ Year: 2015
 Album: ""
 CoverOf: "[[Kuusou Mesorogiwi - Yousei Teikoku (🎧️ 637)]]"
 Creators:
-  - "[[PelleK (🎙️ 711)]]"
-  - "[[Raon Lee (🎙️ 712)]]"
+  - "[[PelleK (🎙️ 710)]]"
+  - "[[Raon Lee (🎙️ 711)]]"
 ListenInSec: 579
 NumberInAlbum: 0
 related: []

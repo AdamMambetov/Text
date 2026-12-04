@@ -7,7 +7,7 @@ Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Boku no Lyric no Bouyomi (🎙️ 638)]]"
+  - "[[Boku no Lyric no Bouyomi (🎙️ 637)]]"
 Genres: []
 ListenInSec: 778
 Marks: []

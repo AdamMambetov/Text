@@ -7,7 +7,7 @@ Year: 2007
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yousei Teikoku (🎙️ 275)]]"
+  - "[[Yousei Teikoku (🎙️ 274)]]"
 ListenInSec: 567
 NumberInAlbum: 0
 related: []

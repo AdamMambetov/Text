@@ -7,17 +7,17 @@ Year: 2006
 Album: "[[Paprika OST (📀 21)]]"
 CoverOf: ""
 Creators:
-  - "[[Susumu Hirasawa (🎙️ 450)]]"
+  - "[[Susumu Hirasawa (🎙️ 449)]]"
 Genres:
   - "[[Electronic]]"
   - "[[Other]]"
-ListenInSec: 6739
+ListenInSec: 7026
 Marks:
-  - "[[Indie]]"
   - "[[Anime]]"
   - "[[Film]]"
+  - "[[Indie]]"
   - "[[OST]]"
-NumberInAlbum: 0
+NumberInAlbum: 1
 related: []
 SourceFile: "[[Paprika OST - The Girl in Byakkoya.mp3]]"
 ---

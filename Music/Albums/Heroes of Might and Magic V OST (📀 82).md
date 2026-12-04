@@ -9,7 +9,7 @@ aliases:
 Cover: "[[Heroes of Might and Magic V OST.jpg]]"
 Year: 2006
 Creators:
-  - "[[Paul Romero (🎙️ 771)]]"
+  - "[[Paul Romero (🎙️ 770)]]"
 tracklist:
   - "[[Main Menu Theme - Paul Romero (🎧️ 2346)]]"
   - "Campaign - Academy"

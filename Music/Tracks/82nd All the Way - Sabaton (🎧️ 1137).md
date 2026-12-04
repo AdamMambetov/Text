@@ -7,7 +7,7 @@ Year: 2019
 Album: "[[The Great War]]"
 CoverOf: ""
 Creators:
-  - "[[Sabaton (🎙️ 430)]]"
+  - "[[Sabaton (🎙️ 429)]]"
 ListenInSec: 581
 NumberInAlbum: 3
 related: []

@@ -7,9 +7,9 @@ Year: 2019
 Album: ""
 CoverOf: "[[Inferno - Mrs. GREEN APPLE (🎧️ 166)]]"
 Creators:
-  - "[[Onsa Media (🎙️ 400)]]"
-  - "[[Kabuto (🎙️ 650)]]"
-ListenInSec: 221
+  - "[[Onsa Media (🎙️ 399)]]"
+  - "[[Kabuto (🎙️ 649)]]"
+ListenInSec: 227
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/A9iPw3-qor4?si=7W0dS--PdLUCqIev

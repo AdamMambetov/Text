@@ -4,12 +4,12 @@ aliases:
   - "Песнь пустыни"
 Cover: "[[RADIO TAPOK - Наследие.jpg]]"
 Year: 2022
-Album: "[[Наследие]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 223
-NumberInAlbum: 6
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 227
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[RADIO TAPOK - Песнь пустыни.mp3]]"

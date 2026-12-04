@@ -7,7 +7,7 @@ Year: 2008
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lynyrd Skynyrd (🎙️ 511)]]"
+  - "[[Lynyrd Skynyrd (🎙️ 510)]]"
 ListenInSec: 313
 Marks:
   - "[[Meme]]"

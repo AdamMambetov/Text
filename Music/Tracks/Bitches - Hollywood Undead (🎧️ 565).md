@@ -7,7 +7,7 @@ Year: 2008
 Album: "[[Swan Songs]]"
 CoverOf: ""
 Creators:
-  - "[[Hollywood Undead (🎙️ 328)]]"
+  - "[[Hollywood Undead (🎙️ 327)]]"
 ListenInSec: 296
 NumberInAlbum: 19
 related: []

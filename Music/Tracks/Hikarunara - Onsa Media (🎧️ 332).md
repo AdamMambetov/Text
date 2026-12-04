@@ -7,8 +7,8 @@ Year: 2022
 Album: ""
 CoverOf: "[[Hikarunara - Goose House (🎧️ 114)]]"
 Creators:
-  - "[[Onsa Media (🎙️ 400)]]"
-ListenInSec: 505
+  - "[[Onsa Media (🎙️ 399)]]"
+ListenInSec: 512
 NumberInAlbum: 0
 related: []
 source: ""

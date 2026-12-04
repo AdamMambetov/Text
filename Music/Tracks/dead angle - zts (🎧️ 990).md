@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[zts (🎙️ 15)]]"
-ListenInSec: 7502
+ListenInSec: 7896
 Marks:
   - "[[OST]]"
-NumberInAlbum: 32
+NumberInAlbum: 39
 related: []
 SourceFile: "[[Umineko no Naku Koro ni OST - 039 Мертвый угол.ogg]]"
 ---

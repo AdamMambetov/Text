@@ -7,7 +7,7 @@ Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Conisch (🎙️ 695)]]"
+  - "[[Conisch (🎙️ 694)]]"
 ListenInSec: 222
 Marks:
   - "[[Anime]]"

@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Cranberries (🎙️ 785)]]"
-ListenInSec: 266
-NumberInAlbum: 1
+  - "[[The Cranberries (🎙️ 784)]]"
+ListenInSec: 271
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[The Cranberries - Zombie.mp3]]"

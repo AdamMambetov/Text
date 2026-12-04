@@ -8,7 +8,7 @@ Year: 2007
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yasuharu Takanashi (🎙️ 749)]]"
+  - "[[Yasuharu Takanashi (🎙️ 748)]]"
 Genres: []
 ListenInSec: 1891
 Marks:

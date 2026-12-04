@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Forces - Susumu Hirasawa (🎧️ 2070)]]"
 Creators:
-  - "[[Harmony Team (🎙️ 702)]]"
-ListenInSec: 1390
+  - "[[Harmony Team (🎙️ 701)]]"
+ListenInSec: 1396
 NumberInAlbum: 0
 related: []
 source: ""

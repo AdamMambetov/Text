@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: "[[Wrong Side of Heaven - Five Finger Death Punch (🎧️ 1570)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 599
-NumberInAlbum: 1
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 600
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[RADIO TAPOK - Wrong Side of Heaven.mp3]]"

@@ -7,7 +7,7 @@ Year: 2015
 Album: "[[Blessed & Possessed]]"
 CoverOf: ""
 Creators:
-  - "[[Powerwolf (🎙️ 416)]]"
+  - "[[Powerwolf (🎙️ 415)]]"
 ListenInSec: 242
 NumberInAlbum: 4
 related: []

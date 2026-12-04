@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Bad Apple - Touhou Project (🎧️ 1704)]]"
 Creators:
   - "[[Avlönskt (🎙️ 1)]]"
-ListenInSec: 11002
+ListenInSec: 11425
 NumberInAlbum: 0
 related:
   - "[[Bad Apple - Anton Cloudjumper Gustin (🎧️ 2097)]]"

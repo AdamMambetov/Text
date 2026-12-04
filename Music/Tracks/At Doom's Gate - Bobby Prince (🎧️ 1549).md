@@ -7,7 +7,7 @@ Year: 1993
 Album: "[[Doom]]"
 CoverOf: ""
 Creators:
-  - "[[Bobby Prince (🎙️ 231)]]"
+  - "[[Bobby Prince (🎙️ 230)]]"
 ListenInSec: 954
 NumberInAlbum: 3
 related: []

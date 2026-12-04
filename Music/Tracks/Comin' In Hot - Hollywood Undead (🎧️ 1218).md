@@ -7,8 +7,8 @@ Year: 2010
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hollywood Undead (🎙️ 328)]]"
-ListenInSec: 320
+  - "[[Hollywood Undead (🎙️ 327)]]"
+ListenInSec: 543
 NumberInAlbum: 0
 related: []
 source: ""

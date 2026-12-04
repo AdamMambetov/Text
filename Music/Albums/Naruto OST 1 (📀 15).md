@@ -6,8 +6,8 @@ aliases:
 Cover: "[[Naruto OST 1.jpg]]"
 Year: 2003
 Creators:
-  - "[[Toshio Masuda (🎙️ 557)]]"
-  - "[[Musashi Project (🎙️ 558)]]"
+  - "[[Toshio Masuda (🎙️ 556)]]"
+  - "[[Musashi Project (🎙️ 557)]]"
 source: https://vgmdb.net/album/23889
 tracklist:
   - "R★O★C★K★S"

@@ -7,7 +7,7 @@ Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Emil Bulls (🎙️ 501)]]"
+  - "[[Emil Bulls (🎙️ 500)]]"
 ListenInSec: 249
 NumberInAlbum: 0
 related: []

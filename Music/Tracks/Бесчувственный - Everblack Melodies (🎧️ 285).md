@@ -8,8 +8,8 @@ Year: 2020
 Album: ""
 CoverOf: "[[MUKANJYO - Survive Said the Prophet (🎧️ 337)]]"
 Creators:
-  - "[[Everblack Melodies (🎙️ 303)]]"
-ListenInSec: 368
+  - "[[Everblack Melodies (🎙️ 302)]]"
+ListenInSec: 388
 NumberInAlbum: 0
 related: []
 source: ""

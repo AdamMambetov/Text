@@ -4,12 +4,12 @@ aliases:
   - "The Gipsy Dancer"
 Cover: "[[The Rumpled - The Perfect Match.jpg]]"
 Year: 2021
-Album: "[[The Perfect Match]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Rumpled (🎙️ 854)]]"
-ListenInSec: 345
-NumberInAlbum: 4
+  - "[[The Rumpled (🎙️ 853)]]"
+ListenInSec: 350
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[The Rumpled - The Gipsy Dancer.mp3]]"

@@ -5,12 +5,15 @@ aliases:
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"
-CoverOf: ""
+CoverOf: "[[Sakutarou's Adventure - dai (🎧️ 2180)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
-ListenInSec: 3218
+  - "[[nekocapo (🎙️ 1006)]]"
+Genres: []
+ListenInSec: 3370
+Marks: []
 NumberInAlbum: 4
 related: []
 SourceFile: "[[nekocapo - Sakutarou's Adventure.mp3]]"
+sources: []
 ---
 

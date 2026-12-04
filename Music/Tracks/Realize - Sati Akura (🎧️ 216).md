@@ -7,8 +7,8 @@ Year: 2020
 Album: ""
 CoverOf: "[[Realize - Konomi Suzuki (🎧️ 1618)]]"
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 496
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 497
 NumberInAlbum: 0
 related: []
 source: ""

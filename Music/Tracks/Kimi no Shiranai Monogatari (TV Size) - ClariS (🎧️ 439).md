@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Kimi no Shiranai Monogatari (TV Size) - supercell (🎧️ 1632)]]"
 Creators:
-  - "[[ClariS (🎙️ 262)]]"
-ListenInSec: 261
+  - "[[ClariS (🎙️ 261)]]"
+ListenInSec: 383
 NumberInAlbum: 0
 related: []
 source: ""

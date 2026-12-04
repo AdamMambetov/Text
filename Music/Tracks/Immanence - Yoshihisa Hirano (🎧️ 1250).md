@@ -7,7 +7,7 @@ Year: 2006
 Album: "[[Death Note OST (📀 76)]]"
 CoverOf: ""
 Creators:
-  - "[[Yoshihisa Hirano (🎙️ 886)]]"
+  - "[[Yoshihisa Hirano (🎙️ 885)]]"
 ListenInSec: 242
 Marks:
   - "[[Anime]]"

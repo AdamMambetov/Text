@@ -9,17 +9,17 @@ Year: 2022
 Album: ""
 CoverOf: "[[Inochi No Tabekata - Eve (🎧️ 1297)]]"
 Creators:
-  - "[[NotADub (🎙️ 395)]]"
+  - "[[NotADub (🎙️ 394)]]"
 Genres:
   - "[[Pop]]"
   - "[[Pop rock]]"
-ListenInSec: 971
-Marks:
-  - "[[Cover]]"
+ListenInSec: 978
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[NotADub - Inochi no Tabekata.mp3]]"
+sources: []
 ---
 
 # NotADub - Inochi no Tabekata

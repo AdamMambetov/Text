@@ -8,8 +8,8 @@ Year: 2021
 Album: ""
 CoverOf: "[[Again - YUI (🎧️ 1145)]]"
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 657
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 721
 NumberInAlbum: 0
 related: []
 source: ""

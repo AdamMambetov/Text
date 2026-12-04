@@ -8,9 +8,9 @@ Year: 2020
 Album: ""
 CoverOf: "[[War of Change - Thousand Foot Krutch (🎧️ 255)]]"
 Creators:
-  - "[[Everblack Melodies (🎙️ 303)]]"
-ListenInSec: 645
-NumberInAlbum: 1
+  - "[[Everblack Melodies (🎙️ 302)]]"
+ListenInSec: 664
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Everblack Melodies - Война перемен.mp3]]"

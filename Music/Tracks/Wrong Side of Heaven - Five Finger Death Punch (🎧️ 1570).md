@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Five Finger Death Punch (🎙️ 307)]]"
+  - "[[Five Finger Death Punch (🎙️ 306)]]"
 ListenInSec: 673
 NumberInAlbum: 1
 related: []

@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: "[[Лесник - Король и Шут (🎧️ 531)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
+  - "[[RADIO TAPOK (🎙️ 418)]]"
 ListenInSec: 190
 NumberInAlbum: 0
 related: []

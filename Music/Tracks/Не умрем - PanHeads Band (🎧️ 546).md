@@ -7,7 +7,7 @@ Year: 2021
 Album: "[[Не умрем]]"
 CoverOf: ""
 Creators:
-  - "[[PanHeads Band (🎙️ 407)]]"
+  - "[[PanHeads Band (🎙️ 406)]]"
 ListenInSec: 305
 NumberInAlbum: 1
 related: []

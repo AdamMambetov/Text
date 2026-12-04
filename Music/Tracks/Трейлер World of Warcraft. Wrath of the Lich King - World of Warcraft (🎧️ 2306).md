@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[World of Warcraft (🎙️ 1103)]]"
+  - "[[World of Warcraft (🎙️ 1102)]]"
 ListenInSec: 1912
 NumberInAlbum: 0
 related:

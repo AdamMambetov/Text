@@ -8,7 +8,7 @@ aliases:
 Cover: "[[Radiant Records - Солнце.jpg]]"
 Year: 2014
 Album: "[[Солнце (📀 34)]]"
-CoverOf: "[[Guren no Yumiya - Linked Horizon]]"
+CoverOf: ""
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Radiant (🎙️ 40)]]"
@@ -17,11 +17,11 @@ Creators:
   - "[[Felya (🎙️ 58)]]"
   - "[[Lord_D (🎙️ 62)]]"
   - "[[Misato (🎙️ 63)]]"
-ListenInSec: 527
+ListenInSec: 695
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"
-NumberInAlbum: 0
+NumberInAlbum: 11
 related: []
 source: ""
 SourceFile: "[[Radiant Records - Алая стрела.mp3]]"

@@ -7,7 +7,7 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Konomi Suzuki (🎙️ 351)]]"
+  - "[[Konomi Suzuki (🎙️ 350)]]"
 Genres: []
 ListenInSec: 1608
 Marks: []

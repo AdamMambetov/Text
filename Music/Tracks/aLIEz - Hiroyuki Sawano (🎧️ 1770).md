@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hiroyuki Sawano (🎙️ 327)]]"
-  - "[[mizuki (🎙️ 660)]]"
+  - "[[Hiroyuki Sawano (🎙️ 326)]]"
+  - "[[mizuki (🎙️ 659)]]"
 Genres: []
 ListenInSec: 3787
 Marks: []

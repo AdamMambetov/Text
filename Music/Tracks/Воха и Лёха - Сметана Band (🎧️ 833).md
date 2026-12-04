@@ -7,7 +7,7 @@ Year: 2017
 Album: "[[Всё очень плохо]]"
 CoverOf: ""
 Creators:
-  - "[[Сметана Band (🎙️ 133)]]"
+  - "[[Сметана Band (🎙️ 132)]]"
 ListenInSec: 288
 NumberInAlbum: 8
 related: []

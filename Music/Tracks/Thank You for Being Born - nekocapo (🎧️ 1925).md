@@ -5,14 +5,17 @@ aliases:
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"
-CoverOf: ""
+CoverOf: "[[Thanks for Being Born - dai (🎧️ 1038)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
-ListenInSec: 729
+  - "[[nekocapo (🎙️ 1006)]]"
+Genres: []
+ListenInSec: 825
+Marks: []
 NumberInAlbum: 6
 related: []
 source: https://youtu.be/1XnaDT9gOKQ?si=aJBCUIcb2JETUJx4
 SourceFile: "[[nekocapo - Thank You for Being Born.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

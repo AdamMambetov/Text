@@ -7,7 +7,7 @@ Year: 2016
 Album: "[[Asper X]]"
 CoverOf: ""
 Creators:
-  - "[[Asper X (🎙️ 195)]]"
+  - "[[Asper X (🎙️ 194)]]"
 ListenInSec: 635
 NumberInAlbum: 8
 related: []

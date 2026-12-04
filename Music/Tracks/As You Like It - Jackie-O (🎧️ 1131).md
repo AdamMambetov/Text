@@ -9,17 +9,17 @@ Year: 2023
 Album: ""
 CoverOf: "[[Okinimesumama - Eve (🎧️ 1132)]]"
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
+  - "[[Jackie-O (🎙️ 336)]]"
 Genres:
   - "[[Pop]]"
   - "[[Pop rock]]"
-ListenInSec: 480
-Marks:
-  - "[[Cover]]"
+ListenInSec: 499
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Jackie-O - As You Like It.mp3]]"
+sources: []
 ---
 
 # Jackie-O - As You Like It

@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yuji Ohno (🎙️ 727)]]"
+  - "[[Yuji Ohno (🎙️ 726)]]"
 Genres:
   - "[[Jazz]]"
 ListenInSec: 1211

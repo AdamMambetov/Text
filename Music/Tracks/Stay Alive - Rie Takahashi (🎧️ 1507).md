@@ -7,9 +7,9 @@ Year: 2016
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Rie Takahashi (🎙️ 681)]]"
+  - "[[Rie Takahashi (🎙️ 680)]]"
 Genres: []
-ListenInSec: 3395
+ListenInSec: 3662
 Marks: []
 NumberInAlbum: 0
 related: []

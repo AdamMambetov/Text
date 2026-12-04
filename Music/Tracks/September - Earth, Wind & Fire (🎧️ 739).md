@@ -7,7 +7,7 @@ Year: 1978
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Earth, Wind & Fire (🎙️ 296)]]"
+  - "[[Earth, Wind & Fire (🎙️ 295)]]"
 ListenInSec: 217
 Marks:
   - "[[Film]]"

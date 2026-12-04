@@ -9,7 +9,7 @@ Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
+  - "[[Jackie-O (🎙️ 336)]]"
 ListenInSec: 778
 Marks:
   - "[[Anime]]"

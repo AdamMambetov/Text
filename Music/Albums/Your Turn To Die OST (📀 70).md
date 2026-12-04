@@ -7,7 +7,7 @@ aliases:
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Creators:
-  - "[[Nankidai (🎙️ 909)]]"
+  - "[[Nankidai (🎙️ 908)]]"
 source: https://yourturntodie.fandom.com/wiki/Soundtrack
 tracklist:
   - "[[Your Turn to Go - Nankidai (🎧️ 1362)]]"

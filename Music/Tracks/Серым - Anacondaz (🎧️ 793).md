@@ -4,12 +4,12 @@ aliases:
   - "Серым"
 Cover: "[[Anacondaz - Перезвони мне +79995771202 (Deluxe).jpg]]"
 Year: 2022
-Album: "[[Перезвони мне +79995771202 (Deluxe)]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[Anacondaz (🎙️ 179)]]"
-ListenInSec: -228
-NumberInAlbum: 2
+  - "[[Anacondaz (🎙️ 178)]]"
+ListenInSec: 230
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Anacondaz - Серым.mp3]]"

@@ -7,9 +7,9 @@ Year: 2013
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Linked Horizon (🎙️ 730)]]"
+  - "[[Linked Horizon (🎙️ 729)]]"
 Genres: []
-ListenInSec: 1283
+ListenInSec: 1374
 Marks: []
 NumberInAlbum: 0
 related: []

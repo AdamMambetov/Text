@@ -6,7 +6,7 @@ aliases:
   - "Усопшие OST"
 Cover: "[[Shiki OST.jpg]]"
 Creators:
-  - "[[Yasuharu Takanashi (🎙️ 749)]]"
+  - "[[Yasuharu Takanashi (🎙️ 748)]]"
 source: https://vgmdb.net/album/25115
 tracklist:
   - "[[Day and Night - Yasuharu Takanashi (🎧️ 1789)]]"

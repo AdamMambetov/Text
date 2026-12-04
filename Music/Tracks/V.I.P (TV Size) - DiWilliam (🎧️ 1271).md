@@ -6,16 +6,16 @@ aliases:
   - "VIP (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
-Album: "[[V.I.P]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[DiWilliam (🎙️ 60)]]"
-ListenInSec: 264
+ListenInSec: 299
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"
-NumberInAlbum: 1
-related:
+NumberInAlbum: 0
+related: []
 source: ""
 SourceFile: "[[DiWilliam - V.I.P.mp3]]"
 ---

@@ -7,7 +7,7 @@ aliases:
 Cover: "[[DANGANRONPA V3 OST WHITE.jpg]]"
 Year: 2017
 Creators:
-  - "[[Masafumi Takada (🎙️ 790)]]"
+  - "[[Masafumi Takada (🎙️ 789)]]"
 source: https://vgmdb.net/album/64627
 tracklist:
   - "[[Danganronpa V3 - Masafumi Takada (🎧️ 1494)]]"

@@ -7,13 +7,13 @@ aliases:
 Cover: "[[String quartet DEQUAR - Music collection from 'Umineko' for Clarinet Quintet and piano.jpg]]"
 Year: 2017
 Creators:
-  - "[[String quartet DEQUAR (🎙️ 1000)]]"
-  - "[[Mai Tanizaki (🎙️ 1003)]]"
-  - "[[Eriko Shimizu (🎙️ 1004)]]"
-  - "[[Kana Nanami (🎙️ 1005)]]"
-  - "[[Natsumi Machida (🎙️ 1006)]]"
-  - "[[Masakazu Kurihara (🎙️ 1001)]]"
-  - "[[Naoki Kudo (🎙️ 1002)]]"
+  - "[[String quartet DEQUAR (🎙️ 999)]]"
+  - "[[Mai Tanizaki (🎙️ 1002)]]"
+  - "[[Eriko Shimizu (🎙️ 1003)]]"
+  - "[[Kana Nanami (🎙️ 1004)]]"
+  - "[[Natsumi Machida (🎙️ 1005)]]"
+  - "[[Masakazu Kurihara (🎙️ 1000)]]"
+  - "[[Naoki Kudo (🎙️ 1001)]]"
   - "[[Katakiri Rekka (🎙️ 10)]]"
 source: https://youtube.com/playlist?list=PLnfa_HdbN_GPaUaq4lG6M1kY3G_bwRt4F&si=M2NWcey1FuBRYqPm
 tracklist:

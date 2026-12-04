@@ -7,9 +7,9 @@ Year: 2016
 Album: ""
 CoverOf: "[[Kina No Kaori ~Ai No Shiren!~ - Kino Nei (🎧️ 1538)]]"
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-  - "[[ASMO (🎙️ 722)]]"
-ListenInSec: 938
+  - "[[Sati Akura (🎙️ 354)]]"
+  - "[[ASMO (🎙️ 721)]]"
+ListenInSec: 1230
 NumberInAlbum: 0
 related: []
 source: ""

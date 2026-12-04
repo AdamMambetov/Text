@@ -10,8 +10,8 @@ CoverOf: "[[Crossing Field - LiSA (🎧️ 1436)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Hono (🎙️ 51)]]"
-ListenInSec: 4704
-NumberInAlbum: 1
+ListenInSec: 4707
+NumberInAlbum: 13
 related: []
 SourceFile: "[[Radiant Records - Перепутье.mp3]]"
 ---

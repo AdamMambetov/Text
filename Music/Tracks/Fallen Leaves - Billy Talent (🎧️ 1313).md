@@ -7,7 +7,7 @@ Year: 2006
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Billy Talent (🎙️ 219)]]"
+  - "[[Billy Talent (🎙️ 218)]]"
 ListenInSec: 200
 NumberInAlbum: 0
 related: []

@@ -6,16 +6,16 @@ aliases:
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Creators:
-  - "[[GING NANG BOYS (🎙️ 668)]]"
-  - "[[Sunset Rollercoaster (🎙️ 692)]]"
-  - "[[VIDEOTTAPEMUSIC (🎙️ 689)]]"
-  - "[[The Natsuyasumi Band (🎙️ 690)]]"
-  - "[[mitsume (🎙️ 691)]]"
-  - "[[Ogawa & Tokoro (🎙️ 693)]]"
-  - "[[Mid-Air Thief (🎙️ 696)]]"
-  - "[[Kaneyori Masaru (🎙️ 697)]]"
-  - "[[toe (🎙️ 694)]]"
-  - "[[Conisch (🎙️ 695)]]"
+  - "[[GING NANG BOYS (🎙️ 667)]]"
+  - "[[Sunset Rollercoaster (🎙️ 691)]]"
+  - "[[VIDEOTTAPEMUSIC (🎙️ 688)]]"
+  - "[[The Natsuyasumi Band (🎙️ 689)]]"
+  - "[[mitsume (🎙️ 690)]]"
+  - "[[Ogawa & Tokoro (🎙️ 692)]]"
+  - "[[Mid-Air Thief (🎙️ 695)]]"
+  - "[[Kaneyori Masaru (🎙️ 696)]]"
+  - "[[toe (🎙️ 693)]]"
+  - "[[Conisch (🎙️ 694)]]"
 source: https://genius.com/albums/Various-artists/Tv-animation-sonny-boy-original-soundtrack
 tracklist:
   - "[[Shounen Shoujo - GING NANG BOYS (🎧️ 635)]]"

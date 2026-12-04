@@ -6,9 +6,9 @@ aliases:
 Cover: "[[Rhythm Tengoku OST.jpg]]"
 Year: 2006
 Creators:
-  - "[[Tsunku (🎙️ 981)]]"
-  - "[[Masami Yone (🎙️ 982)]]"
-  - "[[Daisuke Shiiba (🎙️ 983)]]"
+  - "[[Tsunku (🎙️ 980)]]"
+  - "[[Masami Yone (🎙️ 981)]]"
+  - "[[Daisuke Shiiba (🎙️ 982)]]"
 source: https://archive.org/download/rhythm-tengoku-complete-music-collection/Rhythm%20Tengoku%20Zen%20Kyoku-shu/Disc%201/
 tracklist:
   - "Karate Man"

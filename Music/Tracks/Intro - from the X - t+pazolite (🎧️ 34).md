@@ -7,8 +7,8 @@ Year: 2011
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[t+pazolite (🎙️ 452)]]"
-ListenInSec: -74
+  - "[[t+pazolite (🎙️ 451)]]"
+ListenInSec: 74
 NumberInAlbum: 0
 related: []
 source: ""

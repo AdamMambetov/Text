@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Blue (Da Ba Dee) - Eiffel 65 (🎧️ 1189)]]"
 Creators:
   - "[[DiWilliam (🎙️ 60)]]"
-ListenInSec: 688
+ListenInSec: 692
 NumberInAlbum: 0
 related: []
 source: ""

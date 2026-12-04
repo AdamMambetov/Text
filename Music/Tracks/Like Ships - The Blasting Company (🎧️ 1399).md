@@ -7,10 +7,10 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 917)]]"
-  - "[[Elijah Wood (🎙️ 925)]]"
-  - "[[Shannyn Sossamon (🎙️ 929)]]"
-ListenInSec: -30
+  - "[[The Blasting Company (🎙️ 916)]]"
+  - "[[Elijah Wood (🎙️ 924)]]"
+  - "[[Shannyn Sossamon (🎙️ 928)]]"
+ListenInSec: 30
 NumberInAlbum: 0
 related: []
 source: ""

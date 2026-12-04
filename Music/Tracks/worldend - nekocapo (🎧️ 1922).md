@@ -5,14 +5,17 @@ aliases:
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2017
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"
-CoverOf: ""
+CoverOf: "[[Worldend - dai (🎧️ 987)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
-ListenInSec: 696
+  - "[[nekocapo (🎙️ 1006)]]"
+Genres: []
+ListenInSec: 717
+Marks: []
 NumberInAlbum: 3
 related: []
 source: https://youtu.be/3Le_73NkACI?si=yBK1O7X6_wjgK9LL
 SourceFile: "[[nekocapo - worldend.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

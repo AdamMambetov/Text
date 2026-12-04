@@ -5,7 +5,7 @@ aliases:
 Cover: "[[MYTH & ROID - STYX HELIX.jpg]]"
 Year: 2016
 Creators:
-  - "[[MYTH & ROID (🎙️ 382)]]"
+  - "[[MYTH & ROID (🎙️ 381)]]"
 tracklist:
   - "[[STYX HELIX - MYTH & ROID (🎧️ 1854)]]"
   - "[[STRAIGHT BET - MYTH & ROID (🎧️ 1853)]]"

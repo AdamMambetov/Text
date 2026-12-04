@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: "[[Undead - Hollywood Undead (🎧️ 121)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
+  - "[[RADIO TAPOK (🎙️ 418)]]"
 ListenInSec: 785
-NumberInAlbum: 1
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[RADIO TAPOK - Undead.mp3]]"

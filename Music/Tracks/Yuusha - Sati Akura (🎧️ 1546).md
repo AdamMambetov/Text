@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Yuusha - YOASOBI (🎧️ 1545)]]"
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 2274
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 2277
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Sati Akura - Yuusha.mp3]]"

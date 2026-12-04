@@ -7,8 +7,8 @@ Year: 2008
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Cascada (🎙️ 249)]]"
-ListenInSec: -230
+  - "[[Cascada (🎙️ 248)]]"
+ListenInSec: 1
 Marks:
   - "[[Remix]]"
 NumberInAlbum: 0

@@ -7,7 +7,7 @@ Year: 2018
 Album: "[[Rick and Morty OST (📀 23)]]"
 CoverOf: ""
 Creators:
-  - "[[Ryan Elder (🎙️ 852)]]"
+  - "[[Ryan Elder (🎙️ 851)]]"
 ListenInSec: 232
 Marks:
   - "[[Cartoon]]"

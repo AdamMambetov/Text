@@ -7,7 +7,7 @@ Year: 2017
 Album: ""
 CoverOf: "[[Jiyuu no Tsubasa - Linked Horizon (🎧️ 1689)]]"
 Creators:
-  - "[[Epica (🎙️ 292)]]"
+  - "[[Epica (🎙️ 291)]]"
 ListenInSec: 332
 NumberInAlbum: 0
 related: []

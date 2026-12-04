@@ -7,7 +7,7 @@ Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[VIDEOTTAPEMUSIC (🎙️ 689)]]"
+  - "[[VIDEOTTAPEMUSIC (🎙️ 688)]]"
 ListenInSec: 387
 Marks:
   - "[[Anime]]"

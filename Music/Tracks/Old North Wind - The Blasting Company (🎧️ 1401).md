@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 917)]]"
-  - "[[Mark Bodnar (🎙️ 930)]]"
-ListenInSec: -58
+  - "[[The Blasting Company (🎙️ 916)]]"
+  - "[[Mark Bodnar (🎙️ 929)]]"
+ListenInSec: 63
 NumberInAlbum: 0
 related: []
 source: ""

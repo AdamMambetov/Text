@@ -7,8 +7,8 @@ Year: 2018
 Album: "[[The Sacrament of Sin (📀 39)]]"
 CoverOf: ""
 Creators:
-  - "[[Powerwolf (🎙️ 416)]]"
-ListenInSec: 3161
+  - "[[Powerwolf (🎙️ 415)]]"
+ListenInSec: 3241
 NumberInAlbum: 10
 related: []
 SourceFile: "[[Powerwolf - Nighttime Rebel.mp3]]"

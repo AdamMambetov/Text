@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Hitorigoto (TV Size) - ClariS (🎧️ 1080)]]"
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 248
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 304
 NumberInAlbum: 0
 related:
   - "[[Hitorigoto - Sati Akura (🎧️ 1425)]]"

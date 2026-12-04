@@ -7,7 +7,7 @@ Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[ASIAN KUNG-FU GENERATION (🎙️ 193)]]"
+  - "[[ASIAN KUNG-FU GENERATION (🎙️ 192)]]"
 Genres: []
 ListenInSec: 864
 Marks: []

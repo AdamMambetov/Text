@@ -7,8 +7,8 @@ Year: 2021
 Album: ""
 CoverOf: "[[Black Rover (TV Size) - Vickeblanka (🎧️ 1066)]]"
 Creators:
-  - "[[Leon Alex (🎙️ 359)]]"
-ListenInSec: 195
+  - "[[Leon Alex (🎙️ 358)]]"
+ListenInSec: 294
 NumberInAlbum: 0
 related: []
 source: ""

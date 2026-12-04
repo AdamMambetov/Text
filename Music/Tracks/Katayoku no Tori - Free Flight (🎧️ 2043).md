@@ -8,8 +8,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Katayoku no Tori - Shikata Akiko (🎧️ 2032)]]"
 Creators:
-  - "[[Free Flight (🎙️ 834)]]"
-  - "[[Delvirta (🎙️ 835)]]"
+  - "[[Free Flight (🎙️ 833)]]"
+  - "[[Delvirta (🎙️ 834)]]"
 ListenInSec: 1297
 NumberInAlbum: 0
 related:

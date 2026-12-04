@@ -7,12 +7,16 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Will Stetson (🎙️ 479)]]"
-ListenInSec: 636
+  - "[[Will Stetson (🎙️ 478)]]"
+Genres: []
+ListenInSec: 666
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Will Stetson - Senbonzakura.mp3]]"
+sources: []
 ---
 
 # Will Stetson - Senbonzakura

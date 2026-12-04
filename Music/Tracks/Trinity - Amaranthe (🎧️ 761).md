@@ -7,7 +7,7 @@ Year: 2014
 Album: "[[Massive Addictive]]"
 CoverOf: ""
 Creators:
-  - "[[Amaranthe (🎙️ 174)]]"
+  - "[[Amaranthe (🎙️ 173)]]"
 ListenInSec: 384
 NumberInAlbum: 3
 related: []

@@ -8,8 +8,8 @@ Year: 2019
 Album: ""
 CoverOf: "[[The Attack of the Dead Men - Sabaton (🎧️ 212)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 229
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 231
 NumberInAlbum: 0
 related: []
 source: ""

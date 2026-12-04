@@ -7,7 +7,7 @@ Year: 2015
 Album: "[[Love Story [2015] {Yelawolf}]]"
 CoverOf: ""
 Creators:
-  - "[[Yelawolf (🎙️ 481)]]"
+  - "[[Yelawolf (🎙️ 480)]]"
 ListenInSec: 376
 NumberInAlbum: 6
 related: []

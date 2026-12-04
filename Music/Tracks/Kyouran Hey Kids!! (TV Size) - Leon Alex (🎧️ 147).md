@@ -7,17 +7,17 @@ aliases:
 Cover: "[[Leon Alex - Kyouran Hey Kids!!.jpg]]"
 Year: 2019
 Album: ""
-CoverOf: ""
+CoverOf: "[[Kyouran Hey Kids!! (TV Size) - THE ORAL CIGARETTES (🎧️ 2363)]]"
 Creators:
-  - "[[Leon Alex (🎙️ 359)]]"
-ListenInSec: 204
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+  - "[[Leon Alex (🎙️ 358)]]"
+Genres: []
+ListenInSec: 219
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Leon Alex - Kyouran Hey Kids!!.mp3]]"
+sources: []
 ---
 
 # Leon Alex - Kyouran Hey Kids!!

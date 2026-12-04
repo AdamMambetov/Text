@@ -7,8 +7,8 @@ Year: 2010
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Chiyomaru Shikura (🎙️ 865)]]"
-  - "[[KOKOMI (🎙️ 866)]]"
+  - "[[Chiyomaru Shikura (🎙️ 864)]]"
+  - "[[KOKOMI (🎙️ 865)]]"
 ListenInSec: 549
 Marks:
   - "[[OST]]"

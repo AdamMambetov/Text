@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kana Hanazawa (🎙️ 186)]]"
+  - "[[Kana Hanazawa (🎙️ 185)]]"
 Genres: []
 ListenInSec: 523
 Marks: []

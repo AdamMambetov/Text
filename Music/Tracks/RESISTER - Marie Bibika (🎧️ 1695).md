@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[RESISTER - ASCA (🎧️ 733)]]"
 Creators:
-  - "[[Marie Bibika (🎙️ 372)]]"
-ListenInSec: 242
+  - "[[Marie Bibika (🎙️ 371)]]"
+ListenInSec: 255
 NumberInAlbum: 0
 related: []
 source: ""

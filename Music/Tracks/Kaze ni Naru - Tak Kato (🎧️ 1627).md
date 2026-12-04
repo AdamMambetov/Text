@@ -7,7 +7,7 @@ Year: 2019
 Album: ""
 CoverOf: "[[Kaze Ni Naru - Ayano Tsuji (🎧️ 815)]]"
 Creators:
-  - "[[Tak Kato (🎙️ 664)]]"
+  - "[[Tak Kato (🎙️ 663)]]"
 ListenInSec: 531
 NumberInAlbum: 0
 related: []

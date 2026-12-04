@@ -7,8 +7,8 @@ Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Five Finger Death Punch (🎙️ 307)]]"
-ListenInSec: 247
+  - "[[Five Finger Death Punch (🎙️ 306)]]"
+ListenInSec: 493
 NumberInAlbum: 0
 related: []
 source: ""

@@ -9,8 +9,8 @@ Year: 2021
 Album: ""
 CoverOf: "[[Kawaki wo Ameku - Minami (🎧️ 8)]]"
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 491
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 514
 NumberInAlbum: 0
 related: []
 source: ""

@@ -4,12 +4,12 @@ aliases:
   - "Broken Sword"
 Cover: "[[Evol Intent - Broken Sword.jpg]]"
 Year: 2006
-Album: "[[The Human Resource]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[Evol Intent (🎙️ 856)]]"
-ListenInSec: -357
-NumberInAlbum: 10
+  - "[[Evol Intent (🎙️ 855)]]"
+ListenInSec: 357
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Evol Intent - Broken Sword.mp3]]"

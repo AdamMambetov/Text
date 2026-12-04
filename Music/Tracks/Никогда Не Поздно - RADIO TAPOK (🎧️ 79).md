@@ -8,9 +8,9 @@ Year: 2020
 Album: ""
 CoverOf: "[[Never Too Late - Three Days Grace (🎧️ 256)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 624
-NumberInAlbum: 1
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 625
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[RADIO TAPOK - Never Too Late.mp3]]"

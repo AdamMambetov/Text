@@ -7,7 +7,7 @@ Year: 2020
 Album: "[[Direction]]"
 CoverOf: ""
 Creators:
-  - "[[Solence (🎙️ 441)]]"
+  - "[[Solence (🎙️ 440)]]"
 ListenInSec: 200
 NumberInAlbum: 2
 related: []

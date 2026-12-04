@@ -8,15 +8,16 @@ Year: 0
 Album: ""
 CoverOf: "[[Шаг в темноту - Рок-Опера Орфей (🎧️ 843)]]"
 Creators:
-  - "[[Plamenev (🎙️ 412)]]"
-ListenInSec: 259
-Marks:
-  - "[[Cover]]"
+  - "[[Plamenev (🎙️ 411)]]"
+Genres: []
+ListenInSec: 267
+Marks: []
 NumberInAlbum: 0
 related:
   - "[[Step into the Dark! - Plamenev (🎧️ 899)]]"
 source: ""
 SourceFile: "[[Plamenev - Шаг в темноту!.mp3]]"
+sources: []
 ---
 
 # Plamenev - Шаг в темноту!

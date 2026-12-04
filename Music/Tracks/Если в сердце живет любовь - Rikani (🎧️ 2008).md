@@ -6,14 +6,14 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf:
+CoverOf: ""
 Creators:
-  - "[[Rikani (🎙️ 799)]]"
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 370
+  - "[[Rikani (🎙️ 798)]]"
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 376
 Marks:
-  - "[[Series]]"
   - "[[Cover]]"
+  - "[[Series]]"
 NumberInAlbum: 0
 related: []
 source: ""

@@ -9,8 +9,8 @@ Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kari (🎙️ 347)]]"
-  - "[[Blaze (🎙️ 224)]]"
+  - "[[Kari (🎙️ 346)]]"
+  - "[[Blaze (🎙️ 223)]]"
 ListenInSec: 219
 Marks:
   - "[[Anime]]"

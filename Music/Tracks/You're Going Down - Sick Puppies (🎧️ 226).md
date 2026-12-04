@@ -7,7 +7,7 @@ Year: 2010
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sick Puppies (🎙️ 531)]]"
+  - "[[Sick Puppies (🎙️ 530)]]"
 ListenInSec: 200
 NumberInAlbum: 0
 related: []

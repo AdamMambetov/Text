@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Liar Mask (TV Size) - Rika Mayama (🎧️ 1686)]]"
 Creators:
   - "[[Nika Lenina (🎙️ 45)]]"
-ListenInSec: 368
+ListenInSec: 375
 NumberInAlbum: 0
 related: []
 source: ""

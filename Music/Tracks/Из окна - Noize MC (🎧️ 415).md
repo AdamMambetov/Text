@@ -4,12 +4,12 @@ aliases:
   - "Из окна"
 Cover: "[[Noize MC - The Greatest Hits.jpg]]"
 Year: 2008
-Album: "[[The Greatest Hits [2008] {Noize MC}]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Noize MC (🎙️ 78)]]"
-ListenInSec: -243
-NumberInAlbum: 3
+ListenInSec: 243
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Noize MC - Из окна.mp3]]"

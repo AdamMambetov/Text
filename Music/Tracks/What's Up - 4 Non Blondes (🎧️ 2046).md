@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[4 Non Blondes (🎙️ 806)]]"
-ListenInSec: 332
+  - "[[4 Non Blondes (🎙️ 805)]]"
+ListenInSec: 343
 NumberInAlbum: 0
 related: []
 source: ""

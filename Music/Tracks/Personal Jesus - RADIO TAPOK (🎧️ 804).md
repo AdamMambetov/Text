@@ -7,8 +7,8 @@ Year: 2021
 Album: ""
 CoverOf: "[[Personal Jesus - Depeche Mode (🎧️ 725)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 206
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 209
 NumberInAlbum: 0
 related: []
 source: ""

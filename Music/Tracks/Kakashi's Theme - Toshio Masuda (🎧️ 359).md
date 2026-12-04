@@ -7,8 +7,8 @@ Year: 2003
 Album: "[[Naruto OST 1 (📀 15)]]"
 CoverOf: ""
 Creators:
-  - "[[Toshio Masuda (🎙️ 557)]]"
-ListenInSec: 152
+  - "[[Toshio Masuda (🎙️ 556)]]"
+ListenInSec: 168
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

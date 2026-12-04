@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[TOKIO FUNKA - Reol (🎧️ 43)]]"
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 1825
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 2179
 NumberInAlbum: 0
 related: []
 source: ""

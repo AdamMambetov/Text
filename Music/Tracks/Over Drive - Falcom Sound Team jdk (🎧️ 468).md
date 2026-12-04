@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Falcom Sound Team jdk (🎙️ 599)]]"
+  - "[[Falcom Sound Team jdk (🎙️ 598)]]"
 ListenInSec: 377
 NumberInAlbum: 0
 related: []

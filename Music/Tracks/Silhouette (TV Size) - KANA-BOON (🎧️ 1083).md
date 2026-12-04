@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[KANA-BOON (🎙️ 343)]]"
+  - "[[KANA-BOON (🎙️ 342)]]"
 Genres: []
-ListenInSec: 1155
+ListenInSec: 1243
 Marks: []
 NumberInAlbum: 0
 related:

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Insane - Black GryphOn (🎧️ 683)]]"
 Creators:
   - "[[DiWilliam (🎙️ 60)]]"
-ListenInSec: 319
+ListenInSec: 321
 NumberInAlbum: 0
 related: []
 source: ""

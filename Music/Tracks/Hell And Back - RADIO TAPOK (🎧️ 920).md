@@ -7,12 +7,16 @@ Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 202
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+Genres: []
+ListenInSec: 213
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[RADIO TAPOK - To Hell And Back.mp3]]"
+sources: []
 ---
 
 # RADIO TAPOK - To Hell And Back

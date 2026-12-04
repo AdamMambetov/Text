@@ -7,7 +7,7 @@ Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Gloryhammer (🎙️ 314)]]"
+  - "[[Gloryhammer (🎙️ 313)]]"
 ListenInSec: 296
 NumberInAlbum: 0
 related: []

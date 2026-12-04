@@ -7,9 +7,9 @@ Year: 2018
 Album: ""
 CoverOf: "[[Bad Apple - Touhou Project (🎧️ 1704)]]"
 Creators:
-  - "[[Anton Cloudjumper Gustin (🎙️ 968)]]"
-  - "[[Un3h (🎙️ 969)]]"
-ListenInSec: 435
+  - "[[Anton Cloudjumper Gustin (🎙️ 967)]]"
+  - "[[Un3h (🎙️ 968)]]"
+ListenInSec: 469
 NumberInAlbum: 0
 related: []
 source: ""

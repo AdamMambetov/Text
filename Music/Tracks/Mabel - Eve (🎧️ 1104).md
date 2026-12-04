@@ -8,11 +8,15 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Eve (🎙️ 34)]]"
-ListenInSec: 180
+Genres: []
+ListenInSec: 222
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Eve - Mabel.mp3]]"
+sources: []
 ---
 
 # Eve - Mabel

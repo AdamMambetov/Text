@@ -64,31 +64,21 @@
             }
           },
           {
-            "id": "cc6a11309c9e2028",
+            "id": "155c13bfd29c18a0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Art/content/Hitoribocchi no Marumaru Seikatsu (🇯🇵📺 1244).md",
-                "mode": "source",
+                "file": "Music/Creators/William Beckett (🎙️ 1089).md",
+                "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Hitoribocchi no Marumaru Seikatsu (🇯🇵📺 1244)"
-            }
-          },
-          {
-            "id": "155c13bfd29c18a0",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "title": "William Beckett (🎙️ 1089)"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -184,7 +174,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Music/Albums/Van Helsing OST (📀 26).md",
+            "file": "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -260,50 +250,51 @@
   },
   "active": "155c13bfd29c18a0",
   "lastOpenFiles": [
+    "Music/Tracks/Wolf in Sheep's Clothing - Set It Off (🎧️ 270).md",
+    "Music/Creators/William Beckett (🎙️ 1089).md",
+    "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
+    "Note/content/@Адам Мамбетов.md",
+    "Music/TrackBlacklist.md",
+    "Music/logs/2026-12-02-postgresql.log",
+    "Music/Creators/Алекша Нович (🎙️ 86).md",
+    "Music/PlaybackHistory.md",
+    "Music/logs/postgresql.log",
+    "Music/logs",
+    "Music/Tracks/Soviet Connection (Theme from GTA IV) - Michael Hunter (🎧️ 2371).md",
+    "Music/Tracks/GTA V - Welcome to Los Santos Soundtrack - IntroTheme song - Michael Hunter (🎧️ 2372).md",
+    "Music/Tracks/GTA San Andreas Intro - Michael Hunter (🎧️ 2370).md",
+    "Music/Tracks/Hero - Mili (🎧️ 2299).md",
+    "Art/content/ID. Invaded (🇯🇵📺 358).md",
+    "Music/Creators/Michael Hunter (🎙️ 1107).md",
+    "Music/Tracks/Katana to Saya (TV Size) - ALI PROJECT (🎧️ 2369).md",
+    "Music/Tracks/Tabi no Tochuu (TV Size) - Reanimedia (🎧️ 2368).md",
+    "Music/Tracks/Mitsu no Yoake (TV Size) - Reanimedia (🎧️ 2367).md",
+    "Music/Tracks/Perfect World (TV Size) - Reanimedia (🎧️ 2366).md",
+    "Music/Tracks/Kyouran Hey Kids!! (TV Size) - Reanimedia (🎧️ 2365).md",
+    "Music/Creators/Reanimedia (🎙️ 1106).md",
     "Art/content/Hitoribocchi no Marumaru Seikatsu (🇯🇵📺 1244).md",
     "Note/home/Где.md",
     "Music/Tracks/Peace Sign (TV Size) - Kenshi Yonezu (🎧️ 1097).md",
     "Art/covers/hitoribocchi_no_marumaru_seikatsu_anime_cover .jpg",
-    "Note/content/@Адам Мамбетов.md",
     "Music/Tracks/Peace Sign (TV Size) - Kenshi Yonezu (🎧️ 2360).md",
     "Personal/Ахмед.md",
     "Art/content/Your Turn To Die (🇯🇵🎮 433).md",
     "Art/content/Mushoku Tensei 3 (🇯🇵📺 1243).md",
-    "Art/content/Re.Zero 4 (🇯🇵📺 1113).md",
-    "Art/content/Mushoku Tensei 2 Part 2 (🇯🇵📺 796).md",
     "Art/covers/mushoku_tensei_3_anime_cover.jpg",
-    "Art/content/Mushoku Tensei 2 (🇯🇵📺 724).md",
-    "Art/content/Mushoku Tensei Part 2 (🇯🇵📺 690).md",
-    "Art/content/Mahoutsukai no Yome 2 Part 2 (🇯🇵📺 1242).md",
     "Art/art.base",
-    "Art/content/Mahoutsukai no Yome 2 (🇯🇵📺 1235).md",
     "Art/covers/mahoutsukai_no_yome_2_part_2_anime_cover.jpg",
-    "Art/content/Fujimoto Tatsuki 17-26 (🇯🇵📺 1210).md",
-    "Art/content/Dr. Katz, Professional Therapist (🇺🇸📺 1241).md",
-    "Art/content/Spider-Noir (🇺🇸🎬 1240).md",
     "Art/covers/dr_katz_cartoon_series_cover.jpg",
-    "Art/content/Spider-Man. Brand New Day (🇺🇸🎞 1239).md",
     "Art/covers/spider_noir_series_cover.jpg",
-    "Art/content/}{отт@бь)ч (🇷🇺🎞 1238).md",
     "Art/covers/spider_man_brand_new_day_film_cover.jpg",
-    "Note/content/Termux.md",
-    "Art/content/Старик Хоттабыч (🇷🇺🎞 1236).md",
-    "Art/content/Sarinjaui gieokbeop (🇰🇷🎞 1237).md",
     "Art/covers/хоттабыч_film_cover.jpg",
-    "Note/}{отт@бь)ч.md",
     "Art/covers/sarinjaui_gieokbeop_film_cover.jpg",
     "Music/2026-11-30-postgresql.log",
-    "Art/content/Odd Taxi (🇯🇵📺 695).md",
     "Art/covers/старик_хоттабыч_film_cover.jpg",
-    "Music/Albums/Van Helsing OST (📀 26).md",
     "Music/2026-11-23-postgresql.log",
     "Music/Covers/LiSA - Akai wana who loves it  ADAMAS.jpg",
     "Music/2026-11-17-postgresql.log",
     "Music/postgresql.log",
     "Music/playlists.base",
-    "Music/2026-09-29-postgresql.log",
-    "Music/2026-09-24-postgresql.log",
-    "Music/tracks.base",
-    "Text/Note/excalidraw"
+    "Music/2026-09-29-postgresql.log"
   ]
 }

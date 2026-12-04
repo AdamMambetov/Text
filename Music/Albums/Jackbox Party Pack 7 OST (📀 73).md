@@ -8,7 +8,7 @@ aliases:
 Cover: "[[Jackbox Party Pack 7 OST.jpg]]"
 Year: 2020
 Creators:
-  - "[[Andy Poland (🎙️ 183)]]"
+  - "[[Andy Poland (🎙️ 182)]]"
 source: https://store.steampowered.com/app/1438160/The_Jackbox_Party_Pack_7__Soundtrack/
 tracklist:
   - "QUIP3 Lobby"

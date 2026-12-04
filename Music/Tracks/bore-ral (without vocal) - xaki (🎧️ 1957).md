@@ -8,7 +8,7 @@ Album: "[[Akoustika VI (📀 62)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 7896
+ListenInSec: 8317
 NumberInAlbum: 7
 related:
   - "[[bore-ral - xaki (🎧️ 972)]]"

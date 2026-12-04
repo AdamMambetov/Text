@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[VORACITY (TV Size) - MYTH & ROID (🎧️ 2090)]]"
 Creators:
-  - "[[Marie Bibika (🎙️ 372)]]"
-ListenInSec: 178
+  - "[[Marie Bibika (🎙️ 371)]]"
+ListenInSec: 187
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Marie Bibika - VORACITY (TV Size).mp3]]"

@@ -6,7 +6,7 @@ aliases:
 Cover: "[[Van Helsing OST.jpg]]"
 Year: 2004
 Creators:
-  - "[[Alan Silvestri (🎙️ 162)]]"
+  - "[[Alan Silvestri (🎙️ 161)]]"
 tracklist:
   - "[[All Hallow's Eve Ball - Alan Silvestri (🎧️ 853)]]"
   - "Attacking Brides"

@@ -321,7 +321,6 @@ tracklist:
   - "[[Connecting Together B - Nankidai (🎧️ 2207)]]"
   - "[[Cordon - MoozE (🎧️ 2058)]]"
   - "[[At Doom's Gate - Bobby Prince (🎧️ 1549)]]"
-  - "[[GTA San Andreas Theme - InstrumentManiac (🎧️ 1531)]]"
   - "[[Mercenary - Panic! At The Disco (🎧️ 12)]]"
   - "[[Grasswalk - Laura Shigihara (🎧️ 2020)]]"
   - "[[Loonboon - Laura Shigihara (🎧️ 2018)]]"

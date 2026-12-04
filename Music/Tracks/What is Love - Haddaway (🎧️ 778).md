@@ -4,12 +4,12 @@ aliases:
   - "What is Love"
 Cover: "[[Haddaway - The Album.jpg]]"
 Year: 1993
-Album: "[[The Album]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[Haddaway (🎙️ 849)]]"
-ListenInSec: 340
-NumberInAlbum: 1
+  - "[[Haddaway (🎙️ 848)]]"
+ListenInSec: 343
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Haddaway - What is Love.mp3]]"

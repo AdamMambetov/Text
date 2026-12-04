@@ -7,7 +7,7 @@ aliases:
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2009
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
+  - "[[nekocapo (🎙️ 1006)]]"
 source: https://youtube.com/playlist?list=PLnfa_HdbN_GPI9lb0Iv12HEVIhymGl2YI&si=VKxCgalUKlxQZG5t
 tracklist:
   - "[[Towering cloud in summer - nekocapo (🎧️ 1920)]]"

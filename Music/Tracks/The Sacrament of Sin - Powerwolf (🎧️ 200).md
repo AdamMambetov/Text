@@ -7,7 +7,7 @@ Year: 2018
 Album: "[[The Sacrament of Sin (📀 39)]]"
 CoverOf: ""
 Creators:
-  - "[[Powerwolf (🎙️ 416)]]"
+  - "[[Powerwolf (🎙️ 415)]]"
 ListenInSec: 2895
 NumberInAlbum: 8
 related: []

@@ -7,9 +7,9 @@ Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[David Guetta (🎙️ 277)]]"
-  - "[[Bebe Rexha (🎙️ 216)]]"
-  - "[[Afrojack (🎙️ 156)]]"
+  - "[[David Guetta (🎙️ 276)]]"
+  - "[[Bebe Rexha (🎙️ 215)]]"
+  - "[[Afrojack (🎙️ 155)]]"
 ListenInSec: 201
 NumberInAlbum: 0
 related: []

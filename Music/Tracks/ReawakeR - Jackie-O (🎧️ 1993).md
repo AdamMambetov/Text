@@ -10,9 +10,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-  - "[[Meira (🎙️ 837)]]"
-ListenInSec: 1052
+  - "[[Jackie-O (🎙️ 336)]]"
+  - "[[Meira (🎙️ 836)]]"
+ListenInSec: 1056
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

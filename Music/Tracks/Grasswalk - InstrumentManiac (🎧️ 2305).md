@@ -8,9 +8,9 @@ Year: 2026
 Album: ""
 CoverOf: "[[Grasswalk - Laura Shigihara (🎧️ 2020)]]"
 Creators:
-  - "[[InstrumentManiac (🎙️ 777)]]"
-  - "[[Moisés Niet (🎙️ 833)]]"
-ListenInSec: 3756
+  - "[[InstrumentManiac (🎙️ 776)]]"
+  - "[[Moisés Niet (🎙️ 832)]]"
+ListenInSec: 3770
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/LCoVk_VjAGQ?si=9cE81-7VwzpiciR9

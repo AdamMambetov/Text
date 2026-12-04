@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Go Sakabe (🎙️ 315)]]"
+  - "[[Go Sakabe (🎙️ 314)]]"
 Genres: []
-ListenInSec: 762
+ListenInSec: 871
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

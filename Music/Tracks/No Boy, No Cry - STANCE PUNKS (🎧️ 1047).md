@@ -7,9 +7,9 @@ Year: 2005
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[STANCE PUNKS (🎙️ 443)]]"
+  - "[[STANCE PUNKS (🎙️ 442)]]"
 Genres: []
-ListenInSec: 1375
+ListenInSec: 1589
 Marks: []
 NumberInAlbum: 0
 related: []

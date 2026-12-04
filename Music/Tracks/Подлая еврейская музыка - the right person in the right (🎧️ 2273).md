@@ -7,8 +7,8 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[the right person in the right (🎙️ 1095)]]"
-ListenInSec: 97
+  - "[[the right person in the right (🎙️ 1094)]]"
+ListenInSec: 159
 Marks:
   - "[[Meme]]"
 NumberInAlbum: 0

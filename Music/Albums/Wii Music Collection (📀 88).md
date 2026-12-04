@@ -5,7 +5,7 @@ aliases:
 Cover: "[[Wii Music Collection.png]]"
 Year: 2006
 Creators:
-  - "[[Nintendo (🎙️ 1097)]]"
+  - "[[Nintendo (🎙️ 1096)]]"
 source: https://downloads.khinsider.com/game-soundtracks/album/wii-music-collection
 tracklist:
   - "Main Menu"

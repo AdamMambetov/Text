@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: "[[All Star - Smash Mouth (🎧️ 25)]]"
 Creators:
-  - "[[Pupsi (🎙️ 802)]]"
+  - "[[Pupsi (🎙️ 801)]]"
 ListenInSec: 1040
 NumberInAlbum: 0
 related: []

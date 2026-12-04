@@ -7,8 +7,8 @@ Year: 2017
 Album: ""
 CoverOf: "[[Sacrifice - 9mm Parabellum Bullet (🎧️ 738)]]"
 Creators:
-  - "[[Will Stetson (🎙️ 479)]]"
-ListenInSec: 500
+  - "[[Will Stetson (🎙️ 478)]]"
+ListenInSec: 504
 NumberInAlbum: 0
 related: []
 source: ""

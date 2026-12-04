@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[RISE - MADKID (🎧️ 2088)]]"
 Creators:
-  - "[[Onsa Media (🎙️ 400)]]"
-ListenInSec: 432
+  - "[[Onsa Media (🎙️ 399)]]"
+ListenInSec: 440
 NumberInAlbum: 0
 related: []
 source: ""

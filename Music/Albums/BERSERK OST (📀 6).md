@@ -6,7 +6,7 @@ aliases:
 Cover: "[[BERSERK OST.jpg]]"
 Year: 1997
 Creators:
-  - "[[Susumu Hirasawa (🎙️ 450)]]"
+  - "[[Susumu Hirasawa (🎙️ 449)]]"
 tracklist:
   - "[[Gats - Susumu Hirasawa (🎧️ 1348)]]"
   - "[[Forces - Susumu Hirasawa (🎧️ 2070)]]"

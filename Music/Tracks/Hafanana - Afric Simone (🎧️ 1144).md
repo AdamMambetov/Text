@@ -7,7 +7,7 @@ Year: 1976
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Afric Simone (🎙️ 155)]]"
+  - "[[Afric Simone (🎙️ 154)]]"
 ListenInSec: 190
 NumberInAlbum: 0
 related: []

@@ -7,8 +7,8 @@ Year: 2011
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Gotye (🎙️ 318)]]"
-  - "[[Kimbra (🎙️ 319)]]"
+  - "[[Gotye (🎙️ 317)]]"
+  - "[[Kimbra (🎙️ 318)]]"
 Genres:
   - "[[Pop]]"
 ListenInSec: 3840

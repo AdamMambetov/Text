@@ -7,7 +7,7 @@ Year: 1995
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Marilyn Manson (🎙️ 851)]]"
+  - "[[Marilyn Manson (🎙️ 850)]]"
 ListenInSec: 203
 NumberInAlbum: 0
 related: []

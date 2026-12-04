@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: "[[Trip -innocent of D- - Larval Stage Planning (🎧️ 621)]]"
 Creators:
-  - "[[Roro Ai (🎙️ 715)]]"
-  - "[[Marie Bibika (🎙️ 372)]]"
-ListenInSec: 1033
+  - "[[Roro Ai (🎙️ 714)]]"
+  - "[[Marie Bibika (🎙️ 371)]]"
+ListenInSec: 1048
 NumberInAlbum: 0
 related: []
 source: ""

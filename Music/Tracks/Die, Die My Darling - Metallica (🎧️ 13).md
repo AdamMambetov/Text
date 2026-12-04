@@ -7,7 +7,7 @@ Year: 1998
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Metallica (🎙️ 375)]]"
+  - "[[Metallica (🎙️ 374)]]"
 ListenInSec: 306
 NumberInAlbum: 0
 related: []

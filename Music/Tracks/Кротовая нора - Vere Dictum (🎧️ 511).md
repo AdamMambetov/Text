@@ -7,7 +7,7 @@ Year: 2020
 Album: "[[Один во вселенной]]"
 CoverOf: ""
 Creators:
-  - "[[Vere Dictum (🎙️ 475)]]"
+  - "[[Vere Dictum (🎙️ 474)]]"
 ListenInSec: 306
 NumberInAlbum: 14
 related: []

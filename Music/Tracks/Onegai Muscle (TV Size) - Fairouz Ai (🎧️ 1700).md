@@ -7,8 +7,8 @@ Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Fairouz Ai (🎙️ 605)]]"
-  - "[[Ishikawa Kaito (🎙️ 606)]]"
+  - "[[Fairouz Ai (🎙️ 604)]]"
+  - "[[Ishikawa Kaito (🎙️ 605)]]"
 Genres: []
 ListenInSec: 1183
 Marks: []

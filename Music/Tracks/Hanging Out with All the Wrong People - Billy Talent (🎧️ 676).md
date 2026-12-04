@@ -7,8 +7,8 @@ Year: 2022
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Billy Talent (🎙️ 219)]]"
-ListenInSec: 443
+  - "[[Billy Talent (🎙️ 218)]]"
+ListenInSec: 669
 NumberInAlbum: 0
 related: []
 source: ""

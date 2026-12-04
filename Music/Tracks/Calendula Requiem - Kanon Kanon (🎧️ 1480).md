@@ -7,7 +7,7 @@ Year: 2010
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kanon Kanon (🎙️ 725)]]"
+  - "[[Kanon Kanon (🎙️ 724)]]"
 Genres: []
 ListenInSec: 2488
 Marks: []

@@ -7,7 +7,7 @@ Year: 2024
 Album: "[[Classroom of the Elite 2-3 OST (📀 69)]]"
 CoverOf: ""
 Creators:
-  - "[[Kana Hashiguchi (🎙️ 1061)]]"
+  - "[[Kana Hashiguchi (🎙️ 1060)]]"
 ListenInSec: 367
 Marks:
   - "[[Anime]]"

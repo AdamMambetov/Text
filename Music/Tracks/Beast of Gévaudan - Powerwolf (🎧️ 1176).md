@@ -7,7 +7,7 @@ Year: 2021
 Album: "[[Call of the Wild]]"
 CoverOf: ""
 Creators:
-  - "[[Powerwolf (🎙️ 416)]]"
+  - "[[Powerwolf (🎙️ 415)]]"
 ListenInSec: 206
 NumberInAlbum: 2
 related: []

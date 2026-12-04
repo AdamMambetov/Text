@@ -10,7 +10,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Игорь Куликов (🎙️ 71)]]"
-ListenInSec: 184
+ListenInSec: 218
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

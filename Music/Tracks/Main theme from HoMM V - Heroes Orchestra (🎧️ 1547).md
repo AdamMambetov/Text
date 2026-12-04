@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Main Menu Theme - Paul Romero (🎧️ 2346)]]"
 Creators:
-  - "[[Heroes Orchestra (🎙️ 770)]]"
-  - "[[Paul Romero (🎙️ 771)]]"
+  - "[[Heroes Orchestra (🎙️ 769)]]"
+  - "[[Paul Romero (🎙️ 770)]]"
 Genres:
   - "[[Orchestral]]"
 ListenInSec: 786

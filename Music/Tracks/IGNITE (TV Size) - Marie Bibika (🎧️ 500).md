@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[IGNITE (TV Size) - Aoi Eir (🎧️ 1093)]]"
 Creators:
-  - "[[Marie Bibika (🎙️ 372)]]"
-ListenInSec: -96
+  - "[[Marie Bibika (🎙️ 371)]]"
+ListenInSec: 96
 NumberInAlbum: 0
 related: []
 source: ""

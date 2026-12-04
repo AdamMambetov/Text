@@ -7,7 +7,7 @@ Year: 2016
 Album: "[[Maximalism]]"
 CoverOf: ""
 Creators:
-  - "[[Amaranthe (🎙️ 174)]]"
+  - "[[Amaranthe (🎙️ 173)]]"
 ListenInSec: 202
 NumberInAlbum: 2
 related: []

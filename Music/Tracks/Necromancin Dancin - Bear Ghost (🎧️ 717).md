@@ -7,8 +7,8 @@ Year: 2016
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Bear Ghost (🎙️ 214)]]"
-ListenInSec: 230
+  - "[[Bear Ghost (🎙️ 213)]]"
+ListenInSec: 457
 NumberInAlbum: 0
 related: []
 source: ""

@@ -6,13 +6,13 @@ aliases:
 Cover: "[[Everblack Melodies.jpg]]"
 Year: 2021
 Album: ""
-CoverOf: "[[Throne - Bring Me The Horizon]]"
+CoverOf: ""
 Creators:
-  - "[[Everblack Melodies (🎙️ 303)]]"
+  - "[[Everblack Melodies (🎙️ 302)]]"
 Genres:
-  - "[[Metal]]"
   - "[[Electronic]]"
-ListenInSec: 391
+  - "[[Metal]]"
+ListenInSec: 396
 Marks:
   - "[[Cover]]"
 NumberInAlbum: 0

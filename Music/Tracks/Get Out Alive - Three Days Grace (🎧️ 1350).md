@@ -7,7 +7,7 @@ Year: 2006
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Three Days Grace (🎙️ 467)]]"
+  - "[[Three Days Grace (🎙️ 466)]]"
 ListenInSec: 304
 NumberInAlbum: 0
 related: []

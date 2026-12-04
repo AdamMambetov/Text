@@ -8,8 +8,8 @@ Year: 2009
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[otetsu (🎙️ 401)]]"
-  - "[[Megurine Luka (🎙️ 1064)]]"
+  - "[[otetsu (🎙️ 400)]]"
+  - "[[Megurine Luka (🎙️ 1063)]]"
 ListenInSec: 5720
 Marks:
   - "[[Vocaloid]]"

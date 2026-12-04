@@ -367,6 +367,10 @@ tracklist:
   - "[[Colors of the Heart (TV Size) - UVERworld (🎧️ 1682)]]"
   - "[[Подлая Еврейская Музыка - Dobranotch (🎧️ 2272)]]"
   - "[[Подлая еврейская музыка - the right person in the right (🎧️ 2273)]]"
+  - "[[Soviet Connection (Theme from GTA IV) - Michael Hunter (🎧️ 2371)]]"
+  - "[[GTA V - Welcome to Los Santos Soundtrack - IntroTheme song - Michael Hunter (🎧️ 2372)]]"
+  - "[[Senbonzakura - Will Stetson (🎧️ 1519)]]"
+  - "[[The Last Stand - RADIO TAPOK (🎧️ 801)]]"
 ---
 
 # YouTube

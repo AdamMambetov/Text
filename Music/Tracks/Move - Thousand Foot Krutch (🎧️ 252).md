@@ -7,7 +7,7 @@ Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Thousand Foot Krutch (🎙️ 466)]]"
+  - "[[Thousand Foot Krutch (🎙️ 465)]]"
 ListenInSec: 235
 NumberInAlbum: 0
 related: []

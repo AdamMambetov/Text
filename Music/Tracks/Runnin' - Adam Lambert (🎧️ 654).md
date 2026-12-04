@@ -7,7 +7,7 @@ Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Adam Lambert (🎙️ 146)]]"
+  - "[[Adam Lambert (🎙️ 145)]]"
 ListenInSec: 217
 NumberInAlbum: 0
 related: []

@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Linkin Park (🎙️ 361)]]"
+  - "[[Linkin Park (🎙️ 360)]]"
 Genres:
   - "[[Hip hop]]"
   - "[[Metal]]"

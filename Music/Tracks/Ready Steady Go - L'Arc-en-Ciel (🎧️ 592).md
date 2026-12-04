@@ -7,7 +7,7 @@ Year: 2004
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[L'Arc-en-Ciel (🎙️ 707)]]"
+  - "[[L'Arc-en-Ciel (🎙️ 706)]]"
 Genres: []
 ListenInSec: 2235
 Marks: []

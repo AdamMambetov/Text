@@ -7,12 +7,12 @@ aliases:
   - "Наруто Ураганные хроники OP 3"
 Cover: "[[Radiant Records - ПЕРЕПУТЬЕ.jpg]]"
 Year: 2017
-Album: "[[ПЕРЕПУТЬЕ (📀 33)]]"
-CoverOf: "[[Blue Bird (TV Size) - Ikimonogakari]]"
+Album: ""
+CoverOf: ""
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Nanami (🎙️ 41)]]"
-ListenInSec: 368
+ListenInSec: 378
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

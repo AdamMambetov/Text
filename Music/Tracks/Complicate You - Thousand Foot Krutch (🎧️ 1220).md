@@ -7,7 +7,7 @@ Year: 2013
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Thousand Foot Krutch (🎙️ 466)]]"
+  - "[[Thousand Foot Krutch (🎙️ 465)]]"
 ListenInSec: 190
 NumberInAlbum: 0
 related: []

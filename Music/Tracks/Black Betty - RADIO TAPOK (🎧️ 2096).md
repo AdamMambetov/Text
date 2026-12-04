@@ -7,8 +7,8 @@ Year: 2019
 Album: ""
 CoverOf: "[[Black Betty - Spiderbait (🎧️ 1182)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 550
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 551
 NumberInAlbum: 0
 related: []
 source: ""

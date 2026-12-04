@@ -10,10 +10,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Luck Ganriki (🎙️ 4)]]"
-ListenInSec: 6536
+ListenInSec: 6888
 Marks:
   - "[[OST]]"
-NumberInAlbum: 36
+NumberInAlbum: 44
 related: []
 SourceFile: "[[Umineko no Naku Koro ni OST - 044 Золотая насмешка.ogg]]"
 ---

@@ -7,9 +7,9 @@ Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"
 CoverOf: ""
 Creators:
-  - "[[Masami Yone (🎙️ 982)]]"
-  - "[[Daisuke Shiiba (🎙️ 983)]]"
-  - "[[Tsunku (🎙️ 981)]]"
+  - "[[Masami Yone (🎙️ 981)]]"
+  - "[[Daisuke Shiiba (🎙️ 982)]]"
+  - "[[Tsunku (🎙️ 980)]]"
 ListenInSec: 1784
 Marks:
   - "[[OST]]"

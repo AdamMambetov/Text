@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Эдуард Хиль (🎙️ 980)]]"
-ListenInSec: 1865
+  - "[[Эдуард Хиль (🎙️ 979)]]"
+ListenInSec: 1869
 Marks:
   - "[[Meme]]"
 NumberInAlbum: 0

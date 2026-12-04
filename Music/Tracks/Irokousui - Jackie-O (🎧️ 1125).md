@@ -7,9 +7,9 @@ Year: 2022
 Album: ""
 CoverOf: "[[Irokousui - Yoh Kamiyama (🎧️ 1679)]]"
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-  - "[[B-Lion (🎙️ 204)]]"
-ListenInSec: 892
+  - "[[Jackie-O (🎙️ 336)]]"
+  - "[[B-Lion (🎙️ 203)]]"
+ListenInSec: 971
 NumberInAlbum: 0
 related: []
 source: ""

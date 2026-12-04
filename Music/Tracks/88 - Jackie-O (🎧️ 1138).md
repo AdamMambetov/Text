@@ -7,8 +7,8 @@ Year: 2010
 Album: ""
 CoverOf: "[[88 - LM.C (🎧️ 2081)]]"
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-ListenInSec: 243
+  - "[[Jackie-O (🎙️ 336)]]"
+ListenInSec: 247
 NumberInAlbum: 0
 related: []
 source: ""

@@ -7,7 +7,7 @@ Year: 2005
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Gym Class Heroes (🎙️ 322)]]"
+  - "[[Gym Class Heroes (🎙️ 321)]]"
 ListenInSec: 260
 NumberInAlbum: 0
 related: []

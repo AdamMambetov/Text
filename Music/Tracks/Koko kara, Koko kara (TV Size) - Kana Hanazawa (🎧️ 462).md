@@ -7,10 +7,10 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kana Hanazawa (🎙️ 186)]]"
-  - "[[Inori Minase (🎙️ 783)]]"
-  - "[[Yuka Iguchi (🎙️ 672)]]"
-  - "[[Hayami Saori (🎙️ 798)]]"
+  - "[[Kana Hanazawa (🎙️ 185)]]"
+  - "[[Inori Minase (🎙️ 782)]]"
+  - "[[Yuka Iguchi (🎙️ 671)]]"
+  - "[[Hayami Saori (🎙️ 797)]]"
 ListenInSec: 313
 Marks:
   - "[[Anime]]"

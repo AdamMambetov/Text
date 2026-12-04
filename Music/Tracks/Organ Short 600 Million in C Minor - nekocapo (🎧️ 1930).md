@@ -7,8 +7,8 @@ Year: 2009
 Album: "[[Naku Naku Solo Guitar 2 (📀 55)]]"
 CoverOf: "[[Organ Short 600 Million in C Minor - Luck Ganriki (🎧️ 989)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
-ListenInSec: 701
+  - "[[nekocapo (🎙️ 1006)]]"
+ListenInSec: 705
 NumberInAlbum: 4
 related: []
 source: https://youtu.be/d-8O9oNmRZc?si=oNBkrXk9hidyyP8Z

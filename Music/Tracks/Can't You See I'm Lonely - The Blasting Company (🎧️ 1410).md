@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 917)]]"
-ListenInSec: -72
+  - "[[The Blasting Company (🎙️ 916)]]"
+ListenInSec: 79
 NumberInAlbum: 0
 related: []
 source: ""

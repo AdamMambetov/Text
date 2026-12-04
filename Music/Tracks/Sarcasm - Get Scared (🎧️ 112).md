@@ -7,7 +7,7 @@ Year: 2010
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Get Scared (🎙️ 504)]]"
+  - "[[Get Scared (🎙️ 503)]]"
 Genres:
   - "[[Metal]]"
   - "[[Rock]]"

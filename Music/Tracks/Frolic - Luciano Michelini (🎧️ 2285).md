@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Luciano Michelini (🎙️ 1099)]]"
-ListenInSec: 86
+  - "[[Luciano Michelini (🎙️ 1098)]]"
+ListenInSec: 94
 NumberInAlbum: 0
 related: []
 source: ""

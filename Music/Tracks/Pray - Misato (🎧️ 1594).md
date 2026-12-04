@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Pray - Tommy heavenly6 (🎧️ 262)]]"
 Creators:
   - "[[Misato (🎙️ 63)]]"
-ListenInSec: 637
+ListenInSec: 644
 NumberInAlbum: 0
 related: []
 source: ""

@@ -7,7 +7,7 @@ Year: 2002
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Twisted Sister (🎙️ 472)]]"
+  - "[[Twisted Sister (🎙️ 471)]]"
 ListenInSec: 177
 NumberInAlbum: 0
 related: []

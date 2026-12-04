@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 748)]]"
+  - "[[Kenichiro Suehiro (🎙️ 747)]]"
 Genres: []
 ListenInSec: 167
 Marks:

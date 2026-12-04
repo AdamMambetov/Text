@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lupintic Five (🎙️ 728)]]"
-  - "[[Yuji Ohno (🎙️ 727)]]"
+  - "[[Lupintic Five (🎙️ 727)]]"
+  - "[[Yuji Ohno (🎙️ 726)]]"
 Genres:
   - "[[Jazz]]"
 ListenInSec: 512

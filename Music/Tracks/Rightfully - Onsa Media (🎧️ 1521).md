@@ -7,11 +7,11 @@ Year: 0
 Album: ""
 CoverOf: "[[Rightfully - Mili (🎧️ 1485)]]"
 Creators:
-  - "[[Onsa Media (🎙️ 400)]]"
+  - "[[Onsa Media (🎙️ 399)]]"
 Genres:
   - "[[Electronic]]"
   - "[[Pop]]"
-ListenInSec: 689
+ListenInSec: 693
 Marks: []
 NumberInAlbum: 0
 related: []

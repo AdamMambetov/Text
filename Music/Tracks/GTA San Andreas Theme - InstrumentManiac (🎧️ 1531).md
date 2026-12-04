@@ -5,10 +5,10 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[GTA San Andreas Intro - Michael Hunter (🎧️ 2370)]]"
 Creators:
-  - "[[InstrumentManiac (🎙️ 777)]]"
-ListenInSec: 523
+  - "[[InstrumentManiac (🎙️ 776)]]"
+ListenInSec: 878
 NumberInAlbum: 0
 related: []
 source: ""

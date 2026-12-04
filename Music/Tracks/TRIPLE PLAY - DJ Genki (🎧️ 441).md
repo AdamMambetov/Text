@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[DJ Genki (🎙️ 286)]]"
-  - "[[C-Show (🎙️ 287)]]"
+  - "[[DJ Genki (🎙️ 285)]]"
+  - "[[C-Show (🎙️ 286)]]"
   - "[[Camellia (🎙️ 53)]]"
 ListenInSec: 703
 NumberInAlbum: 0

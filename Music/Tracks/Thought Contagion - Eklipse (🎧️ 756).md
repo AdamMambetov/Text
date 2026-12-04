@@ -4,12 +4,12 @@ aliases:
   - "Thought Contagion"
 Cover: "[[Eklipse - In Portrait.jpg]]"
 Year: 2020
-Album: "[[In Portrait]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[Eklipse (🎙️ 848)]]"
-ListenInSec: 220
-NumberInAlbum: 3
+  - "[[Eklipse (🎙️ 847)]]"
+ListenInSec: 227
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Eklipse - Thought Contagion.mp3]]"

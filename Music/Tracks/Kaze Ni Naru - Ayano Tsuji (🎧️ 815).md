@@ -7,7 +7,7 @@ Year: 2002
 Album: "[[Neko no Ongaeshi OST (📀 28)]]"
 CoverOf: ""
 Creators:
-  - "[[Ayano Tsuji (🎙️ 470)]]"
+  - "[[Ayano Tsuji (🎙️ 469)]]"
 ListenInSec: 468
 Marks:
   - "[[Anime]]"

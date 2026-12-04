@@ -7,7 +7,7 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[inabakumori (🎙️ 334)]]"
+  - "[[inabakumori (🎙️ 333)]]"
 Genres:
   - "[[Electronic]]"
   - "[[Pop]]"

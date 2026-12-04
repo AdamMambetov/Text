@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hamburgaga (🎙️ 577)]]"
+  - "[[Hamburgaga (🎙️ 576)]]"
 ListenInSec: 325
 NumberInAlbum: 0
 related: []

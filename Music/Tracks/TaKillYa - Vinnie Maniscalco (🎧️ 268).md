@@ -7,8 +7,8 @@ Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Vinnie Maniscalco (🎙️ 536)]]"
-ListenInSec: -223
+  - "[[Vinnie Maniscalco (🎙️ 535)]]"
+ListenInSec: 224
 NumberInAlbum: 0
 related: []
 source:

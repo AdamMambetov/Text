@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: "[[aLIEz - Hiroyuki Sawano (🎧️ 1770)]]"
 Creators:
-  - "[[Влад Токарев (🎙️ 734)]]"
+  - "[[Влад Токарев (🎙️ 733)]]"
 ListenInSec: 2791
 NumberInAlbum: 0
 related: []

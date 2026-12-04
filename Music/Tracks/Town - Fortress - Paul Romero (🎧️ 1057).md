@@ -7,9 +7,9 @@ Year: 2006
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Paul Romero (🎙️ 771)]]"
-ListenInSec: -129
-NumberInAlbum:
+  - "[[Paul Romero (🎙️ 770)]]"
+ListenInSec: 129
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[HoMM V OST - Fortress Town Theme.mp3]]"

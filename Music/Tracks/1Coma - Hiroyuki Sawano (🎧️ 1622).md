@@ -7,7 +7,7 @@ Year: 2016
 Album: "[[Kabaneri of the Iron Fortress OST (📀 12)]]"
 CoverOf: ""
 Creators:
-  - "[[Hiroyuki Sawano (🎙️ 327)]]"
+  - "[[Hiroyuki Sawano (🎙️ 326)]]"
 ListenInSec: 4334
 Marks:
   - "[[Anime]]"

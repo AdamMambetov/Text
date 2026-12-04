@@ -7,8 +7,8 @@ Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jim Yosef (🎙️ 683)]]"
-  - "[[Anna Yvette (🎙️ 184)]]"
+  - "[[Jim Yosef (🎙️ 682)]]"
+  - "[[Anna Yvette (🎙️ 183)]]"
 ListenInSec: 228
 NumberInAlbum: 0
 related: []

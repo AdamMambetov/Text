@@ -7,7 +7,7 @@ Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[MUCC (🎙️ 720)]]"
+  - "[[MUCC (🎙️ 719)]]"
 ListenInSec: 227
 NumberInAlbum: 0
 related:

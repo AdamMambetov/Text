@@ -7,7 +7,7 @@ Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"
 CoverOf: ""
 Creators:
-  - "[[Tsunku (🎙️ 981)]]"
+  - "[[Tsunku (🎙️ 980)]]"
 ListenInSec: 1202
 Marks:
   - "[[OST]]"

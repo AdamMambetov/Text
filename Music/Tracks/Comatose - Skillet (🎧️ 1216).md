@@ -7,7 +7,7 @@ Year: 2006
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Skillet (🎙️ 438)]]"
+  - "[[Skillet (🎙️ 437)]]"
 Genres:
   - "[[Pop rock]]"
   - "[[Rock]]"

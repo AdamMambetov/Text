@@ -5,8 +5,8 @@ aliases:
   - "Наруто OST 3"
 Year: 2004
 Creators:
-  - "[[Toshio Masuda (🎙️ 557)]]"
-  - "[[Musashi Project (🎙️ 558)]]"
+  - "[[Toshio Masuda (🎙️ 556)]]"
+  - "[[Musashi Project (🎙️ 557)]]"
 source: https://vgmdb.net/album/24084
 tracklist:
   - "[[Beautiful Green Wild Beast - Toshio Masuda (🎧️ 381)]]"

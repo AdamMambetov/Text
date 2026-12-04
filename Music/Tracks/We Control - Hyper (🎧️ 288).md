@@ -7,7 +7,7 @@ Year: 2006
 Album: "[[We Control [2006] {Hyper}]]"
 CoverOf: ""
 Creators:
-  - "[[Hyper (🎙️ 538)]]"
+  - "[[Hyper (🎙️ 537)]]"
 ListenInSec: 191
 NumberInAlbum: 1
 related: []

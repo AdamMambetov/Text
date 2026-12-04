@@ -7,8 +7,8 @@ Year: 2025
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hiroyuki Sawano (🎙️ 327)]]"
-  - "[[Rei (🎙️ 808)]]"
+  - "[[Hiroyuki Sawano (🎙️ 326)]]"
+  - "[[Rei (🎙️ 807)]]"
 Genres: []
 ListenInSec: 1688
 Marks: []

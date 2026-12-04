@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: "[[innocent arrogance - BiSH (🎧️ 1180)]]"
 Creators:
-  - "[[Verjuski (🎙️ 670)]]"
-  - "[[Marie Bibika (🎙️ 372)]]"
-ListenInSec: 223
+  - "[[Verjuski (🎙️ 669)]]"
+  - "[[Marie Bibika (🎙️ 371)]]"
+ListenInSec: 226
 NumberInAlbum: 0
 related: []
 source: ""

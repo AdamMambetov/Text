@@ -7,8 +7,8 @@ Year: 2018
 Album: ""
 CoverOf: "[[Decadence - Disturbed (🎧️ 857)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 198
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 204
 NumberInAlbum: 0
 related: []
 SourceFile: "[[RADIO TAPOK - Decadence.mp3]]"

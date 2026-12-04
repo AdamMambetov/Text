@@ -7,8 +7,8 @@ Year: 2013
 Album: "[[Date A Live OST (📀 11)]]"
 CoverOf: ""
 Creators:
-  - "[[Go Sakabe (🎙️ 315)]]"
-ListenInSec: 391
+  - "[[Go Sakabe (🎙️ 314)]]"
+ListenInSec: 555
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

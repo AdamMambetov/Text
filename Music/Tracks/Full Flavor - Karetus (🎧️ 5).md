@@ -7,8 +7,8 @@ Year: 2015
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Karetus (🎙️ 486)]]"
-ListenInSec: 164
+  - "[[Karetus (🎙️ 485)]]"
+ListenInSec: 325
 NumberInAlbum: 0
 related: []
 source: https://osu.ppy.sh/beatmapsets/974058#osu/2174699

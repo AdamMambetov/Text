@@ -7,7 +7,7 @@ Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Izu no Kaze (🎙️ 1053)]]"
+  - "[[Izu no Kaze (🎙️ 1052)]]"
 Genres: []
 ListenInSec: 2046
 Marks: []

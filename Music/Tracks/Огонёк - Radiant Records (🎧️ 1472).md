@@ -10,8 +10,8 @@ CoverOf: "[[Hotaru no Hikari - Ikimonogakari (🎧️ 1714)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Jully (🎙️ 42)]]"
-ListenInSec: 1230
-NumberInAlbum: 0
+ListenInSec: 1232
+NumberInAlbum: 6
 related: []
 source: ""
 SourceFile: "[[Radiant Records - Огонёк.mp3]]"

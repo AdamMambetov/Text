@@ -7,11 +7,11 @@ Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"
 CoverOf: ""
 Creators:
-  - "[[Laura Shigihara (🎙️ 1026)]]"
-ListenInSec: 121
+  - "[[Laura Shigihara (🎙️ 1025)]]"
+ListenInSec: 242
 Marks:
   - "[[OST]]"
-NumberInAlbum: 7
+NumberInAlbum: 8
 related:
   - "[[Watery Graves (Game Version) - Laura Shigihara (🎧️ 2320)]]"
 source: ""

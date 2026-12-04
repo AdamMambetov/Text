@@ -7,12 +7,16 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Rattawetch Ratchata (🎙️ 1008)]]"
-ListenInSec: 507
+  - "[[Rattawetch Ratchata (🎙️ 1007)]]"
+Genres: []
+ListenInSec: 557
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Rattawetch Ratchata - Senbonzakura.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

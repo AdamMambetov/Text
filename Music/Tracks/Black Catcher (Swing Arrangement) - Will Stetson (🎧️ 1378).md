@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Black Catcher (TV Size) - Vickeblanka (🎧️ 1089)]]"
 Creators:
-  - "[[Will Stetson (🎙️ 479)]]"
-ListenInSec: 178
+  - "[[Will Stetson (🎙️ 478)]]"
+ListenInSec: 195
 NumberInAlbum: 0
 related: []
 source: ""

@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: "[[Loonboon - Laura Shigihara (🎧️ 2018)]]"
 Creators:
-  - "[[InstrumentManiac (🎙️ 777)]]"
-  - "[[Moisés Niet (🎙️ 833)]]"
-ListenInSec: 1914
+  - "[[InstrumentManiac (🎙️ 776)]]"
+  - "[[Moisés Niet (🎙️ 832)]]"
+ListenInSec: 2061
 NumberInAlbum: 0
 related: []
 source: ""

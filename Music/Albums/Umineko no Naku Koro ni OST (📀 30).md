@@ -6,7 +6,7 @@ aliases:
 Cover: "[[Umineko no Naku Koro Ni OST 1.jpg]]"
 Year: 2007
 Creators:
-  - "[[07th Expansion (🎙️ 1075)]]"
+  - "[[07th Expansion (🎙️ 1074)]]"
 related:
   - "https://downloads.khinsider.com/game-soundtracks/album/umineko-no-naku-koro-ni-visual-novel-complete-ost"
 source: https://07th-expansion.fandom.com/wiki/Umineko_no_Naku_Koro_ni_Question_Arcs/Music

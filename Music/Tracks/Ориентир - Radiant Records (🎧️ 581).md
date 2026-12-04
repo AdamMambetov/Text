@@ -10,8 +10,8 @@ CoverOf: "[[Tsukiakari No Michishirube - Stereopony (🎧️ 582)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Nanami (🎙️ 41)]]"
-ListenInSec: 224
-NumberInAlbum: 0
+ListenInSec: 242
+NumberInAlbum: 4
 related: []
 source: ""
 SourceFile: "[[Radiant Records - Ориентир.mp3]]"

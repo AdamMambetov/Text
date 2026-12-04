@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[U2 Akiyama (🎙️ 26)]]"
-ListenInSec: 14590
+ListenInSec: 15124
 Marks:
   - "[[OST]]"
-NumberInAlbum: 47
+NumberInAlbum: 55
 related:
   - "[[Waltz Op.34 - Kitaouji Mizuki (🎧️ 964)]]"
 SourceFile: "[[Umineko no Naku Koro ni OST - 055 Черная Лиллиана.ogg]]"

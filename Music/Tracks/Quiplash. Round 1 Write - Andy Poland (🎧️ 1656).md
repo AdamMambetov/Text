@@ -8,7 +8,7 @@ Year: 2016
 Album: "[[Jackbox Party Pack 2 OST (📀 72)]]"
 CoverOf: ""
 Creators:
-  - "[[Andy Poland (🎙️ 183)]]"
+  - "[[Andy Poland (🎙️ 182)]]"
 ListenInSec: 1906
 Marks:
   - "[[OST]]"

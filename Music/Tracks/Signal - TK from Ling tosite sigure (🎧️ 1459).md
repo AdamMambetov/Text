@@ -7,12 +7,13 @@ Year: 2016
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[TK from Ling tosite sigure (🎙️ 655)]]"
+  - "[[TK from Ling tosite sigure (🎙️ 654)]]"
 Genres: []
-ListenInSec: 1606
+ListenInSec: 1624
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Signal (TV Size) - TK from Ling tosite sigure (🎧️ 2361)]]"
 source: ""
 SourceFile: "[[TK from Ling tosite sigure - Signal.mp3]]"
 sources:

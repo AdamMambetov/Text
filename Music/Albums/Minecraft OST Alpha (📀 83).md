@@ -5,7 +5,7 @@ aliases:
 Cover: "[[Minecraft OST Alpha.jpg]]"
 Year: 2011
 Creators:
-  - "[[C418 (🎙️ 1093)]]"
+  - "[[C418 (🎙️ 1092)]]"
 source: https://downloads.khinsider.com/game-soundtracks/album/minecraft
 tracklist:
   - "[[Key - C418 (🎧️ 2332)]]"

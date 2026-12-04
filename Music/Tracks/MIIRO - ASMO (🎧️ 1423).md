@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[MIIRO - AKINO (🎧️ 449)]]"
 Creators:
-  - "[[ASMO (🎙️ 722)]]"
-ListenInSec: 811
+  - "[[ASMO (🎙️ 721)]]"
+ListenInSec: 821
 NumberInAlbum: 0
 related: []
 source: ""

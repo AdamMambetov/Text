@@ -7,7 +7,7 @@ Year: 2003
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Thousand Foot Krutch (🎙️ 466)]]"
+  - "[[Thousand Foot Krutch (🎙️ 465)]]"
 ListenInSec: 201
 NumberInAlbum: 0
 related: []

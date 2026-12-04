@@ -9,12 +9,14 @@ CoverOf: "[[Love Dramatic (TV Size) - Masayuki Suzuki (🎧️ 1585)]]"
 Creators:
   - "[[DiWilliam (🎙️ 60)]]"
   - "[[Felya (🎙️ 58)]]"
-ListenInSec: 237
+Genres: []
+ListenInSec: 272
+Marks: []
 NumberInAlbum: 0
-related:
-  - "[[Love Dramatic - Masayuki Suzuki (🎧️ 1584)]]"
+related: []
 source: ""
 SourceFile: "[[DiWilliam - Love Dramatic.mp3]]"
+sources: []
 ---
 
 # DiWilliam - Love Dramatic

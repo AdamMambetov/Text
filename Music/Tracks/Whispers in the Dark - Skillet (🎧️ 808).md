@@ -4,12 +4,12 @@ aliases:
   - "Whispers in the Dark"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2006
-Album: "[[Comatose]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[Skillet (🎙️ 438)]]"
-ListenInSec: 185
-NumberInAlbum: 10
+  - "[[Skillet (🎙️ 437)]]"
+ListenInSec: 194
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Skillet - Whispers in the Dark.mp3]]"

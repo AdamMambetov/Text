@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[World of Warcraft (🎙️ 1103)]]"
+  - "[[World of Warcraft (🎙️ 1102)]]"
 Genres: []
-ListenInSec: 1565
+ListenInSec: 1757
 Marks:
   - "[[Game]]"
   - "[[OST]]"

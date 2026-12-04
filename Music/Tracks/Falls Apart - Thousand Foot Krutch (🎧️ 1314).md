@@ -7,7 +7,7 @@ Year: 2007
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Thousand Foot Krutch (🎙️ 466)]]"
+  - "[[Thousand Foot Krutch (🎙️ 465)]]"
 ListenInSec: 215
 NumberInAlbum: 0
 related: []

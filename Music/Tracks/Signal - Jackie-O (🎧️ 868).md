@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Signal - TK from Ling tosite sigure (🎧️ 1459)]]"
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-ListenInSec: 715
+  - "[[Jackie-O (🎙️ 336)]]"
+ListenInSec: 721
 NumberInAlbum: 0
 related: []
 source: ""

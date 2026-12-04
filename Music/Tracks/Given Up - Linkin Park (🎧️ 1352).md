@@ -7,7 +7,7 @@ Year: 2007
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Linkin Park (🎙️ 361)]]"
+  - "[[Linkin Park (🎙️ 360)]]"
 ListenInSec: 415
 NumberInAlbum: 0
 related: []

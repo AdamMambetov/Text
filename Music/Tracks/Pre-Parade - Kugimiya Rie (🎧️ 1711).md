@@ -7,11 +7,11 @@ Year: 2008
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kugimiya Rie (🎙️ 329)]]"
-  - "[[Horie Yui (🎙️ 330)]]"
-  - "[[Kitamura Eri (🎙️ 331)]]"
+  - "[[Kugimiya Rie (🎙️ 328)]]"
+  - "[[Horie Yui (🎙️ 329)]]"
+  - "[[Kitamura Eri (🎙️ 330)]]"
 Genres: []
-ListenInSec: 7486
+ListenInSec: 7693
 Marks: []
 NumberInAlbum: 0
 related: []

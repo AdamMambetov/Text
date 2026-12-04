@@ -8,12 +8,14 @@ Album: ""
 CoverOf: "[[Irokousui (TV Size) - Yoh Kamiyama (🎧️ 1680)]]"
 Creators:
   - "[[DiWilliam (🎙️ 60)]]"
-ListenInSec: 280
+Genres: []
+ListenInSec: 328
+Marks: []
 NumberInAlbum: 0
-related:
-  - "[[Irokousui - Yoh Kamiyama (🎧️ 1679)]]"
+related: []
 source: ""
 SourceFile: "[[DiWilliam - Irokousui.mp3]]"
+sources: []
 ---
 
 # DiWilliam - Irokousui

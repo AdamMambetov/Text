@@ -8,9 +8,9 @@ Year: 2018
 Album: ""
 CoverOf: "[[Night Witches - Sabaton (🎧️ 211)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 272
-NumberInAlbum: 1
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 274
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[RADIO TAPOK - Night Witches.mp3]]"

@@ -7,7 +7,7 @@ Year: 1999
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[L'Arc-en-Ciel (🎙️ 707)]]"
+  - "[[L'Arc-en-Ciel (🎙️ 706)]]"
 Genres: []
 ListenInSec: 3131
 Marks: []

@@ -7,9 +7,9 @@ Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[LINS (🎙️ 814)]]"
-  - "[[HellYeahPlay (🎙️ 870)]]"
-ListenInSec: 1477
+  - "[[LINS (🎙️ 813)]]"
+  - "[[HellYeahPlay (🎙️ 869)]]"
+ListenInSec: 1482
 Marks:
   - "[[Remix]]"
 NumberInAlbum: 0

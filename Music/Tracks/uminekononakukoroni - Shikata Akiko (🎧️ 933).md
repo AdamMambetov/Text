@@ -11,7 +11,7 @@ Creators:
   - "[[Shikata Akiko (🎙️ 22)]]"
   - "[[Mitose Noriko (🎙️ 23)]]"
   - "[[Hano Wataru (🎙️ 24)]]"
-ListenInSec: 809
+ListenInSec: 869
 Marks:
   - "[[OST]]"
 NumberInAlbum: 197

@@ -7,8 +7,8 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Carpenter Brut (🎙️ 248)]]"
-  - "[[Yann Ligner (🎙️ 881)]]"
+  - "[[Carpenter Brut (🎙️ 247)]]"
+  - "[[Yann Ligner (🎙️ 880)]]"
 ListenInSec: 384
 NumberInAlbum: 0
 related: []

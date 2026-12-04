@@ -7,7 +7,7 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Chainsaw Man (🎙️ 251)]]"
+  - "[[Chainsaw Man (🎙️ 250)]]"
 ListenInSec: 230
 NumberInAlbum: 0
 related: []

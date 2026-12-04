@@ -7,8 +7,8 @@ Year: 2017
 Album: ""
 CoverOf: "[[Peace Sign - Kenshi Yonezu (🎧️ 141)]]"
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-ListenInSec: 782
+  - "[[Jackie-O (🎙️ 336)]]"
+ListenInSec: 809
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Jackie-O - Peace Sign.mp3]]"

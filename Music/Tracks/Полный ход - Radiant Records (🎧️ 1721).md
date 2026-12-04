@@ -11,8 +11,8 @@ Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Nibiru (🎙️ 44)]]"
   - "[[DiWilliam (🎙️ 60)]]"
-ListenInSec: 2093
-NumberInAlbum: 0
+ListenInSec: 2101
+NumberInAlbum: 6
 related:
   - "[[EASY GO (TV Size) - Kazuki Kato (🎧️ 1865)]]"
 source: ""

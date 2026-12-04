@@ -7,9 +7,9 @@ Year: 2016
 Album: "[[Redo (📀 49)]]"
 CoverOf: ""
 Creators:
-  - "[[Konomi Suzuki (🎙️ 351)]]"
+  - "[[Konomi Suzuki (🎙️ 350)]]"
 Genres: []
-ListenInSec: 7870
+ListenInSec: 8380
 Marks: []
 NumberInAlbum: 1
 related:

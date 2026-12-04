@@ -8,12 +8,16 @@ Year: 2026
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[InstrumentManiac (🎙️ 777)]]"
-ListenInSec: 1148
+  - "[[InstrumentManiac (🎙️ 776)]]"
+Genres: []
+ListenInSec: 1367
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/phuesHf8Mzs?si=bRvLZsEhSIcVzZsN
 SourceFile: "[[InstrumentManiac - BIG SHOT.opus]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

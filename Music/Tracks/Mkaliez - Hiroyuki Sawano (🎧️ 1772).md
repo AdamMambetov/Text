@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hiroyuki Sawano (🎙️ 327)]]"
+  - "[[Hiroyuki Sawano (🎙️ 326)]]"
 Genres: []
-ListenInSec: 488
+ListenInSec: 490
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

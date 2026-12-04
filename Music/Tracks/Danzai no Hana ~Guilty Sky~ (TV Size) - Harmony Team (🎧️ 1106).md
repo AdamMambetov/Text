@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Harmony Team (🎙️ 702)]]"
-  - "[[Len (🎙️ 703)]]"
-ListenInSec: 524
+  - "[[Harmony Team (🎙️ 701)]]"
+  - "[[Len (🎙️ 702)]]"
+ListenInSec: 541
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

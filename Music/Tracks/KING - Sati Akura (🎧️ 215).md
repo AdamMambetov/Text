@@ -7,12 +7,16 @@ Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 291
+  - "[[Sati Akura (🎙️ 354)]]"
+Genres: []
+ListenInSec: 299
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: https://www.youtube.com/watch?v=mo3oFeaBi5o
 SourceFile: "[[Sati Akura - KING.mp3]]"
+sources: []
 ---
 
 # Sati Akura - KING

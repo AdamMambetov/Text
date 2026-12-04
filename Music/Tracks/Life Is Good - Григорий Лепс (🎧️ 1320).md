@@ -7,7 +7,7 @@ Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Григорий Лепс (🎙️ 100)]]"
+  - "[[Григорий Лепс (🎙️ 99)]]"
 ListenInSec: 263
 NumberInAlbum: 0
 related: []

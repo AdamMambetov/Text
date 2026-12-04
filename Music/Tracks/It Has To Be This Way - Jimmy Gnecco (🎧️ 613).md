@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jimmy Gnecco (🎙️ 839)]]"
+  - "[[Jimmy Gnecco (🎙️ 838)]]"
 ListenInSec: 872
 NumberInAlbum: 0
 related: []

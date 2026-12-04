@@ -8,7 +8,7 @@ aliases:
 Cover: "[[Jackbox Party Pack 2 OST.jpg]]"
 Year: 2016
 Creators:
-  - "[[Andy Poland (🎙️ 183)]]"
+  - "[[Andy Poland (🎙️ 182)]]"
 source: https://store.steampowered.com/app/577930/The_Jackbox_Party_Pack_2__Soundtrack/
 tracklist:
   - "Earwax: Lobby Music"

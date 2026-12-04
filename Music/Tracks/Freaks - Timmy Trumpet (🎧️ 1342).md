@@ -7,9 +7,9 @@ Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Timmy Trumpet (🎙️ 899)]]"
-  - "[[Savage (🎙️ 900)]]"
-ListenInSec: -168
+  - "[[Timmy Trumpet (🎙️ 898)]]"
+  - "[[Savage (🎙️ 899)]]"
+ListenInSec: 168
 NumberInAlbum: 0
 related: []
 source: ""

@@ -7,7 +7,7 @@ Year: 2024
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kitou Akari (🎙️ 627)]]"
+  - "[[Kitou Akari (🎙️ 626)]]"
 ListenInSec: 1822
 Marks:
 NumberInAlbum: 0

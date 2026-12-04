@@ -8,11 +8,11 @@ Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"
 CoverOf: ""
 Creators:
-  - "[[Laura Shigihara (🎙️ 1026)]]"
-ListenInSec: 159
+  - "[[Laura Shigihara (🎙️ 1025)]]"
+ListenInSec: 318
 Marks:
   - "[[OST]]"
-NumberInAlbum: 10
+NumberInAlbum: 15
 related:
   - "[[Zombies on Your Lawn (YT Version) - Laura Shigihara (🎧️ 2017)]]"
 source: ""

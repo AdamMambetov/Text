@@ -7,8 +7,8 @@ Year: 2004
 Album: "[[Van Helsing OST (📀 26)]]"
 CoverOf: ""
 Creators:
-  - "[[Alan Silvestri (🎙️ 162)]]"
-ListenInSec: -388
+  - "[[Alan Silvestri (🎙️ 161)]]"
+ListenInSec: 1
 Marks:
   - "[[Film]]"
   - "[[OST]]"

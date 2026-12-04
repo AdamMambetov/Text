@@ -7,7 +7,7 @@ Year: 2017
 Album: "[[DANGANRONPA V3 OST WHITE (📀 44)]]"
 CoverOf: ""
 Creators:
-  - "[[Masafumi Takada (🎙️ 790)]]"
+  - "[[Masafumi Takada (🎙️ 789)]]"
 ListenInSec: 704
 Marks:
   - "[[OST]]"

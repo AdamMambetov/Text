@@ -8,7 +8,7 @@ Year: 2019
 Album: "[[Jackbox Party Pack 6 OST (📀 75)]]"
 CoverOf: ""
 Creators:
-  - "[[Andy Poland (🎙️ 183)]]"
+  - "[[Andy Poland (🎙️ 182)]]"
 ListenInSec: 1115
 Marks:
   - "[[OST]]"

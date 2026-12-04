@@ -7,7 +7,7 @@ Year: 2016
 Album: "[[Suicide Squad The Album (📀 25)]]"
 CoverOf: ""
 Creators:
-  - "[[twenty one pilots (🎙️ 471)]]"
+  - "[[twenty one pilots (🎙️ 470)]]"
 ListenInSec: 204
 Marks:
   - "[[Film]]"

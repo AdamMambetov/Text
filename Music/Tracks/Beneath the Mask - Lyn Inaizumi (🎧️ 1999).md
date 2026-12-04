@@ -8,9 +8,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lyn Inaizumi (🎙️ 1015)]]"
-  - "[[Shoji Meguro (🎙️ 1016)]]"
-ListenInSec: 12232
+  - "[[Lyn Inaizumi (🎙️ 1014)]]"
+  - "[[Shoji Meguro (🎙️ 1015)]]"
+ListenInSec: 12541
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Persona 5 OST - 29 Beneath the Mask.mp3]]"

@@ -5,11 +5,11 @@ aliases:
   - "Logo Screen Track"
 Cover: "[[Toni's Music Library - Logo Screen Track.jpg]]"
 Year: 0
-Album: "[[Need For Speed Most Wanted OST (📀 52)]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[DJ Spooky (🎙️ 986)]]"
-ListenInSec: -31
+  - "[[DJ Spooky (🎙️ 985)]]"
+ListenInSec: 31
 NumberInAlbum: 0
 related: []
 source: ""

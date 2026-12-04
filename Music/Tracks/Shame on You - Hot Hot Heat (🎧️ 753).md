@@ -7,7 +7,7 @@ Year: 2005
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hot Hot Heat (🎙️ 847)]]"
+  - "[[Hot Hot Heat (🎙️ 846)]]"
 ListenInSec: 336
 NumberInAlbum: 0
 related: []

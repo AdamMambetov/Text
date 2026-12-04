@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: "[[KABANERI OF THE IRON FORTRESS - Egoist (🎧️ 1600)]]"
 Creators:
-  - "[[j.am (🎙️ 1047)]]"
+  - "[[j.am (🎙️ 1046)]]"
 ListenInSec: 976
 NumberInAlbum: 0
 related: []

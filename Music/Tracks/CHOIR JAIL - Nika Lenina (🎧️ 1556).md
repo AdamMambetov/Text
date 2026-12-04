@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[CHOIR JAIL - Konomi Suzuki (🎧️ 1558)]]"
 Creators:
   - "[[Nika Lenina (🎙️ 45)]]"
-ListenInSec: 1886
+ListenInSec: 1893
 NumberInAlbum: 0
 related:
   - "[[CHOIR JAIL (TV Size) - Nika Lenina (🎧️ 1557)]]"

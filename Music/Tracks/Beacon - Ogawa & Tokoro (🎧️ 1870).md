@@ -7,7 +7,7 @@ Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Ogawa & Tokoro (🎙️ 693)]]"
+  - "[[Ogawa & Tokoro (🎙️ 692)]]"
 ListenInSec: 267
 Marks:
   - "[[OST]]"

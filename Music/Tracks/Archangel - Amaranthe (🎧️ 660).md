@@ -7,7 +7,7 @@ Year: 2020
 Album: "[[Manifest]]"
 CoverOf: ""
 Creators:
-  - "[[Amaranthe (🎙️ 174)]]"
+  - "[[Amaranthe (🎙️ 173)]]"
 ListenInSec: 273
 NumberInAlbum: 9
 related: []

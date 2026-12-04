@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yasunori Mitsuda (🎙️ 943)]]"
+  - "[[Yasunori Mitsuda (🎙️ 942)]]"
 ListenInSec: 4522
 NumberInAlbum: 0
 related: []

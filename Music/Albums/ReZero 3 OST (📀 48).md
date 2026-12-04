@@ -6,7 +6,7 @@ aliases:
 Cover: "[[ReZero 3 OST.jpg]]"
 Year: 2025
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 748)]]"
+  - "[[Kenichiro Suehiro (🎙️ 747)]]"
 tracklist:
   - "Howl of Counterattack -Main Theme-"
   - "Priestella"

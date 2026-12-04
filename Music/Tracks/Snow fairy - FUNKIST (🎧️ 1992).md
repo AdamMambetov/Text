@@ -7,9 +7,9 @@ Year: 2009
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[FUNKIST (🎙️ 794)]]"
+  - "[[FUNKIST (🎙️ 793)]]"
 Genres: []
-ListenInSec: 987
+ListenInSec: 1062
 Marks: []
 NumberInAlbum: 0
 related: []

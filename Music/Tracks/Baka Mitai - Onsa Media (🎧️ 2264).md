@@ -7,8 +7,9 @@ Year: 2023
 Album: ""
 CoverOf: "[[Baka Mitai - Takaya Kuroda (🎧️ 617)]]"
 Creators:
-  - "[[Onsa Media (🎙️ 400)]]"
-ListenInSec: 633
+  - "[[Onsa Media (🎙️ 399)]]"
+  - "[[Coconut Dog (🎙️ 435)]]"
+ListenInSec: 693
 NumberInAlbum: 0
 related: []
 source: ""

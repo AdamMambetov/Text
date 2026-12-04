@@ -7,7 +7,7 @@ Year: 2007
 Album: "[[Infinity on High [2007] {Fall Out Boy}]]"
 CoverOf: ""
 Creators:
-  - "[[Fall Out Boy (🎙️ 304)]]"
+  - "[[Fall Out Boy (🎙️ 303)]]"
 Genres:
   - "[[Pop rock]]"
 ListenInSec: 205

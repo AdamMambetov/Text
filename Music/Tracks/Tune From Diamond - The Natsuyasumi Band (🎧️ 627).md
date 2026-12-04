@@ -7,7 +7,7 @@ Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[The Natsuyasumi Band (🎙️ 690)]]"
+  - "[[The Natsuyasumi Band (🎙️ 689)]]"
 ListenInSec: 556
 Marks:
   - "[[Anime]]"

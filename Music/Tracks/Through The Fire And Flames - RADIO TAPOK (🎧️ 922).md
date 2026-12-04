@@ -7,17 +7,17 @@ Year: 2019
 Album: ""
 CoverOf: "[[Through The Fire And Flames - DragonForce (🎧️ 757)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-  - "[[Эпидемия (🎙️ 140)]]"
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+  - "[[Эпидемия (🎙️ 139)]]"
 Genres:
   - "[[Metal]]"
-ListenInSec: 221
-Marks:
-  - "[[Cover]]"
+ListenInSec: 237
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[RADIO TAPOK - Through The Fire And Flames.mp3]]"
+sources: []
 ---
 
 # RADIO TAPOK - Through The Fire And Flames

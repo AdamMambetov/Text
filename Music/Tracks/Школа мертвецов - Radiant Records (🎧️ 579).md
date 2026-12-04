@@ -10,8 +10,8 @@ CoverOf: "[[Highschool of the Dead - The Akeboshi Rockets (🎧️ 1448)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Molli (🎙️ 47)]]"
-ListenInSec: 590
-NumberInAlbum: 0
+ListenInSec: 617
+NumberInAlbum: 11
 related: []
 source:
 SourceFile: "[[Radiant Records - Школа мертвецов.mp3]]"

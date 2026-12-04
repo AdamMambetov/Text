@@ -9,8 +9,8 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-ListenInSec: 495
+  - "[[Jackie-O (🎙️ 336)]]"
+ListenInSec: 508
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

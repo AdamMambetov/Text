@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hiroyuki Sawano (🎙️ 327)]]"
+  - "[[Hiroyuki Sawano (🎙️ 326)]]"
 ListenInSec: 689
 NumberInAlbum: 0
 related: []

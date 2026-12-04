@@ -7,7 +7,7 @@ Year: 2023
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[ASOBI (🎙️ 194)]]"
+  - "[[ASOBI (🎙️ 193)]]"
 Genres: []
 ListenInSec: 2029
 Marks: []

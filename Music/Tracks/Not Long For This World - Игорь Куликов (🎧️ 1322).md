@@ -8,11 +8,15 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Игорь Куликов (🎙️ 71)]]"
-ListenInSec: 1270
+Genres: []
+ListenInSec: 1282
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Игорь Куликов - Not Long For This World.mp3]]"
+sources: []
 ---
 
 # Игорь Куликов - Not Long For This World

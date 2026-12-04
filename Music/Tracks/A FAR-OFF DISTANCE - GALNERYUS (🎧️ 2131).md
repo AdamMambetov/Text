@@ -7,9 +7,9 @@ Year: 2010
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[GALNERYUS (🎙️ 313)]]"
+  - "[[GALNERYUS (🎙️ 312)]]"
 Genres: []
-ListenInSec: 7128
+ListenInSec: 7714
 Marks: []
 NumberInAlbum: 0
 related: []

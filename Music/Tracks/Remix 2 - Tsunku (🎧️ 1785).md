@@ -7,7 +7,7 @@ Year: 2006
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Tsunku (🎙️ 981)]]"
+  - "[[Tsunku (🎙️ 980)]]"
 ListenInSec: 1407
 Marks:
   - "[[Remix]]"

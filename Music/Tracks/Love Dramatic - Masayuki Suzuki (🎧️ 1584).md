@@ -7,8 +7,8 @@ Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Masayuki Suzuki (🎙️ 666)]]"
-  - "[[Ihara Rikka (🎙️ 667)]]"
+  - "[[Masayuki Suzuki (🎙️ 665)]]"
+  - "[[Ihara Rikka (🎙️ 666)]]"
 Genres: []
 ListenInSec: 1462
 Marks: []

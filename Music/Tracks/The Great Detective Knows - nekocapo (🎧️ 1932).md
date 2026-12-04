@@ -7,9 +7,9 @@ Year: 2009
 Album: "[[Naku Naku Solo Guitar 2 (📀 55)]]"
 CoverOf: "[[The Great Detective Knows - dai (🎧️ 996)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
+  - "[[nekocapo (🎙️ 1006)]]"
 Genres: []
-ListenInSec: 1701
+ListenInSec: 1813
 Marks: []
 NumberInAlbum: 6
 related: []

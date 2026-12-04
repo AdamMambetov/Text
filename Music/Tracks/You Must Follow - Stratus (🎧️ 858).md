@@ -4,12 +4,12 @@ aliases:
   - "You Must Follow"
 Cover: "[[Stratus - You Must Follow.jpg]]"
 Year: 2008
-Album: "[[The Dungeonmaster's Guide]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[Stratus (🎙️ 855)]]"
-ListenInSec: -337
-NumberInAlbum: 4
+  - "[[Stratus (🎙️ 854)]]"
+ListenInSec: 339
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Stratus - You Must Follow.mp3]]"

@@ -7,7 +7,7 @@ Year: 2006
 Album: "[[Wii Music Collection (📀 88)]]"
 CoverOf: ""
 Creators:
-  - "[[Nintendo (🎙️ 1097)]]"
+  - "[[Nintendo (🎙️ 1096)]]"
 ListenInSec: 183
 NumberInAlbum: 4
 related: []

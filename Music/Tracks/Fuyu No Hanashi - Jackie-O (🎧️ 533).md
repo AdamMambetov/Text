@@ -7,12 +7,17 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-ListenInSec: 422
+  - "[[Jackie-O (🎙️ 336)]]"
+Genres: []
+ListenInSec: 446
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Jackie-O - Fuyu No Hanashi.mp3]]"
+sources: []
 ---
 
 # Jackie-O - Fuyu No Hanashi

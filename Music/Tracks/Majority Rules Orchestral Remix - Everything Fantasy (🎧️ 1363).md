@@ -7,7 +7,7 @@ Year: 2023
 Album: ""
 CoverOf: "[[Majority Vote - Nankidai (🎧️ 1360)]]"
 Creators:
-  - "[[Everything Fantasy (🎙️ 786)]]"
+  - "[[Everything Fantasy (🎙️ 785)]]"
 ListenInSec: 271
 Marks:
   - "[[Remix]]"

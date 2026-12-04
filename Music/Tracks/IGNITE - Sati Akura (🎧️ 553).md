@@ -11,8 +11,8 @@ Year: 2022
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 260
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 278
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

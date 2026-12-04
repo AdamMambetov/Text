@@ -7,7 +7,7 @@ Year: 1997
 Album: "[[BERSERK OST (📀 6)]]"
 CoverOf: ""
 Creators:
-  - "[[Susumu Hirasawa (🎙️ 450)]]"
+  - "[[Susumu Hirasawa (🎙️ 449)]]"
 ListenInSec: 1814
 Marks:
   - "[[Anime]]"

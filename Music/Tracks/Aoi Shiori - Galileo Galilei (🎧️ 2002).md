@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Galileo Galilei (🎙️ 1017)]]"
-ListenInSec: 486
+  - "[[Galileo Galilei (🎙️ 1016)]]"
+ListenInSec: 823
 NumberInAlbum: 0
 related: []
 source: ""

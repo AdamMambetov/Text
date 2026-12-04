@@ -9,10 +9,10 @@ aliases:
 Cover: "[[Sati Akura - ANIMA.jpg]]"
 Year: 2020
 Album: ""
-CoverOf: "[[ANIMA - ReoNa]]"
+CoverOf: ""
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 281
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 285
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

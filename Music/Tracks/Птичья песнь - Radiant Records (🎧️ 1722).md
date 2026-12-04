@@ -10,8 +10,8 @@ CoverOf: "[[Tori no Uta - Lia (🎧️ 1736)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Camellia (🎙️ 53)]]"
-ListenInSec: 19079
-NumberInAlbum: 14
+ListenInSec: 19091
+NumberInAlbum: 47
 related: []
 SourceFile: "[[Radiant Records - Птичья песнь.mp3]]"
 ---

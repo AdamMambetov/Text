@@ -4,12 +4,12 @@ aliases:
   - "Бесит"
 Cover: "[[Anacondaz - Байки инсайдера.jpg]]"
 Year: 2015
-Album: "[[Байки инсайдера]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[Anacondaz (🎙️ 179)]]"
-ListenInSec: -151
-NumberInAlbum: 6
+  - "[[Anacondaz (🎙️ 178)]]"
+ListenInSec: 151
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Anacondaz - Бесит.mp3]]"

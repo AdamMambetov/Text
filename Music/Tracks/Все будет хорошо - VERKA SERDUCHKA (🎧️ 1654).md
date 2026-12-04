@@ -7,11 +7,11 @@ Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[VERKA SERDUCHKA (🎙️ 961)]]"
+  - "[[VERKA SERDUCHKA (🎙️ 960)]]"
 Genres:
-  - "[[Pop]]"
   - "[[Dance]]"
-ListenInSec: 1084
+  - "[[Pop]]"
+ListenInSec: 1089
 NumberInAlbum: 0
 related: []
 source: ""

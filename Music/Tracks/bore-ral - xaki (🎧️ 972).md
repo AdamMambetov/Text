@@ -8,10 +8,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 10335
+ListenInSec: 10754
 Marks:
   - "[[OST]]"
-NumberInAlbum: 135
+NumberInAlbum: 168
 related:
   - "[[bore-ral (without vocal) - xaki (🎧️ 1957)]]"
 SourceFile: "[[Umineko no Naku Koro ni OST - 168 bore-ral.ogg]]"

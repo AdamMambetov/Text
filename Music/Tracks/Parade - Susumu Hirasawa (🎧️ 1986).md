@@ -7,8 +7,8 @@ Year: 2006
 Album: "[[Paprika OST (📀 21)]]"
 CoverOf: ""
 Creators:
-  - "[[Susumu Hirasawa (🎙️ 450)]]"
-ListenInSec: 12936
+  - "[[Susumu Hirasawa (🎙️ 449)]]"
+ListenInSec: 13429
 Marks:
   - "[[Anime]]"
   - "[[Film]]"

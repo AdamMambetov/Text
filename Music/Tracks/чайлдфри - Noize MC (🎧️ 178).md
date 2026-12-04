@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Noize MC (🎙️ 78)]]"
-  - "[[Монеточка (🎙️ 119)]]"
+  - "[[Монеточка (🎙️ 118)]]"
 ListenInSec: 471
 NumberInAlbum: 0
 related: []

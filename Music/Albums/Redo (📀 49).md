@@ -5,7 +5,7 @@ aliases:
 Cover: "[[Konomi Suzuki - Redo.jpg]]"
 Year: 2016
 Creators:
-  - "[[Konomi Suzuki (🎙️ 351)]]"
+  - "[[Konomi Suzuki (🎙️ 350)]]"
 source: https://vgmdb.net/album/57297
 tracklist:
   - "[[Redo - Konomi Suzuki (🎧️ 1463)]]"

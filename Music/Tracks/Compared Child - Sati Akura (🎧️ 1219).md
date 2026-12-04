@@ -7,13 +7,17 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-  - "[[saichiopy (🎙️ 682)]]"
-ListenInSec: 218
+  - "[[Sati Akura (🎙️ 354)]]"
+  - "[[saichiopy (🎙️ 681)]]"
+Genres: []
+ListenInSec: 251
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: https://www.youtube.com/watch?v=vr6ipsV4rMk
 SourceFile: "[[Sati Akura - Compared Child.mp3]]"
+sources: []
 ---
 
 # Sati Akura - Compared Child

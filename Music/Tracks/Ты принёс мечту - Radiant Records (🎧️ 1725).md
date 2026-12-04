@@ -8,17 +8,17 @@ aliases:
 Cover: "[[Radiant Records - ПЕРЕПУТЬЕ.jpg]]"
 Year: 2017
 Album: "[[ПЕРЕПУТЬЕ (📀 33)]]"
-CoverOf: "[[Kimi Ga Yume Wo Tsuretekita - Kayano Ai]]"
+CoverOf: ""
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Anyoka (🎙️ 67)]]"
   - "[[Felya (🎙️ 58)]]"
   - "[[Jully (🎙️ 42)]]"
-ListenInSec: 5863
+ListenInSec: 5867
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"
-NumberInAlbum: 0
+NumberInAlbum: 35
 related: []
 SourceFile: "[[Radiant Records - Ты принёс мечту.mp3]]"
 ---

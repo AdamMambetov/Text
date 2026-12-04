@@ -7,7 +7,7 @@ Year: 2018
 Album: ""
 CoverOf: "[[Guren no Yumiya (TV Size) - Linked Horizon (🎧️ 1078)]]"
 Creators:
-  - "[[21st Century Orchestra Tokyo (🎙️ 731)]]"
+  - "[[21st Century Orchestra Tokyo (🎙️ 730)]]"
 Genres:
   - "[[Orchestral]]"
 ListenInSec: 336

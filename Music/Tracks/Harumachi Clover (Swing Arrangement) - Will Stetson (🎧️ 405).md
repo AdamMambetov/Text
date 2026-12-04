@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Harumachi Clover (TV Size) - Hanasaka Yui (🎧️ 397)]]"
 Creators:
-  - "[[Will Stetson (🎙️ 479)]]"
-ListenInSec: 190
+  - "[[Will Stetson (🎙️ 478)]]"
+ListenInSec: 209
 NumberInAlbum: 0
 related: []
 source: ""

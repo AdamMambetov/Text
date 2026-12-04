@@ -5,15 +5,20 @@ aliases:
 Cover: "[[Radiant Records - Солнце.jpg]]"
 Year: 2014
 Album: "[[Солнце (📀 34)]]"
-CoverOf: "[[Alones - Aqua Timez]]"
+CoverOf: ""
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Genji (🎙️ 43)]]"
-ListenInSec: 259
-NumberInAlbum: 0
+Genres: []
+ListenInSec: 293
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
+NumberInAlbum: 6
 related: []
 source: ""
 SourceFile: "[[Radiant Records - Одиночки.mp3]]"
+sources: []
 ---
 
 # Одиночки

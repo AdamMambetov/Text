@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Flyers - BRADIO (🎧️ 1192)]]"
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-ListenInSec: 213
+  - "[[Jackie-O (🎙️ 336)]]"
+ListenInSec: 226
 NumberInAlbum: 0
 related:
   - "[[Flyers (TV Size) - Jackie-O (🎧️ 1866)]]"

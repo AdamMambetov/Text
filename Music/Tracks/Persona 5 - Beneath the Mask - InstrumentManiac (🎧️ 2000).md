@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Beneath the Mask - Lyn Inaizumi (🎧️ 1999)]]"
 Creators:
-  - "[[InstrumentManiac (🎙️ 777)]]"
-ListenInSec: 586
+  - "[[InstrumentManiac (🎙️ 776)]]"
+ListenInSec: 874
 NumberInAlbum: 0
 related: []
 source: ""

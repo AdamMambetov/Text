@@ -7,7 +7,7 @@ Year: 2020
 Album: "[[Не влюбляйся]]"
 CoverOf: ""
 Creators:
-  - "[[Arslan (🎙️ 190)]]"
+  - "[[Arslan (🎙️ 189)]]"
 ListenInSec: 219
 NumberInAlbum: 1
 related: []

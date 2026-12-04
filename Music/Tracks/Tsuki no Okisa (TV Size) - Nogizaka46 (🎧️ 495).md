@@ -7,7 +7,7 @@ Year: 2013
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Nogizaka46 (🎙️ 392)]]"
+  - "[[Nogizaka46 (🎙️ 391)]]"
 Genres: []
 ListenInSec: 296
 Marks: []

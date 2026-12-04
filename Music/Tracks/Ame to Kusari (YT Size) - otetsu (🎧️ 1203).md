@@ -8,7 +8,7 @@ Year: 2015
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[otetsu (🎙️ 401)]]"
+  - "[[otetsu (🎙️ 400)]]"
 ListenInSec: 240
 NumberInAlbum: 0
 related: []

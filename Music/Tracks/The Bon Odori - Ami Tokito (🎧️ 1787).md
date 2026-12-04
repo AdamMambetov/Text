@@ -7,8 +7,8 @@ Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"
 CoverOf: ""
 Creators:
-  - "[[Ami Tokito (🎙️ 998)]]"
-  - "[[Tsunku (🎙️ 981)]]"
+  - "[[Ami Tokito (🎙️ 997)]]"
+  - "[[Tsunku (🎙️ 980)]]"
 ListenInSec: 1440
 Marks:
   - "[[OST]]"

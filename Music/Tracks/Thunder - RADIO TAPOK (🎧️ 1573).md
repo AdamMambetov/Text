@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: "[[Thunder - Imagine Dragons (🎧️ 134)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
+  - "[[RADIO TAPOK (🎙️ 418)]]"
 ListenInSec: 550
-NumberInAlbum: 1
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[RADIO TAPOK - Thunder.mp3]]"

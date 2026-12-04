@@ -6,8 +6,8 @@ aliases:
 Cover: "[[BPM OST.jpg]]"
 Year: 2020
 Creators:
-  - "[[Sam Houghton (🎙️ 673)]]"
-  - "[[Joe Collinson (🎙️ 674)]]"
+  - "[[Sam Houghton (🎙️ 672)]]"
+  - "[[Joe Collinson (🎙️ 673)]]"
 source: https://store.steampowered.com/app/1314470/BPM_BULLETS_PER_MINUTE_Soundtrack/
 tracklist:
   - "[[Judgement - Sam Houghton (🎧️ 1607)]]"

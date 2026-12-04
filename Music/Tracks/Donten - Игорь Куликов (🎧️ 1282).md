@@ -8,11 +8,16 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Игорь Куликов (🎙️ 71)]]"
-ListenInSec: 459
+Genres: []
+ListenInSec: 471
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Игорь Куликов - Donten.mp3]]"
+sources: []
 ---
 
 # Игорь Куликов - Donten

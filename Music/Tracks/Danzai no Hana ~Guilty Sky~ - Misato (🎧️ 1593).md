@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Danzai no Hana ~Guilty Sky~ - Kosaka Riyu (🎧️ 1580)]]"
 Creators:
   - "[[Misato (🎙️ 63)]]"
-ListenInSec: 262
+ListenInSec: 269
 NumberInAlbum: 0
 related: []
 source: ""

@@ -7,10 +7,10 @@ Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lil Wayne (🎙️ 549)]]"
-  - "[[Ty Dolla $ign (🎙️ 550)]]"
-  - "[[XXXTentacion (🎙️ 551)]]"
-ListenInSec: -233
+  - "[[Lil Wayne (🎙️ 548)]]"
+  - "[[Ty Dolla $ign (🎙️ 549)]]"
+  - "[[XXXTentacion (🎙️ 550)]]"
+ListenInSec: 1
 Marks:
   - "[[Film]]"
   - "[[OST]]"

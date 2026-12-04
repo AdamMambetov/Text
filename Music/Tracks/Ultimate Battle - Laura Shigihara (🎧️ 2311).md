@@ -7,11 +7,11 @@ Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"
 CoverOf: ""
 Creators:
-  - "[[Laura Shigihara (🎙️ 1026)]]"
-ListenInSec: 115
+  - "[[Laura Shigihara (🎙️ 1025)]]"
+ListenInSec: 230
 Marks:
   - "[[OST]]"
-NumberInAlbum: 8
+NumberInAlbum: 10
 related:
   - "[[Ultimate Battle (Game Version) - Laura Shigihara (🎧️ 2321)]]"
 source: ""

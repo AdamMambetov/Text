@@ -9,7 +9,7 @@ Year: 2007
 Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
-  - "[[Pureco (🎙️ 1067)]]"
+  - "[[Pureco (🎙️ 1066)]]"
 ListenInSec: 266
 Marks:
   - "[[OST]]"

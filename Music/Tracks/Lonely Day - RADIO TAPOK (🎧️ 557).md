@@ -7,8 +7,8 @@ Year: 2020
 Album: ""
 CoverOf: "[[Lonely Day - System Of A Down (🎧️ 558)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 322
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 325
 NumberInAlbum: 0
 related: []
 source: ""

@@ -7,8 +7,8 @@ Year: 1986
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Europe (🎙️ 1020)]]"
-ListenInSec: 1229
+  - "[[Europe (🎙️ 1019)]]"
+ListenInSec: 1536
 NumberInAlbum: 0
 related: []
 source: ""

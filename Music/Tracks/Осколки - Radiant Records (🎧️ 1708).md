@@ -6,13 +6,17 @@ aliases:
 Cover: "[[Radiant Records - Септима.jpg]]"
 Year: 2011
 Album: "[[Септима (📀 36)]]"
-CoverOf: "[[Omoide Kakera - DevilishP]]"
+CoverOf: ""
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Tooniegirl (🎙️ 46)]]"
-ListenInSec: 5478
-NumberInAlbum: 0
+Genres: []
+ListenInSec: 5486
+Marks:
+  - "[[Cover]]"
+NumberInAlbum: 10
 related: []
 SourceFile: "[[Radiant Records - Осколки.mp3]]"
+sources: []
 ---
 

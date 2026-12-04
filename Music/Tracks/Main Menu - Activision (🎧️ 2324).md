@@ -7,7 +7,7 @@ Year: 2000
 Album: "[[Spider-Man 2000 OST (📀 85)]]"
 CoverOf: ""
 Creators:
-  - "[[Activision (🎙️ 1105)]]"
+  - "[[Activision (🎙️ 1104)]]"
 ListenInSec: 409
 Marks:
   - "[[OST]]"

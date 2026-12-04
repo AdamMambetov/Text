@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Takaya Kuroda (🎙️ 840)]]"
+  - "[[Takaya Kuroda (🎙️ 839)]]"
 ListenInSec: 295
 NumberInAlbum: 0
 related: []

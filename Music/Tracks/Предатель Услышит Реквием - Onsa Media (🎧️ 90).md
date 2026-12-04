@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Uragirimono no Requiem - Daisuke Hasegawa (🎧️ 1678)]]"
 Creators:
-  - "[[Onsa Media (🎙️ 400)]]"
-ListenInSec: 409
+  - "[[Onsa Media (🎙️ 399)]]"
+ListenInSec: 422
 NumberInAlbum: 0
 related: []
 source: ""

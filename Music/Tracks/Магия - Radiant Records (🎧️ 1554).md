@@ -10,8 +10,8 @@ CoverOf: "[[Magia - Kalafina (🎧️ 1552)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Nika Lenina (🎙️ 45)]]"
-ListenInSec: 764
-NumberInAlbum: 0
+ListenInSec: 788
+NumberInAlbum: 5
 related: []
 source: ""
 SourceFile: "[[Radiant Records - Магия.mp3]]"

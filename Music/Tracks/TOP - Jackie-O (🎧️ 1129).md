@@ -7,10 +7,10 @@ aliases:
 Cover: "[[Jackie-O - TOP.jpg]]"
 Year: 2020
 Album: ""
-CoverOf: "[[TOP - Stray Kids]]"
+CoverOf: ""
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-ListenInSec: 564
+  - "[[Jackie-O (🎙️ 336)]]"
+ListenInSec: 566
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

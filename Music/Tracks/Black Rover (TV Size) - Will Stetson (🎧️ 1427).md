@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Black Rover (TV Size) - Vickeblanka (🎧️ 1066)]]"
 Creators:
-  - "[[Will Stetson (🎙️ 479)]]"
-ListenInSec: 193
+  - "[[Will Stetson (🎙️ 478)]]"
+ListenInSec: 203
 NumberInAlbum: 0
 related: []
 source: ""

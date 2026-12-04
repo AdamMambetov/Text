@@ -7,14 +7,17 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Heroes Orchestra (🎙️ 770)]]"
+  - "[[Heroes Orchestra (🎙️ 769)]]"
 Genres:
   - "[[Orchestral]]"
-ListenInSec: 306
+ListenInSec: 320
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/zNOenjbBA-E?si=W9E39MklSCveY2IO
 SourceFile: "[[Heroes Orchestra - Grass Theme From HoMM II.mp3]]"
+sources: []
 ---
 
 # Heroes Orchestra - Grass Theme From HoMM II

@@ -7,7 +7,7 @@ aliases:
 Cover: "[[nekocapo - Naku Naku Solo Guitar 2.5.jpg]]"
 Year: 2010
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
+  - "[[nekocapo (🎙️ 1006)]]"
 source: https://youtube.com/playlist?list=PLnfa_HdbN_GMpfetMPLzmJJHaboXBqggC&si=ubYJB_IZE-e_7ubt
 tracklist:
   - "[[Dance of the Moon Rabbit - nekocapo (🎧️ 1936)]]"

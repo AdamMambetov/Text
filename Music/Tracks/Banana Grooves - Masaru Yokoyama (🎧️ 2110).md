@@ -7,7 +7,7 @@ Year: 2024
 Album: "[[Classroom of the Elite 2-3 OST (📀 69)]]"
 CoverOf: ""
 Creators:
-  - "[[Masaru Yokoyama (🎙️ 997)]]"
+  - "[[Masaru Yokoyama (🎙️ 996)]]"
 ListenInSec: 180
 Marks:
   - "[[Anime]]"

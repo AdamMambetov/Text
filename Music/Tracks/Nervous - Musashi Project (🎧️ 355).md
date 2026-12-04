@@ -7,8 +7,8 @@ Year: 2003
 Album: "[[Naruto OST 1 (📀 15)]]"
 CoverOf: ""
 Creators:
-  - "[[Musashi Project (🎙️ 558)]]"
-ListenInSec: -106
+  - "[[Musashi Project (🎙️ 557)]]"
+ListenInSec: 106
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

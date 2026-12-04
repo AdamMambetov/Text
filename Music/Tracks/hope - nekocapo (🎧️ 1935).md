@@ -5,14 +5,17 @@ aliases:
 Cover: "[[nekocapo - Naku Naku Solo Guitar 2.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar 2 (📀 55)]]"
-CoverOf: ""
+CoverOf: "[[hope - dai (🎧️ 1014)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
-ListenInSec: 1388
+  - "[[nekocapo (🎙️ 1006)]]"
+Genres: []
+ListenInSec: 1602
+Marks: []
 NumberInAlbum: 9
 related: []
 source: https://youtu.be/b6TEnX0gk7w?si=ckdTPmkB8GSjE129
 SourceFile: "[[nekocapo - hope.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

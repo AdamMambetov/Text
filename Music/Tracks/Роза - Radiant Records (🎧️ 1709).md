@@ -10,9 +10,13 @@ CoverOf: ""
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Miaka (🎙️ 55)]]"
-ListenInSec: 2596
+Genres: []
+ListenInSec: 2613
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 18
 related: []
 SourceFile: "[[Radiant Records - Роза.mp3]]"
+sources: []
 ---
 

@@ -5,7 +5,7 @@ aliases:
   - "Assassin's Creed II OST"
 Year: 2009
 Creators:
-  - "[[Jesper Kyd (🎙️ 339)]]"
+  - "[[Jesper Kyd (🎙️ 338)]]"
 tracklist:
   - "[[Ezio’s Family - Jesper Kyd (🎧️ 1329)]]"
 ---

@@ -9,8 +9,8 @@ Year: 2016
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-ListenInSec: 3681
+  - "[[Jackie-O (🎙️ 336)]]"
+ListenInSec: 3694
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

@@ -8,8 +8,8 @@ Year: 2020
 Album: ""
 CoverOf: "[[Monster - Skillet (🎧️ 319)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 184
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 185
 NumberInAlbum: 0
 related: []
 source: ""

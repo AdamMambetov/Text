@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[God Knows... - Hirano Aya (🎧️ 1597)]]"
 Creators:
   - "[[Misato (🎙️ 63)]]"
-ListenInSec: 276
+ListenInSec: 286
 NumberInAlbum: 0
 related: []
 source: ""

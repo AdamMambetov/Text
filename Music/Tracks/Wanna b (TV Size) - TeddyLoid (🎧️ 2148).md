@@ -7,7 +7,7 @@ Year: 2025
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[TeddyLoid (🎙️ 1065)]]"
+  - "[[TeddyLoid (🎙️ 1064)]]"
 ListenInSec: 610
 Marks:
 NumberInAlbum: 0

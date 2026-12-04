@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Scatman John (🎙️ 432)]]"
+  - "[[Scatman John (🎙️ 431)]]"
 Genres:
   - "[[Dance]]"
   - "[[Pop]]"

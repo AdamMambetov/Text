@@ -7,7 +7,7 @@ Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[ONE OK ROCK (🎙️ 398)]]"
+  - "[[ONE OK ROCK (🎙️ 397)]]"
 ListenInSec: 263
 NumberInAlbum: 0
 related: []

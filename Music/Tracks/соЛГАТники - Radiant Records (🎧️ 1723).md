@@ -6,13 +6,13 @@ aliases:
   - "солгатники"
 Cover: "[[Radiant Records - ПЕРЕПУТЬЕ.jpg]]"
 Year: 2017
-Album: ""
+Album: "[[ПЕРЕПУТЬЕ (📀 33)]]"
 CoverOf: "[[aLIEz - Hiroyuki Sawano (🎧️ 1770)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Molli (🎙️ 47)]]"
-ListenInSec: 3728
-NumberInAlbum: 0
+ListenInSec: 3730
+NumberInAlbum: 15
 related: []
 source: ""
 SourceFile: "[[Radiant Records - соЛГАТники.mp3]]"

@@ -7,7 +7,7 @@ Year: 2004
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Konishi Kayo (🎙️ 893)]]"
+  - "[[Konishi Kayo (🎙️ 892)]]"
 Genres: []
 ListenInSec: 189
 Marks:

@@ -8,13 +8,18 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Roro Ai (🎙️ 715)]]"
-  - "[[Marie Bibika (🎙️ 372)]]"
-ListenInSec: 902
+  - "[[Roro Ai (🎙️ 714)]]"
+  - "[[Marie Bibika (🎙️ 371)]]"
+Genres: []
+ListenInSec: 1037
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Roro Ai & Marie Bibika - Happy! Lucky! Dochy!.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

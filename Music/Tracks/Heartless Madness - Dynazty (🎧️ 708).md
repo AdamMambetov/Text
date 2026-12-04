@@ -7,8 +7,8 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Dynazty (🎙️ 843)]]"
-ListenInSec: 241
+  - "[[Dynazty (🎙️ 842)]]"
+ListenInSec: 244
 NumberInAlbum: 0
 related: []
 source: ""

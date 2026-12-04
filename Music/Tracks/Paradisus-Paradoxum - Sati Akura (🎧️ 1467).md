@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Paradisus-Paradoxum - MYTH & ROID (🎧️ 1617)]]"
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 241
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 244
 NumberInAlbum: 0
 related: []
 source: ""

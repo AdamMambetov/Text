@@ -7,7 +7,7 @@ Year: 2004
 Album: "[[American Idiot]]"
 CoverOf: ""
 Creators:
-  - "[[Green Day (🎙️ 320)]]"
+  - "[[Green Day (🎙️ 319)]]"
 ListenInSec: 262
 NumberInAlbum: 1
 related: []

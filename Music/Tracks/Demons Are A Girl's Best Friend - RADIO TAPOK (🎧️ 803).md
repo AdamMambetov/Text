@@ -7,8 +7,8 @@ Year: 2021
 Album: ""
 CoverOf: "[[Demons Are a Girl's Best Friend - Powerwolf (🎧️ 1252)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 277
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 278
 NumberInAlbum: 0
 related: []
 source: ""

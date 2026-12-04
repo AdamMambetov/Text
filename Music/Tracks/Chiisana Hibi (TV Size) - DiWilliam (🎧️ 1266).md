@@ -8,12 +8,14 @@ Album: ""
 CoverOf: "[[Chiisana Hibi (TV Size) - flumpool (🎧️ 1587)]]"
 Creators:
   - "[[DiWilliam (🎙️ 60)]]"
-ListenInSec: 199
+Genres: []
+ListenInSec: 300
+Marks: []
 NumberInAlbum: 0
-related:
-  - "[[Chiisana Hibi - flumpool (🎧️ 1586)]]"
+related: []
 source: ""
 SourceFile: "[[DiWilliam - Chiisana Hibi.mp3]]"
+sources: []
 ---
 
 # DiWilliam - Chiisana Hibi

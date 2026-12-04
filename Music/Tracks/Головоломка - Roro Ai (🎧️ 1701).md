@@ -8,9 +8,9 @@ Year: 0
 Album: ""
 CoverOf: "[[Puzzle - Round Table (🎧️ 1903)]]"
 Creators:
-  - "[[Roro Ai (🎙️ 715)]]"
-  - "[[Ryrynoli (🎙️ 716)]]"
-ListenInSec: 732
+  - "[[Roro Ai (🎙️ 714)]]"
+  - "[[Ryrynoli (🎙️ 715)]]"
+ListenInSec: 740
 NumberInAlbum: 0
 related: []
 source: ""

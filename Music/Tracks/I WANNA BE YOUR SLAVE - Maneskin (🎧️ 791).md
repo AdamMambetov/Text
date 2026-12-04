@@ -7,7 +7,7 @@ Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Maneskin (🎙️ 371)]]"
+  - "[[Maneskin (🎙️ 370)]]"
 ListenInSec: 174
 NumberInAlbum: 0
 related: []

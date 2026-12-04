@@ -7,7 +7,7 @@ Year: 2016
 Album: "[[STYX HELIX (📀 50)]]"
 CoverOf: ""
 Creators:
-  - "[[MYTH & ROID (🎙️ 382)]]"
+  - "[[MYTH & ROID (🎙️ 381)]]"
 Genres: []
 ListenInSec: 1694
 Marks: []

@@ -4,12 +4,12 @@ aliases:
   - "Любимая страна"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2022
-Album: "[[Прозрение]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[ADDicted! (🎙️ 148)]]"
-ListenInSec: -266
-NumberInAlbum: 6
+  - "[[ADDicted! (🎙️ 147)]]"
+ListenInSec: 266
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[ADDicted! - Любимая страна.mp3]]"

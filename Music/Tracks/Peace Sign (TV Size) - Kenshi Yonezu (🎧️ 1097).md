@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kenshi Yonezu (🎙️ 349)]]"
+  - "[[Kenshi Yonezu (🎙️ 348)]]"
 Genres: []
 ListenInSec: 403
 Marks: []

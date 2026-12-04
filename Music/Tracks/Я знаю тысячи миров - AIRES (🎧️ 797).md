@@ -7,7 +7,7 @@ Year: 2017
 Album: "[[Цена войны]]"
 CoverOf: ""
 Creators:
-  - "[[AIRES (🎙️ 150)]]"
+  - "[[AIRES (🎙️ 149)]]"
 ListenInSec: 244
 NumberInAlbum: 7
 related: []

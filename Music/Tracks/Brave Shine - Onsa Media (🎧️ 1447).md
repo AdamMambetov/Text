@@ -7,9 +7,9 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Onsa Media (🎙️ 400)]]"
-  - "[[HaruWei (🎙️ 325)]]"
-ListenInSec: 463
+  - "[[Onsa Media (🎙️ 399)]]"
+  - "[[HaruWei (🎙️ 324)]]"
+ListenInSec: 465
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

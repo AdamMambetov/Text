@@ -5,8 +5,8 @@ aliases:
   - "Наруто OST 2"
 Year: 2004
 Creators:
-  - "[[Toshio Masuda (🎙️ 557)]]"
-  - "[[Musashi Project (🎙️ 558)]]"
+  - "[[Toshio Masuda (🎙️ 556)]]"
+  - "[[Musashi Project (🎙️ 557)]]"
 source: https://vgmdb.net/album/24240
 tracklist:
   - "[[Haruka Kanata - ASIAN KUNG-FU GENERATION (🎧️ 640)]]"

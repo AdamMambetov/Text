@@ -7,12 +7,13 @@ Year: 2015
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[THE ORAL CIGARETTES (🎙️ 823)]]"
+  - "[[THE ORAL CIGARETTES (🎙️ 822)]]"
 Genres: []
-ListenInSec: 10139
+ListenInSec: 10426
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Kyouran Hey Kids!! (TV Size) - THE ORAL CIGARETTES (🎧️ 2363)]]"
 SourceFile: "[[THE ORAL CIGARETTES - Kyouran Hey Kids!!.opus]]"
 sources:
   - "[[Noragami Aragoto (🇯🇵📺 369)|Noragami Aragoto|opening:1]]"

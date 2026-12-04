@@ -7,10 +7,10 @@ Year: 0
 Album: ""
 CoverOf: "[[Complication - ROOKiEZ is PUNK'D (🎧️ 1696)]]"
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
+  - "[[Jackie-O (🎙️ 336)]]"
 Genres:
   - "[[Pop rock]]"
-ListenInSec: 993
+ListenInSec: 1002
 Marks: []
 NumberInAlbum: 0
 related: []

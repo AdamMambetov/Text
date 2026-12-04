@@ -7,18 +7,19 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf:
+CoverOf: ""
 Creators:
   - "[[DiWilliam (🎙️ 60)]]"
-ListenInSec: 197
+Genres: []
+ListenInSec: 211
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"
 NumberInAlbum: 0
-related:
-  - "[[Dororo - ASIAN KUNG-FU GENERATION (🎧️ 1582)]]"
+related: []
 source: ""
 SourceFile: "[[DiWilliam - Dororo.mp3]]"
+sources: []
 ---
 
 # DiWilliam - Dororo

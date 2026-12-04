@@ -7,7 +7,7 @@ Year: 2007
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Avantasia (🎙️ 200)]]"
+  - "[[Avantasia (🎙️ 199)]]"
 ListenInSec: 345
 Marks:
   - "[[Cover]]"

@@ -7,7 +7,7 @@ Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Shonan no Kaze (🎙️ 809)]]"
+  - "[[Shonan no Kaze (🎙️ 808)]]"
 Genres: []
 ListenInSec: 969
 Marks: []

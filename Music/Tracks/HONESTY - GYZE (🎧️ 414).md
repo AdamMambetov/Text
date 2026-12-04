@@ -7,9 +7,9 @@ Year: 2015
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[GYZE (🎙️ 323)]]"
-  - "[[Ettore Rigotti (🎙️ 740)]]"
-ListenInSec: 6861
+  - "[[GYZE (🎙️ 322)]]"
+  - "[[Ettore Rigotti (🎙️ 739)]]"
+ListenInSec: 7165
 NumberInAlbum: 0
 related: []
 SourceFile: "[[GYZE - HONESTY.mp3]]"

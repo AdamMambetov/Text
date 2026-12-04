@@ -9,11 +9,16 @@ CoverOf: ""
 Creators:
   - "[[DiWilliam (🎙️ 60)]]"
   - "[[Felya (🎙️ 58)]]"
-ListenInSec: 185
+Genres: []
+ListenInSec: 197
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[DiWilliam - Oingo Boingo Brothers.mp3]]"
+sources: []
 ---
 
 # DiWilliam - Oingo Boingo Brothers

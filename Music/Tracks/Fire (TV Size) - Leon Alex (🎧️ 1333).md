@@ -7,8 +7,8 @@ Year: 2019
 Album: ""
 CoverOf: "[[Fire (TV Size) - Kaen (🎧️ 1732)]]"
 Creators:
-  - "[[Leon Alex (🎙️ 359)]]"
-ListenInSec: 190
+  - "[[Leon Alex (🎙️ 358)]]"
+ListenInSec: 196
 NumberInAlbum: 0
 related: []
 source: ""

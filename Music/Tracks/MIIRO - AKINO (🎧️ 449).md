@@ -7,7 +7,7 @@ Year: 2015
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[AKINO (🎙️ 160)]]"
+  - "[[AKINO (🎙️ 159)]]"
 ListenInSec: 255
 NumberInAlbum: 0
 related:

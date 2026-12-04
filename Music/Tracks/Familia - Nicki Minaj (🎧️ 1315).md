@@ -7,9 +7,9 @@ Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Nicki Minaj (🎙️ 758)]]"
-  - "[[Anuel AA (🎙️ 759)]]"
-  - "[[Bantu (🎙️ 760)]]"
+  - "[[Nicki Minaj (🎙️ 757)]]"
+  - "[[Anuel AA (🎙️ 758)]]"
+  - "[[Bantu (🎙️ 759)]]"
 ListenInSec: 201
 Marks:
   - "[[Film]]"

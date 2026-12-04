@@ -7,7 +7,7 @@ Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lil Nas X (🎙️ 360)]]"
+  - "[[Lil Nas X (🎙️ 359)]]"
 ListenInSec: 286
 Marks:
   - "[[Meme]]"

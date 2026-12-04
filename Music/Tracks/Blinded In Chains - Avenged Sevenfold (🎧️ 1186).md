@@ -7,7 +7,7 @@ Year: 2005
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Avenged Sevenfold (🎙️ 201)]]"
+  - "[[Avenged Sevenfold (🎙️ 200)]]"
 ListenInSec: 396
 NumberInAlbum: 0
 related: []

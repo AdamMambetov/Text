@@ -9,7 +9,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Dom1no (🎙️ 671)]]"
+  - "[[Dom1no (🎙️ 670)]]"
 ListenInSec: 226
 Marks:
   - "[[Anime]]"

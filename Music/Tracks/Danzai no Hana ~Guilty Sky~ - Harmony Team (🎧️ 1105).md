@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: "[[Danzai no Hana ~Guilty Sky~ - Kosaka Riyu (🎧️ 1580)]]"
 Creators:
-  - "[[Harmony Team (🎙️ 702)]]"
-  - "[[Len (🎙️ 703)]]"
-ListenInSec: 1319
+  - "[[Harmony Team (🎙️ 701)]]"
+  - "[[Len (🎙️ 702)]]"
+ListenInSec: 1324
 NumberInAlbum: 0
 related:
   - "[[Danzai no Hana ~Guilty Sky~ (TV Size) - Harmony Team (🎧️ 1106)]]"

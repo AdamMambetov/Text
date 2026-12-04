@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Luck Ganriki (🎙️ 4)]]"
-ListenInSec: 2353
+ListenInSec: 2624
 Marks:
   - "[[OST]]"
-NumberInAlbum: 16
+NumberInAlbum: 19
 related:
   - "[[FISHY AROMA - Luck Ganriki (🎧️ 961)]]"
 SourceFile: "[[Umineko no Naku Koro ni OST - 019 Аромат подозрения.ogg]]"

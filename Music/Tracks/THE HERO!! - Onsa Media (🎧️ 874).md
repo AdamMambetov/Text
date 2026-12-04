@@ -9,12 +9,12 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Onsa Media (🎙️ 400)]]"
-ListenInSec: 251
+  - "[[Onsa Media (🎙️ 399)]]"
+ListenInSec: 269
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"
-NumberInAlbum: 1
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Onsa Media - THE HERO!!.mp3]]"

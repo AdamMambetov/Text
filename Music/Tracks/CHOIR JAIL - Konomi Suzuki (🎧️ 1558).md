@@ -7,7 +7,7 @@ Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Konomi Suzuki (🎙️ 351)]]"
+  - "[[Konomi Suzuki (🎙️ 350)]]"
 Genres: []
 ListenInSec: 4983
 Marks: []

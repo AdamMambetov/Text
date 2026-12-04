@@ -7,12 +7,16 @@ Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 238
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+Genres: []
+ListenInSec: 296
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[RADIO TAPOK - The Last Stand.mp3]]"
+sources: []
 ---
 
 # RADIO TAPOK - The Last Stand

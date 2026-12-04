@@ -7,16 +7,16 @@ Year: 2022
 Album: ""
 CoverOf: "[[In The End - Black Veil Brides (🎧️ 677)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
+  - "[[RADIO TAPOK (🎙️ 418)]]"
 Genres:
   - "[[Metal]]"
-ListenInSec: 337
-Marks:
-  - "[[Cover]]"
+ListenInSec: 346
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[RADIO TAPOK - In the End.mp3]]"
+sources: []
 ---
 
 # RADIO TAPOK - In the End

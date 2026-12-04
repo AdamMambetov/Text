@@ -7,8 +7,8 @@ Year: 2005
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[FlipSyde (🎙️ 556)]]"
-ListenInSec: -242
+  - "[[FlipSyde (🎙️ 555)]]"
+ListenInSec: 242
 NumberInAlbum: 0
 related: []
 source:

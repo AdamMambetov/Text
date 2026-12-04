@@ -7,7 +7,7 @@ Year: 2005
 Album: "[[Naruto OST 1 (📀 15)]]"
 CoverOf: ""
 Creators:
-  - "[[Akeboshi (🎙️ 152)]]"
+  - "[[Akeboshi (🎙️ 151)]]"
 Genres: []
 ListenInSec: 1795
 Marks:

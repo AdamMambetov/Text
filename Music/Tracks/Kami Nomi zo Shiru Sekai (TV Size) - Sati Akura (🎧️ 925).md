@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Kami Nomi zo Shiru Sekai (TV Size) - Hayato Matsuo (🎧️ 1533)]]"
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 283
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 372
 NumberInAlbum: 0
 related: []
 source: ""

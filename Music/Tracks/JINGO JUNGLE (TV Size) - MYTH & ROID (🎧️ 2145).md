@@ -7,9 +7,9 @@ Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[MYTH & ROID (🎙️ 382)]]"
+  - "[[MYTH & ROID (🎙️ 381)]]"
 Genres: []
-ListenInSec: 3331
+ListenInSec: 3493
 Marks: []
 NumberInAlbum: 0
 related: []

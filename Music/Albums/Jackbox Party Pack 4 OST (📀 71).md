@@ -7,7 +7,7 @@ aliases:
 Cover: "[[Jackbox Party Pack 4 OST.jpg]]"
 Year: 2017
 Creators:
-  - "[[Andy Poland (🎙️ 183)]]"
+  - "[[Andy Poland (🎙️ 182)]]"
 source: https://store.steampowered.com/app/714760/The_Jackbox_Party_Pack_4__Soundtrack/
 tracklist:
   - "Fibbage 3: Opening Logo"

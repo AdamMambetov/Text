@@ -131,6 +131,7 @@ tracklist:
   - "[[Strike Back - Caleb Hyles (🎧️ 1197)]]"
   - "[[One Room Sugar Life - Nanawo Akari (🎧️ 493)]]"
   - "[[Blade of Hope (TV Size) - sweet ARMS (🎧️ 429)]]"
+  - "[[Ground Zero - Go Sakabe (🎧️ 1240)]]"
 ---
 
 # osu!

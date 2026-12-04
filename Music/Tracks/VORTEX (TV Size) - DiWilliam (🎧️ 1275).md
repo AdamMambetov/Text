@@ -5,17 +5,17 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf:
+CoverOf: "[[VORTEX (TV Size) - JAWS (🎧️ 2360)]]"
 Creators:
   - "[[DiWilliam (🎙️ 60)]]"
-ListenInSec: 1177
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+Genres: []
+ListenInSec: 1190
+Marks: []
 NumberInAlbum: 0
-related:
+related: []
 source: ""
 SourceFile: "[[DiWilliam - VORTEX.mp3]]"
+sources: []
 ---
 
 # DiWilliam - VORTEX

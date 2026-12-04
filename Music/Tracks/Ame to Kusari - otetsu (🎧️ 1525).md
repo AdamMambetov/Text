@@ -8,7 +8,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[otetsu (🎙️ 401)]]"
+  - "[[otetsu (🎙️ 400)]]"
 ListenInSec: 453
 NumberInAlbum: 0
 related:

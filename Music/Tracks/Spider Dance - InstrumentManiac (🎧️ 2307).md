@@ -8,8 +8,8 @@ Year: 2023
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[InstrumentManiac (🎙️ 777)]]"
-ListenInSec: 3224
+  - "[[InstrumentManiac (🎙️ 776)]]"
+ListenInSec: 3535
 Marks:
   - "[[Cover]]"
 NumberInAlbum: 0

@@ -10,11 +10,17 @@ CoverOf: ""
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Tooniegirl (🎙️ 46)]]"
-ListenInSec: 183
+Genres: []
+ListenInSec: 231
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Плач цикад - Radiant Records (🎧️ 1455)]]"
 source: ""
 SourceFile: "[[Radiant Records - Плач цикад (TV Size).mp3]]"
+sources: []
 ---
 
 # Radiant Records - Плач цикад (TV Size)

@@ -7,16 +7,17 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sou (🎙️ 706)]]"
+  - "[[Sou (🎙️ 705)]]"
 Genres: []
 ListenInSec: 469
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Mr. Fixer (TV Size) - Sou (🎧️ 2362)]]"
 source: ""
 SourceFile: "[[Sou - Mr. Fixer.mp3]]"
 sources:
-  - "[[ID. Вторжение (🇯🇵📺 358)|ID: Вторжение|opening:1]]"
+  - "[[ID. Invaded (🇯🇵📺 358)|ID: Invaded|opening:1]]"
 ---
 
 # Sou - Mr. Fixer

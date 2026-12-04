@@ -7,12 +7,12 @@ Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Asami Seto (🎙️ 779)]]"
-  - "[[Nao Touyama (🎙️ 778)]]"
-  - "[[Atsumi Tanezaki (🎙️ 780)]]"
-  - "[[Maaya Uchida (🎙️ 781)]]"
-  - "[[Yurika Kubo (🎙️ 782)]]"
-  - "[[Inori Minase (🎙️ 783)]]"
+  - "[[Asami Seto (🎙️ 778)]]"
+  - "[[Nao Touyama (🎙️ 777)]]"
+  - "[[Atsumi Tanezaki (🎙️ 779)]]"
+  - "[[Maaya Uchida (🎙️ 780)]]"
+  - "[[Yurika Kubo (🎙️ 781)]]"
+  - "[[Inori Minase (🎙️ 782)]]"
 Genres: []
 ListenInSec: 651
 Marks: []

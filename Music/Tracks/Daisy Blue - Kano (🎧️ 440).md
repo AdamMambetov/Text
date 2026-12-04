@@ -7,7 +7,7 @@ Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kano (🎙️ 344)]]"
+  - "[[Kano (🎙️ 343)]]"
 ListenInSec: 509
 NumberInAlbum: 0
 related: []

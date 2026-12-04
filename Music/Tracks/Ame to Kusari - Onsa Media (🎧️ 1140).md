@@ -6,14 +6,17 @@ aliases:
 Cover: "[[Onsa Media - Ame to Kusari.png]]"
 Year: 2021
 Album: ""
-CoverOf: ""
+CoverOf: "[[Ame to Kusari - otetsu (🎧️ 1525)]]"
 Creators:
-  - "[[Onsa Media (🎙️ 400)]]"
-ListenInSec: 600
+  - "[[Onsa Media (🎙️ 399)]]"
+Genres: []
+ListenInSec: 675
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Onsa Media - Ame to Kusari.mp3]]"
+sources: []
 ---
 
 # Onsa Media - Ame to Kusari

@@ -6,7 +6,7 @@ aliases:
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 748)]]"
+  - "[[Kenichiro Suehiro (🎙️ 747)]]"
 tracklist:
   - "[[Rondo of Love and Darkness -Main Theme- - Kenichiro Suehiro (🎧️ 2055)]]"
   - "[[Death Ballet - Kenichiro Suehiro (🎧️ 1806)]]"

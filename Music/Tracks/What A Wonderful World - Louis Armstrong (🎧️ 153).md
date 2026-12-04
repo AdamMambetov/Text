@@ -7,10 +7,10 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Louis Armstrong (🎙️ 365)]]"
+  - "[[Louis Armstrong (🎙️ 364)]]"
 Genres:
   - "[[Jazz]]"
-ListenInSec: 271
+ListenInSec: 410
 Marks:
   - "[[Film]]"
   - "[[OST]]"

@@ -8,7 +8,7 @@ Year: 2023
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Masayoshi Soken (🎙️ 941)]]"
+  - "[[Masayoshi Soken (🎙️ 940)]]"
 ListenInSec: 438
 NumberInAlbum: 0
 related: []

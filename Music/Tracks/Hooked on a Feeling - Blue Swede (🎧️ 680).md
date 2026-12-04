@@ -7,7 +7,7 @@ Year: 1973
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Blue Swede (🎙️ 229)]]"
+  - "[[Blue Swede (🎙️ 228)]]"
 ListenInSec: 175
 Marks:
   - "[[Film]]"

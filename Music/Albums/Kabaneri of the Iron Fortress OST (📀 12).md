@@ -5,7 +5,7 @@ aliases:
   - "Кабанери железной крепости OST"
 Year: 2016
 Creators:
-  - "[[Hiroyuki Sawano (🎙️ 327)]]"
+  - "[[Hiroyuki Sawano (🎙️ 326)]]"
 tracklist:
   - "[[1Coma - Hiroyuki Sawano (🎧️ 1622)]]"
 ---

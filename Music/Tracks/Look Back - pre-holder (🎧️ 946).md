@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[pre-holder (🎙️ 5)]]"
-ListenInSec: 3234
+ListenInSec: 3386
 Marks:
   - "[[OST]]"
-NumberInAlbum: 108
+NumberInAlbum: 139
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 139 Взгляд в прошлое.ogg]]"

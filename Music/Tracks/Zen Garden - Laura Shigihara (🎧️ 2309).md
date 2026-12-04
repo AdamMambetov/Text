@@ -7,11 +7,11 @@ Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"
 CoverOf: ""
 Creators:
-  - "[[Laura Shigihara (🎙️ 1026)]]"
-ListenInSec: 60
+  - "[[Laura Shigihara (🎙️ 1025)]]"
+ListenInSec: 148
 Marks:
   - "[[OST]]"
-NumberInAlbum: 6
+NumberInAlbum: 7
 related:
   - "[[Zen Garden (Game Version) - Laura Shigihara (🎧️ 2319)]]"
 source: ""

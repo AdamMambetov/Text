@@ -7,8 +7,8 @@ Year: 2023
 Album: ""
 CoverOf: "[[HIGHEST - OxT (🎧️ 587)]]"
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-ListenInSec: 423
+  - "[[Jackie-O (🎙️ 336)]]"
+ListenInSec: 673
 NumberInAlbum: 0
 related: []
 source: ""

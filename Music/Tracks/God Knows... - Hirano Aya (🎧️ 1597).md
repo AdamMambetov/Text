@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hirano Aya (🎙️ 714)]]"
+  - "[[Hirano Aya (🎙️ 713)]]"
 Genres: []
-ListenInSec: 1432
+ListenInSec: 1464
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

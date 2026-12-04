@@ -6,7 +6,7 @@ aliases:
 Cover: "[[Spider-Man 2000 OST.jpg]]"
 Year: 2000
 Creators:
-  - "[[Activision (🎙️ 1105)]]"
+  - "[[Activision (🎙️ 1104)]]"
 source: https://downloads.khinsider.com/game-soundtracks/album/spider-man-psx
 tracklist:
   - "[[Main Menu - Activision (🎧️ 2324)]]"

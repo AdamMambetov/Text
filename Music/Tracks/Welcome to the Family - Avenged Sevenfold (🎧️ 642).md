@@ -7,7 +7,7 @@ Year: 2010
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Avenged Sevenfold (🎙️ 201)]]"
+  - "[[Avenged Sevenfold (🎙️ 200)]]"
 ListenInSec: 573
 NumberInAlbum: 0
 related: []

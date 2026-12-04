@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yasuharu Takanashi (🎙️ 749)]]"
+  - "[[Yasuharu Takanashi (🎙️ 748)]]"
 Genres: []
-ListenInSec: 461
+ListenInSec: 466
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

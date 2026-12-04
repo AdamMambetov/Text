@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[ASIAN KUNG-FU GENERATION (🎙️ 193)]]"
+  - "[[ASIAN KUNG-FU GENERATION (🎙️ 192)]]"
 Genres: []
-ListenInSec: 785
+ListenInSec: 830
 Marks: []
 NumberInAlbum: 0
 related: []

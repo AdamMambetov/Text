@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[MT NightCore (🎙️ 597)]]"
+  - "[[MT NightCore (🎙️ 596)]]"
 ListenInSec: 292
 NumberInAlbum: 1
 related: []

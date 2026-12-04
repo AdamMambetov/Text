@@ -7,7 +7,7 @@ aliases:
 Cover: "[[nekocapo - Naku Naku Solo Guitar 2.jpg]]"
 Year: 2009
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
+  - "[[nekocapo (🎙️ 1006)]]"
 source: https://youtube.com/playlist?list=PLnfa_HdbN_GN0sCAvpJq-UyNscEEw-uVU&si=e9Ofr038qZV5T-nx
 tracklist:
   - "[[Doorway of Summer - nekocapo (🎧️ 1927)]]"

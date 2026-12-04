@@ -13,7 +13,7 @@ Creators:
   - "[[cap (🎙️ 19)]]"
   - "[[xaki (🎙️ 12)]]"
   - "[[Kimura Kazumi (🎙️ 28)]]"
-ListenInSec: 3361
+ListenInSec: 3409
 Marks:
   - "[[OST]]"
 NumberInAlbum: 58

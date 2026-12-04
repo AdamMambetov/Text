@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hanasaka Yui (🎙️ 561)]]"
+  - "[[Hanasaka Yui (🎙️ 560)]]"
 ListenInSec: 175
 NumberInAlbum: 0
 related: []

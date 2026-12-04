@@ -8,8 +8,8 @@ Year: 2009
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Slipknot (🎙️ 427)]]"
-ListenInSec: 3291
+  - "[[Slipknot (🎙️ 426)]]"
+ListenInSec: 3593
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Slipknot - Psychosocial.mp3]]"

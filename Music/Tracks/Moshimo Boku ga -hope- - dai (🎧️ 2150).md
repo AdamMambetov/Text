@@ -9,7 +9,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[dai (🎙️ 3)]]"
-  - "[[nayuta (🎙️ 1069)]]"
+  - "[[nayuta (🎙️ 1068)]]"
 ListenInSec: 1337
 NumberInAlbum: 0
 related: []

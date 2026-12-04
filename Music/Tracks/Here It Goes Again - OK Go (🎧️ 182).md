@@ -7,7 +7,7 @@ Year: 2006
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[OK Go (🎙️ 397)]]"
+  - "[[OK Go (🎙️ 396)]]"
 ListenInSec: 200
 Marks:
   - "[[OST]]"

@@ -7,12 +7,16 @@ Year: 0
 Album: ""
 CoverOf: "[[Goya no Machiawase - Hello Sleepwalkers (🎧️ 14)]]"
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-ListenInSec: 291
+  - "[[Jackie-O (🎙️ 336)]]"
+Genres: []
+ListenInSec: 328
+Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Goya no Machiawase (TV Size) - Reanimedia (🎧️ 2364)]]"
 source: ""
 SourceFile: "[[Jackie-O - Goya no Machiawase.mp3]]"
+sources: []
 ---
 
 # Jackie-O - Goya no Machiawase

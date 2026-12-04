@@ -7,7 +7,7 @@ Year: 2004
 Album: "[[Naruto OST 2 (📀 16)]]"
 CoverOf: ""
 Creators:
-  - "[[Musashi Project (🎙️ 558)]]"
+  - "[[Musashi Project (🎙️ 557)]]"
 ListenInSec: 221
 Marks:
   - "[[Anime]]"

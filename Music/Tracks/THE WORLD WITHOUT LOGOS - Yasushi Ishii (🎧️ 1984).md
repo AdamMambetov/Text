@@ -7,7 +7,7 @@ Year: 2001
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yasushi Ishii (🎙️ 1011)]]"
+  - "[[Yasushi Ishii (🎙️ 1010)]]"
 Genres: []
 ListenInSec: 5385
 Marks: []

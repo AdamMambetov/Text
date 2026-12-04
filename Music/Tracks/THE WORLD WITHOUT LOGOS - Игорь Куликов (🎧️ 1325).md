@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[THE WORLD WITHOUT LOGOS - Yasushi Ishii (🎧️ 1984)]]"
 Creators:
   - "[[Игорь Куликов (🎙️ 71)]]"
-ListenInSec: 505
+ListenInSec: 507
 NumberInAlbum: 0
 related: []
 source: ""

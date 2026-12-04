@@ -7,7 +7,7 @@ Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Chimoruki (🎙️ 258)]]"
+  - "[[Chimoruki (🎙️ 257)]]"
 ListenInSec: 802
 Marks:
   - "[[Mashup]]"

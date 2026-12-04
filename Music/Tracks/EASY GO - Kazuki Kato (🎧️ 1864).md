@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kazuki Kato (🎙️ 737)]]"
+  - "[[Kazuki Kato (🎙️ 736)]]"
 Genres: []
-ListenInSec: 1108
+ListenInSec: 1326
 Marks: []
 NumberInAlbum: 0
 related:

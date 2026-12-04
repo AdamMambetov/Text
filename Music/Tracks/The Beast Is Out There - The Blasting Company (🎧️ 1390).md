@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 917)]]"
-  - "[[Audrey Wasilewski (🎙️ 927)]]"
-ListenInSec: -46
+  - "[[The Blasting Company (🎙️ 916)]]"
+  - "[[Audrey Wasilewski (🎙️ 926)]]"
+ListenInSec: 46
 NumberInAlbum: 0
 related: []
 source: ""

@@ -7,8 +7,8 @@ Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Susumu Hirasawa (🎙️ 450)]]"
-ListenInSec: 8058
+  - "[[Susumu Hirasawa (🎙️ 449)]]"
+ListenInSec: 8086
 Marks:
   - "[[Live]]"
 NumberInAlbum: 0

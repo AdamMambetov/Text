@@ -8,7 +8,7 @@ Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yuki Hayashi (🎙️ 807)]]"
+  - "[[Yuki Hayashi (🎙️ 806)]]"
 Genres: []
 ListenInSec: 1516
 Marks:

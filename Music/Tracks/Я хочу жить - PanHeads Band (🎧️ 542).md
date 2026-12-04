@@ -7,7 +7,7 @@ Year: 2021
 Album: ""
 CoverOf: "[[I Want to Live - Skillet (🎧️ 316)]]"
 Creators:
-  - "[[PanHeads Band (🎙️ 407)]]"
+  - "[[PanHeads Band (🎙️ 406)]]"
 ListenInSec: 218
 NumberInAlbum: 1
 related: []

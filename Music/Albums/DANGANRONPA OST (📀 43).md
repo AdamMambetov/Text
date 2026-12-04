@@ -7,7 +7,7 @@ aliases:
 Cover: "[[DANGANRONPA 1 OST.jpg]]"
 Year: 2011
 Creators:
-  - "[[Masafumi Takada (🎙️ 790)]]"
+  - "[[Masafumi Takada (🎙️ 789)]]"
 source: https://vgmdb.net/album/23469
 tracklist:
   - "[[Trigger Happy Havoc - Masafumi Takada (🎧️ 1486)]]"

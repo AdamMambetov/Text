@@ -7,8 +7,8 @@ Year: 2007
 Album: "[[Big Bang Theory OST (📀 7)]]"
 CoverOf: ""
 Creators:
-  - "[[Barenaked Ladies (🎙️ 211)]]"
-ListenInSec: 122
+  - "[[Barenaked Ladies (🎙️ 210)]]"
+ListenInSec: 123
 Marks:
   - "[[OST]]"
   - "[[Series]]"

@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 917)]]"
-  - "[[Frank Fairfield (🎙️ 928)]]"
-ListenInSec: -82
+  - "[[The Blasting Company (🎙️ 916)]]"
+  - "[[Frank Fairfield (🎙️ 927)]]"
+ListenInSec: 82
 NumberInAlbum: 0
 related: []
 source: ""

@@ -7,9 +7,9 @@ Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[ClariS (🎙️ 262)]]"
+  - "[[ClariS (🎙️ 261)]]"
 Genres: []
-ListenInSec: 11953
+ListenInSec: 12120
 Marks: []
 NumberInAlbum: 0
 related:

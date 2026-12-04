@@ -8,9 +8,9 @@ Year: 2018
 Album: ""
 CoverOf: "[[Mission! Ken·Kou·Dai·Ichi (TV Size) - Kana Hanazawa (🎧️ 1697)]]"
 Creators:
-  - "[[Roro Ai (🎙️ 715)]]"
-  - "[[Kari (🎙️ 662)]]"
-ListenInSec: 460
+  - "[[Roro Ai (🎙️ 714)]]"
+  - "[[Kari (🎙️ 661)]]"
+ListenInSec: 465
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/e2CDcAVMc9s?si=1SIxX3n9sr2whMJR

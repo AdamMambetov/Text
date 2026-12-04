@@ -6,7 +6,7 @@ aliases:
 Cover: "[[Paprika OST.jpg]]"
 Year: 2006
 Creators:
-  - "[[Susumu Hirasawa (🎙️ 450)]]"
+  - "[[Susumu Hirasawa (🎙️ 449)]]"
 tracklist:
   - "[[The Girl in Byakkoya - White Tiger Field - Susumu Hirasawa (🎧️ 809)]]"
   - "[[Parade - Susumu Hirasawa (🎧️ 1986)]]"

@@ -7,9 +7,9 @@ Year: 2022
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sayaka Sasaki (🎙️ 431)]]"
+  - "[[Sayaka Sasaki (🎙️ 430)]]"
 Genres: []
-ListenInSec: 537
+ListenInSec: 777
 Marks: []
 NumberInAlbum: 0
 related: []

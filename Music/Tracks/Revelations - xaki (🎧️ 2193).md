@@ -9,8 +9,8 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-  - "[[amiry (🎙️ 1073)]]"
-  - "[[IZNA (🎙️ 1074)]]"
+  - "[[amiry (🎙️ 1072)]]"
+  - "[[IZNA (🎙️ 1073)]]"
 ListenInSec: 712
 Marks:
   - "[[OST]]"

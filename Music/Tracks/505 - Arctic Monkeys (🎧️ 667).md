@@ -7,9 +7,9 @@ Year: 2007
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Arctic Monkeys (🎙️ 188)]]"
+  - "[[Arctic Monkeys (🎙️ 187)]]"
 Genres: "[[Pop rock]]"
-ListenInSec: 878
+ListenInSec: 1228
 Marks:
   - "[[Indie]]"
 NumberInAlbum: 0

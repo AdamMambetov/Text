@@ -7,7 +7,7 @@ Year: 1998
 Album: "[[Armageddon OST (📀 4)]]"
 CoverOf: ""
 Creators:
-  - "[[Aerosmith (🎙️ 154)]]"
+  - "[[Aerosmith (🎙️ 153)]]"
 ListenInSec: 2073
 Marks:
   - "[[Film]]"

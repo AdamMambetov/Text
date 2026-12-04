@@ -6,15 +6,19 @@ aliases:
 Cover: "[[Radiant Records - ПЕРЕПУТЬЕ.jpg]]"
 Year: 2017
 Album: "[[ПЕРЕПУТЬЕ (📀 33)]]"
-CoverOf: "[[Asymmetry - Yui Horie]]"
+CoverOf: ""
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Lilaria (🎙️ 54)]]"
-ListenInSec: 1345
+Genres: []
+ListenInSec: 1352
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 29
 related: []
 source: ""
 SourceFile: "[[Radiant Records - Асимметрия.mp3]]"
+sources: []
 ---
 
 # Асимметрия

@@ -7,8 +7,8 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[All Time Low (🎙️ 169)]]"
-  - "[[blackbear (🎙️ 223)]]"
+  - "[[All Time Low (🎙️ 168)]]"
+  - "[[blackbear (🎙️ 222)]]"
 ListenInSec: 174
 NumberInAlbum: 0
 related: []

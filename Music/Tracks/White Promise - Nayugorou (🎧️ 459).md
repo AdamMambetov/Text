@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Nayugorou (🎙️ 594)]]"
+  - "[[Nayugorou (🎙️ 593)]]"
 ListenInSec: 197
 NumberInAlbum: 0
 related: []

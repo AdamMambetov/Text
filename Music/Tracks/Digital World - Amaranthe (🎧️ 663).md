@@ -7,7 +7,7 @@ Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Amaranthe (🎙️ 174)]]"
+  - "[[Amaranthe (🎙️ 173)]]"
 ListenInSec: 199
 NumberInAlbum: 0
 related: []

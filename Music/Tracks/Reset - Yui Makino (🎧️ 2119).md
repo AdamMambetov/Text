@@ -7,7 +7,7 @@ Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yui Makino (🎙️ 824)]]"
+  - "[[Yui Makino (🎙️ 823)]]"
 ListenInSec: 5853
 Marks:
 NumberInAlbum: 0

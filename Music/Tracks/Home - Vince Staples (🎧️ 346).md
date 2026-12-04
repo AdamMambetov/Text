@@ -7,8 +7,8 @@ Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Vince Staples (🎙️ 552)]]"
-ListenInSec: -211
+  - "[[Vince Staples (🎙️ 551)]]"
+ListenInSec: 211
 Marks:
   - "[[Film]]"
   - "[[OST]]"

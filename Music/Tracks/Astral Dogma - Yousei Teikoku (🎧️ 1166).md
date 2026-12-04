@@ -7,7 +7,7 @@ Year: 2013
 Album: "[[Pax Vesania]]"
 CoverOf: ""
 Creators:
-  - "[[Yousei Teikoku (🎙️ 275)]]"
+  - "[[Yousei Teikoku (🎙️ 274)]]"
 ListenInSec: 1118
 NumberInAlbum: 2
 related: []

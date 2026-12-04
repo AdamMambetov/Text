@@ -6,15 +6,20 @@ aliases:
 Cover: "[[Radiant Records - Септима.jpg]]"
 Year: 2011
 Album: "[[Септима (📀 36)]]"
-CoverOf: "[[Closer - Inoue Joe]]"
+CoverOf: ""
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Nibiru (🎙️ 44)]]"
-ListenInSec: 204
-NumberInAlbum: 0
+Genres: []
+ListenInSec: 229
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
+NumberInAlbum: 21
 related: []
 source: ""
 SourceFile: "[[Radiant Records - Рядом.mp3]]"
+sources: []
 ---
 
 # Рядом

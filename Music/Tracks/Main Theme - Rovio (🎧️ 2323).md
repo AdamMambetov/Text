@@ -7,9 +7,9 @@ Year: 2009
 Album: "[[Angry Birds OST (📀 84)]]"
 CoverOf: ""
 Creators:
-  - "[[Rovio (🎙️ 1104)]]"
+  - "[[Rovio (🎙️ 1103)]]"
 Genres: []
-ListenInSec: 108
+ListenInSec: 176
 Marks:
   - "[[Game]]"
   - "[[OST]]"

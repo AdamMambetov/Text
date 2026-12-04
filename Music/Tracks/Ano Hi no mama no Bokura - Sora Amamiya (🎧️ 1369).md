@@ -7,9 +7,9 @@ Year: 2024
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sora Amamiya (🎙️ 816)]]"
-  - "[[Rie Takahashi (🎙️ 681)]]"
-  - "[[Kayano Ai (🎙️ 579)]]"
+  - "[[Sora Amamiya (🎙️ 815)]]"
+  - "[[Rie Takahashi (🎙️ 680)]]"
+  - "[[Kayano Ai (🎙️ 578)]]"
 Genres: []
 ListenInSec: 1163
 Marks: []

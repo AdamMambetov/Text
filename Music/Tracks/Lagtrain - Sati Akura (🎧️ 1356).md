@@ -7,17 +7,17 @@ Year: 2021
 Album: ""
 CoverOf: "[[Lagtrain - inabakumori (🎧️ 4)]]"
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
+  - "[[Sati Akura (🎙️ 354)]]"
 Genres:
   - "[[Electronic]]"
   - "[[Pop]]"
-ListenInSec: 823
-Marks:
-  - "[[Cover]]"
+ListenInSec: 1086
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Sati Akura - Lagtrain.mp3]]"
+sources: []
 ---
 
 # Sati Akura - Lagtrain

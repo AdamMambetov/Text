@@ -7,7 +7,7 @@ Year: 1976
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kansas (🎙️ 345)]]"
+  - "[[Kansas (🎙️ 344)]]"
 ListenInSec: 483
 Marks:
   - "[[OST]]"

@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[zts (🎙️ 15)]]"
-ListenInSec: 6318
+ListenInSec: 6750
 Marks:
   - "[[OST]]"
-NumberInAlbum: 66
+NumberInAlbum: 77
 related: []
 SourceFile: "[[Umineko no Naku Koro ni OST - 077 Иллюзионист.ogg]]"
 ---

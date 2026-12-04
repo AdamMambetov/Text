@@ -7,8 +7,8 @@ Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Post Malone (🎙️ 415)]]"
-  - "[[Swae Lee (🎙️ 978)]]"
+  - "[[Post Malone (🎙️ 414)]]"
+  - "[[Swae Lee (🎙️ 977)]]"
 ListenInSec: 1103
 Marks:
   - "[[Film]]"

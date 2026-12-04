@@ -5,7 +5,7 @@ aliases:
 Cover: "[[Geometry Dash OST.png]]"
 Year: 2013
 Creators:
-  - "[[RobTop (🎙️ 1106)]]"
+  - "[[RobTop (🎙️ 1105)]]"
 source: https://downloads.khinsider.com/game-soundtracks/album/geometry-dash
 tracklist:
   - "[[Main Menu - RobTop (🎧️ 2325)]]"

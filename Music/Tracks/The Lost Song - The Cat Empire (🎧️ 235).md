@@ -7,7 +7,7 @@ Year: 2012
 Album: "[[The Cat Empire [2012] {The Cat Empire}]]"
 CoverOf: ""
 Creators:
-  - "[[The Cat Empire (🎙️ 533)]]"
+  - "[[The Cat Empire (🎙️ 532)]]"
 ListenInSec: 391
 Marks:
   - "[[Series]]"

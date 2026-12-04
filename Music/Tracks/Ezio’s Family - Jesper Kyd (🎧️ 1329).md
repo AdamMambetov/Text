@@ -7,7 +7,7 @@ Year: 2009
 Album: "[[Assassin's Creed 2 OST (📀 5)]]"
 CoverOf: ""
 Creators:
-  - "[[Jesper Kyd (🎙️ 339)]]"
+  - "[[Jesper Kyd (🎙️ 338)]]"
 Genres: []
 ListenInSec: 568
 Marks:

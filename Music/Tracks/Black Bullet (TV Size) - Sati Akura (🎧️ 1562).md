@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Black Bullet (TV Size) - fripSide (🎧️ 399)]]"
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 630
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 633
 NumberInAlbum: 0
 related: []
 source: ""

@@ -7,8 +7,8 @@ Year: 2026
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Konomi Suzuki (🎙️ 351)]]"
-  - "[[Ashnikko (🎙️ 815)]]"
+  - "[[Konomi Suzuki (🎙️ 350)]]"
+  - "[[Ashnikko (🎙️ 814)]]"
 Genres: []
 ListenInSec: 2562
 Marks: []

@@ -7,12 +7,16 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 1284
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+Genres: []
+ListenInSec: 1303
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[RADIO TAPOK - 21 Guns.mp3]]"
+sources: []
 ---
 
 # RADIO TAPOK - 21 Guns

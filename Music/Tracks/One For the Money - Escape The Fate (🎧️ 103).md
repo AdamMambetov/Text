@@ -7,7 +7,7 @@ Year: 2013
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Escape The Fate (🎙️ 301)]]"
+  - "[[Escape The Fate (🎙️ 300)]]"
 ListenInSec: 274
 NumberInAlbum: 0
 related: []

@@ -7,7 +7,7 @@ Year: 1988
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Gipsy Kings (🎙️ 874)]]"
+  - "[[Gipsy Kings (🎙️ 873)]]"
 ListenInSec: 233
 NumberInAlbum: 0
 related: []

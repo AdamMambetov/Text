@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Fatima - Itou Kanako (🎧️ 1452)]]"
 Creators:
-  - "[[Onsa Media (🎙️ 400)]]"
-ListenInSec: 245
+  - "[[Onsa Media (🎙️ 399)]]"
+ListenInSec: 253
 NumberInAlbum: 0
 related: []
 source: ""

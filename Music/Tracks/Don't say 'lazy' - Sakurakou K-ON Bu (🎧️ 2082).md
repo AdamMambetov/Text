@@ -7,7 +7,7 @@ Year: 2009
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sakurakou K-ON Bu (🎙️ 1055)]]"
+  - "[[Sakurakou K-ON Bu (🎙️ 1054)]]"
 Genres: []
 ListenInSec: 2795
 Marks: []

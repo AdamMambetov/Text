@@ -7,7 +7,7 @@ Year: 2006
 Album: "[[Death Note OST (📀 76)]]"
 CoverOf: ""
 Creators:
-  - "[[Hideki Taniuchi (🎙️ 885)]]"
+  - "[[Hideki Taniuchi (🎙️ 884)]]"
 ListenInSec: 359
 Marks:
   - "[[Anime]]"

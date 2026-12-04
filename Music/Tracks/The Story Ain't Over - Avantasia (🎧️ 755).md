@@ -7,7 +7,7 @@ Year: 2007
 Album: "[[Lost In Space]]"
 CoverOf: ""
 Creators:
-  - "[[Avantasia (🎙️ 200)]]"
+  - "[[Avantasia (🎙️ 199)]]"
 ListenInSec: 659
 NumberInAlbum: 4
 related: []

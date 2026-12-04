@@ -7,9 +7,9 @@ Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sora Amamiya (🎙️ 816)]]"
+  - "[[Sora Amamiya (🎙️ 815)]]"
 Genres: []
-ListenInSec: 7598
+ListenInSec: 7866
 Marks: []
 NumberInAlbum: 0
 related:

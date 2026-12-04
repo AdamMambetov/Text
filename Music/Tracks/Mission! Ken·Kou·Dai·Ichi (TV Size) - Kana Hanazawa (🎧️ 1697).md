@@ -7,10 +7,10 @@ Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kana Hanazawa (🎙️ 186)]]"
-  - "[[Tomoaki Maeno (🎙️ 970)]]"
-  - "[[Daisuke Ono (🎙️ 971)]]"
-  - "[[Kikuko Inoue (🎙️ 972)]]"
+  - "[[Kana Hanazawa (🎙️ 185)]]"
+  - "[[Tomoaki Maeno (🎙️ 969)]]"
+  - "[[Daisuke Ono (🎙️ 970)]]"
+  - "[[Kikuko Inoue (🎙️ 971)]]"
 Genres: []
 ListenInSec: 1725
 Marks: []

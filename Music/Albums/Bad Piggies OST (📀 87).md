@@ -5,7 +5,7 @@ aliases:
 Cover: "[[Bad Piggies OST.jpg]]"
 Year: 2012
 Creators:
-  - "[[Rovio (🎙️ 1104)]]"
+  - "[[Rovio (🎙️ 1103)]]"
 source: https://downloads.khinsider.com/game-soundtracks/album/bad-piggies-android-ios-mobile-windows-gamerip-2012
 tracklist:
   - "[[Main Theme - Ilmari Hakkola (🎧️ 1542)]]"

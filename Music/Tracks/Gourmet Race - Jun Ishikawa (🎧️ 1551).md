@@ -8,7 +8,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jun Ishikawa (🎙️ 942)]]"
+  - "[[Jun Ishikawa (🎙️ 941)]]"
 ListenInSec: 1112
 NumberInAlbum: 0
 related: []

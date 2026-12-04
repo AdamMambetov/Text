@@ -7,8 +7,8 @@ Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[mitsume (🎙️ 691)]]"
-ListenInSec: 13106
+  - "[[mitsume (🎙️ 690)]]"
+ListenInSec: 13609
 Marks:
   - "[[OST]]"
 NumberInAlbum: 12

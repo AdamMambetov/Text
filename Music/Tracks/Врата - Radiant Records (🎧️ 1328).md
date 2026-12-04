@@ -10,13 +10,15 @@ CoverOf: "[[Hacking To The Gate - Itou Kanako (🎧️ 1451)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Hono (🎙️ 51)]]"
-ListenInSec: 855
-NumberInAlbum: 0
+Genres: []
+ListenInSec: 887
+Marks: []
+NumberInAlbum: 12
 related:
   - "[[Врата (TV Size) - Radiant Records (🎧️ 639)]]"
-  - "[[Hacking to the Gate (TV Size) - Itou Kanako (🎧️ 1091)]]"
 source: ""
 SourceFile: "[[Radiant Records - Врата.mp3]]"
+sources: []
 ---
 
 # Врата

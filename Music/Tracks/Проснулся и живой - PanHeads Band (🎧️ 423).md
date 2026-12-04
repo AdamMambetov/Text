@@ -7,7 +7,7 @@ Year: 2014
 Album: ""
 CoverOf: "[[Awake and Alive - Skillet (🎧️ 1169)]]"
 Creators:
-  - "[[PanHeads Band (🎙️ 407)]]"
+  - "[[PanHeads Band (🎙️ 406)]]"
 ListenInSec: 632
 NumberInAlbum: 6
 related: []

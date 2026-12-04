@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Crossing Field - LiSA (🎧️ 1436)]]"
 Creators:
-  - "[[Marie Bibika (🎙️ 372)]]"
-ListenInSec: 355
+  - "[[Marie Bibika (🎙️ 371)]]"
+ListenInSec: 367
 NumberInAlbum: 0
 related: []
 source: ""

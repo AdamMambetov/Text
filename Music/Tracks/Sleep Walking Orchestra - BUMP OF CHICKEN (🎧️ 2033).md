@@ -7,7 +7,7 @@ Year: 2024
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[BUMP OF CHICKEN (🎙️ 1029)]]"
+  - "[[BUMP OF CHICKEN (🎙️ 1028)]]"
 Genres: []
 ListenInSec: 1120
 Marks: []

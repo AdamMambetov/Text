@@ -7,7 +7,7 @@ Year: 2011
 Album: "[[Watch Dogs OST (📀 80)]]"
 CoverOf: ""
 Creators:
-  - "[[Kidz In The Hall (🎙️ 877)]]"
+  - "[[Kidz In The Hall (🎙️ 876)]]"
 ListenInSec: 694
 Marks:
   - "[[Game]]"

@@ -4,12 +4,12 @@ aliases:
   - "Time (Soundtrack Version)"
 Cover: "[[Cute Is What We Aim For - Rotation.jpg]]"
 Year: 2008
-Album: "[[Rotation]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[Cute Is What We Aim For (🎙️ 269)]]"
-ListenInSec: -237
-NumberInAlbum: 11
+  - "[[Cute Is What We Aim For (🎙️ 268)]]"
+ListenInSec: 237
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Cute Is What We Aim For - Time.mp3]]"

@@ -7,7 +7,7 @@ Year: 2013
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Black Veil Brides (🎙️ 222)]]"
+  - "[[Black Veil Brides (🎙️ 221)]]"
 Genres:
   - "[[Metal]]"
 ListenInSec: 228

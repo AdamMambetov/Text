@@ -7,7 +7,7 @@ Year: 2010
 Album: "[[Tommy-Gun]]"
 CoverOf: ""
 Creators:
-  - "[[Royal Republic (🎙️ 640)]]"
+  - "[[Royal Republic (🎙️ 639)]]"
 ListenInSec: 314
 NumberInAlbum: 1
 related: []

@@ -4,15 +4,18 @@ aliases:
   - "Шёпот в темноте"
 Cover: "[[Everblack Melodies.jpg]]"
 Year: 2020
-Album: "[[Шёпот в темноте]]"
-CoverOf: ""
+Album: ""
+CoverOf: "[[Whispers in the Dark - Skillet (🎧️ 808)]]"
 Creators:
-  - "[[Everblack Melodies (🎙️ 303)]]"
-ListenInSec: 210
-NumberInAlbum: 1
+  - "[[Everblack Melodies (🎙️ 302)]]"
+Genres: []
+ListenInSec: 240
+Marks: []
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Everblack Melodies - Шёпот в темноте.mp3]]"
+sources: []
 ---
 
 # Everblack Melodies - Шёпот в темноте

@@ -6,8 +6,8 @@ aliases:
 Cover: "[[Death Note OST I.jpg]]"
 Year: 2006
 Creators:
-  - "[[Yoshihisa Hirano (🎙️ 886)]]"
-  - "[[Hideki Taniuchi (🎙️ 885)]]"
+  - "[[Yoshihisa Hirano (🎙️ 885)]]"
+  - "[[Hideki Taniuchi (🎙️ 884)]]"
 source: https://deathnote.fandom.com/wiki/Death_Note_Original_Soundtrack
 tracklist:
   - "Death Note"

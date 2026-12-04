@@ -6,9 +6,9 @@ aliases:
 Cover: "[[Spider-Man 2 The Game OST.jpg]]"
 Year: 2004
 Creators:
-  - "[[KMFDM (🎙️ 1079)]]"
-  - "[[Michael McCuistion (🎙️ 1080)]]"
-  - "[[Lolita Ritmanis (🎙️ 1081)]]"
+  - "[[KMFDM (🎙️ 1078)]]"
+  - "[[Michael McCuistion (🎙️ 1079)]]"
+  - "[[Lolita Ritmanis (🎙️ 1080)]]"
 related:
   - "https://www.youtube.com/playlist?list=PLCahNZJTs9F42IUXARoQjj-aXPc3_yyEN"
 source: https://archive.org/details/spider-man2thegamemusicfiles

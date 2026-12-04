@@ -10,8 +10,8 @@ CoverOf: "[[Red Fraction - MELL (🎧️ 1560)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Tooniegirl (🎙️ 46)]]"
-ListenInSec: 441
-NumberInAlbum: 0
+ListenInSec: 929
+NumberInAlbum: 6
 related: []
 source: ""
 SourceFile: "[[Radiant Records - Алая доля.mp3]]"

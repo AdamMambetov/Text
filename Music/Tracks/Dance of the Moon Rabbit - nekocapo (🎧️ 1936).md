@@ -8,8 +8,8 @@ Year: 2010
 Album: "[[Naku Naku Solo Guitar 2.5 (📀 56)]]"
 CoverOf: "[[Dance of the Moon Rabbits - dai (🎧️ 1023)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
-ListenInSec: 1402
+  - "[[nekocapo (🎙️ 1006)]]"
+ListenInSec: 1406
 NumberInAlbum: 1
 related: []
 source: https://youtu.be/JMWPeKdIBCo?si=eNNY02TWEbm0znb_

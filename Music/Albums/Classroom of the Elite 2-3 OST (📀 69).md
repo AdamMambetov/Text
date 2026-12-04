@@ -6,8 +6,8 @@ aliases:
 Cover: "[[Classroom of the Elite 2-3 OST.jpg]]"
 Year: 2024
 Creators:
-  - "[[Masaru Yokoyama (🎙️ 997)]]"
-  - "[[Kana Hashiguchi (🎙️ 1061)]]"
+  - "[[Masaru Yokoyama (🎙️ 996)]]"
+  - "[[Kana Hashiguchi (🎙️ 1060)]]"
 source: https://vgmdb.net/album/137764
 tracklist:
   - "Classroom of the Elite 2nd"

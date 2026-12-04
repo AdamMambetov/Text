@@ -7,7 +7,7 @@ Year: 2012
 Album: "[[The End Is Where We Begin]]"
 CoverOf: ""
 Creators:
-  - "[[Thousand Foot Krutch (🎙️ 466)]]"
+  - "[[Thousand Foot Krutch (🎙️ 465)]]"
 ListenInSec: 548
 NumberInAlbum: 7
 related: []

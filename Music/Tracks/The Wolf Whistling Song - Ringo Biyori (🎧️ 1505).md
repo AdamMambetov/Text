@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Ringo Biyori (🎙️ 735)]]"
+  - "[[Ringo Biyori (🎙️ 734)]]"
 Genres: []
-ListenInSec: 989
+ListenInSec: 997
 Marks: []
 NumberInAlbum: 0
 related:

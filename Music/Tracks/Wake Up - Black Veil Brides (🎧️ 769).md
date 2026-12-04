@@ -4,12 +4,12 @@ aliases:
   - "Wake Up"
 Cover: "[[Black Veil Brides - Vale.jpg]]"
 Year: 2018
-Album: "[[Vale]]"
+Album: ""
 CoverOf: ""
 Creators:
-  - "[[Black Veil Brides (🎙️ 222)]]"
-ListenInSec: 162
-NumberInAlbum: 3
+  - "[[Black Veil Brides (🎙️ 221)]]"
+ListenInSec: 167
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Black Veil Brides - Wake Up.mp3]]"

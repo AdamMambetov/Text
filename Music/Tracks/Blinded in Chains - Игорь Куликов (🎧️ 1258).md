@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Blinded In Chains - Avenged Sevenfold (🎧️ 1186)]]"
 Creators:
   - "[[Игорь Куликов (🎙️ 71)]]"
-ListenInSec: 229
+ListenInSec: 232
 NumberInAlbum: 0
 related: []
 source: ""

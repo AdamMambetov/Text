@@ -7,8 +7,8 @@ Year: 2017
 Album: ""
 CoverOf: "[[Clint Eastwood - Gorillaz (🎧️ 1212)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 459
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 460
 NumberInAlbum: 0
 related: []
 source: ""

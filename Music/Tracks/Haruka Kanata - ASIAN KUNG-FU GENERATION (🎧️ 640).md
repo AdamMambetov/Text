@@ -7,7 +7,7 @@ Year: 2002
 Album: "[[Naruto OST 2 (📀 16)]]"
 CoverOf: ""
 Creators:
-  - "[[ASIAN KUNG-FU GENERATION (🎙️ 193)]]"
+  - "[[ASIAN KUNG-FU GENERATION (🎙️ 192)]]"
 Genres: []
 ListenInSec: 346
 Marks: []

@@ -11,8 +11,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Marie Bibika (🎙️ 372)]]"
-ListenInSec: 291
+  - "[[Marie Bibika (🎙️ 371)]]"
+ListenInSec: 300
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

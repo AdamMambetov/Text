@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: "[[Stay Alive - Rie Takahashi (🎧️ 1507)]]"
 Creators:
-  - "[[Sati Akura (🎙️ 355)]]"
-ListenInSec: 578
+  - "[[Sati Akura (🎙️ 354)]]"
+ListenInSec: 580
 NumberInAlbum: 0
 related: []
 source: ""

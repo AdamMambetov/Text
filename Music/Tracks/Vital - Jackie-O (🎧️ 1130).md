@@ -5,14 +5,19 @@ aliases:
 Cover: "[[Jackie-O - Vital.jpg]]"
 Year: 2019
 Album: ""
-CoverOf: "[[Vital - Endoh Masaaki]]"
+CoverOf: ""
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-ListenInSec: 508
+  - "[[Jackie-O (🎙️ 336)]]"
+Genres: []
+ListenInSec: 533
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Jackie-O - Vital.mp3]]"
+sources: []
 ---
 
 # Jackie-O - Vital

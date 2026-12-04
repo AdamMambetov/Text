@@ -7,8 +7,8 @@ Year: 2023
 Album: ""
 CoverOf: "[[Tabi no Tochuu - Natsumi Kiyoura (🎧️ 1506)]]"
 Creators:
-  - "[[Marie Bibika (🎙️ 372)]]"
-ListenInSec: 957
+  - "[[Marie Bibika (🎙️ 371)]]"
+ListenInSec: 961
 NumberInAlbum: 0
 related: []
 source: ""

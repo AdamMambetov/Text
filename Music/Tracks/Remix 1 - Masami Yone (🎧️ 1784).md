@@ -7,7 +7,7 @@ Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"
 CoverOf: ""
 Creators:
-  - "[[Masami Yone (🎙️ 982)]]"
+  - "[[Masami Yone (🎙️ 981)]]"
 ListenInSec: 2558
 Marks:
   - "[[OST]]"

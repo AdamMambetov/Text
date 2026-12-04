@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yuji Masubuchi (🎙️ 1009)]]"
-ListenInSec: 182
+  - "[[Yuji Masubuchi (🎙️ 1008)]]"
+ListenInSec: 236
 NumberInAlbum: 0
 related: []
 source: ""

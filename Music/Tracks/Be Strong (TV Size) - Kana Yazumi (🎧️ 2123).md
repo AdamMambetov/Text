@@ -7,7 +7,7 @@ Year: 2006
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kana Yazumi (🎙️ 821)]]"
+  - "[[Kana Yazumi (🎙️ 820)]]"
 Genres: []
 ListenInSec: 4692
 Marks: []

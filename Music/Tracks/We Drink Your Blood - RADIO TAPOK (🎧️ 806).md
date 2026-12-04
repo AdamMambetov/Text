@@ -8,8 +8,8 @@ Year: 2021
 Album: ""
 CoverOf: "[[We Drink Your Blood - Powerwolf (🎧️ 202)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 224
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 226
 NumberInAlbum: 0
 related: []
 source: ""

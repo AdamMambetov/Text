@@ -5,14 +5,17 @@ aliases:
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"
-CoverOf: ""
+CoverOf: "[[In the Sun - dai (🎧️ 1026)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
-ListenInSec: 514
+  - "[[nekocapo (🎙️ 1006)]]"
+Genres: []
+ListenInSec: 682
+Marks: []
 NumberInAlbum: 2
 related: []
 source: https://youtu.be/g-csAaGNFTM?si=1i8zOK0L_k858not
 SourceFile: "[[nekocapo - In the Sun.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

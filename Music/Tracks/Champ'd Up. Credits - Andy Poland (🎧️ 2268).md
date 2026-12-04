@@ -8,8 +8,8 @@ Year: 2020
 Album: "[[Jackbox Party Pack 7 OST (📀 73)]]"
 CoverOf: ""
 Creators:
-  - "[[Andy Poland (🎙️ 183)]]"
-  - "[[Mike Finney (🎙️ 1091)]]"
+  - "[[Andy Poland (🎙️ 182)]]"
+  - "[[Mike Finney (🎙️ 1090)]]"
 ListenInSec: 2012
 Marks:
   - "[[OST]]"

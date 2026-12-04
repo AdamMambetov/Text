@@ -8,8 +8,8 @@ Year: 2018
 Album: ""
 CoverOf: "[[Pain - Three Days Grace (🎧️ 257)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 207
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 244
 NumberInAlbum: 0
 related: []
 source: ""

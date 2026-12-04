@@ -6,15 +6,20 @@ aliases:
 Cover: "[[Radiant Records - ПЕРЕПУТЬЕ.jpg]]"
 Year: 2017
 Album: "[[ПЕРЕПУТЬЕ (📀 33)]]"
-CoverOf: "[[Rage on - OLDCODEX]]"
+CoverOf: ""
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Raimbowz (🎙️ 66)]]"
-ListenInSec: 1022
-NumberInAlbum: 0
+Genres: []
+ListenInSec: 1032
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
+NumberInAlbum: 21
 related: []
 source: ""
 SourceFile: "[[Radiant Records - Гнев.mp3]]"
+sources: []
 ---
 
 # Гнев

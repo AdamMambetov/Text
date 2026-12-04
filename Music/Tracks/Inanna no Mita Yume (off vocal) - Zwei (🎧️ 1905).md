@@ -7,8 +7,8 @@ Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Zwei (🎙️ 836)]]"
-ListenInSec: 318
+  - "[[Zwei (🎙️ 835)]]"
+ListenInSec: 320
 NumberInAlbum: 0
 related:
   - "[[Inanna no Mita Yume - Zwei (🎧️ 1904)]]"

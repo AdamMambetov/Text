@@ -7,7 +7,7 @@ Year: 2016
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Masafumi Takada (🎙️ 790)]]"
+  - "[[Masafumi Takada (🎙️ 789)]]"
 ListenInSec: 347
 NumberInAlbum: 0
 related: []

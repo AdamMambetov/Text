@@ -7,17 +7,17 @@ Year: 2022
 Album: ""
 CoverOf: "[[Dramaturgy - Eve (🎧️ 528)]]"
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
+  - "[[Jackie-O (🎙️ 336)]]"
 Genres:
   - "[[Pop rock]]"
-ListenInSec: 247
+ListenInSec: 258
 Marks:
-  - "[[Cover]]"
   - "[[Indie]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Jackie-O - Dramaturgy.mp3]]"
+sources: []
 ---
 
 # Jackie-O - Dramaturgy

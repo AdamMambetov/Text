@@ -5,7 +5,7 @@ aliases:
 Cover: "[[Powerwolf - The Sacrament of Sin.jpg]]"
 Year: 2018
 Creators:
-  - "[[Powerwolf (🎙️ 416)]]"
+  - "[[Powerwolf (🎙️ 415)]]"
 tracklist:
   - "[[Fire & Forgive - Powerwolf (🎧️ 1334)]]"
   - "[[Demons Are a Girl's Best Friend - Powerwolf (🎧️ 1252)]]"

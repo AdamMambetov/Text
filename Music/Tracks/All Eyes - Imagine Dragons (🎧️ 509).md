@@ -7,7 +7,7 @@ Year: 2010
 Album: "[[Hell And Silence EP]]"
 CoverOf: ""
 Creators:
-  - "[[Imagine Dragons (🎙️ 332)]]"
+  - "[[Imagine Dragons (🎙️ 331)]]"
 ListenInSec: 190
 NumberInAlbum: 1
 related: []

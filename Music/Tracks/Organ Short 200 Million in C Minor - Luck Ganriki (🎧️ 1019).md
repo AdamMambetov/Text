@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Luck Ganriki (🎙️ 4)]]"
-ListenInSec: 3231
+ListenInSec: 3324
 Marks:
   - "[[OST]]"
-NumberInAlbum: 59
+NumberInAlbum: 70
 related:
   - "[[String Trio 600 Million in F Minor - Luck Ganriki (🎧️ 981)]]"
   - "[[599_million_ruins - Luck Ganriki (🎧️ 1007)]]"

@@ -6,15 +6,20 @@ aliases:
 Cover: "[[Radiant Records - ПЕРЕПУТЬЕ.jpg]]"
 Year: 2017
 Album: "[[ПЕРЕПУТЬЕ (📀 33)]]"
-CoverOf: "[[History Maker - Dean Fujioka]]"
+CoverOf: ""
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Radiant (🎙️ 40)]]"
-ListenInSec: 957
-NumberInAlbum: 0
+Genres: []
+ListenInSec: 979
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
+NumberInAlbum: 30
 related: []
 source: ""
 SourceFile: "[[Radiant Records - Пишем историю.mp3]]"
+sources: []
 ---
 
 # Пишем историю

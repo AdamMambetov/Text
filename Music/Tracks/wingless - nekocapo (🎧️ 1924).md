@@ -5,14 +5,17 @@ aliases:
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"
-CoverOf: ""
+CoverOf: "[[wingless - zts (🎧️ 1025)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
-ListenInSec: 594
+  - "[[nekocapo (🎙️ 1006)]]"
+Genres: []
+ListenInSec: 608
+Marks: []
 NumberInAlbum: 5
 related: []
 source: https://youtu.be/uvbgI9OQpWk?si=rGNdY5-rkCQ4-Aob
 SourceFile: "[[nekocapo - wingless.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

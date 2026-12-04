@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Modern Talking (🎙️ 945)]]"
+  - "[[Modern Talking (🎙️ 944)]]"
 ListenInSec: 398
 NumberInAlbum: 1
 related: []

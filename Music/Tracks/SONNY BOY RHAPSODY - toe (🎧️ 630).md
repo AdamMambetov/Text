@@ -7,7 +7,7 @@ Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[toe (🎙️ 694)]]"
+  - "[[toe (🎙️ 693)]]"
 ListenInSec: 223
 Marks:
   - "[[Anime]]"

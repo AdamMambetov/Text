@@ -7,8 +7,8 @@ Year: 2020
 Album: ""
 CoverOf: "[[Colors of the Heart - UVERworld (🎧️ 1255)]]"
 Creators:
-  - "[[Jackie-O (🎙️ 337)]]"
-ListenInSec: 455
+  - "[[Jackie-O (🎙️ 336)]]"
+ListenInSec: 469
 NumberInAlbum: 0
 related: []
 source: ""

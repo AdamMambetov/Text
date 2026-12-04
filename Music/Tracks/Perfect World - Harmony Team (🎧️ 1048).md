@@ -9,8 +9,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Harmony Team (🎙️ 702)]]"
-ListenInSec: 494
+  - "[[Harmony Team (🎙️ 701)]]"
+ListenInSec: 520
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

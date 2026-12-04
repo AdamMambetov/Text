@@ -7,8 +7,8 @@ Year: 2019
 Album: ""
 CoverOf: "[[Courage - Haruka Tomatsu (🎧️ 1684)]]"
 Creators:
-  - "[[Marie Bibika (🎙️ 372)]]"
-ListenInSec: 249
+  - "[[Marie Bibika (🎙️ 371)]]"
+ListenInSec: 256
 NumberInAlbum: 0
 related: []
 source: ""

@@ -9,7 +9,7 @@ Album: "[[Akoustika VII (📀 63)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 6731
+ListenInSec: 6996
 NumberInAlbum: 4
 related:
   - "[[l&d-circulation - xaki (🎧️ 929)]]"

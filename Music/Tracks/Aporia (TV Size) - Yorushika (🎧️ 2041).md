@@ -7,9 +7,9 @@ Year: 2024
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yorushika (🎙️ 811)]]"
+  - "[[Yorushika (🎙️ 810)]]"
 Genres: []
-ListenInSec: 1364
+ListenInSec: 1553
 Marks: []
 NumberInAlbum: 0
 related: []

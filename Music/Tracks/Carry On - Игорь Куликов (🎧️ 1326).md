@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Carry On - Avenged Sevenfold (🎧️ 1205)]]"
 Creators:
   - "[[Игорь Куликов (🎙️ 71)]]"
-ListenInSec: 185
+ListenInSec: 187
 NumberInAlbum: 0
 related: []
 source: ""

@@ -7,7 +7,7 @@ Year: 2011
 Album: "[[Pirates of the Caribbean On Stranger Tides OST (📀 22)]]"
 CoverOf: ""
 Creators:
-  - "[[Hans Zimmer (🎙️ 324)]]"
+  - "[[Hans Zimmer (🎙️ 323)]]"
 ListenInSec: 235
 Marks:
   - "[[Film]]"

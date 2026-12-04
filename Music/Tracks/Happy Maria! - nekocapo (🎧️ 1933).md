@@ -7,8 +7,8 @@ Year: 2009
 Album: "[[Naku Naku Solo Guitar 2 (📀 55)]]"
 CoverOf: "[[Happy Maria! (Instrumental) - Luck Ganriki (🎧️ 1022)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
-ListenInSec: 826
+  - "[[nekocapo (🎙️ 1006)]]"
+ListenInSec: 829
 NumberInAlbum: 7
 related: []
 source: https://youtu.be/k7WaQlrBhaM?si=qS5pt-1PKM_5waUN

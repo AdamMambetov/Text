@@ -7,7 +7,7 @@ Year: 2011
 Album: "[[Shiki OST (📀 1)]]"
 CoverOf: ""
 Creators:
-  - "[[BUCK-TICK (🎙️ 750)]]"
+  - "[[BUCK-TICK (🎙️ 749)]]"
 Genres: []
 ListenInSec: 1685
 Marks:

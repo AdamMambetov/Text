@@ -7,8 +7,8 @@ Year: 1979
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Dschinghis Khan (🎙️ 846)]]"
-ListenInSec: -270
+  - "[[Dschinghis Khan (🎙️ 845)]]"
+ListenInSec: 270
 Marks:
   - "[[Meme]]"
 NumberInAlbum: 0

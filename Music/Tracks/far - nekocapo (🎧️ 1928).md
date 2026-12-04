@@ -7,9 +7,9 @@ Year: 2009
 Album: "[[Naku Naku Solo Guitar 2 (📀 55)]]"
 CoverOf: "[[far - zts (🎧️ 1037)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
+  - "[[nekocapo (🎙️ 1006)]]"
 Genres: []
-ListenInSec: 894
+ListenInSec: 897
 Marks: []
 NumberInAlbum: 2
 related: []

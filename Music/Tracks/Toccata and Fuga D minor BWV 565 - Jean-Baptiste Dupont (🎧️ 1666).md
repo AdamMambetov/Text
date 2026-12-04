@@ -8,8 +8,8 @@ Year: 2019
 Album: ""
 CoverOf: "[[Toccata and Fugue in D Minor BWV 565 - Bach (🎧️ 1735)]]"
 Creators:
-  - "[[Jean-Baptiste Dupont (🎙️ 964)]]"
-ListenInSec: 1715
+  - "[[Jean-Baptiste Dupont (🎙️ 963)]]"
+ListenInSec: 1733
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/x-zXfkV90fM?si=UA9t7CpTM5CSqnKT

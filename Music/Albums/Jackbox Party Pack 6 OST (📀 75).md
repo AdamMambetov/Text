@@ -8,7 +8,7 @@ aliases:
 Cover: "[[Jackbox Party Pack 6 OST.jpg]]"
 Year: 2019
 Creators:
-  - "[[Andy Poland (🎙️ 183)]]"
+  - "[[Andy Poland (🎙️ 182)]]"
 source: https://store.steampowered.com/app/1176900/The_Jackbox_Party_Pack_6__Soundtrack/
 tracklist:
   - "[[Trivia Murder Party 2. Lobby - Andy Poland (🎧️ 1661)]]"

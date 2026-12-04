@@ -8,8 +8,8 @@ Year: 2020
 Album: ""
 CoverOf: "[[Radio - Rammstein (🎧️ 862)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
-ListenInSec: 320
+  - "[[RADIO TAPOK (🎙️ 418)]]"
+ListenInSec: 321
 NumberInAlbum: 0
 related: []
 source: ""

@@ -7,7 +7,7 @@ Year: 2005
 Album: "[[Naruto OST 3 (📀 17)]]"
 CoverOf: ""
 Creators:
-  - "[[Toshio Masuda (🎙️ 557)]]"
+  - "[[Toshio Masuda (🎙️ 556)]]"
 ListenInSec: 284
 Marks:
   - "[[Anime]]"

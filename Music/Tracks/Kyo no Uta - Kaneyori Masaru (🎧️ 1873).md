@@ -7,7 +7,7 @@ Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Kaneyori Masaru (🎙️ 697)]]"
+  - "[[Kaneyori Masaru (🎙️ 696)]]"
 ListenInSec: 479
 Marks:
   - "[[Anime]]"

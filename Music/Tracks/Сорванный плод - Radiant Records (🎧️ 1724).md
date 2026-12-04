@@ -10,9 +10,14 @@ CoverOf: ""
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Nanami (🎙️ 41)]]"
-ListenInSec: 8379
+Genres: []
+ListenInSec: 8457
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 42
 related: []
 SourceFile: "[[Radiant Records - Сорванный плод.mp3]]"
+sources: []
 ---
 

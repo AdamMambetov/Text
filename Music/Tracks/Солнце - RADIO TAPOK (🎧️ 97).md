@@ -8,16 +8,16 @@ Year: 2020
 Album: ""
 CoverOf: "[[Sonne - Rammstein (🎧️ 205)]]"
 Creators:
-  - "[[RADIO TAPOK (🎙️ 419)]]"
+  - "[[RADIO TAPOK (🎙️ 418)]]"
 Genres:
   - "[[Metal]]"
-ListenInSec: 260
-Marks:
-  - "[[Cover]]"
+ListenInSec: 270
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[RADIO TAPOK - Sonne.mp3]]"
+sources: []
 ---
 
 # RADIO TAPOK - Sonne

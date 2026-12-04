@@ -7,9 +7,9 @@ Year: 2009
 Album: "[[Naku Naku Solo Guitar 2 (📀 55)]]"
 CoverOf: "[[Doorway of Summer - dai (🎧️ 1008)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
+  - "[[nekocapo (🎙️ 1006)]]"
 Genres: []
-ListenInSec: 632
+ListenInSec: 634
 Marks: []
 NumberInAlbum: 1
 related: []

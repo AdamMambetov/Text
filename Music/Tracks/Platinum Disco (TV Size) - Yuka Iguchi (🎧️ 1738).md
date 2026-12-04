@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yuka Iguchi (🎙️ 672)]]"
+  - "[[Yuka Iguchi (🎙️ 671)]]"
 Genres: []
-ListenInSec: 1119
+ListenInSec: 1209
 Marks:
   - "[[Meme]]"
 NumberInAlbum: 0

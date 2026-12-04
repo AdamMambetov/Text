@@ -7,8 +7,8 @@ Year: 2021
 Album: ""
 CoverOf: "[[Crossing Field - LiSA (🎧️ 1436)]]"
 Creators:
-  - "[[Onsa Media (🎙️ 400)]]"
-ListenInSec: 505
+  - "[[Onsa Media (🎙️ 399)]]"
+ListenInSec: 528
 NumberInAlbum: 0
 related: []
 source: ""

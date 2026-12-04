@@ -7,8 +7,8 @@ Year: 2009
 Album: "[[Naku Naku Solo Guitar 2 (📀 55)]]"
 CoverOf: "[[About Face - dai (🎧️ 1017)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1007)]]"
-ListenInSec: 1594
+  - "[[nekocapo (🎙️ 1006)]]"
+ListenInSec: 1604
 NumberInAlbum: 5
 related: []
 source: https://youtu.be/EHZSEMG7i3c?si=YxYb728cGSNuI646

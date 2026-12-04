@@ -7,11 +7,16 @@ Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Selphius (🎙️ 955)]]"
-ListenInSec: 1388
+  - "[[Selphius (🎙️ 954)]]"
+Genres: []
+ListenInSec: 1429
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Selphius - Los! Los! Los!.mp3]]"
+sources: []
 ---
 
 # Selphius - Los! Los! Los!

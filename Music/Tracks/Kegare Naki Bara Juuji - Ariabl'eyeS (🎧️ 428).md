@@ -7,7 +7,7 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Ariabl'eyeS (🎙️ 189)]]"
+  - "[[Ariabl'eyeS (🎙️ 188)]]"
 Genres:
   - "[[Metal]]"
   - "[[Orchestral]]"

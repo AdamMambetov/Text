@@ -8,8 +8,8 @@ Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"
 CoverOf: ""
 Creators:
-  - "[[Soshi Tanaka (🎙️ 984)]]"
-  - "[[Tsunku (🎙️ 981)]]"
+  - "[[Soshi Tanaka (🎙️ 983)]]"
+  - "[[Tsunku (🎙️ 980)]]"
 ListenInSec: 895
 Marks:
   - "[[OST]]"
