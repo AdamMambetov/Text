@@ -371,6 +371,10 @@ tracklist:
   - "[[GTA V - Welcome to Los Santos Soundtrack - IntroTheme song - Michael Hunter (🎧️ 2372)]]"
   - "[[Senbonzakura - Will Stetson (🎧️ 1519)]]"
   - "[[The Last Stand - RADIO TAPOK (🎧️ 801)]]"
+  - "[[Hishoku no Sora (TV Size) - Kawada Mami (🎧️ 2375)]]"
+  - "[[Kimi ga Yume o Tsuretekita (TV Size) - Kayano Ai (🎧️ 2380)]]"
+  - "[[Kimi ga Yume wo Tsuretekita - Kayano Ai (🎧️ 2381)]]"
+  - "[[Tabi no Tochuu (TV Size) - Natsumi Kiyoura (🎧️ 2384)]]"
 ---
 
 # YouTube

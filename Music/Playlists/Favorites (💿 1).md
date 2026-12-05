@@ -1652,6 +1652,17 @@ tracklist:
   - "[[GTA V - Welcome to Los Santos Soundtrack - IntroTheme song - Michael Hunter (🎧️ 2372)]]"
   - "[[Bouken Desho Desho (TV Size) - Reanimedia (🎧️ 2373)]]"
   - "[[Super Driver (TV Size) - Reanimedia (🎧️ 2374)]]"
+  - "[[Hishoku no Sora (TV Size) - Kawada Mami (🎧️ 2375)]]"
+  - "[[Entertainment (TV Size) - Mili (🎧️ 2376)]]"
+  - "[[Rightfully (TV Size) - Mili (🎧️ 2377)]]"
+  - "[[Raison d'etre (TV Size) - NIGHTMARE (🎧️ 2378)]]"
+  - "[[Danzai no Hana ~Guilty Sky~ (TV Size) - Kosaka Riyu (🎧️ 2379)]]"
+  - "[[Kimi ga Yume o Tsuretekita (TV Size) - Kayano Ai (🎧️ 2380)]]"
+  - "[[Kimi ga Yume wo Tsuretekita - Kayano Ai (🎧️ 2381)]]"
+  - "[[Super Driver (TV Size) - Hirano Aya (🎧️ 2383)]]"
+  - "[[Tabi no Tochuu (TV Size) - Natsumi Kiyoura (🎧️ 2384)]]"
+  - "[[Mitsu no Yoake (TV Size) - Arai Akino (🎧️ 2387)]]"
+  - "[[Mitsu no Yoake - Arai Akino (🎧️ 2388)]]"
 ---
 
 # Favorites

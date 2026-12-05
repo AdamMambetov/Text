@@ -5,14 +5,13 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[Super Driver (TV Size) - Hirano Aya (🎧️ 2383)]]"
 Creators:
   - "[[Reanimedia (🎙️ 1106)]]"
+  - "[[Ирина Попова (🎙️ 945)]]"
 Genres: []
-ListenInSec: 2062
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+ListenInSec: 2088
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""

@@ -3,7 +3,7 @@ created: 2025-01-08T20:57:29+03:00
 aliases:
   - "Raison d'etre"
 Cover: "[[_No Album Art.jpg]]"
-Year: 2008
+Year: 2007
 Album: ""
 CoverOf: ""
 Creators:
@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 1425
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Raison d'etre (TV Size) - NIGHTMARE (🎧️ 2378)]]"
 source: ""
 SourceFile: "[[NIGHTMARE - Raison d'etre.mp3]]"
 sources:

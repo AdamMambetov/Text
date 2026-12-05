@@ -5,14 +5,12 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[Perfect World (TV Size) - ROCKY CHACK (🎧️ 2385)]]"
 Creators:
   - "[[Reanimedia (🎙️ 1106)]]"
 Genres: []
-ListenInSec: 2207
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+ListenInSec: 2208
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""

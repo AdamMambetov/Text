@@ -14,7 +14,8 @@ Genres:
 ListenInSec: 9440
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Rightfully (TV Size) - Mili (🎧️ 2377)]]"
 SourceFile: "[[Mili - Rightfully.mp3]]"
 sources:
   - "[[Goblin Slayer (🇯🇵📺 343)|Goblin Slayer|opening:1]]"

@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 9042
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Danzai no Hana ~Guilty Sky~ (TV Size) - Kosaka Riyu (🎧️ 2379)]]"
 SourceFile: "[[Kosaka Riyu - Danzai no Hana ~Guilty Sky~.mp3]]"
 sources:
   - "[[Claymore (🇯🇵📺 291)|Claymore|ending:1]]"

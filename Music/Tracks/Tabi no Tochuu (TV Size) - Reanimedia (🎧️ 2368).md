@@ -5,15 +5,13 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[Tabi no Tochuu (TV Size) - Natsumi Kiyoura (🎧️ 2384)]]"
 Creators:
   - "[[Reanimedia (🎙️ 1106)]]"
   - "[[Алена Беседа (🎙️ 735)]]"
 Genres: []
-ListenInSec: 2140
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+ListenInSec: 2226
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""

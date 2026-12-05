@@ -5,14 +5,12 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[Mitsu no Yoake (TV Size) - Arai Akino (🎧️ 2387)]]"
 Creators:
   - "[[Reanimedia (🎙️ 1106)]]"
 Genres: []
-ListenInSec: 2165
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+ListenInSec: 2166
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""

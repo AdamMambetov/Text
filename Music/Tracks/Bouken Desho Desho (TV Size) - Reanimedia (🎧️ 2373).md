@@ -5,14 +5,13 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[Bouken Desho Desho (TV Size) - Hirano Aya (🎧️ 2382)]]"
 Creators:
   - "[[Reanimedia (🎙️ 1106)]]"
+  - "[[Ирина Попова (🎙️ 945)]]"
 Genres: []
-ListenInSec: 2028
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+ListenInSec: 2055
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""

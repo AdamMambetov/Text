@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 4951
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Tabi no Tochuu (TV Size) - Natsumi Kiyoura (🎧️ 2384)]]"
 SourceFile: "[[Natsumi Kiyoura - Tabi No Tochu.mp3]]"
 sources:
   - "[[Spice and Wolf (🇯🇵📺 386)|Spice and Wolf|opening:1]]"

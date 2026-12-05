@@ -13,7 +13,8 @@ Genres: []
 ListenInSec: 13356
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Hishoku no Sora (TV Size) - Kawada Mami (🎧️ 2375)]]"
 SourceFile: "[[Kawada Mami - Hishoku no Sora.mp3]]"
 sources:
   - "[[Shakugan no Shana (🇯🇵📺 643)|Shakugan no Shana|opening:1]]"

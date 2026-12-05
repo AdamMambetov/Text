@@ -32,13 +32,7 @@
 
 - 2026-12-02T11:49:48.127211Z — [Kabaneri Of The Iron Fortress — Harmony Team](Tracks/Kabaneri%20Of%20The%20Iron%20Fortress%20-%20Harmony%20Team%20%28%F0%9F%8E%A7%EF%B8%8F%202072%29.md)
 
-- 2026-12-02T11:49:52.022749Z — [Danzai no Hana \~Guilty Sky\~ (TV Size) — Harmony Team, Len](Tracks/Danzai%20no%20Hana%20%7EGuilty%20Sky%7E%20%28TV%20Size%29%20-%20Harmony%20Team%20%28%F0%9F%8E%A7%EF%B8%8F%201106%29.md)
-
 - 2026-12-02T11:50:18.046814Z — [Danzai no Hana \~Guilty Sky\~ — Harmony Team, Len](Tracks/Danzai%20no%20Hana%20%7EGuilty%20Sky%7E%20-%20Harmony%20Team%20%28%F0%9F%8E%A7%EF%B8%8F%201105%29.md)
-
-- 2026-12-02T11:50:18.972136Z — [Mitsu no Yoake — Harmony Team](Tracks/Mitsu%20no%20Yoake%20-%20Harmony%20Team%20%28%F0%9F%8E%A7%EF%B8%8F%201049%29.md)
-
-- 2026-12-02T11:50:34.094803Z — [Perfect World — Harmony Team](Tracks/Perfect%20World%20-%20Harmony%20Team%20%28%F0%9F%8E%A7%EF%B8%8F%201048%29.md)
 
 - 2026-12-02T11:51:10.794595Z — [God Knows... — Misato](Tracks/God%20Knows...%20-%20Misato%20%28%F0%9F%8E%A7%EF%B8%8F%201595%29.md)
 
@@ -203,8 +197,6 @@
 - 2026-12-02T12:36:40.577370Z — [THE WORLD WITHOUT LOGOS — Игорь Куликов](Tracks/THE%20WORLD%20WITHOUT%20LOGOS%20-%20%D0%98%D0%B3%D0%BE%D1%80%D1%8C%20%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%28%F0%9F%8E%A7%EF%B8%8F%201325%29.md)
 
 - 2026-12-02T12:36:43.659065Z — [the WORLD — Игорь Куликов](Tracks/the%20WORLD%20-%20%D0%98%D0%B3%D0%BE%D1%80%D1%8C%20%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%28%F0%9F%8E%A7%EF%B8%8F%201324%29.md)
-
-- 2026-12-02T12:36:46.882426Z — [Raison d'etre — Игорь Куликов](Tracks/Raison%20d%27etre%20-%20%D0%98%D0%B3%D0%BE%D1%80%D1%8C%20%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%28%F0%9F%8E%A7%EF%B8%8F%201323%29.md)
 
 - 2026-12-02T12:36:52.338925Z — [Not Long For This World — Игорь Куликов](Tracks/Not%20Long%20For%20This%20World%20-%20%D0%98%D0%B3%D0%BE%D1%80%D1%8C%20%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%28%F0%9F%8E%A7%EF%B8%8F%201322%29.md)
 
@@ -874,15 +866,7 @@
 
 - 2026-12-04T14:43:54.777064Z — [TOKIO FUNKA — Sati Akura](Tracks/TOKIO%20FUNKA%20-%20Sati%20Akura%20%28%F0%9F%8E%A7%EF%B8%8F%20866%29.md)
 
-- 2026-12-04T14:51:54.096946Z — [Super Driver (TV Size) — Reanimedia](Tracks/Super%20Driver%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202374%29.md)
-
 - 2026-12-04T14:53:24.445995Z — [Blood Circulator — ASIAN KUNG-FU GENERATION](Tracks/Blood%20Circulator%20-%20ASIAN%20KUNG-FU%20GENERATION%20%28%F0%9F%8E%A7%EF%B8%8F%201583%29.md)
-
-- 2026-12-04T14:54:10.712130Z — [Bouken Desho Desho? (TV Size) — Reanimedia](Tracks/Bouken%20Desho%20Desho%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202373%29.md)
-
-- 2026-12-04T15:05:05.998537Z — [Tabi no Tochuu (TV Size) — Reanimedia, Алена Беседа](Tracks/Tabi%20no%20Tochuu%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202368%29.md)
-
-- 2026-12-04T15:06:32.425484Z — [Mitsu no Yoake (TV Size) — Reanimedia](Tracks/Mitsu%20no%20Yoake%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202367%29.md)
 
 - 2026-12-04T15:11:20.881132Z — [Goya no Machiawase (TV Size) — Reanimedia, Jackie-O](Tracks/Goya%20no%20Machiawase%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202364%29.md)
 
@@ -907,8 +891,6 @@
 - 2026-12-04T15:32:16.306244Z — [Battle - Sylvan — Paul Romero](Tracks/Battle%20-%20Sylvan%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202354%29.md)
 
 - 2026-12-04T15:33:40.707572Z — [Kyouran Hey Kids\!\! (TV Size) — Reanimedia, Jackie-O](Tracks/Kyouran%20Hey%20Kids%21%21%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202365%29.md)
-
-- 2026-12-04T15:33:56.855057Z — [Perfect World (TV Size) — Reanimedia](Tracks/Perfect%20World%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202366%29.md)
 
 - 2026-12-04T15:40:11.268529Z — [GTA V - Welcome to Los Santos Soundtrack - Intro/Theme song — Michael Hunter](Tracks/GTA%20V%20-%20Welcome%20to%20Los%20Santos%20Soundtrack%20-%20IntroTheme%20song%20-%20Michael%20Hunter%20%28%F0%9F%8E%A7%EF%B8%8F%202372%29.md)
 
@@ -1003,3 +985,51 @@
 - 2026-12-04T19:20:47.492286Z — [Guren no Yumiya (TV Size) — Linked Horizon](Tracks/Guren%20no%20Yumiya%20%28TV%20Size%29%20-%20Linked%20Horizon%20%28%F0%9F%8E%A7%EF%B8%8F%201078%29.md)
 
 - 2026-12-04T19:22:19.127425Z — [Guren — DOES](Tracks/Guren%20-%20DOES%20%28%F0%9F%8E%A7%EF%B8%8F%201465%29.md)
+
+- 2026-12-04T22:38:54.309400Z — [Hishoku no Sora (TV Size) — Kawada Mami](Tracks/Hishoku%20no%20Sora%20%28TV%20Size%29%20-%20Kawada%20Mami%20%28%F0%9F%8E%A7%EF%B8%8F%202375%29.md)
+
+- 2026-12-04T22:50:59.268446Z — [Entertainment (TV Size) — Mili](Tracks/Entertainment%20%28TV%20Size%29%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202376%29.md)
+
+- 2026-12-04T22:57:57.398085Z — [Rightfully (TV Size) — Mili](Tracks/Rightfully%20%28TV%20Size%29%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202377%29.md)
+
+- 2026-12-04T23:07:56.429513Z — [Raison d'etre (TV Size) — NIGHTMARE](Tracks/Raison%20d%27etre%20%28TV%20Size%29%20-%20NIGHTMARE%20%28%F0%9F%8E%A7%EF%B8%8F%202378%29.md)
+
+- 2026-12-04T23:08:49.255367Z — [Raison d'etre — Игорь Куликов](Tracks/Raison%20d%27etre%20-%20%D0%98%D0%B3%D0%BE%D1%80%D1%8C%20%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%28%F0%9F%8E%A7%EF%B8%8F%201323%29.md)
+
+- 2026-12-04T23:15:29.965197Z — [Danzai no Hana \~Guilty Sky\~ (TV Size) — Harmony Team, Len](Tracks/Danzai%20no%20Hana%20%7EGuilty%20Sky%7E%20%28TV%20Size%29%20-%20Harmony%20Team%20%28%F0%9F%8E%A7%EF%B8%8F%201106%29.md)
+
+- 2026-12-04T23:27:18.588536Z — [Danzai no Hana \~Guilty Sky\~ (TV Size) — Kosaka Riyu](Tracks/Danzai%20no%20Hana%20%7EGuilty%20Sky%7E%20%28TV%20Size%29%20-%20Kosaka%20Riyu%20%28%F0%9F%8E%A7%EF%B8%8F%202379%29.md)
+
+- 2026-12-04T23:33:01.137688Z — [Kimi ga Yume wo Tsuretekita](Tracks/Kimi%20ga%20Yume%20wo%20Tsuretekita%20-%20Kayano%20Ai%2C%20Nakatsu%20Mariko%20%26%20Takamori%20Natsumi%20%28%F0%9F%8E%A7%EF%B8%8F%202381%29.md)
+
+- 2026-12-04T23:37:16.031329Z — [Kimi ga Yume o Tsuretekita (TV Size) — Kayano Ai, Nakatsu Mariko, Takamori Natsumi](Tracks/Kimi%20ga%20Yume%20o%20Tsuretekita%20%28TV%20Size%29%20-%20Kayano%20Ai%2C%20Nakatsu%20Mariko%20%26%20Takamori%20Natsumi%20%28%F0%9F%8E%A7%EF%B8%8F%202380%29.md)
+
+- 2026-12-04T23:37:53.315441Z — [Ты принёс мечту — Radiant Records, Anyoka, Felya, Jully](Tracks/%D0%A2%D1%8B%20%D0%BF%D1%80%D0%B8%D0%BD%D1%91%D1%81%20%D0%BC%D0%B5%D1%87%D1%82%D1%83%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201725%29.md)
+
+- 2026-12-04T23:59:22.490374Z — [Bouken Desho Desho? (TV Size) — Reanimedia, Ирина Попова](Tracks/Bouken%20Desho%20Desho%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202373%29.md)
+
+- 2026-12-04T23:59:50.587936Z — [Bouken Desho Desho? (TV Size) — Hirano Aya](Tracks/Bouken%20Desho%20Desho%20%28TV%20Size%29%20-%20Hirano%20Aya%20%28%F0%9F%8E%A7%EF%B8%8F%202382%29.md)
+
+- 2026-12-05T00:02:35.350872Z — [Super Driver (TV Size) — Reanimedia, Ирина Попова](Tracks/Super%20Driver%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202374%29.md)
+
+- 2026-12-05T00:04:32.250631Z — [Super Driver (TV Size) — Hirano Aya](Tracks/Super%20Driver%20%28TV%20Size%29%20-%20Hirano%20Aya%20%28%F0%9F%8E%A7%EF%B8%8F%202383%29.md)
+
+- 2026-12-05T00:11:52.497613Z — [Tabi no Tochuu (TV Size) — Reanimedia, Алена Беседа](Tracks/Tabi%20no%20Tochuu%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202368%29.md)
+
+- 2026-12-05T00:11:53.625792Z — [Tabi no Tochuu (TV Size) — Natsumi Kiyoura](Tracks/Tabi%20no%20Tochuu%20%28TV%20Size%29%20-%20Natsumi%20Kiyoura%20%28%F0%9F%8E%A7%EF%B8%8F%202384%29.md)
+
+- 2026-12-05T00:18:04.049390Z — [Perfect World (TV Size)](Tracks/Perfect%20World%20%28TV%20Size%29%20-%20ROCKY%20CHACK%20%28%F0%9F%8E%A7%EF%B8%8F%202385%29.md)
+
+- 2026-12-05T00:19:41.116305Z — [Perfect World (TV Size) — Reanimedia](Tracks/Perfect%20World%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202366%29.md)
+
+- 2026-12-05T00:21:00.829027Z — [Perfect World — ROCKY CHACK](Tracks/Perfect%20World%20-%20ROCKY%20CHACK%20%28%F0%9F%8E%A7%EF%B8%8F%202386%29.md)
+
+- 2026-12-05T00:22:56.219004Z — [Perfect World — Harmony Team](Tracks/Perfect%20World%20-%20Harmony%20Team%20%28%F0%9F%8E%A7%EF%B8%8F%201048%29.md)
+
+- 2026-12-05T00:31:11.731661Z — [Mitsu no Yoake (TV Size) — Arai Akino](Tracks/Mitsu%20no%20Yoake%20%28TV%20Size%29%20-%20Arai%20Akino%20%28%F0%9F%8E%A7%EF%B8%8F%202387%29.md)
+
+- 2026-12-05T00:32:49.143280Z — [Mitsu no Yoake (TV Size) — Reanimedia](Tracks/Mitsu%20no%20Yoake%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202367%29.md)
+
+- 2026-12-05T00:33:52.301923Z — [Mitsu no Yoake — Arai Akino](Tracks/Mitsu%20no%20Yoake%20-%20Arai%20Akino%20%28%F0%9F%8E%A7%EF%B8%8F%202388%29.md)
+
+- 2026-12-05T00:36:13.367257Z — [Mitsu no Yoake — Harmony Team](Tracks/Mitsu%20no%20Yoake%20-%20Harmony%20Team%20%28%F0%9F%8E%A7%EF%B8%8F%201049%29.md)

@@ -14,7 +14,8 @@ ListenInSec: 3657
 Marks:
   - "[[Indie]]"
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Entertainment (TV Size) - Mili (🎧️ 2376)]]"
 source: ""
 SourceFile: "[[Mili - Entertainment.mp3]]"
 sources:
