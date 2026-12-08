@@ -13,44 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Music/Playlists/Нет второй версии (💿 17).md",
+                "file": "Music/Tracks/Knew day - (K)NoW_NAME (🎧️ 1623).md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Нет второй версии (💿 17)"
-            }
-          },
-          {
-            "id": "2a442ca673d03f28",
-            "type": "leaf",
-            "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": ".obsidian/plugins/obsidian-git/obsidian_askpass.sh",
-                "bFile": ".obsidian/plugins/obsidian-git/obsidian_askpass.sh",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: obsidian_askpass.sh  (Working Tree)"
-            }
-          },
-          {
-            "id": "3725e8c057b9b072",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Music/Albums/Магия (📀 35).md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Магия (📀 35)"
+              "title": "Knew day - (K)NoW_NAME (🎧️ 1623)"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -118,6 +89,7 @@
             "state": {
               "type": "localgraph",
               "state": {
+                "file": "Music/Tracks/Knew day - (K)NoW_NAME (🎧️ 1623).md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -169,7 +141,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 371.58203125
+    "width": 371.58203125,
+    "collapsed": true
   },
   "right": {
     "id": "fa85d1514c56552d",
@@ -326,34 +299,37 @@
       "obsidian-local-images-plus:Local Images Plus  0.17.1\r\nLocalize attachments (plugin folder)": false
     }
   },
-  "active": "2a442ca673d03f28",
+  "active": "e8ba71f4dd2c93b3",
   "lastOpenFiles": [
+    "Music/Creators/nayuta (🎙️ 1068).md",
+    "Music/Tracks/Walk like an Egyptian (TV Size) - The Bangles (🎧️ 2402).md",
+    "Music/Tracks/UN-APEX (TV Size) - TK from Ling tosite sigure (🎧️ 2399).md",
+    "Music/Tracks/Sono Chi no Sadame (TV Size) - TOMMY (🎧️ 403).md",
+    "Music/Tracks/SONO CHI NO SADAME - TOMMY (🎧️ 2398).md",
+    "Music/Tracks/Roundabout (TV Size) - Yes (🎧️ 2400).md",
+    "Music/Tracks/Roundabout (2008 Remaster) - Yes (🎧️ 2401).md",
+    "Music/Tracks/ReawakeR - LiSA (🎧️ 2395).md",
+    "Music/Tracks/ReawakeR (TV Size) - LiSA (🎧️ 2394).md",
+    "Music/Tracks/O2 - ORANGE RANGE (🎧️ 2392).md",
+    "Music/Tracks/O2 (TV Size) - ORANGE RANGE (🎧️ 2391).md",
+    "Music/Tracks/Katayoku no Tori (TV Size) - Shikata Akiko (🎧️ 2393).md",
+    "Music/Tracks/Higurashi no Naku Koro Ni (TV Size) - Shimamiya Eiko (🎧️ 2397).md",
+    "Music/Tracks/Happy! Lucky! Dochy! (TV Size) - Tamura Yukari (🎧️ 2396).md",
+    "Music/Tracks/Goya wa Machiawase (TV Size) - Hello Sleepwalkers (🎧️ 2389).md",
+    "Music/Tracks/COLORS (TV Size) - FLOW (🎧️ 2390).md",
+    "Music/Creators/Юлия Савичева (🎙️ 802).md",
+    "Music/Creators/Электрослабость (🎙️ 1036).md",
+    "Music/Creators/Эдуард Хиль (🎙️ 978).md",
+    "Music/Creators/Чайковский (🎙️ 1021).md",
+    "Music/Creators/Татьяна Куртукова (🎙️ 1041).md",
+    "Music/Creators/Смешарики (🎙️ 744).md",
+    "Music/Creators/Симфонические Звери (🎙️ 1037).md",
+    "Music/Creators/Робертино Лоретти (🎙️ 1011).md",
+    "Music/Creators/Николай Рыбников (🎙️ 1083).md",
+    "Music/Creators/Натали (🎙️ 1075).md",
+    "Art/covers/sora_yori_mo_tooi_basho_anime_cover.jpg",
+    "Music/Covers/Grimgar, Ashes and Illusions OST.jpg",
     "Music/bases/tracks.base",
-    "Music/Albums/Магия (📀 35).md",
-    "Music/Tracks/Яблоки (TV Size) - Reanimedia (🎧️ 1503).md",
-    "Music/Tracks/VORTEX (TV Size) - JAWS (🎧️ 2360).md",
-    "Music/Tracks/Tabi no Tochuu (TV Size) - Reanimedia (🎧️ 2368).md",
-    "Music/Tracks/Super Driver (TV Size) - Reanimedia (🎧️ 2374).md",
-    "Music/Tracks/Soviet Connection (Theme from GTA IV) - Michael Hunter (🎧️ 2371).md",
-    "Music/Tracks/Sono Chi no Kioku. end of THE WORLD - Onsa Media (🎧️ 74).md",
-    "Music/Tracks/Signal (TV Size) - TK from Ling tosite sigure (🎧️ 2361).md",
-    "Music/Tracks/Perfect World (TV Size) - Reanimedia (🎧️ 2366).md",
-    "Music/Tracks/Mr. Fixer (TV Size) - Sou (🎧️ 2362).md",
-    "Music/Tracks/Mitsu no Yoake (TV Size) - Reanimedia (🎧️ 2367).md",
-    "Music/Tracks/Kyouran Hey Kids!! (TV Size) - THE ORAL CIGARETTES (🎧️ 2363).md",
-    "Music/Tracks/Kyouran Hey Kids!! (TV Size) - Reanimedia (🎧️ 2365).md",
-    "Music/Tracks/Katana to Saya (TV Size) - ALI PROJECT (🎧️ 2369).md",
-    "Music/Tracks/Goya no Machiawase (TV Size) - Reanimedia (🎧️ 2364).md",
-    "Music/Tracks/God Knows... - Reanimedia (🎧️ 1596).md",
-    "Music/Tracks/GTA V - Welcome to Los Santos Soundtrack - IntroTheme song - Michael Hunter (🎧️ 2372).md",
-    "Music/Tracks/GTA San Andreas Intro - Michael Hunter (🎧️ 2370).md",
-    "Music/Tracks/Bouken Desho Desho (TV Size) - Reanimedia (🎧️ 2373).md",
-    "Music/TrackBlacklist.md",
-    "Music/PlaybackHistory.md",
-    "Music/Creators/Юлия Савичева (🎙️ 803).md",
-    "Music/Creators/Эпидемия (🎙️ 139).md",
-    "Music/Creators/Эльмира Жерздева (🎙️ 138).md",
-    "Music/Creators/Элизиум (🎙️ 137).md",
     "Music/bases/creators.base",
     "Art/art.base",
     "Art/covers/granblue_fantasy_anime_cover.jpg",
@@ -364,8 +340,6 @@
     "Art/covers/sarinjaui_gieokbeop_film_cover.jpg",
     "Art/covers/mushoku_tensei_3_anime_cover.jpg",
     "Art/covers/mahoutsukai_no_yome_2_part_2_anime_cover.jpg",
-    "Art/covers/hitoribocchi_no_marumaru_seikatsu_anime_cover .jpg",
-    "Art/covers/dr_katz_cartoon_series_cover.jpg",
     "Text/Art/covers",
     "Text/Art",
     "Text",
