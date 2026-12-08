@@ -9,14 +9,14 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Luck Ganriki (🎙️ 4)]]"
-ListenInSec: 1634
+ListenInSec: 1727
 Marks:
   - "[[OST]]"
-NumberInAlbum: 33
+NumberInAlbum: 40
 related:
-  - "[[599_million_ruins - Luck Ganriki (🎧️ 1007)]]"
-  - "[[String Trio 600 Million in F Minor - Luck Ganriki (🎧️ 981)]]"
   - "[[Organ Short 200 Million in C Minor - Luck Ganriki (🎧️ 1019)]]"
+  - "[[String Trio 600 Million in F Minor - Luck Ganriki (🎧️ 981)]]"
+  - "[[599_million_ruins - Luck Ganriki (🎧️ 1007)]]"
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 040 600 миллионов (короткая). До минор, орган.ogg]]"
 ---

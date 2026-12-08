@@ -1,13 +1,13 @@
 ---
 created: 2025-12-26T13:47:58+03:00
 aliases:
-  - "EASY GO (TV Size)"
+  - EASY GO (TV Size)
 Cover: "[[Kazuki Kato - EASY GO.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kazuki Kato (🎙️ 736)]]"
+  - "[[Kazuki Kato (🎙️ 735)]]"
 Genres: []
 ListenInSec: 1967
 Marks: []

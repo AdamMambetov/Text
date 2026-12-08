@@ -1,13 +1,13 @@
 ---
 created: 2025-12-26T13:41:47+03:00
 aliases:
-  - "EASY GO"
+  - EASY GO
 Cover: "[[Kazuki Kato - EASY GO.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kazuki Kato (🎙️ 736)]]"
+  - "[[Kazuki Kato (🎙️ 735)]]"
 Genres: []
 ListenInSec: 1326
 Marks: []

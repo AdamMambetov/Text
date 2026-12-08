@@ -1,14 +1,14 @@
 ---
 created: 2025-01-07T20:01:40+03:00
 aliases:
-  - "Over the Garden Wall"
+  - Over the Garden Wall
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 916)]]"
-  - "[[Jack Jones (🎙️ 917)]]"
+  - "[[The Blasting Company (🎙️ 915)]]"
+  - "[[Jack Jones (🎙️ 916)]]"
 ListenInSec: 986
 NumberInAlbum: 0
 related: []

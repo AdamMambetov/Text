@@ -1,13 +1,13 @@
 ---
 created: 2024-06-14T18:43:04+03:00
 aliases:
-  - "Mitsu no Yoake"
+  - Mitsu no Yoake
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[Mitsu no Yoake - Arai Akino (🎧️ 2388)]]"
 Creators:
-  - "[[Harmony Team (🎙️ 701)]]"
+  - "[[Harmony Team (🎙️ 700)]]"
 Genres: []
 ListenInSec: 1342
 Marks: []

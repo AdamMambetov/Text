@@ -1,13 +1,13 @@
 ---
 created: 2022-06-15T22:10:48+03:00
 aliases:
-  - "Set It On Fire"
+  - Set It On Fire
 Cover: "[[My Darkest Days - My Darkest Days.jpg]]"
 Year: 2010
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[My Darkest Days (🎙️ 570)]]"
+  - "[[My Darkest Days (🎙️ 569)]]"
 ListenInSec: 411
 NumberInAlbum: 0
 related: []

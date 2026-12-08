@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[zts (🎙️ 15)]]"
-ListenInSec: 716
+ListenInSec: 841
 Marks:
   - "[[OST]]"
-NumberInAlbum: 148
+NumberInAlbum: 185
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 185 the executioner.ogg]]"

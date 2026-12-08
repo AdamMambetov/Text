@@ -1,13 +1,13 @@
 ---
 created: 2023-07-09T19:29:38+03:00
 aliases:
-  - "You Say Run"
+  - You Say Run
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yuki Hayashi (🎙️ 806)]]"
+  - "[[Yuki Hayashi (🎙️ 805)]]"
 Genres: []
 ListenInSec: 348
 Marks:

@@ -1,13 +1,13 @@
 ---
 created: 2024-10-13T22:53:14+03:00
 aliases:
-  - "Clone"
+  - Clone
 Cover: "[[Rhett Walker Band - Here's To The Ones.jpg]]"
 Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Rhett Walker Band (🎙️ 882)]]"
+  - "[[Rhett Walker Band (🎙️ 881)]]"
 ListenInSec: 293
 NumberInAlbum: 0
 related: []

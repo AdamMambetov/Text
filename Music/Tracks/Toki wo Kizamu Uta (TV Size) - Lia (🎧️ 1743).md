@@ -1,13 +1,13 @@
 ---
 created: 2025-08-01T15:46:12+03:00
 aliases:
-  - "Toki wo Kizamu Uta (TV Size)"
+  - Toki wo Kizamu Uta (TV Size)
 Cover: "[[Lia - Toki wo Kizamu Uta.jpg]]"
 Year: 2008
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lia (🎙️ 655)]]"
+  - "[[Lia (🎙️ 654)]]"
 Genres: []
 ListenInSec: 819
 Marks: []

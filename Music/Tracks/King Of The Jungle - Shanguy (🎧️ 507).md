@@ -1,14 +1,14 @@
 ---
 created: 2022-12-09T06:55:22+03:00
 aliases:
-  - "King Of The Jungle"
-  - "FlexAir 1"
+  - King Of The Jungle
+  - FlexAir 1
 Cover: "[[Shanguy - King of the Jungle.jpg]]"
 Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Shanguy (🎙️ 621)]]"
+  - "[[Shanguy (🎙️ 620)]]"
 ListenInSec: 260
 Marks:
   - "[[Meme]]"

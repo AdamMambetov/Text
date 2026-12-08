@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[SID (🎙️ 434)]]"
 Genres: []
-ListenInSec: 691
+ListenInSec: 923
 Marks: []
 NumberInAlbum: 0
 related:

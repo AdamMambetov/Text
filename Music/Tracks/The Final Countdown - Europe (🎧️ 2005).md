@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T22:39:48+03:00
 aliases:
-  - "The Final Countdown"
+  - The Final Countdown
 Cover: "[[_No Album Art.jpg]]"
 Year: 1986
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Europe (🎙️ 1019)]]"
+  - "[[Europe (🎙️ 1018)]]"
 ListenInSec: 1536
 NumberInAlbum: 0
 related: []

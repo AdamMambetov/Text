@@ -10,10 +10,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[pre-holder (🎙️ 5)]]"
-ListenInSec: 3919
+ListenInSec: 3935
 Marks:
   - "[[OST]]"
-NumberInAlbum: 53
+NumberInAlbum: 62
 related: []
 SourceFile: "[[Umineko no Naku Koro ni OST - 062 В дали.ogg]]"
 ---

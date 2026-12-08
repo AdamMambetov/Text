@@ -1,14 +1,14 @@
 ---
 created: 2026-09-22T15:22:16+03:00
 aliases:
-  - "Plants vs. Zombies - Watery Graves"
+  - Plants vs. Zombies - Watery Graves
 Cover: "[[_No Album Art.jpg]]"
 Year: 2026
 Album: ""
 CoverOf: "[[Watery Graves (slow) - Laura Shigihara (🎧️ 2310)]]"
 Creators:
-  - "[[InstrumentManiac (🎙️ 776)]]"
-  - "[[Moisés Niet (🎙️ 832)]]"
+  - "[[InstrumentManiac (🎙️ 775)]]"
+  - "[[Moisés Niet (🎙️ 831)]]"
 Genres: []
 ListenInSec: 1695
 Marks: []

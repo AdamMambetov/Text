@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T13:48:38+03:00
 aliases:
-  - "Cherry Bom"
+  - Cherry Bom
 Cover: "[[Poppin'Party - Cherry Bomb.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Poppin'Party (🎙️ 599)]]"
+  - "[[Poppin'Party (🎙️ 598)]]"
 ListenInSec: 264
 NumberInAlbum: 0
 related: []

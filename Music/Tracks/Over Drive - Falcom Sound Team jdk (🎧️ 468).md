@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T13:44:38+03:00
 aliases:
-  - "Over Drive"
+  - Over Drive
 Cover: "[[OVER DRIVE.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Falcom Sound Team jdk (🎙️ 598)]]"
+  - "[[Falcom Sound Team jdk (🎙️ 597)]]"
 ListenInSec: 377
 NumberInAlbum: 0
 related: []

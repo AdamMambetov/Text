@@ -1,13 +1,13 @@
 ---
 created: 2023-08-01T02:21:34+03:00
 aliases:
-  - "Trip -innocent of D-"
+  - Trip -innocent of D-
 Cover: "[[_No Album Art.jpg]]"
 Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Larval Stage Planning (🎙️ 831)]]"
+  - "[[Larval Stage Planning (🎙️ 830)]]"
 Genres: []
 ListenInSec: 718
 Marks: []

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[New Medicine (🎙️ 386)]]"
-ListenInSec: 226
+ListenInSec: 429
 NumberInAlbum: 0
 related: []
 source: ""

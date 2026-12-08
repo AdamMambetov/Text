@@ -1,13 +1,13 @@
 ---
 created: 2025-01-07T20:29:40+03:00
 aliases:
-  - "Chariots Of Fire"
+  - Chariots Of Fire
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Vangelis (🎙️ 788)]]"
+  - "[[Vangelis (🎙️ 787)]]"
 ListenInSec: 209
 NumberInAlbum: 0
 related: []

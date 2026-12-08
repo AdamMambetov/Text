@@ -1,14 +1,14 @@
 ---
 created: 2026-10-26T13:30:12+03:00
 aliases:
-  - "Подлая Еврейская Музыка"
-  - "Kirby Air Ride. Item Bounce"
+  - Подлая Еврейская Музыка
+  - Kirby Air Ride. Item Bounce
 Cover: "[[Dobranotch - Подлая Еврейская Музыка.jpg]]"
 Year: 2023
 Album: ""
 CoverOf: "[[Подлая еврейская музыка - the right person in the right (🎧️ 2273)]]"
 Creators:
-  - "[[Dobranotch (🎙️ 1093)]]"
+  - "[[Dobranotch (🎙️ 1092)]]"
 Genres: []
 ListenInSec: 148
 Marks: []

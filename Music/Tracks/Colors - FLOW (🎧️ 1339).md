@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 682
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[COLORS (TV Size) - FLOW (🎧️ 2390)]]"
 source: ""
 SourceFile: "[[FLOW - Colors.mp3]]"
 sources:

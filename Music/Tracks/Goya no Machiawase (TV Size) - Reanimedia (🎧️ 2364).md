@@ -5,15 +5,13 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 2020
 Album: ""
-CoverOf: ""
+CoverOf: "[[Goya wa Machiawase (TV Size) - Hello Sleepwalkers (🎧️ 2389)]]"
 Creators:
-  - "[[Reanimedia (🎙️ 1106)]]"
+  - "[[Reanimedia (🎙️ 1105)]]"
   - "[[Jackie-O (🎙️ 336)]]"
 Genres: []
-ListenInSec: 1213
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+ListenInSec: 1427
+Marks: []
 NumberInAlbum: 0
 related:
   - "[[Goya no Machiawase - Jackie-O (🎧️ 608)]]"

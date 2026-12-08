@@ -1,13 +1,13 @@
 ---
 created: 2023-08-23T13:18:12+03:00
 aliases:
-  - "Let There Be Light Again"
+  - Let There Be Light Again
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Sunset Rollercoaster (🎙️ 691)]]"
+  - "[[Sunset Rollercoaster (🎙️ 690)]]"
 ListenInSec: 232
 Marks:
   - "[[Anime]]"

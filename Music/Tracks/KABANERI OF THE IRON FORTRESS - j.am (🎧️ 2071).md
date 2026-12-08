@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:27:57+03:00
 aliases:
-  - "KABANERI OF THE IRON FORTRESS"
+  - KABANERI OF THE IRON FORTRESS
 Cover: "[[higanbanban - KABANERI OF THE IRON FORTRESS.jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[KABANERI OF THE IRON FORTRESS - Egoist (🎧️ 1600)]]"
 Creators:
-  - "[[j.am (🎙️ 1046)]]"
+  - "[[j.am (🎙️ 1045)]]"
 ListenInSec: 976
 NumberInAlbum: 0
 related: []

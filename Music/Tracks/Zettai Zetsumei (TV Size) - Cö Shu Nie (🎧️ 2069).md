@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:26:24+03:00
 aliases:
-  - "Zettai Zetsumei (TV Size)"
+  - Zettai Zetsumei (TV Size)
 Cover: "[[Cö Shu Nie - Zettai Zetsumei.jpg]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Cö Shu Nie (🎙️ 685)]]"
+  - "[[Cö Shu Nie (🎙️ 684)]]"
 Genres: []
 ListenInSec: 1544
 Marks: []

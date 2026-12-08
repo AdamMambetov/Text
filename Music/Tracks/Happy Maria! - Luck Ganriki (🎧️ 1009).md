@@ -10,10 +10,10 @@ CoverOf: ""
 Creators:
   - "[[Luck Ganriki (🎙️ 4)]]"
   - "[[Kino Nei (🎙️ 17)]]"
-ListenInSec: 902
+ListenInSec: 931
 Marks:
   - "[[OST]]"
-NumberInAlbum: 82
+NumberInAlbum: 104
 related:
   - "[[Happy Maria! (Instrumental) - Luck Ganriki (🎧️ 1022)]]"
 source: ""

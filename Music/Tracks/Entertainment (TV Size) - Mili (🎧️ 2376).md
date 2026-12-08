@@ -7,9 +7,9 @@ Year: 2023
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Mili (🎙️ 698)]]"
+  - "[[Mili (🎙️ 697)]]"
 Genres: []
-ListenInSec: 1247
+ListenInSec: 1514
 Marks: []
 NumberInAlbum: 0
 related:
@@ -17,8 +17,8 @@ related:
 source: ""
 SourceFile: "[[Mili - Entertainment (TV Size).opus]]"
 sources:
-  - "[[Goblin Slayer (🇯🇵📺 343)|Goblin Slayer|opening:2]]"
   - "[[Goblin Slayer 2 (🇯🇵📺 27)|Goblin Slayer 2|opening:1]]"
+  - "[[Goblin Slayer (🇯🇵📺 343)|Goblin Slayer|opening:2]]"
 ---
 
 # Entertainment (TV Size)

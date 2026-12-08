@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T23:50:58+03:00
 aliases:
-  - "Teenage Mutant Ninja Turtles 2003 Opening"
+  - Teenage Mutant Ninja Turtles 2003 Opening
 Cover: "[[The toy Thief - Teenage Mutant Ninja Turtles 2003 intro 4k.jpg]]"
 Year: 2003
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Norman J. Grossfeld (🎙️ 1058)]]"
-  - "[[Russell Velázquez (🎙️ 1059)]]"
+  - "[[Norman J. Grossfeld (🎙️ 1057)]]"
+  - "[[Russell Velázquez (🎙️ 1058)]]"
 ListenInSec: 487
 Marks:
   - "[[Cartoon]]"

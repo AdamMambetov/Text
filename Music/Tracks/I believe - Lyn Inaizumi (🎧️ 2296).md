@@ -1,15 +1,15 @@
 ---
 created: 2026-10-26T14:01:40+03:00
 aliases:
-  - "I believe"
-  - "Persona 5 Royal"
+  - I believe
+  - Persona 5 Royal
 Cover: "[[Persona 5 Royal OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lyn Inaizumi (🎙️ 1014)]]"
-  - "[[Shoji Meguro (🎙️ 1015)]]"
+  - "[[Lyn Inaizumi (🎙️ 1013)]]"
+  - "[[Shoji Meguro (🎙️ 1014)]]"
 Genres: []
 ListenInSec: 3817
 Marks:

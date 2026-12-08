@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Luck Ganriki (🎙️ 4)]]"
-ListenInSec: 1107
+ListenInSec: 1114
 Marks:
   - "[[OST]]"
-NumberInAlbum: 111
+NumberInAlbum: 142
 related:
   - "[[Kina No Kaori ~Ai No Shiren!~ - Kino Nei (🎧️ 1538)]]"
 source: ""

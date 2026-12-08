@@ -1,13 +1,13 @@
 ---
 created: 2023-08-23T13:22:18+03:00
 aliases:
-  - "Soft Oversight"
+  - Soft Oversight
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Ogawa & Tokoro (🎙️ 692)]]"
+  - "[[Ogawa & Tokoro (🎙️ 691)]]"
 ListenInSec: 506
 Marks:
   - "[[Anime]]"

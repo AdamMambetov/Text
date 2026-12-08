@@ -1,13 +1,13 @@
 ---
 created: 2023-12-03T18:05:32+03:00
 aliases:
-  - "Number One 2008"
+  - Number One 2008
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Shiro Sagisu (🎙️ 856)]]"
+  - "[[Shiro Sagisu (🎙️ 855)]]"
 ListenInSec: 209
 NumberInAlbum: 0
 related: []

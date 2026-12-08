@@ -1,13 +1,13 @@
 ---
 created: 2026-06-01T14:23:55+03:00
 aliases:
-  - "ALIVE"
+  - ALIVE
 Cover: "[[nekocapo - Naku Naku Solo Guitar 2.5.jpg]]"
 Year: 2010
 Album: "[[Naku Naku Solo Guitar 2.5 (📀 56)]]"
 CoverOf: "[[ALIVE - dai (🎧️ 943)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1006)]]"
+  - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
 ListenInSec: 723
 Marks: []

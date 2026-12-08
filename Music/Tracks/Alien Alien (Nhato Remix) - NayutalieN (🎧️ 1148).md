@@ -1,14 +1,14 @@
 ---
 created: 2024-10-08T15:44:48+03:00
 aliases:
-  - "Alien Alien (Nhato Remix)"
+  - Alien Alien (Nhato Remix)
 Cover: "[[NayutalieN - Alien Alien (Nhato Remix).jpg]]"
 Year: 2016
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[NayutalieN (🎙️ 867)]]"
-  - "[[Nhato (🎙️ 868)]]"
+  - "[[NayutalieN (🎙️ 866)]]"
+  - "[[Nhato (🎙️ 867)]]"
 ListenInSec: 535
 Marks:
   - "[[Remix]]"

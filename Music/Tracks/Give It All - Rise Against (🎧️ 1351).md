@@ -1,13 +1,13 @@
 ---
 created: 2024-10-30T19:28:34+03:00
 aliases:
-  - "Give It All"
+  - Give It All
 Cover: "[[Rise Against - Give It All.jpg]]"
 Year: 2004
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Rise Against (🎙️ 766)]]"
+  - "[[Rise Against (🎙️ 765)]]"
 ListenInSec: 170
 NumberInAlbum: 0
 related: []

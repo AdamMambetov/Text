@@ -1,17 +1,17 @@
 ---
 created: 2025-01-07T19:56:32+03:00
 aliases:
-  - "Pottsfield"
+  - Pottsfield
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 916)]]"
-  - "[[Leah Harmon (🎙️ 918)]]"
-  - "[[Justin Rubenstein (🎙️ 919)]]"
-  - "[[J.R. Kaufman (🎙️ 920)]]"
-  - "[[Brandon Armstrong (🎙️ 921)]]"
+  - "[[The Blasting Company (🎙️ 915)]]"
+  - "[[Leah Harmon (🎙️ 917)]]"
+  - "[[Justin Rubenstein (🎙️ 918)]]"
+  - "[[J.R. Kaufman (🎙️ 919)]]"
+  - "[[Brandon Armstrong (🎙️ 920)]]"
 ListenInSec: 193
 NumberInAlbum: 0
 related: []

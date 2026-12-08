@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T19:54:44+03:00
 aliases:
-  - "Feeling Fine"
+  - Feeling Fine
 Cover: "[[Ocie Elliott - Feeling Fine.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Ocie Elliott (🎙️ 799)]]"
+  - "[[Ocie Elliott (🎙️ 798)]]"
 ListenInSec: 205
 NumberInAlbum: 0
 related: []

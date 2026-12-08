@@ -1,13 +1,13 @@
 ---
 created: 2026-03-20T02:35:54+03:00
 aliases:
-  - "Kodama's Theme"
+  - Kodama's Theme
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Mid-Air Thief (🎙️ 695)]]"
+  - "[[Mid-Air Thief (🎙️ 694)]]"
 ListenInSec: 479
 Marks:
   - "[[Anime]]"

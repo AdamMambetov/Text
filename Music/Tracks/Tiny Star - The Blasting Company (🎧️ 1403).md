@@ -1,14 +1,14 @@
 ---
 created: 2025-01-07T20:04:14+03:00
 aliases:
-  - "Tiny Star"
+  - Tiny Star
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 916)]]"
-  - "[[Eddika Organista (🎙️ 931)]]"
+  - "[[The Blasting Company (🎙️ 915)]]"
+  - "[[Eddika Organista (🎙️ 930)]]"
 ListenInSec: 223
 NumberInAlbum: 1
 related: []

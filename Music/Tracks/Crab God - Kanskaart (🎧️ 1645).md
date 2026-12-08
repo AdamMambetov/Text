@@ -1,13 +1,13 @@
 ---
 created: 2025-05-04T02:07:54+03:00
 aliases:
-  - "Crab God"
+  - Crab God
 Cover: "[[Kanskaart - Crab God (Lose Yourself, Crab Rave Mashup).jpg]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kanskaart (🎙️ 958)]]"
+  - "[[Kanskaart (🎙️ 957)]]"
 ListenInSec: 525
 Marks:
   - "[[Mashup]]"

@@ -1,13 +1,13 @@
 ---
 created: 2026-10-26T13:37:26+03:00
 aliases:
-  - "Monkeys Spinning Monkeys"
+  - Monkeys Spinning Monkeys
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kevin McLeod (🎙️ 1095)]]"
+  - "[[Kevin McLeod (🎙️ 1094)]]"
 ListenInSec: 135
 NumberInAlbum: 0
 related: []

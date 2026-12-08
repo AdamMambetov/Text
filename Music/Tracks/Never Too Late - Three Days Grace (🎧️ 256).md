@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Three Days Grace (🎙️ 466)]]"
-ListenInSec: 417
+ListenInSec: 626
 NumberInAlbum: 0
 related: []
 source: ""

@@ -1,14 +1,14 @@
 ---
 created: 2025-01-08T16:53:28+03:00
 aliases:
-  - "Trigger Happy Havoc"
-  - "DANGANRONPA"
+  - Trigger Happy Havoc
+  - DANGANRONPA
 Cover: "[[DANGANRONPA 1 OST.jpg]]"
 Year: 2011
 Album: "[[DANGANRONPA OST (📀 43)]]"
 CoverOf: ""
 Creators:
-  - "[[Masafumi Takada (🎙️ 789)]]"
+  - "[[Masafumi Takada (🎙️ 788)]]"
 ListenInSec: 266
 Marks:
   - "[[OST]]"

@@ -1,13 +1,13 @@
 ---
 created: 2025-06-03T00:20:06+03:00
 aliases:
-  - "Irokousui (TV Size)"
+  - Irokousui (TV Size)
 Cover: "[[Yoh Kamiyama - Irokousui (TV Size).jpg]]"
 Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yoh Kamiyama (🎙️ 658)]]"
+  - "[[Yoh Kamiyama (🎙️ 657)]]"
 Genres: []
 ListenInSec: 1865
 Marks: []

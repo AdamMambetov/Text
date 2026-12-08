@@ -1,13 +1,13 @@
 ---
 created: 2024-01-04T12:13:28+03:00
 aliases:
-  - "veil"
+  - veil
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Keina Suda (🎙️ 764)]]"
+  - "[[Keina Suda (🎙️ 763)]]"
 Genres: []
 ListenInSec: 933
 Marks: []

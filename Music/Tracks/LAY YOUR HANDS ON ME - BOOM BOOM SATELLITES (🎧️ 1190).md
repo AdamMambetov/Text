@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[BOOM BOOM SATELLITES (🎙️ 231)]]"
 Genres: []
-ListenInSec: 6529
+ListenInSec: 6852
 Marks: []
 NumberInAlbum: 0
 related: []

@@ -7,9 +7,9 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[TK from Ling tosite sigure (🎙️ 654)]]"
+  - "[[TK from Ling tosite sigure (🎙️ 653)]]"
 Genres: []
-ListenInSec: 1586
+ListenInSec: 1824
 Marks: []
 NumberInAlbum: 0
 related: []

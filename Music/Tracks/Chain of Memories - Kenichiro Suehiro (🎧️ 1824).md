@@ -1,13 +1,13 @@
 ---
 created: 2025-11-19T01:06:36+03:00
 aliases:
-  - "Chain of Memories"
+  - Chain of Memories
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 1872
 Marks:
   - "[[Anime]]"

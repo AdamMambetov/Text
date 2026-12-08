@@ -1,14 +1,14 @@
 ---
 created: 2026-09-10T16:58:50+03:00
 aliases:
-  - "Mystic Forest"
-  - "Таинственный лес"
+  - Mystic Forest
+  - Таинственный лес
 Cover: "[[Umineko no Naku Koro Ni OST 1.jpg]]"
 Year: 2007
 Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
-  - "[[Ryu-Ga (🎙️ 1067)]]"
+  - "[[Ryu-Ga (🎙️ 1066)]]"
 ListenInSec: 255
 Marks:
   - "[[OST]]"

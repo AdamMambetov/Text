@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T18:03:38+03:00
 aliases:
-  - "chase"
+  - chase
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[batta (🎙️ 741)]]"
+  - "[[batta (🎙️ 740)]]"
 Genres: []
 ListenInSec: 1506
 Marks: []

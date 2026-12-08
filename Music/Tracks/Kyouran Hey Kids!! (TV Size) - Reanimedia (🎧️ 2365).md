@@ -7,10 +7,10 @@ Year: 2021
 Album: ""
 CoverOf: "[[Kyouran Hey Kids!! (TV Size) - THE ORAL CIGARETTES (🎧️ 2363)]]"
 Creators:
-  - "[[Reanimedia (🎙️ 1106)]]"
+  - "[[Reanimedia (🎙️ 1105)]]"
   - "[[Jackie-O (🎙️ 336)]]"
 Genres: []
-ListenInSec: 1237
+ListenInSec: 1362
 Marks: []
 NumberInAlbum: 0
 related: []

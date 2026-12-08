@@ -1,14 +1,14 @@
 ---
 created: 2025-07-31T18:18:10+03:00
 aliases:
-  - "Animal"
+  - Animal
 Cover: "[[Jim Yosef x RIELL - Animal.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jim Yosef (🎙️ 682)]]"
-  - "[[RIELL (🎙️ 683)]]"
+  - "[[Jim Yosef (🎙️ 681)]]"
+  - "[[RIELL (🎙️ 682)]]"
 ListenInSec: 700
 NumberInAlbum: 0
 related: []

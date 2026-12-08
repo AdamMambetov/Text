@@ -1,13 +1,13 @@
 ---
 created: 2024-12-12T21:15:06+03:00
 aliases:
-  - "Nostalgia per Eva"
+  - Nostalgia per Eva
 Cover: "[[Alberto Baldan Bembo - Nostalgia per Eva.png]]"
 Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Alberto Baldan Bembo (🎙️ 913)]]"
+  - "[[Alberto Baldan Bembo (🎙️ 912)]]"
 ListenInSec: 1680
 NumberInAlbum: 0
 related: []

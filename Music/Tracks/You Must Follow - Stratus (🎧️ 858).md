@@ -1,13 +1,13 @@
 ---
 created: 2023-09-30T15:55:23+03:00
 aliases:
-  - "You Must Follow"
+  - You Must Follow
 Cover: "[[Stratus - You Must Follow.jpg]]"
 Year: 2008
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Stratus (🎙️ 854)]]"
+  - "[[Stratus (🎙️ 853)]]"
 ListenInSec: 339
 NumberInAlbum: 0
 related: []

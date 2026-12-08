@@ -1,13 +1,13 @@
 ---
 created: 2025-12-13T16:27:09+03:00
 aliases:
-  - "HIGHEST (TV Size)"
+  - HIGHEST (TV Size)
 Cover: "[[OxT - HIGHEST.jpg]]"
 Year: 2022
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[OxT (🎙️ 648)]]"
+  - "[[OxT (🎙️ 647)]]"
 Genres: []
 ListenInSec: 1461
 Marks: []

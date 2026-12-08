@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:28:32+03:00
 aliases:
-  - "Kabaneri Of The Iron Fortress"
+  - Kabaneri Of The Iron Fortress
 Cover: "[[Harmony Team - Kabaneri Of The Iron Fortress.jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[KABANERI OF THE IRON FORTRESS - Egoist (🎧️ 1600)]]"
 Creators:
-  - "[[Harmony Team (🎙️ 701)]]"
+  - "[[Harmony Team (🎙️ 700)]]"
 ListenInSec: 1017
 NumberInAlbum: 0
 related: []

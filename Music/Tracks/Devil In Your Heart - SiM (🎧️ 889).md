@@ -1,13 +1,13 @@
 ---
 created: 2024-01-04T12:14:31+03:00
 aliases:
-  - "Devil In Your Heart"
+  - Devil In Your Heart
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[SiM (🎙️ 634)]]"
+  - "[[SiM (🎙️ 633)]]"
 ListenInSec: 409
 NumberInAlbum: 0
 related: []

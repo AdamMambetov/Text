@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Green Day (🎙️ 319)]]"
-ListenInSec: 597
+ListenInSec: 829
 NumberInAlbum: 0
 related: []
 source: ""

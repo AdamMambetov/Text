@@ -1,13 +1,13 @@
 ---
 created: 2025-02-03T08:24:20+03:00
 aliases:
-  - "Kaze ni Naru"
+  - Kaze ni Naru
 Cover: "[[Tak Kato - Kaze Ni Naru.png]]"
 Year: 2019
 Album: ""
 CoverOf: "[[Kaze Ni Naru - Ayano Tsuji (🎧️ 815)]]"
 Creators:
-  - "[[Tak Kato (🎙️ 663)]]"
+  - "[[Tak Kato (🎙️ 662)]]"
 ListenInSec: 531
 NumberInAlbum: 0
 related: []

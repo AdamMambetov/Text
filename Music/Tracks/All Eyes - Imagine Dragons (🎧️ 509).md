@@ -4,12 +4,12 @@ aliases:
   - "All Eyes"
 Cover: "[[Imagine Dragons - Hell And Silence EP.jpg]]"
 Year: 2010
-Album: "[[Hell And Silence EP]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Imagine Dragons (🎙️ 331)]]"
-ListenInSec: 190
-NumberInAlbum: 1
+ListenInSec: 369
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Imagine Dragons - All Eyes.mp3]]"

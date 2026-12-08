@@ -1,13 +1,13 @@
 ---
 created: 2025-05-04T01:42:09+03:00
 aliases:
-  - "Accidentally in Love"
+  - Accidentally in Love
 Cover: "[[Shrek 2 OST.jpg]]"
 Year: 2004
 Album: "[[Shrek 2 OST (📀 78)]]"
 CoverOf: ""
 Creators:
-  - "[[Counting Crows (🎙️ 1085)]]"
+  - "[[Counting Crows (🎙️ 1084)]]"
 ListenInSec: 2533
 Marks:
   - "[[Film]]"

@@ -1,13 +1,13 @@
 ---
 created: 2024-10-13T23:37:54+03:00
 aliases:
-  - "Low of Solipsism"
+  - Low of Solipsism
 Cover: "[[Death Note OST I.jpg]]"
 Year: 2006
 Album: "[[Death Note OST (📀 76)]]"
 CoverOf: ""
 Creators:
-  - "[[Yoshihisa Hirano (🎙️ 885)]]"
+  - "[[Yoshihisa Hirano (🎙️ 884)]]"
 ListenInSec: 286
 Marks:
   - "[[Anime]]"

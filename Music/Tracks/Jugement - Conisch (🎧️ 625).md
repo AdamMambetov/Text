@@ -1,13 +1,13 @@
 ---
 created: 2023-08-23T13:18:00+03:00
 aliases:
-  - "Jugement"
+  - Jugement
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Conisch (🎙️ 694)]]"
+  - "[[Conisch (🎙️ 693)]]"
 ListenInSec: 414
 Marks:
   - "[[Anime]]"

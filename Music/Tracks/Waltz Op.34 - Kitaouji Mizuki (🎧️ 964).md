@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Kitaouji Mizuki (🎙️ 13)]]"
-ListenInSec: 4392
+ListenInSec: 4430
 Marks:
   - "[[OST]]"
-NumberInAlbum: 113
+NumberInAlbum: 144
 related:
   - "[[Black Liliana - U2 Akiyama (🎧️ 1036)]]"
 SourceFile: "[[Umineko no Naku Koro ni OST - 144 Вальс (соч. 34).ogg]]"

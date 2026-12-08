@@ -1,15 +1,15 @@
 ---
 created: 2025-01-08T17:41:12+03:00
 aliases:
-  - "Яблоки (TV Size)"
-  - "The Wolf Whistling Song (TV Size)"
+  - Яблоки (TV Size)
+  - The Wolf Whistling Song (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[The Wolf Whistling Song (TV Size) - Ringo Biyori (🎧️ 1504)]]"
 Creators:
-  - "[[Reanimedia (🎙️ 1106)]]"
-  - "[[Алена Беседа (🎙️ 735)]]"
+  - "[[Reanimedia (🎙️ 1105)]]"
+  - "[[Алена Беседа (🎙️ 734)]]"
 Genres: []
 ListenInSec: 693
 Marks: []

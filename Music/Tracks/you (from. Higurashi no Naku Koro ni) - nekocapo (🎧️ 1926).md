@@ -7,7 +7,7 @@ Year: 2009
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"
 CoverOf: ""
 Creators:
-  - "[[nekocapo (🎙️ 1006)]]"
+  - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
 ListenInSec: 1057
 Marks:

@@ -1,30 +1,30 @@
 ---
 created: 2026-07-06T22:48:04+03:00
 aliases:
-  - "ReZero 2 OST 2"
-  - "РеЗеро 2 OST 2"
+  - ReZero 2 OST 2
+  - РеЗеро 2 OST 2
 Cover: "[[ReZero 2 OST 2.jpg]]"
 Year: 2021
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 source: https://vgmdb.net/album/107996
 tracklist:
-  - "Takt of Heroes -Awakening-"
-  - "Divine Protection of Soul Language"
-  - "The Eternal Freezing of Elior Forest"
-  - "Fortuna"
+  - Takt of Heroes -Awakening-
+  - Divine Protection of Soul Language
+  - The Eternal Freezing of Elior Forest
+  - Fortuna
   - "[[Otto Suwen - Kenichiro Suehiro (🎧️ 1839)]]"
-  - "Witch of Vainglory"
-  - "The Sealed Forest"
-  - "Love"
-  - "Journey of Memories"
-  - "The Beginning of the Sanctuary"
-  - "Determination for the Trial"
-  - "Reason to Believe"
+  - Witch of Vainglory
+  - The Sealed Forest
+  - Love
+  - Journey of Memories
+  - The Beginning of the Sanctuary
+  - Determination for the Trial
+  - Reason to Believe
   - "[[Contract - Kenichiro Suehiro (🎧️ 1841)]]"
-  - "Knight"
+  - Knight
   - "[[Offbeat Steps - Kenichiro Suehiro (🎧️ 1840)]]"
-  - "Their Individual Vows"
+  - Their Individual Vows
 ---
 
 # ReZero 2 OST 2

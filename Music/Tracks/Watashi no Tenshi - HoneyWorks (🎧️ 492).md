@@ -1,14 +1,14 @@
 ---
 created: 2022-10-05T14:07:26+03:00
 aliases:
-  - "Watashi no Tenshi"
+  - Watashi no Tenshi
 Cover: "[[HoneyWorks - Watashi no Tenshi.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
   - "[[HoneyWorks (🎙️ 256)]]"
-  - "[[Sora Amamiya (🎙️ 815)]]"
+  - "[[Sora Amamiya (🎙️ 814)]]"
 ListenInSec: 313
 NumberInAlbum: 0
 related: []

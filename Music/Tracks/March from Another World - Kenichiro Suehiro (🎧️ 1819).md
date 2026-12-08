@@ -1,13 +1,13 @@
 ---
 created: 2025-11-14T20:25:44+03:00
 aliases:
-  - "March from Another World"
+  - March from Another World
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 951
 Marks:
   - "[[Anime]]"

@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:09:06+03:00
 aliases:
-  - "Secret of the Forest"
+  - Secret of the Forest
 Cover: "[[InstrumentManiac - Secret of the Forest (From 'Chrono Trigger').jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[Secret of the Forest - Yasunori Mitsuda (🎧️ 1564)]]"
 Creators:
-  - "[[InstrumentManiac (🎙️ 776)]]"
+  - "[[InstrumentManiac (🎙️ 775)]]"
 ListenInSec: 4037
 NumberInAlbum: 0
 related: []

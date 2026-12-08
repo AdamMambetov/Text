@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T00:20:56+03:00
 aliases:
-  - "INNOCENCE"
+  - INNOCENCE
 Cover: "[[_No Album Art.jpg]]"
 Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Aoi Eir (🎙️ 652)]]"
+  - "[[Aoi Eir (🎙️ 651)]]"
 Genres: []
 ListenInSec: 1684
 Marks: []

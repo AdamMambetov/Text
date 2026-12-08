@@ -1,13 +1,13 @@
 ---
 created: 2026-10-26T13:48:30+03:00
 aliases:
-  - "Ghostpocalypse - 7 Master"
+  - Ghostpocalypse - 7 Master
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kevin McLeod (🎙️ 1095)]]"
+  - "[[Kevin McLeod (🎙️ 1094)]]"
 ListenInSec: 124
 NumberInAlbum: 0
 related: []

@@ -1,13 +1,13 @@
 ---
 created: 2026-10-26T13:29:00+03:00
 aliases:
-  - "Minecraft"
+  - Minecraft
 Cover: "[[Minecraft OST Alpha.jpg]]"
 Year: 2011
 Album: "[[Minecraft OST Alpha (📀 83)]]"
 CoverOf: ""
 Creators:
-  - "[[C418 (🎙️ 1092)]]"
+  - "[[C418 (🎙️ 1091)]]"
 ListenInSec: 3599
 Marks:
   - "[[Game]]"

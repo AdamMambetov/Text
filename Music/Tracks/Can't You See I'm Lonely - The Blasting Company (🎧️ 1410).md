@@ -1,13 +1,13 @@
 ---
 created: 2025-01-07T20:07:48+03:00
 aliases:
-  - "Can't You See I'm Lonely"
+  - Can't You See I'm Lonely
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 916)]]"
+  - "[[The Blasting Company (🎙️ 915)]]"
 ListenInSec: 79
 NumberInAlbum: 0
 related: []

@@ -1,13 +1,13 @@
 ---
 created: 2026-06-01T14:20:12+03:00
 aliases:
-  - "The Great Detective Knows"
+  - The Great Detective Knows
 Cover: "[[nekocapo - Naku Naku Solo Guitar 2.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar 2 (📀 55)]]"
 CoverOf: "[[The Great Detective Knows - dai (🎧️ 996)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1006)]]"
+  - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
 ListenInSec: 1813
 Marks: []

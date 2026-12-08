@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:03:48+03:00
 aliases:
-  - "All Star (Melon Cover)"
+  - All Star (Melon Cover)
 Cover: "[[Pupsi - All Star (Melon Cover).jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[All Star - Smash Mouth (🎧️ 25)]]"
 Creators:
-  - "[[Pupsi (🎙️ 801)]]"
+  - "[[Pupsi (🎙️ 800)]]"
 ListenInSec: 1040
 NumberInAlbum: 0
 related: []

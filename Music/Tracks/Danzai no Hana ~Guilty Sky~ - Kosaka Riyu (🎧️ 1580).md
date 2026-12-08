@@ -7,9 +7,9 @@ Year: 2007
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kosaka Riyu (🎙️ 700)]]"
+  - "[[Kosaka Riyu (🎙️ 699)]]"
 Genres: []
-ListenInSec: 9042
+ListenInSec: 9305
 Marks: []
 NumberInAlbum: 0
 related:

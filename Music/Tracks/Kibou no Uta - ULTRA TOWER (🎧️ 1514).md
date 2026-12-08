@@ -7,9 +7,9 @@ Year: 2015
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[ULTRA TOWER (🎙️ 761)]]"
+  - "[[ULTRA TOWER (🎙️ 760)]]"
 Genres: []
-ListenInSec: 6282
+ListenInSec: 6592
 Marks: []
 NumberInAlbum: 0
 related:

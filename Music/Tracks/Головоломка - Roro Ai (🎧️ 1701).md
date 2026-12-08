@@ -1,15 +1,15 @@
 ---
 created: 2025-06-06T16:34:50+03:00
 aliases:
-  - "Головоломка"
-  - "Puzzle"
+  - Головоломка
+  - Puzzle
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[Puzzle - Round Table (🎧️ 1903)]]"
 Creators:
-  - "[[Roro Ai (🎙️ 714)]]"
-  - "[[Ryrynoli (🎙️ 715)]]"
+  - "[[Roro Ai (🎙️ 713)]]"
+  - "[[Ryrynoli (🎙️ 714)]]"
 ListenInSec: 740
 NumberInAlbum: 0
 related: []

@@ -1,14 +1,14 @@
 ---
 created: 2025-01-08T23:29:42+03:00
 aliases:
-  - "Munnin's Armoury"
+  - Munnin's Armoury
 Cover: "[[BPM OST.jpg]]"
 Year: 2020
 Album: "[[BPM OST (📀 40)]]"
 CoverOf: ""
 Creators:
-  - "[[Sam Houghton (🎙️ 672)]]"
-  - "[[Joe Collinson (🎙️ 673)]]"
+  - "[[Sam Houghton (🎙️ 671)]]"
+  - "[[Joe Collinson (🎙️ 672)]]"
 Genres: []
 ListenInSec: 224
 Marks:

@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T18:47:55+03:00
 aliases:
-  - "Hyper"
+  - Hyper
 Cover: "[[_No Album Art.jpg]]"
 Year: 2023
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kroi (🎙️ 709)]]"
+  - "[[Kroi (🎙️ 708)]]"
 Genres: []
 ListenInSec: 2785
 Marks: []

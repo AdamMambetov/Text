@@ -1,14 +1,14 @@
 ---
 created: 2024-10-30T19:26:48+03:00
 aliases:
-  - "Get Low"
+  - Get Low
 Cover: "[[Lil Jon & The East Side Boyz - Kings of Crunk.jpg]]"
 Year: 2002
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lil Jon (🎙️ 902)]]"
-  - "[[The East Side Boyz (🎙️ 903)]]"
+  - "[[Lil Jon (🎙️ 901)]]"
+  - "[[The East Side Boyz (🎙️ 902)]]"
 ListenInSec: 414
 NumberInAlbum: 0
 related: []

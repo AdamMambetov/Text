@@ -1,13 +1,13 @@
 ---
 created: 2024-07-21T15:41:40+03:00
 aliases:
-  - "asphyxia (TV Size)"
+  - asphyxia (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2015
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Cö Shu Nie (🎙️ 685)]]"
+  - "[[Cö Shu Nie (🎙️ 684)]]"
 Genres: []
 ListenInSec: 907
 Marks: []

@@ -1,13 +1,13 @@
 ---
 created: 2026-03-20T02:35:59+03:00
 aliases:
-  - "Tabidachi no Hi ni"
+  - Tabidachi no Hi ni
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Conisch (🎙️ 694)]]"
+  - "[[Conisch (🎙️ 693)]]"
 ListenInSec: 1159
 Marks:
   - "[[OST]]"

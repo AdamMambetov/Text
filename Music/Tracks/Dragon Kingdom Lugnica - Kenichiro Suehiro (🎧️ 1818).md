@@ -1,13 +1,13 @@
 ---
 created: 2025-11-14T20:23:54+03:00
 aliases:
-  - "Dragon Kingdom Lugnica"
+  - Dragon Kingdom Lugnica
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 372
 Marks:
   - "[[Anime]]"

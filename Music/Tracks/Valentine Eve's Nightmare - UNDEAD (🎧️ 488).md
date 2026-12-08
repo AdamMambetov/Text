@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T14:02:02+03:00
 aliases:
-  - "Valentine Eve's Nightmare"
+  - Valentine Eve's Nightmare
 Cover: "[[UNDEAD - Valentine Eve's Nightmare.jpg]]"
 Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[UNDEAD (🎙️ 616)]]"
+  - "[[UNDEAD (🎙️ 615)]]"
 ListenInSec: 494
 NumberInAlbum: 0
 related: []

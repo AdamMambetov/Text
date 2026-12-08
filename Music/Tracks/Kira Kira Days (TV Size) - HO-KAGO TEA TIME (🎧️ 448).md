@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T13:28:42+03:00
 aliases:
-  - "Kira Kira Days (TV Size)"
+  - Kira Kira Days (TV Size)
 Cover: "[[HO-KAGO TEA TIME - Kira Kira Days.jpg]]"
 Year: 2010
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[HO-KAGO TEA TIME (🎙️ 580)]]"
+  - "[[HO-KAGO TEA TIME (🎙️ 579)]]"
 ListenInSec: 190
 NumberInAlbum: 0
 related: []

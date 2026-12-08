@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T22:57:55+03:00
 aliases:
-  - "Papers, Please Theme Song"
+  - Papers, Please Theme Song
 Cover: "[[Papers, Please OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lucas Pope (🎙️ 1027)]]"
+  - "[[Lucas Pope (🎙️ 1026)]]"
 ListenInSec: 450
 NumberInAlbum: 0
 related: []

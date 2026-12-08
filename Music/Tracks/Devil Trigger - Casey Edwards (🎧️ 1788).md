@@ -8,8 +8,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Casey Edwards (🎙️ 790)]]"
-ListenInSec: 11171
+  - "[[Casey Edwards (🎙️ 789)]]"
+ListenInSec: 11173
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Devil May Cry 5 OST - Devil Trigger.mp3]]"

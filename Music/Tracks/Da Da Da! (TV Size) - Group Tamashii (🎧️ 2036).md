@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:01:48+03:00
 aliases:
-  - "Da Da Da! (TV Size)"
+  - Da Da Da! (TV Size)
 Cover: "[[Gabriel Tozzi - Beelzebub Opening 1 - HD.jpg]]"
 Year: 2011
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Group Tamashii (🎙️ 1031)]]"
+  - "[[Group Tamashii (🎙️ 1030)]]"
 Genres: []
 ListenInSec: 1356
 Marks: []

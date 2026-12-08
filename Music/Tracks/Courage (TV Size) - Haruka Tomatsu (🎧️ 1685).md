@@ -1,13 +1,13 @@
 ---
 created: 2025-06-03T00:34:33+03:00
 aliases:
-  - "Courage (TV Size)"
+  - Courage (TV Size)
 Cover: "[[Haruka Tomatsu - Courage.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Haruka Tomatsu (🎙️ 684)]]"
+  - "[[Haruka Tomatsu (🎙️ 683)]]"
 Genres: []
 ListenInSec: 1708
 Marks: []

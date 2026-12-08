@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T13:40:34+03:00
 aliases:
-  - "Welcome To The Club"
+  - Welcome To The Club
 Cover: "[[MT NightCore - Welcome To The Club.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[MT NightCore (🎙️ 596)]]"
+  - "[[MT NightCore (🎙️ 595)]]"
 ListenInSec: 292
 NumberInAlbum: 1
 related: []

@@ -1,13 +1,13 @@
 ---
 created: 2026-06-26T15:32:36+03:00
 aliases:
-  - "Tonari Au"
+  - Tonari Au
 Cover: "[[THE ORAL CIGARETTES - Tonari Au.jpg]]"
 Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[THE ORAL CIGARETTES (🎙️ 822)]]"
+  - "[[THE ORAL CIGARETTES (🎙️ 821)]]"
 ListenInSec: 3491
 Marks:
 NumberInAlbum: 0

@@ -8,8 +8,8 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[GYZE (🎙️ 322)]]"
-  - "[[Ettore Rigotti (🎙️ 739)]]"
-ListenInSec: 7165
+  - "[[Ettore Rigotti (🎙️ 738)]]"
+ListenInSec: 7469
 NumberInAlbum: 0
 related: []
 SourceFile: "[[GYZE - HONESTY.mp3]]"

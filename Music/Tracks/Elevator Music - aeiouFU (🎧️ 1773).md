@@ -1,13 +1,13 @@
 ---
 created: 2025-10-28T21:51:42+03:00
 aliases:
-  - "Elevator Music"
+  - Elevator Music
 Cover: "[[aeiouFU - Elevator_Music.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[aeiouFU (🎙️ 995)]]"
+  - "[[aeiouFU (🎙️ 994)]]"
 ListenInSec: 571
 Marks:
   - "[[Meme]]"

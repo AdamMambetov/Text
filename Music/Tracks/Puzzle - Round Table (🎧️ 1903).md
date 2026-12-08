@@ -7,10 +7,10 @@ Year: 2006
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Round Table (🎙️ 802)]]"
-  - "[[Nino (🎙️ 830)]]"
+  - "[[Round Table (🎙️ 801)]]"
+  - "[[Nino (🎙️ 829)]]"
 Genres: []
-ListenInSec: 7579
+ListenInSec: 9189
 Marks: []
 NumberInAlbum: 0
 related: []

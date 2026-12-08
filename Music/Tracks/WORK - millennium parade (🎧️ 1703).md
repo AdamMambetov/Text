@@ -1,13 +1,13 @@
 ---
 created: 2025-06-24T08:45:50+03:00
 aliases:
-  - "WORK"
+  - WORK
 Cover: "[[_No Album Art.jpg]]"
 Year: 2023
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[millennium parade (🎙️ 662)]]"
+  - "[[millennium parade (🎙️ 661)]]"
 Genres: []
 ListenInSec: 4160
 Marks: []

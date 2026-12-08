@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T22:29:01+03:00
 aliases:
-  - "Котлетки с Пюрешкой"
+  - Котлетки с Пюрешкой
 Cover: "[[Enjoykin - Котлетки с Пюрешкой.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Enjoykin (🎙️ 1013)]]"
+  - "[[Enjoykin (🎙️ 1012)]]"
 ListenInSec: 412
 Marks:
   - "[[Mashup]]"

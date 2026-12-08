@@ -1,7 +1,7 @@
 ---
 created: 2022-10-30T13:17:04+03:00
 aliases:
-  - "FriendZoned (osu! ver)"
+  - FriendZoned (osu! ver)
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[S3RL (🎙️ 498)]]"
   - "[[Mixie Moon (🎙️ 499)]]"
-  - "[[MC Offside (🎙️ 905)]]"
+  - "[[MC Offside (🎙️ 904)]]"
 ListenInSec: 512
 NumberInAlbum: 0
 related:

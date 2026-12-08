@@ -1,13 +1,13 @@
 ---
 created: 2024-10-23T15:05:20+03:00
 aliases:
-  - "Everything Black"
+  - Everything Black
 Cover: "[[Everything Black.png]]"
 Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Unlike Pluto (🎙️ 894)]]"
+  - "[[Unlike Pluto (🎙️ 893)]]"
 ListenInSec: 1
 NumberInAlbum: 0
 related: []

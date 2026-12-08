@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T23:17:31+03:00
 aliases:
-  - "Despair"
-  - "Sasori's Theme"
+  - Despair
+  - Sasori's Theme
 Cover: "[[_No Album Art.jpg]]"
 Year: 2007
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yasuharu Takanashi (🎙️ 748)]]"
+  - "[[Yasuharu Takanashi (🎙️ 747)]]"
 Genres: []
 ListenInSec: 1891
 Marks:

@@ -1,14 +1,14 @@
 ---
 created: 2026-09-10T17:51:56+03:00
 aliases:
-  - "In the Mind"
-  - "nounai"
+  - In the Mind
+  - nounai
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
-  - "[[Nankidai (🎙️ 908)]]"
+  - "[[Nankidai (🎙️ 907)]]"
 ListenInSec: 52
 Marks:
   - "[[OST]]"

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Personal Jesus - Depeche Mode (🎧️ 725)]]"
 Creators:
   - "[[RADIO TAPOK (🎙️ 418)]]"
-ListenInSec: 209
+ListenInSec: 413
 NumberInAlbum: 0
 related: []
 source: ""

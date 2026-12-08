@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T23:25:51+03:00
 aliases:
-  - "My Song My Days"
+  - My Song My Days
 Cover: "[[SOLIDEMO with Sakuramen - My Song My Days.jpg]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[SOLIDEMO (🎙️ 1044)]]"
-  - "[[Sakuramen (🎙️ 1045)]]"
+  - "[[SOLIDEMO (🎙️ 1043)]]"
+  - "[[Sakuramen (🎙️ 1044)]]"
 Genres: []
 ListenInSec: 1536
 Marks: []

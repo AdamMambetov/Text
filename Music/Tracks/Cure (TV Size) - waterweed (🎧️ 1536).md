@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T19:08:12+03:00
 aliases:
-  - "Cure (TV Size)"
+  - Cure (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2024
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[waterweed (🎙️ 751)]]"
+  - "[[waterweed (🎙️ 750)]]"
 Genres: []
 ListenInSec: 746
 Marks: []

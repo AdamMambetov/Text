@@ -13,7 +13,7 @@ Creators:
   - "[[cap (🎙️ 19)]]"
   - "[[pyon (🎙️ 20)]]"
   - "[[Sakura Kanae (🎙️ 21)]]"
-ListenInSec: 514
+ListenInSec: 516
 Marks:
   - "[[OST]]"
 NumberInAlbum: 109

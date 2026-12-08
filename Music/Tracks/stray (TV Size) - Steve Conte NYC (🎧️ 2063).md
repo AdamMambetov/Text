@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:22:27+03:00
 aliases:
-  - "stray (TV Size)"
+  - stray (TV Size)
 Cover: "[[jennykiba - Wolf's Rain Opening.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Steve Conte NYC (🎙️ 1043)]]"
+  - "[[Steve Conte NYC (🎙️ 1042)]]"
 Genres: []
 ListenInSec: 2081
 Marks: []

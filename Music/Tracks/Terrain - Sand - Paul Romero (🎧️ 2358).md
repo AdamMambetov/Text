@@ -7,8 +7,8 @@ Year: 2006
 Album: "[[Heroes of Might and Magic V OST (📀 82)]]"
 CoverOf: ""
 Creators:
-  - "[[Paul Romero (🎙️ 770)]]"
-ListenInSec: 626
+  - "[[Paul Romero (🎙️ 769)]]"
+ListenInSec: 760
 Marks:
   - "[[OST]]"
 NumberInAlbum: 67

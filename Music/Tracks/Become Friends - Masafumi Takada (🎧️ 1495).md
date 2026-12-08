@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T17:18:30+03:00
 aliases:
-  - "Become Friends"
+  - Become Friends
 Cover: "[[DANGANRONPA V3 OST WHITE.jpg]]"
 Year: 2017
 Album: "[[DANGANRONPA V3 OST WHITE (📀 44)]]"
 CoverOf: ""
 Creators:
-  - "[[Masafumi Takada (🎙️ 789)]]"
+  - "[[Masafumi Takada (🎙️ 788)]]"
 ListenInSec: 529
 Marks:
   - "[[OST]]"

@@ -1,13 +1,13 @@
 ---
 created: 2023-07-09T19:19:10+03:00
 aliases:
-  - "the WORLD"
+  - the WORLD
 Cover: "[[_No Album Art.jpg]]"
 Year: 2006
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[NIGHTMARE (🎙️ 664)]]"
+  - "[[NIGHTMARE (🎙️ 663)]]"
 Genres: []
 ListenInSec: 5748
 Marks: []

@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T17:59:38+03:00
 aliases:
-  - "The Rubberband Man"
+  - The Rubberband Man
 Cover: "[[The Spinners - The Rubberband Man.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Spinners (🎙️ 935)]]"
+  - "[[The Spinners (🎙️ 934)]]"
 ListenInSec: 450
 Marks:
   - "[[Film]]"

@@ -1,13 +1,13 @@
 ---
 created: 2025-05-04T02:29:30+03:00
 aliases:
-  - "Slipknot's Bizarre Adventure"
+  - Slipknot's Bizarre Adventure
 Cover: "[[_No Album Art.jpg]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Metronome Senpai (🎙️ 961)]]"
+  - "[[Metronome Senpai (🎙️ 960)]]"
 ListenInSec: 297
 Marks:
   - "[[Mashup]]"

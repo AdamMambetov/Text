@@ -1,13 +1,13 @@
 ---
 created: 2022-12-20T10:49:48+03:00
 aliases:
-  - "Notion"
+  - Notion
 Cover: "[[The Rare Occasions - Notion.jpg]]"
 Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Rare Occasions (🎙️ 629)]]"
+  - "[[The Rare Occasions (🎙️ 628)]]"
 ListenInSec: 2263
 NumberInAlbum: 0
 related: []

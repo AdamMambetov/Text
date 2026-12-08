@@ -1,13 +1,13 @@
 ---
 created: 2022-12-20T23:19:08+03:00
 aliases:
-  - "Reflections"
+  - Reflections
 Cover: "[[We Are The In Crowd - Weird Kids.jpg]]"
 Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[We Are The In Crowd (🎙️ 630)]]"
+  - "[[We Are The In Crowd (🎙️ 629)]]"
 ListenInSec: 282
 NumberInAlbum: 0
 related: []

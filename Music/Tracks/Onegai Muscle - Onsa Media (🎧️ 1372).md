@@ -8,9 +8,9 @@ Album: ""
 CoverOf: "[[Onegai Muscle - Fairouz Ai (🎧️ 1670)]]"
 Creators:
   - "[[Onsa Media (🎙️ 399)]]"
-  - "[[Kari (🎙️ 661)]]"
-  - "[[Narea (🎙️ 603)]]"
-ListenInSec: 733
+  - "[[Kari (🎙️ 660)]]"
+  - "[[Narea (🎙️ 602)]]"
+ListenInSec: 951
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/ngJXw214QQw?si=BTMIUXax3Bk9-ejR

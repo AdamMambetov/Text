@@ -1,13 +1,13 @@
 ---
 created: 2025-01-07T20:28:16+03:00
 aliases:
-  - "Whacked Out Conspiracy"
+  - Whacked Out Conspiracy
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[James Dooley (🎙️ 787)]]"
+  - "[[James Dooley (🎙️ 786)]]"
 ListenInSec: 234
 NumberInAlbum: 1
 related: []

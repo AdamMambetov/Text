@@ -1,13 +1,13 @@
 ---
 created: 2026-10-26T13:30:59+03:00
 aliases:
-  - "Подлая еврейская музыка"
+  - Подлая еврейская музыка
 Cover: "[[the right person in the right - подлая еврейская музыка.jpg]]"
 Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[the right person in the right (🎙️ 1094)]]"
+  - "[[the right person in the right (🎙️ 1093)]]"
 ListenInSec: 159
 Marks:
   - "[[Meme]]"

@@ -1,13 +1,13 @@
 ---
 created: 2024-07-21T15:18:28+03:00
 aliases:
-  - "THE HERO!! (TV Size)"
+  - THE HERO!! (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2015
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[JAM Project (🎙️ 774)]]"
+  - "[[JAM Project (🎙️ 773)]]"
 Genres: []
 ListenInSec: 298
 Marks: []

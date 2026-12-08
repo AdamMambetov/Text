@@ -1,13 +1,13 @@
 ---
 created: 2025-06-03T00:19:00+03:00
 aliases:
-  - "Irokousui"
+  - Irokousui
 Cover: "[[Yoh Kamiyama - Irokousui.jpg]]"
 Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yoh Kamiyama (🎙️ 658)]]"
+  - "[[Yoh Kamiyama (🎙️ 657)]]"
 Genres: []
 ListenInSec: 630
 Marks: []

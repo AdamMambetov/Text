@@ -1,13 +1,13 @@
 ---
 created: 2025-11-19T02:30:56+03:00
 aliases:
-  - "Sirius Romaneeconti"
+  - Sirius Romaneeconti
 Cover: "[[ReZero 3 OST.jpg]]"
 Year: 2025
 Album: "[[ReZero 3 OST (📀 48)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 232
 Marks:
   - "[[Anime]]"

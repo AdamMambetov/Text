@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:33:57+03:00
 aliases:
-  - "Konpeki no al Fine"
+  - Konpeki no al Fine
 Cover: "[[eichi's borgar - 【Grand Blue】Konpeki no al Fine ｜ Full Ending【ROM】.jpg]]"
 Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Izu no Kaze (🎙️ 1052)]]"
+  - "[[Izu no Kaze (🎙️ 1051)]]"
 Genres: []
 ListenInSec: 2046
 Marks: []

@@ -1,14 +1,14 @@
 ---
 created: 2022-10-05T13:54:06+03:00
 aliases:
-  - "Burnt Rice"
+  - Burnt Rice
 Cover: "[[Shawn Wasabi + YDG - Burnt Rice (feat YUNG GEMMY).jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Shawn Wasabi (🎙️ 609)]]"
-  - "[[YUNG GEMMY (🎙️ 610)]]"
+  - "[[Shawn Wasabi (🎙️ 608)]]"
+  - "[[YUNG GEMMY (🎙️ 609)]]"
 ListenInSec: 169
 NumberInAlbum: 0
 related: []

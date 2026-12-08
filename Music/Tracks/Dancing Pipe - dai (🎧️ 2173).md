@@ -10,10 +10,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[dai (🎙️ 3)]]"
-ListenInSec: 984
+ListenInSec: 988
 Marks:
   - "[[OST]]"
-NumberInAlbum: 58
+NumberInAlbum: 68
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 068 Dancing Pipe.ogg]]"

@@ -1,13 +1,13 @@
 ---
 created: 2024-01-04T12:15:55+03:00
 aliases:
-  - "Nightfall"
+  - Nightfall
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Xandria (🎙️ 768)]]"
+  - "[[Xandria (🎙️ 767)]]"
 ListenInSec: 238
 NumberInAlbum: 0
 related: []

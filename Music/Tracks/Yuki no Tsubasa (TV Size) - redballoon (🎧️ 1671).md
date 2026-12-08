@@ -1,13 +1,13 @@
 ---
 created: 2025-06-02T23:28:49+03:00
 aliases:
-  - "Yuki no Tsubasa (TV Size)"
+  - Yuki no Tsubasa (TV Size)
 Cover: "[[redballoon - Yuki no Tsubasa (TV Size).jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[redballoon (🎙️ 965)]]"
+  - "[[redballoon (🎙️ 964)]]"
 Genres: []
 ListenInSec: 1501
 Marks: []

@@ -1,15 +1,15 @@
 ---
 created: 2025-10-28T22:03:00+03:00
 aliases:
-  - "Vegeta Pull"
-  - "Rhythm Tweezers"
+  - Vegeta Pull
+  - Rhythm Tweezers
 Cover: "[[Rhythm Tengoku OST.jpg]]"
 Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"
 CoverOf: ""
 Creators:
-  - "[[Masami Yone (🎙️ 981)]]"
-  - "[[Daisuke Shiiba (🎙️ 982)]]"
+  - "[[Masami Yone (🎙️ 980)]]"
+  - "[[Daisuke Shiiba (🎙️ 981)]]"
 ListenInSec: 384
 Marks:
   - "[[OST]]"

@@ -1,14 +1,14 @@
 ---
 created: 2025-01-07T20:24:38+03:00
 aliases:
-  - "LOST IN PARADISE (TV Size)"
+  - LOST IN PARADISE (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[ALI (🎙️ 717)]]"
-  - "[[AKLO (🎙️ 718)]]"
+  - "[[ALI (🎙️ 716)]]"
+  - "[[AKLO (🎙️ 717)]]"
 Genres: []
 ListenInSec: 465
 Marks: []

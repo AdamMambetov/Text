@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[dai (🎙️ 3)]]"
-ListenInSec: 1186
+ListenInSec: 1190
 Marks:
   - "[[OST]]"
-NumberInAlbum: 29
+NumberInAlbum: 35
 related:
   - "[[Witch in Gold (cembalo) - zts (🎧️ 1039)]]"
   - "[[worldend (bp) - zts (🎧️ 1024)]]"

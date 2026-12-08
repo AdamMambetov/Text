@@ -8,9 +8,9 @@ Year: 2005
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kawada Mami (🎙️ 742)]]"
+  - "[[Kawada Mami (🎙️ 741)]]"
 Genres: []
-ListenInSec: 990
+ListenInSec: 1260
 Marks: []
 NumberInAlbum: 0
 related:

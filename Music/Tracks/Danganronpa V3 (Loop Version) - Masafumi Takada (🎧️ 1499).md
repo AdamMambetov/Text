@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T17:22:45+03:00
 aliases:
-  - "Danganronpa V3 (Loop Version)"
+  - Danganronpa V3 (Loop Version)
 Cover: "[[DANGANRONPA V3 OST WHITE.jpg]]"
 Year: 2017
 Album: "[[DANGANRONPA V3 OST WHITE (📀 44)]]"
 CoverOf: ""
 Creators:
-  - "[[Masafumi Takada (🎙️ 789)]]"
+  - "[[Masafumi Takada (🎙️ 788)]]"
 ListenInSec: 704
 Marks:
   - "[[OST]]"

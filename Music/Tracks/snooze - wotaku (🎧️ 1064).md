@@ -1,14 +1,14 @@
 ---
 created: 2024-07-12T16:43:14+03:00
 aliases:
-  - "snooze"
+  - snooze
 Cover: "[[wotaku feat. SHIKI - snooze.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[wotaku (🎙️ 860)]]"
-  - "[[SHIKI (🎙️ 861)]]"
+  - "[[wotaku (🎙️ 859)]]"
+  - "[[SHIKI (🎙️ 860)]]"
 ListenInSec: 273
 NumberInAlbum: 0
 related: []

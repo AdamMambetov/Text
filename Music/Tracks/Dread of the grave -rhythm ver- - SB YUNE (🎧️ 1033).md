@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[SB YUNE (🎙️ 27)]]"
-ListenInSec: 1762
+ListenInSec: 2041
 Marks:
   - "[[OST]]"
-NumberInAlbum: 70
+NumberInAlbum: 84
 related:
   - "[[Dread of the grave - SB YUNE (🎧️ 1010)]]"
 source: ""

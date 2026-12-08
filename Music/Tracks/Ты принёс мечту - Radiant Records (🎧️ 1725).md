@@ -5,7 +5,7 @@ aliases:
   - "Kimi Ga Yume Wo Tsuretekita"
 Cover: "[[Radiant Records - ПЕРЕПУТЬЕ.jpg]]"
 Year: 2017
-Album: "[[ПЕРЕПУТЬЕ — Radiant Records]]"
+Album: "[[ПЕРЕПУТЬЕ (📀 33)]]"
 CoverOf: "[[Kimi ga Yume wo Tsuretekita - Kayano Ai (🎧️ 2381)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
@@ -13,7 +13,7 @@ Creators:
   - "[[Felya (🎙️ 58)]]"
   - "[[Jully (🎙️ 42)]]"
 Genres: []
-ListenInSec: 6006
+ListenInSec: 6265
 Marks: []
 NumberInAlbum: 35
 related: []

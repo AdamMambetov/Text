@@ -1,13 +1,13 @@
 ---
 created: 2026-10-26T13:27:45+03:00
 aliases:
-  - "Shape of You"
+  - Shape of You
 Cover: "[[Ed Sheeran - Shape of You.jpg]]"
 Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Ed Sheeran (🎙️ 1091)]]"
+  - "[[Ed Sheeran (🎙️ 1090)]]"
 ListenInSec: 1556
 NumberInAlbum: 0
 related:

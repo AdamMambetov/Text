@@ -1,14 +1,14 @@
 ---
 created: 2025-09-25T13:03:36+03:00
 aliases:
-  - "B-Side Wins Again (Instrumental)"
-  - "Logo Screen Track"
+  - B-Side Wins Again (Instrumental)
+  - Logo Screen Track
 Cover: "[[Toni's Music Library - Logo Screen Track.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[DJ Spooky (🎙️ 985)]]"
+  - "[[DJ Spooky (🎙️ 984)]]"
 ListenInSec: 31
 NumberInAlbum: 0
 related: []

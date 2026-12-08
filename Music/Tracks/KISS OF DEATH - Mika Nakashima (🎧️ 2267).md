@@ -1,14 +1,14 @@
 ---
 created: 2026-09-22T15:22:26+03:00
 aliases:
-  - "KISS OF DEATH"
+  - KISS OF DEATH
 Cover: "[[Mika Nakashima - Joker.jpg]]"
 Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Mika Nakashima (🎙️ 827)]]"
-  - "[[HYDE (🎙️ 826)]]"
+  - "[[Mika Nakashima (🎙️ 826)]]"
+  - "[[HYDE (🎙️ 825)]]"
 Genres: []
 ListenInSec: 887
 Marks: []

@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T23:31:44+03:00
 aliases:
-  - "Persona 3 Reload - It's Going Down Now"
+  - Persona 3 Reload - It's Going Down Now
 Cover: "[[Persona 3 Reload OST.jpg]]"
 Year: 2024
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Azumi Takahashi (🎙️ 1049)]]"
-  - "[[Lotus Juice (🎙️ 1050)]]"
+  - "[[Azumi Takahashi (🎙️ 1048)]]"
+  - "[[Lotus Juice (🎙️ 1049)]]"
 Genres: []
 ListenInSec: 3643
 Marks:

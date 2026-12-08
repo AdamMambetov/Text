@@ -1,15 +1,15 @@
 ---
 created: 2025-01-07T19:57:32+03:00
 aliases:
-  - "Adelaide Parade"
+  - Adelaide Parade
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 916)]]"
-  - "[[Colin Dean (🎙️ 923)]]"
-  - "[[Elijah Wood (🎙️ 924)]]"
+  - "[[The Blasting Company (🎙️ 915)]]"
+  - "[[Colin Dean (🎙️ 922)]]"
+  - "[[Elijah Wood (🎙️ 923)]]"
 ListenInSec: 385
 NumberInAlbum: 0
 related: []

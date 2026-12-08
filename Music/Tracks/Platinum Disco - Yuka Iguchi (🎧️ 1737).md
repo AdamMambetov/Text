@@ -1,13 +1,13 @@
 ---
 created: 2025-08-01T15:09:54+03:00
 aliases:
-  - "Platinum Disco"
+  - Platinum Disco
 Cover: "[[Yuka Iguchi - Platinum Disco.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yuka Iguchi (🎙️ 671)]]"
+  - "[[Yuka Iguchi (🎙️ 670)]]"
 Genres: []
 ListenInSec: 3618
 Marks:

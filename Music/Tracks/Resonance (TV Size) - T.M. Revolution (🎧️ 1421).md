@@ -1,13 +1,13 @@
 ---
 created: 2025-01-07T21:01:16+03:00
 aliases:
-  - "Resonance (TV Size)"
+  - Resonance (TV Size)
 Cover: "[[Soul Eater OST.jpg]]"
 Year: 2008
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[T.M. Revolution (🎙️ 804)]]"
+  - "[[T.M. Revolution (🎙️ 803)]]"
 Genres: []
 ListenInSec: 736
 Marks: []

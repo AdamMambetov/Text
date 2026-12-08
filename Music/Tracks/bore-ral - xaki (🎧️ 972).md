@@ -8,7 +8,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 10754
+ListenInSec: 10773
 Marks:
   - "[[OST]]"
 NumberInAlbum: 168

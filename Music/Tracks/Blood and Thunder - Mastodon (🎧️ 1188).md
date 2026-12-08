@@ -1,13 +1,13 @@
 ---
 created: 2024-10-13T22:24:36+03:00
 aliases:
-  - "Blood and Thunder"
+  - Blood and Thunder
 Cover: "[[Mastodon - Leviathan.jpg]]"
 Year: 2004
 Album: "[[Leviathan]]"
 CoverOf: ""
 Creators:
-  - "[[Mastodon (🎙️ 875)]]"
+  - "[[Mastodon (🎙️ 874)]]"
 ListenInSec: 812
 NumberInAlbum: 1
 related: []

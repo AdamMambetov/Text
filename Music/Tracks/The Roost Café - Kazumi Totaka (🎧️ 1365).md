@@ -1,15 +1,15 @@
 ---
 created: 2024-12-12T21:09:01+03:00
 aliases:
-  - "The Roost Café"
+  - The Roost Café
 Cover: "[[Animal Crossing. New Leaf OST.jpg]]"
 Year: 2022
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kazumi Totaka (🎙️ 909)]]"
-  - "[[Manaka Kataoka (🎙️ 910)]]"
-  - "[[Atsuku Asahi (🎙️ 911)]]"
+  - "[[Kazumi Totaka (🎙️ 908)]]"
+  - "[[Manaka Kataoka (🎙️ 909)]]"
+  - "[[Atsuku Asahi (🎙️ 910)]]"
 ListenInSec: 1026
 Marks:
   - "[[Game]]"

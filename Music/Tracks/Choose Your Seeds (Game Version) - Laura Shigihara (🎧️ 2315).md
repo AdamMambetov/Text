@@ -1,13 +1,13 @@
 ---
 created: 2026-11-10T22:58:00+03:00
 aliases:
-  - "Choose Your Seeds (Game Version)"
+  - Choose Your Seeds (Game Version)
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"
 CoverOf: ""
 Creators:
-  - "[[Laura Shigihara (🎙️ 1025)]]"
+  - "[[Laura Shigihara (🎙️ 1024)]]"
 ListenInSec: 157
 Marks:
   - "[[OST]]"

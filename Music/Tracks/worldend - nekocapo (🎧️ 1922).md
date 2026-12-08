@@ -1,13 +1,13 @@
 ---
 created: 2026-06-01T14:14:05+03:00
 aliases:
-  - "worldend"
+  - worldend
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2017
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"
 CoverOf: "[[Worldend - dai (🎧️ 987)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1006)]]"
+  - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
 ListenInSec: 717
 Marks: []

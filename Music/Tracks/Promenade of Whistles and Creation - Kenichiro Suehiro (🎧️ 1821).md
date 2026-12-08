@@ -1,13 +1,13 @@
 ---
 created: 2025-11-19T01:04:36+03:00
 aliases:
-  - "Promenade of Whistles and Creation"
+  - Promenade of Whistles and Creation
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 1465
 Marks:
   - "[[Anime]]"

@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T23:25:24+03:00
 aliases:
-  - "INERTIA (TV Size)"
+  - INERTIA (TV Size)
 Cover: "[[To Be Hero X OST - INTERTIA (TV Size).jpg]]"
 Year: 2025
 Album: ""
 CoverOf: ""
 Creators:
   - "[[Hiroyuki Sawano (🎙️ 326)]]"
-  - "[[Rei (🎙️ 807)]]"
+  - "[[Rei (🎙️ 806)]]"
 Genres: []
 ListenInSec: 1688
 Marks: []

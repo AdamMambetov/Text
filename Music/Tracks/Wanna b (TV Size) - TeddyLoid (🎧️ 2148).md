@@ -1,13 +1,13 @@
 ---
 created: 2026-09-10T15:44:41+03:00
 aliases:
-  - "Wanna b (TV Size)"
+  - Wanna b (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2025
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[TeddyLoid (🎙️ 1064)]]"
+  - "[[TeddyLoid (🎙️ 1063)]]"
 ListenInSec: 610
 Marks:
 NumberInAlbum: 0

@@ -1,13 +1,13 @@
 ---
 created: 2025-06-02T23:50:10+03:00
 aliases:
-  - "Asayake to Nettaigyo (TV Size)"
+  - Asayake to Nettaigyo (TV Size)
 Cover: "[[Boku no Lyric no Bouyomi - Asayake to Nettaigyo (TV Size).jpg]]"
 Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Boku no Lyric no Bouyomi (🎙️ 637)]]"
+  - "[[Boku no Lyric no Bouyomi (🎙️ 636)]]"
 Genres: []
 ListenInSec: 778
 Marks: []

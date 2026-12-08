@@ -1,14 +1,14 @@
 ---
 created: 2025-01-07T18:46:55+03:00
 aliases:
-  - "Kuusou Mesorogiwi"
+  - Kuusou Mesorogiwi
 Cover: "[[PelleK & Raon Lee - Mirai Nikki.png]]"
 Year: 2015
 Album: ""
 CoverOf: "[[Kuusou Mesorogiwi - Yousei Teikoku (🎧️ 637)]]"
 Creators:
-  - "[[PelleK (🎙️ 710)]]"
-  - "[[Raon Lee (🎙️ 711)]]"
+  - "[[PelleK (🎙️ 709)]]"
+  - "[[Raon Lee (🎙️ 710)]]"
 ListenInSec: 579
 NumberInAlbum: 0
 related: []

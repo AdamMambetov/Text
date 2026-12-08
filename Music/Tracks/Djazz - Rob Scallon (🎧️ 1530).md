@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T18:42:52+03:00
 aliases:
-  - "Djazz"
+  - Djazz
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Rob Scallon (🎙️ 753)]]"
+  - "[[Rob Scallon (🎙️ 752)]]"
 Genres:
   - "[[Jazz]]"
 ListenInSec: 552

@@ -1,13 +1,13 @@
 ---
 created: 2023-09-29T16:23:52+03:00
 aliases:
-  - "Innocently Annoying"
+  - Innocently Annoying
 Cover: "[[Elysewood - Innocently Annoying.jpg]]"
 Year: 2022
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Elysewood (🎙️ 844)]]"
+  - "[[Elysewood (🎙️ 843)]]"
 ListenInSec: 204
 NumberInAlbum: 0
 related: []

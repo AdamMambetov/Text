@@ -1,13 +1,13 @@
 ---
 created: 2024-06-14T18:43:50+03:00
 aliases:
-  - "Trip -innocent of D-"
+  - Trip -innocent of D-
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[Trip -innocent of D- - Larval Stage Planning (🎧️ 621)]]"
 Creators:
-  - "[[Roro Ai (🎙️ 714)]]"
+  - "[[Roro Ai (🎙️ 713)]]"
   - "[[Marie Bibika (🎙️ 371)]]"
 ListenInSec: 1048
 NumberInAlbum: 0

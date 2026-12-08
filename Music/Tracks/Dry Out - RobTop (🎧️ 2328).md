@@ -1,13 +1,13 @@
 ---
 created: 2026-11-12T17:46:06+03:00
 aliases:
-  - "Dry Out"
+  - Dry Out
 Cover: "[[Geometry Dash OST.png]]"
 Year: 2013
 Album: "[[Geometry Dash OST (📀 86)]]"
 CoverOf: ""
 Creators:
-  - "[[RobTop (🎙️ 1105)]]"
+  - "[[RobTop (🎙️ 1104)]]"
 ListenInSec: 201
 Marks:
   - "[[OST]]"

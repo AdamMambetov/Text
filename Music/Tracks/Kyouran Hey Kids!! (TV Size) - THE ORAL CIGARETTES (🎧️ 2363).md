@@ -7,9 +7,9 @@ Year: 2015
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[THE ORAL CIGARETTES (🎙️ 822)]]"
+  - "[[THE ORAL CIGARETTES (🎙️ 821)]]"
 Genres: []
-ListenInSec: 2040
+ListenInSec: 2129
 Marks: []
 NumberInAlbum: 0
 related:

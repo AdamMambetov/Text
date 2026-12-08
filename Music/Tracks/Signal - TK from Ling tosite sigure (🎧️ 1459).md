@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T01:05:16+03:00
 aliases:
-  - "Signal"
+  - Signal
 Cover: "[[_No Album Art.jpg]]"
 Year: 2016
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[TK from Ling tosite sigure (🎙️ 654)]]"
+  - "[[TK from Ling tosite sigure (🎙️ 653)]]"
 Genres: []
 ListenInSec: 1624
 Marks: []

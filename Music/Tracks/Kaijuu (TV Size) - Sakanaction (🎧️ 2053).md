@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:14:30+03:00
 aliases:
-  - "Kaijuu (TV Size)"
+  - Kaijuu (TV Size)
 Cover: "[[Sakanaction - Kaijuu (TV Size).jpg]]"
 Year: 2024
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sakanaction (🎙️ 809)]]"
+  - "[[Sakanaction (🎙️ 808)]]"
 Genres: []
 ListenInSec: 3125
 Marks: []

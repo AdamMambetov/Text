@@ -1,13 +1,13 @@
 ---
 created: 2025-10-28T20:33:04+03:00
 aliases:
-  - "Ruler (TV Size)"
+  - Ruler (TV Size)
 Cover: "[[Mayu Maeshima - Ruler.jpg]]"
 Year: 2025
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Mayu Maeshima (🎙️ 678)]]"
+  - "[[Mayu Maeshima (🎙️ 677)]]"
 Genres: []
 ListenInSec: 1159
 Marks: []

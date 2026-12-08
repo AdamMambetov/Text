@@ -10,7 +10,7 @@ CoverOf: "[[Tsukiakari No Michishirube - Stereopony (🎧️ 582)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Nanami (🎙️ 41)]]"
-ListenInSec: 242
+ListenInSec: 478
 NumberInAlbum: 4
 related: []
 source: ""

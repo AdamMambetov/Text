@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[pre-holder (🎙️ 5)]]"
-ListenInSec: 1108
+ListenInSec: 1114
 Marks:
   - "[[OST]]"
-NumberInAlbum: 77
+NumberInAlbum: 94
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 088 F-стиль.ogg]]"

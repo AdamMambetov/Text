@@ -1,13 +1,13 @@
 ---
 created: 2025-06-03T00:34:30+03:00
 aliases:
-  - "Courage"
+  - Courage
 Cover: "[[Haruka Tomatsu - Courage.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Haruka Tomatsu (🎙️ 684)]]"
+  - "[[Haruka Tomatsu (🎙️ 683)]]"
 Genres: []
 ListenInSec: 3844
 Marks: []

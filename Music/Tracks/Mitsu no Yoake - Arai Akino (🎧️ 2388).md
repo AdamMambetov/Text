@@ -7,9 +7,9 @@ Year: 2009
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Arai Akino (🎙️ 1111)]]"
+  - "[[Arai Akino (🎙️ 1110)]]"
 Genres: []
-ListenInSec: 387
+ListenInSec: 1535
 Marks: []
 NumberInAlbum: 0
 related:
@@ -17,8 +17,8 @@ related:
 source: ""
 SourceFile: "[[Arai Akino - Mitsu no Yoake.opus]]"
 sources:
-  - "[[Spice and Wolf (🇯🇵📺 386)|Spice and Wolf|opening:2]]"
   - "[[Spice and Wolf 2 (🇯🇵📺 387)|Spice and Wolf 2|opening:1]]"
+  - "[[Spice and Wolf (🇯🇵📺 386)|Spice and Wolf|opening:2]]"
 ---
 
 # Mitsu no Yoake

@@ -1,13 +1,13 @@
 ---
 created: 2025-11-19T01:52:04+03:00
 aliases:
-  - "Otto Suwen"
+  - Otto Suwen
 Cover: "[[ReZero 2 OST 2.jpg]]"
 Year: 2021
 Album: "[[ReZero 2 OST 2 (📀 42)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 197
 Marks:
   - "[[Anime]]"

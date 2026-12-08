@@ -1,26 +1,24 @@
 ---
 created: 2026-06-11T23:07:21+03:00
 aliases:
-  - "Katayoku no Tori (TV Size)"
-  - "Птица с одним крылом"
-  - "Umineko no Naku Koro ni OP 1"
-  - "Когда плачут чайки OP 1"
+  - Katayoku no Tori (TV Size)
+  - Птица с одним крылом
 Cover: "[[Free Flight - Katayoku no Tori (TV Size).jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[Katayoku no Tori (TV Size) - Shikata Akiko (🎧️ 2393)]]"
 Creators:
-  - "[[Free Flight (🎙️ 833)]]"
-  - "[[Delvirta (🎙️ 834)]]"
-ListenInSec: 1474
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+  - "[[Free Flight (🎙️ 832)]]"
+  - "[[Delvirta (🎙️ 833)]]"
+ListenInSec: 1507
+Marks: []
 NumberInAlbum: 0
 related:
   - "[[Katayoku no Tori - Free Flight (🎧️ 2043)]]"
 source: ""
 SourceFile: "[[Free Flight - Katayoku no Tori (TV Size).mp3]]"
+Genres: []
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

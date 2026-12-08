@@ -1,13 +1,13 @@
 ---
 created: 2025-11-19T02:35:12+03:00
 aliases:
-  - "Operation to recapture"
+  - Operation to recapture
 Cover: "[[ReZero 3 OST.jpg]]"
 Year: 2025
 Album: "[[ReZero 3 OST (📀 48)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 520
 Marks:
   - "[[Anime]]"

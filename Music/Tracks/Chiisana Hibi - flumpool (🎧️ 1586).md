@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T22:30:53+03:00
 aliases:
-  - "Chiisana Hibi"
+  - Chiisana Hibi
 Cover: "[[_No Album Art.jpg]]"
 Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[flumpool (🎙️ 943)]]"
+  - "[[flumpool (🎙️ 942)]]"
 Genres: []
 ListenInSec: 1160
 Marks: []

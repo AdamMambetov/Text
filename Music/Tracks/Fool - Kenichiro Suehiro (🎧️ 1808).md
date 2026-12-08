@@ -1,13 +1,13 @@
 ---
 created: 2025-11-14T12:03:16+03:00
 aliases:
-  - "Fool"
+  - Fool
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 671
 Marks:
   - "[[Anime]]"

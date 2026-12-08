@@ -1,13 +1,13 @@
 ---
 created: 2024-01-04T12:14:20+03:00
 aliases:
-  - "Savior"
+  - Savior
 Cover: "[[_No Album Art.jpg]]"
 Year: 2009
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Rise Against (🎙️ 766)]]"
+  - "[[Rise Against (🎙️ 765)]]"
 ListenInSec: 409
 NumberInAlbum: 0
 related: []

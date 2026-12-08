@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T22:48:38+03:00
 aliases:
-  - "Zombies on Your Lawn (YT Version)"
-  - "Plants vs. Zombies Ending Credits Song"
+  - Zombies on Your Lawn (YT Version)
+  - Plants vs. Zombies Ending Credits Song
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Laura Shigihara (🎙️ 1025)]]"
+  - "[[Laura Shigihara (🎙️ 1024)]]"
 ListenInSec: 522
 NumberInAlbum: 0
 related: []

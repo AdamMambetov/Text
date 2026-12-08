@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[zts (🎙️ 15)]]"
-ListenInSec: 2167
+ListenInSec: 2169
 Marks:
   - "[[OST]]"
-NumberInAlbum: 125
+NumberInAlbum: 157
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 157 Освободившийся освободитель.ogg]]"

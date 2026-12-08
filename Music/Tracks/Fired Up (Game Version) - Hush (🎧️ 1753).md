@@ -1,13 +1,13 @@
 ---
 created: 2025-09-25T13:10:14+03:00
 aliases:
-  - "Fired Up (Game Version)"
+  - Fired Up (Game Version)
 Cover: "[[Toni's Music Library - Skinnyman (Game Version) (Clean).jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hush (🎙️ 896)]]"
+  - "[[Hush (🎙️ 895)]]"
 ListenInSec: 297
 NumberInAlbum: 0
 related:

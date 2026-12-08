@@ -1,13 +1,13 @@
 ---
 created: 2024-07-21T15:46:40+03:00
 aliases:
-  - "JUSTadICE (TV Size)"
+  - JUSTadICE (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Oomori Seiko (🎙️ 818)]]"
+  - "[[Oomori Seiko (🎙️ 817)]]"
 Genres: []
 ListenInSec: 1955
 Marks: []

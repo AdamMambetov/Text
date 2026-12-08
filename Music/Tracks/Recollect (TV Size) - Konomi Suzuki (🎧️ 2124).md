@@ -1,14 +1,14 @@
 ---
 created: 2026-07-18T00:24:51+03:00
 aliases:
-  - "Recollect (TV Size)"
+  - Recollect (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2026
 Album: ""
 CoverOf: ""
 Creators:
   - "[[Konomi Suzuki (🎙️ 350)]]"
-  - "[[Ashnikko (🎙️ 814)]]"
+  - "[[Ashnikko (🎙️ 813)]]"
 Genres: []
 ListenInSec: 2562
 Marks: []

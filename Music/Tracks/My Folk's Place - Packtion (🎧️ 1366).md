@@ -1,13 +1,13 @@
 ---
 created: 2024-12-12T21:10:50+03:00
 aliases:
-  - "My Folk's Place"
+  - My Folk's Place
 Cover: "[[_No Album Art.jpg]]"
 Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Packtion (🎙️ 912)]]"
+  - "[[Packtion (🎙️ 911)]]"
 ListenInSec: 814
 NumberInAlbum: 0
 related: []

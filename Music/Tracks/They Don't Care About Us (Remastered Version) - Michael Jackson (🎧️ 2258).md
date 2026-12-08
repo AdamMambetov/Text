@@ -1,13 +1,13 @@
 ---
 created: 2026-09-22T15:22:17+03:00
 aliases:
-  - "They Don't Care About Us (Remastered Version)"
+  - They Don't Care About Us (Remastered Version)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2009
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Michael Jackson (🎙️ 1081)]]"
+  - "[[Michael Jackson (🎙️ 1080)]]"
 ListenInSec: 302
 NumberInAlbum: 0
 related: []

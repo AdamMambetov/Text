@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T13:16:20+03:00
 aliases:
-  - "Teiketsu Bolt"
+  - Teiketsu Bolt
 Cover: "[[Zutto Mayonaka de Ii no ni - Teiketsu Bolt.png]]"
 Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Zutto Mayonaka de Ii no ni (🎙️ 574)]]"
+  - "[[Zutto Mayonaka de Ii no ni (🎙️ 573)]]"
 ListenInSec: 219
 NumberInAlbum: 0
 related: []

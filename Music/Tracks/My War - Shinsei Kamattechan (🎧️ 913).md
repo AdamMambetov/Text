@@ -1,13 +1,13 @@
 ---
 created: 2024-01-04T12:16:10+03:00
 aliases:
-  - "My War"
+  - My War
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Shinsei Kamattechan (🎙️ 650)]]"
+  - "[[Shinsei Kamattechan (🎙️ 649)]]"
 Genres: []
 ListenInSec: 1234
 Marks: []

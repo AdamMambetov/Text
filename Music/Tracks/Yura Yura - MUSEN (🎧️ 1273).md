@@ -1,17 +1,17 @@
 ---
 created: 2024-10-23T14:05:52+03:00
 aliases:
-  - "Yura Yura"
-  - "Naruto OP 9"
-  - "Наруто OP 9"
+  - Yura Yura
+  - Naruto OP 9
+  - Наруто OP 9
 Cover: "[[_No Album Art.jpg]]"
 Year: 2023
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[MUSEN (🎙️ 722)]]"
-  - "[[ASMO (🎙️ 721)]]"
-  - "[[Silentium (🎙️ 723)]]"
+  - "[[MUSEN (🎙️ 721)]]"
+  - "[[ASMO (🎙️ 720)]]"
+  - "[[Silentium (🎙️ 722)]]"
 ListenInSec: 971
 Marks:
   - "[[Anime]]"

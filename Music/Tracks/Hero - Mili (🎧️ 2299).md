@@ -7,9 +7,9 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Mili (🎙️ 698)]]"
+  - "[[Mili (🎙️ 697)]]"
 Genres: []
-ListenInSec: 11945
+ListenInSec: 12370
 Marks:
   - "[[Anime]]"
   - "[[Game]]"

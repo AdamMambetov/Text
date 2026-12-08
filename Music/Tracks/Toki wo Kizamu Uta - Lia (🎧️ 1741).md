@@ -1,13 +1,13 @@
 ---
 created: 2025-08-01T15:36:36+03:00
 aliases:
-  - "Toki wo Kizamu Uta"
+  - Toki wo Kizamu Uta
 Cover: "[[Lia - Toki wo Kizamu Uta.jpg]]"
 Year: 2008
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lia (🎙️ 655)]]"
+  - "[[Lia (🎙️ 654)]]"
 Genres: []
 ListenInSec: 4800
 Marks: []

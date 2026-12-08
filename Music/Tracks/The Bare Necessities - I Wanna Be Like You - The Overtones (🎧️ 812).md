@@ -1,13 +1,13 @@
 ---
 created: 2023-09-29T16:26:58+03:00
 aliases:
-  - "The Bare Necessities / I Wanna Be Like You"
+  - The Bare Necessities / I Wanna Be Like You
 Cover: "[[The Overtones - Saturday Night at the Movies.jpg]]"
 Year: 2013
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Overtones (🎙️ 852)]]"
+  - "[[The Overtones (🎙️ 851)]]"
 Genres:
   - "[[Jazz]]"
 ListenInSec: 228

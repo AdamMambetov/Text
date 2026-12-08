@@ -1,13 +1,13 @@
 ---
 created: 2025-05-04T02:22:33+03:00
 aliases:
-  - "Eromanga Slipknot"
+  - Eromanga Slipknot
 Cover: "[[Usolie Records - Eromanga Slipknot (Hitorigoto, Psychosocial Mashup).jpg]]"
 Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Usolie Records (🎙️ 959)]]"
+  - "[[Usolie Records (🎙️ 958)]]"
 ListenInSec: 1193
 Marks:
   - "[[Mashup]]"

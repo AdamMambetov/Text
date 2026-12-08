@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T22:31:44+03:00
 aliases:
-  - "last cross"
+  - last cross
 Cover: "[[Masami Mitsuoka - last cross.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Masami Mitsuoka (🎙️ 796)]]"
+  - "[[Masami Mitsuoka (🎙️ 795)]]"
 Genres: []
 ListenInSec: 1531
 Marks: []

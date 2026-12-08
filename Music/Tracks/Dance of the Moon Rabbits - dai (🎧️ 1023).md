@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[dai (🎙️ 3)]]"
-ListenInSec: 2731
+ListenInSec: 2760
 Marks:
   - "[[OST]]"
-NumberInAlbum: 63
+NumberInAlbum: 74
 related: []
 SourceFile: "[[Umineko no Naku Koro ni OST - 074 Танец лунных кроликов.ogg]]"
 ---

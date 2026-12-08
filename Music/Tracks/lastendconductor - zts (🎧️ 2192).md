@@ -9,7 +9,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[zts (🎙️ 15)]]"
-ListenInSec: 1003
+ListenInSec: 1013
 Marks:
   - "[[OST]]"
 NumberInAlbum: 194

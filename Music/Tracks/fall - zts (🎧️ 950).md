@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[zts (🎙️ 15)]]"
-ListenInSec: 1119
+ListenInSec: 1127
 Marks:
   - "[[OST]]"
-NumberInAlbum: 134
+NumberInAlbum: 167
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 167 Осень.ogg]]"

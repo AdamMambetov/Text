@@ -1,13 +1,13 @@
 ---
 created: 2022-05-02T03:44:14+03:00
 aliases:
-  - "Way Too Deep"
+  - Way Too Deep
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: "[[Monstercat 022 - Contact]]"
 CoverOf: ""
 Creators:
-  - "[[Grabbitz (🎙️ 565)]]"
+  - "[[Grabbitz (🎙️ 564)]]"
 ListenInSec: 1879
 NumberInAlbum: 23
 related: []

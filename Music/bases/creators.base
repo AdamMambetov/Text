@@ -27,7 +27,7 @@ views:
       - property: ListenInSec
         direction: ASC
     columnSize:
-      note.ListenInSec: 69
+      note.ListenInSec: 131
   - type: table
     name: View 2
     order:

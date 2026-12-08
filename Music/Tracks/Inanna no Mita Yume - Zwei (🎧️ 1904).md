@@ -1,13 +1,13 @@
 ---
 created: 2026-06-01T13:54:30+03:00
 aliases:
-  - "Inanna no Mita Yume"
+  - Inanna no Mita Yume
 Cover: "[[Zwei - Inanna no Mita Yume.jpg]]"
 Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Zwei (🎙️ 835)]]"
+  - "[[Zwei (🎙️ 834)]]"
 ListenInSec: 1380
 NumberInAlbum: 0
 related:

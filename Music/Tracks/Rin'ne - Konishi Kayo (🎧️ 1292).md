@@ -1,13 +1,13 @@
 ---
 created: 2024-10-23T14:52:32+03:00
 aliases:
-  - "Rin'ne"
+  - Rin'ne
 Cover: "[[Elfen Lied OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Konishi Kayo (🎙️ 892)]]"
+  - "[[Konishi Kayo (🎙️ 891)]]"
 Genres: []
 ListenInSec: 201
 Marks:

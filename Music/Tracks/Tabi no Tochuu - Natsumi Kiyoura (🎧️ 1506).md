@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T17:44:04+03:00
 aliases:
-  - "Tabi no Tochuu"
+  - Tabi no Tochuu
 Cover: "[[_No Album Art.jpg]]"
 Year: 2008
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Natsumi Kiyoura (🎙️ 773)]]"
+  - "[[Natsumi Kiyoura (🎙️ 772)]]"
 Genres: []
 ListenInSec: 4951
 Marks: []

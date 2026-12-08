@@ -1,13 +1,13 @@
 ---
 created: 2026-09-10T17:22:32+03:00
 aliases:
-  - "Your Turn To Die OST"
-  - "YTTD OST"
-  - "Kimi ga Shine OST"
+  - Your Turn To Die OST
+  - YTTD OST
+  - Kimi ga Shine OST
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Creators:
-  - "[[Nankidai (🎙️ 908)]]"
+  - "[[Nankidai (🎙️ 907)]]"
 source: https://yourturntodie.fandom.com/wiki/Soundtrack
 tracklist:
   - "[[Your Turn to Go - Nankidai (🎧️ 1362)]]"

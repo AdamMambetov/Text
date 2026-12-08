@@ -1,13 +1,13 @@
 ---
 created: 2026-10-26T13:35:14+03:00
 aliases:
-  - "Sneaky Snitch"
+  - Sneaky Snitch
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kevin McLeod (🎙️ 1095)]]"
+  - "[[Kevin McLeod (🎙️ 1094)]]"
 ListenInSec: 277
 NumberInAlbum: 0
 related: []

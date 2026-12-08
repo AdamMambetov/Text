@@ -1,13 +1,13 @@
 ---
 created: 2025-01-07T19:49:23+03:00
 aliases:
-  - "Call of the Witch"
+  - Call of the Witch
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 1611
 Marks:
   - "[[Anime]]"

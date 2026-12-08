@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T13:38:50+03:00
 aliases:
-  - "Monster (DotEXE Dubstep Remix)"
+  - Monster (DotEXE Dubstep Remix)
 Cover: "[[Meg & Dia - Monster (DotEXE Dubstep Remix).jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Meg & Dia (🎙️ 595)]]"
+  - "[[Meg & Dia (🎙️ 594)]]"
 ListenInSec: 257
 Marks:
   - "[[Remix]]"

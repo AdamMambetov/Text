@@ -1,13 +1,13 @@
 ---
 created: 2026-06-23T14:03:43+03:00
 aliases:
-  - "Uniform Gathering"
+  - Uniform Gathering
 Cover: "[[Classroom of the Elite 2-3 OST.jpg]]"
 Year: 2024
 Album: "[[Classroom of the Elite 2-3 OST (📀 69)]]"
 CoverOf: ""
 Creators:
-  - "[[Kana Hashiguchi (🎙️ 1060)]]"
+  - "[[Kana Hashiguchi (🎙️ 1059)]]"
 ListenInSec: 367
 Marks:
   - "[[Anime]]"

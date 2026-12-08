@@ -1,13 +1,13 @@
 ---
 created: 2025-11-14T20:18:02+03:00
 aliases:
-  - "Takt of Heroes -Origin-"
+  - Takt of Heroes -Origin-
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 360
 Marks:
   - "[[Anime]]"

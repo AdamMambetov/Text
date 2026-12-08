@@ -1,14 +1,14 @@
 ---
 created: 2026-09-10T17:51:41+03:00
 aliases:
-  - "Cardiogram Third Peak"
-  - "sin13"
+  - Cardiogram Third Peak
+  - sin13
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
-  - "[[Nankidai (🎙️ 908)]]"
+  - "[[Nankidai (🎙️ 907)]]"
 ListenInSec: 3240
 Marks:
   - "[[OST]]"

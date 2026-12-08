@@ -1,13 +1,13 @@
 ---
 created: 2026-06-12T00:05:48+03:00
 aliases:
-  - "Shounen Shoujo (TV Size)"
+  - Shounen Shoujo (TV Size)
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[GING NANG BOYS (🎙️ 667)]]"
+  - "[[GING NANG BOYS (🎙️ 666)]]"
 Genres: []
 ListenInSec: 1922
 Marks: []

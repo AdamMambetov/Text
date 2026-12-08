@@ -1,15 +1,15 @@
 ---
 created: 2026-09-22T15:22:22+03:00
 aliases:
-  - "Pizza Theme"
-  - "Finiculi"
+  - Pizza Theme
+  - Finiculi
 Cover: "[[Spider-Man 2 The Game OST.jpg]]"
 Year: 2004
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Michael McCuistion (🎙️ 1079)]]"
-  - "[[Lolita Ritmanis (🎙️ 1080)]]"
+  - "[[Michael McCuistion (🎙️ 1078)]]"
+  - "[[Lolita Ritmanis (🎙️ 1079)]]"
 ListenInSec: 3292
 Marks:
   - "[[Game]]"

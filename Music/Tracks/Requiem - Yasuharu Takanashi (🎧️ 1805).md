@@ -1,13 +1,13 @@
 ---
 created: 2025-11-14T03:57:52+03:00
 aliases:
-  - "Requiem"
+  - Requiem
 Cover: "[[Shiki OST.jpg]]"
 Year: 2011
 Album: "[[Shiki OST (📀 1)]]"
 CoverOf: ""
 Creators:
-  - "[[Yasuharu Takanashi (🎙️ 748)]]"
+  - "[[Yasuharu Takanashi (🎙️ 747)]]"
 ListenInSec: 1503
 Marks:
   - "[[Anime]]"

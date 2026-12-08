@@ -1,13 +1,13 @@
 ---
 created: 2026-09-10T17:52:23+03:00
 aliases:
-  - "Tengoku"
+  - Tengoku
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
-  - "[[Nankidai (🎙️ 908)]]"
+  - "[[Nankidai (🎙️ 907)]]"
 ListenInSec: 336
 Marks:
   - "[[OST]]"

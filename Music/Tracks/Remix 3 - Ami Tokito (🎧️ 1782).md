@@ -1,15 +1,15 @@
 ---
 created: 2025-10-28T22:34:36+03:00
 aliases:
-  - "Remix 3"
-  - "Honey Sweet Angel of Love"
+  - Remix 3
+  - Honey Sweet Angel of Love
 Cover: "[[Rhythm Tengoku OST.jpg]]"
 Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"
 CoverOf: ""
 Creators:
-  - "[[Ami Tokito (🎙️ 997)]]"
-  - "[[Tsunku (🎙️ 980)]]"
+  - "[[Ami Tokito (🎙️ 996)]]"
+  - "[[Tsunku (🎙️ 979)]]"
 ListenInSec: 887
 Marks:
   - "[[OST]]"

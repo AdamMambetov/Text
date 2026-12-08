@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T23:32:43+03:00
 aliases:
-  - "Лейтенант Смайли - Дерзкий Коп"
+  - Лейтенант Смайли - Дерзкий Коп
 Cover: "[[EJ Movies - Лейтенант Смайли - Дерзкий Коп.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[EJ Movies (🎙️ 1051)]]"
-  - "[[HellYeahPlay (🎙️ 869)]]"
+  - "[[EJ Movies (🎙️ 1050)]]"
+  - "[[HellYeahPlay (🎙️ 868)]]"
 ListenInSec: 283
 Marks:
   - "[[Series]]"

@@ -1,13 +1,13 @@
 ---
 created: 2025-07-14T23:07:24+03:00
 aliases:
-  - "ODDTAXI (TV Size)"
+  - ODDTAXI (TV Size)
 Cover: "[[Skirt & PUNPEE - ODDTAXI (TV Size).jpg]]"
 Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Skirt & PUNPEE (🎙️ 699)]]"
+  - "[[Skirt & PUNPEE (🎙️ 698)]]"
 Genres: []
 ListenInSec: 1808
 Marks: []

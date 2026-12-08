@@ -1,16 +1,16 @@
 ---
 created: 2022-12-14T10:35:50+03:00
 aliases:
-  - "Hitoribocchi no Monologue (TV Size)"
+  - Hitoribocchi no Monologue (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Morishita Chisaki (🎙️ 624)]]"
-  - "[[Tanaka Minami (🎙️ 625)]]"
-  - "[[Kitou Akari (🎙️ 626)]]"
-  - "[[Kurose Yuuko (🎙️ 627)]]"
+  - "[[Morishita Chisaki (🎙️ 623)]]"
+  - "[[Tanaka Minami (🎙️ 624)]]"
+  - "[[Kitou Akari (🎙️ 625)]]"
+  - "[[Kurose Yuuko (🎙️ 626)]]"
 ListenInSec: 418
 NumberInAlbum: 0
 related: []

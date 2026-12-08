@@ -1,13 +1,13 @@
 ---
 created: 2025-08-01T15:12:40+03:00
 aliases:
-  - "Platinum Disco (TV Size)"
+  - Platinum Disco (TV Size)
 Cover: "[[Yuka Iguchi - Platinum Disco.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yuka Iguchi (🎙️ 671)]]"
+  - "[[Yuka Iguchi (🎙️ 670)]]"
 Genres: []
 ListenInSec: 1209
 Marks:

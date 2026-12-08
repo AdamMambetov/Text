@@ -1,13 +1,13 @@
 ---
 created: 2025-11-19T03:19:12+03:00
 aliases:
-  - "Memento"
+  - Memento
 Cover: "[[nonoc - Memento.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[nonoc (🎙️ 791)]]"
+  - "[[nonoc (🎙️ 790)]]"
 Genres: []
 ListenInSec: 652
 Marks: []

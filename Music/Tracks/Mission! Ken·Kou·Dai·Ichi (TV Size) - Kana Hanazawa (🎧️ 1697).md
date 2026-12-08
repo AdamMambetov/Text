@@ -1,16 +1,16 @@
 ---
 created: 2025-06-05T00:32:30+03:00
 aliases:
-  - "Mission! Ken·Kou·Dai·Ichi (TV Size)"
+  - Mission! Ken·Kou·Dai·Ichi (TV Size)
 Cover: "[[Kana Hanazawa, Tomoaki Maeno, Daisuke Ono, Kikuko Inoue - Mission! Ken·Kou·Dai·Ichi.jpg]]"
 Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
   - "[[Kana Hanazawa (🎙️ 185)]]"
-  - "[[Tomoaki Maeno (🎙️ 969)]]"
-  - "[[Daisuke Ono (🎙️ 970)]]"
-  - "[[Kikuko Inoue (🎙️ 971)]]"
+  - "[[Tomoaki Maeno (🎙️ 968)]]"
+  - "[[Daisuke Ono (🎙️ 969)]]"
+  - "[[Kikuko Inoue (🎙️ 970)]]"
 Genres: []
 ListenInSec: 1725
 Marks: []

@@ -1,19 +1,20 @@
 ---
 created: 2026-06-11T23:37:45+03:00
 aliases:
-  - "Happy! Lucky! Dochy!"
+  - Happy! Lucky! Dochy!
 Cover: "[[Chi_exe - Happy! Lucky! Dochy! (Full Version).jpg]]"
 Year: 2011
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Tamura Yukari (🎙️ 828)]]"
-  - "[[Kanai Mika (🎙️ 829)]]"
+  - "[[Tamura Yukari (🎙️ 827)]]"
+  - "[[Kanai Mika (🎙️ 828)]]"
   - "[[Horie Yui (🎙️ 329)]]"
-ListenInSec: 3113
+ListenInSec: 3126
 Marks:
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Happy! Lucky! Dochy! (TV Size) - Tamura Yukari (🎧️ 2396)]]"
 SourceFile: "[[Happy! Lucky! Dochy!.mp3]]"
 sources:
   - "[[Higurashi no Naku Koro ni (🇯🇵📺 36)|Higurashi no Naku Koro ni|opening:4]]"

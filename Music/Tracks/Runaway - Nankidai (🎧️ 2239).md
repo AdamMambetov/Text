@@ -1,14 +1,14 @@
 ---
 created: 2026-09-10T17:52:15+03:00
 aliases:
-  - "Runaway"
-  - "hasire"
+  - Runaway
+  - hasire
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
-  - "[[Nankidai (🎙️ 908)]]"
+  - "[[Nankidai (🎙️ 907)]]"
 ListenInSec: 104
 Marks:
   - "[[OST]]"

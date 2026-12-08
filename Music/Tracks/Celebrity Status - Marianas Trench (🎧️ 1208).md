@@ -1,13 +1,13 @@
 ---
 created: 2024-10-13T22:48:16+03:00
 aliases:
-  - "Celebrity Status"
+  - Celebrity Status
 Cover: "[[Marianas Trench - Masterpiece Theatre.jpg]]"
 Year: 2009
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Marianas Trench (🎙️ 881)]]"
+  - "[[Marianas Trench (🎙️ 880)]]"
 ListenInSec: 202
 NumberInAlbum: 0
 related: []

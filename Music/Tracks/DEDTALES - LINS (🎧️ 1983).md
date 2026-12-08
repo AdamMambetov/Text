@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T22:23:47+03:00
 aliases:
-  - "DEDTALES"
+  - DEDTALES
 Cover: "[[LINS - DEDTALES.jpg]]"
 Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[LINS (🎙️ 813)]]"
-  - "[[HellYeahPlay (🎙️ 869)]]"
+  - "[[LINS (🎙️ 812)]]"
+  - "[[HellYeahPlay (🎙️ 868)]]"
 ListenInSec: 213
 Marks:
   - "[[Remix]]"

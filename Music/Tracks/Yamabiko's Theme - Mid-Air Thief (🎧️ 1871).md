@@ -1,13 +1,13 @@
 ---
 created: 2026-03-20T02:34:16+03:00
 aliases:
-  - "Yamabiko's Theme"
+  - Yamabiko's Theme
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Mid-Air Thief (🎙️ 695)]]"
+  - "[[Mid-Air Thief (🎙️ 694)]]"
 ListenInSec: 1847
 Marks:
   - "[[Anime]]"

@@ -1,14 +1,14 @@
 ---
 created: 2025-11-19T01:20:26+03:00
 aliases:
-  - "Petra Leyte"
-  - "Petra"
+  - Petra Leyte
+  - Petra
 Cover: "[[ReZero 2 OST 1.jpg]]"
 Year: 2020
 Album: "[[ReZero 2 OST 1 (📀 47)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 543
 Marks:
   - "[[Anime]]"

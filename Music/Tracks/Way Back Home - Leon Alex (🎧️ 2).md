@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Way Back Home - Shaun (🎧️ 225)]]"
 Creators:
   - "[[Leon Alex (🎙️ 358)]]"
-ListenInSec: 994
+ListenInSec: 1223
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/dgMzfkLTGnI?si=Oh9qFYpyMcfap-hZ

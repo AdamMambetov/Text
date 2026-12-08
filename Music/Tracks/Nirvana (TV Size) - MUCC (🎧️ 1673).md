@@ -1,13 +1,13 @@
 ---
 created: 2025-06-02T23:45:18+03:00
 aliases:
-  - "Nirvana (TV Size)"
+  - Nirvana (TV Size)
 Cover: "[[MUCC - Nirvana.jpg]]"
 Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[MUCC (🎙️ 719)]]"
+  - "[[MUCC (🎙️ 718)]]"
 ListenInSec: 189
 NumberInAlbum: 0
 related:

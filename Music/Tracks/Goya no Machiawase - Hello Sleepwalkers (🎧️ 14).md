@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 381
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Goya wa Machiawase (TV Size) - Hello Sleepwalkers (🎧️ 2389)]]"
 source: ""
 SourceFile: "[[Hello Sleepwalkers - Goya no Machiawase.mp3]]"
 sources:

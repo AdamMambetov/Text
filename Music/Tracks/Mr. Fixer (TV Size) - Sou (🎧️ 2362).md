@@ -7,9 +7,9 @@ Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sou (🎙️ 705)]]"
+  - "[[Sou (🎙️ 704)]]"
 Genres: []
-ListenInSec: 2035
+ListenInSec: 2124
 Marks: []
 NumberInAlbum: 0
 related:

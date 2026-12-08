@@ -1,13 +1,13 @@
 ---
 created: 2024-10-10T22:49:58+03:00
 aliases:
-  - "Bad Romance"
+  - Bad Romance
 Cover: "[[Jay Smith - Jay Smith.jpg]]"
 Year: 2010
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jay Smith (🎙️ 871)]]"
+  - "[[Jay Smith (🎙️ 870)]]"
 ListenInSec: 320
 NumberInAlbum: 0
 related: []

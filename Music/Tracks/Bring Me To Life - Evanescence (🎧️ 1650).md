@@ -1,13 +1,13 @@
 ---
 created: 2025-05-04T02:21:33+03:00
 aliases:
-  - "Bring Me To Life"
+  - Bring Me To Life
 Cover: "[[Evanescence - Bring Me To Life.jpg]]"
 Year: 2009
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Evanescence (🎙️ 716)]]"
+  - "[[Evanescence (🎙️ 715)]]"
 ListenInSec: 1011
 NumberInAlbum: 0
 related: []

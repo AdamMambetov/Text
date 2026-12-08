@@ -1,13 +1,13 @@
 ---
 created: 2024-07-12T16:38:58+03:00
 aliases:
-  - "HIKARI (TV Size)"
+  - HIKARI (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[ViViD (🎙️ 859)]]"
+  - "[[ViViD (🎙️ 858)]]"
 ListenInSec: 509
 Marks:
 NumberInAlbum: 0

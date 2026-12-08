@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T01:21:50+03:00
 aliases:
-  - "Chou no Tobu Suisou (TV Size)"
+  - Chou no Tobu Suisou (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[TK from Ling tosite sigure (🎙️ 654)]]"
+  - "[[TK from Ling tosite sigure (🎙️ 653)]]"
 Genres: []
 ListenInSec: 375
 Marks: []

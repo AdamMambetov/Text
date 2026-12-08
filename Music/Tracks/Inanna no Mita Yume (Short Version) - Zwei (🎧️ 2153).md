@@ -1,14 +1,14 @@
 ---
 created: 2026-09-10T16:46:34+03:00
 aliases:
-  - "Inanna no Mita Yume (Short Version)"
-  - "tiruop"
+  - Inanna no Mita Yume (Short Version)
+  - tiruop
 Cover: "[[Umineko no Naku Koro Ni OST 1.jpg]]"
 Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Zwei (🎙️ 835)]]"
+  - "[[Zwei (🎙️ 834)]]"
 ListenInSec: 1518
 NumberInAlbum: 0
 related:

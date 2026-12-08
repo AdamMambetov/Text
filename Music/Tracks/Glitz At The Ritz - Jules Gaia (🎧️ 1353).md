@@ -1,13 +1,13 @@
 ---
 created: 2024-10-30T19:30:00+03:00
 aliases:
-  - "Glitz At The Ritz"
+  - Glitz At The Ritz
 Cover: "[[Jules Gaia - Razzmatazz.jpg]]"
 Year: 2016
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jules Gaia (🎙️ 904)]]"
+  - "[[Jules Gaia (🎙️ 903)]]"
 ListenInSec: 148
 Marks:
   - "[[Meme]]"

@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:12:35+03:00
 aliases:
-  - "Toxic"
+  - Toxic
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Britney Spears (🎙️ 1036)]]"
+  - "[[Britney Spears (🎙️ 1035)]]"
 Genres:
   - "[[Dance]]"
   - "[[Pop]]"

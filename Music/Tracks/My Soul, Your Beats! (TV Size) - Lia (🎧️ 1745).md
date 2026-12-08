@@ -1,13 +1,13 @@
 ---
 created: 2025-08-01T16:10:26+03:00
 aliases:
-  - "My Soul, Your Beats! (TV Size)"
+  - My Soul, Your Beats! (TV Size)
 Cover: "[[Lia - My Soul, Your Beats!.jpg]]"
 Year: 2010
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lia (🎙️ 655)]]"
+  - "[[Lia (🎙️ 654)]]"
 Genres: []
 ListenInSec: 1637
 Marks: []

@@ -1,19 +1,19 @@
 ---
 created: 2026-09-09T10:21:06+03:00
 aliases:
-  - "Music collection from 'Umineko' for Clarinet Quintet and piano"
-  - "Umineko no Naku Koro ni Music collection for Clarinet Quintet and piano"
-  - "Когда плачут чайки Music collection for Clarinet Quintet and piano"
+  - Music collection from 'Umineko' for Clarinet Quintet and piano
+  - Umineko no Naku Koro ni Music collection for Clarinet Quintet and piano
+  - Когда плачут чайки Music collection for Clarinet Quintet and piano
 Cover: "[[String quartet DEQUAR - Music collection from 'Umineko' for Clarinet Quintet and piano.jpg]]"
 Year: 2017
 Creators:
-  - "[[String quartet DEQUAR (🎙️ 999)]]"
-  - "[[Mai Tanizaki (🎙️ 1002)]]"
-  - "[[Eriko Shimizu (🎙️ 1003)]]"
-  - "[[Kana Nanami (🎙️ 1004)]]"
-  - "[[Natsumi Machida (🎙️ 1005)]]"
-  - "[[Masakazu Kurihara (🎙️ 1000)]]"
-  - "[[Naoki Kudo (🎙️ 1001)]]"
+  - "[[String quartet DEQUAR (🎙️ 998)]]"
+  - "[[Mai Tanizaki (🎙️ 1001)]]"
+  - "[[Eriko Shimizu (🎙️ 1002)]]"
+  - "[[Kana Nanami (🎙️ 1003)]]"
+  - "[[Natsumi Machida (🎙️ 1004)]]"
+  - "[[Masakazu Kurihara (🎙️ 999)]]"
+  - "[[Naoki Kudo (🎙️ 1000)]]"
   - "[[Katakiri Rekka (🎙️ 10)]]"
 source: https://youtube.com/playlist?list=PLnfa_HdbN_GPaUaq4lG6M1kY3G_bwRt4F&si=M2NWcey1FuBRYqPm
 tracklist:

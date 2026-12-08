@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:39:37+03:00
 aliases:
-  - "RISE (TV Size)"
+  - RISE (TV Size)
 Cover: "[[Crunchyroll - The Rising of the Shield Hero Opening 1 ｜ ＂RISE＂ by MADKID.jpg]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[MADKID (🎙️ 792)]]"
+  - "[[MADKID (🎙️ 791)]]"
 Genres: []
 ListenInSec: 1633
 Marks: []

@@ -81,3 +81,4 @@
 - [Rampage A — Nankidai](Tracks/Rampage%20A%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202194%29.md)
 - [187 — Minoru](Tracks/187%20-%20Minoru%20%28%F0%9F%8E%A7%EF%B8%8F%202287%29.md)
 - [Bad Apple — Anton Cloudjumper Gustin](Tracks/Bad%20Apple%20-%20Anton%20Cloudjumper%20Gustin%20%28%F0%9F%8E%A7%EF%B8%8F%202097%29.md)
+- [Sakutarou's Adventure — dai](Tracks/Sakutarou%27s%20Adventure%20-%20dai%20%28%F0%9F%8E%A7%EF%B8%8F%202180%29.md)

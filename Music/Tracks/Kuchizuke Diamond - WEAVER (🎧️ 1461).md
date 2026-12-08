@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T01:10:04+03:00
 aliases:
-  - "Kuchizuke Diamond"
+  - Kuchizuke Diamond
 Cover: "[[_No Album Art.jpg]]"
 Year: 2015
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[WEAVER (🎙️ 775)]]"
+  - "[[WEAVER (🎙️ 774)]]"
 Genres: []
 ListenInSec: 1201
 Marks: []

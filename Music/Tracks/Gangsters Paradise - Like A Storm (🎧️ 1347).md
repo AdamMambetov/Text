@@ -1,13 +1,13 @@
 ---
 created: 2024-10-30T19:25:26+03:00
 aliases:
-  - "Gangsters Paradise"
+  - Gangsters Paradise
 Cover: "[[Like A Storm - Awaken The Fire.jpg]]"
 Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Like A Storm (🎙️ 901)]]"
+  - "[[Like A Storm (🎙️ 900)]]"
 ListenInSec: 218
 NumberInAlbum: 0
 related: []

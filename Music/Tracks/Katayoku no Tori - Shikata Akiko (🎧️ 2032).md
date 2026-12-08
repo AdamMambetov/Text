@@ -11,7 +11,8 @@ Creators:
   - "[[Shikata Akiko (🎙️ 22)]]"
 ListenInSec: 829
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Katayoku no Tori (TV Size) - Shikata Akiko (🎧️ 2393)]]"
 source: ""
 SourceFile: "[[Shikata Akiko - Katayoku no Tori.mp3]]"
 sources:

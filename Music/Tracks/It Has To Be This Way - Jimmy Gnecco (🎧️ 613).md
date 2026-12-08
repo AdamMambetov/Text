@@ -1,13 +1,13 @@
 ---
 created: 2023-07-09T19:25:16+03:00
 aliases:
-  - "It Has To Be This Way"
+  - It Has To Be This Way
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jimmy Gnecco (🎙️ 838)]]"
+  - "[[Jimmy Gnecco (🎙️ 837)]]"
 ListenInSec: 872
 NumberInAlbum: 0
 related: []

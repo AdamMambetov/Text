@@ -1,14 +1,14 @@
 ---
 created: 2022-04-22T21:51:20+03:00
 aliases:
-  - "Wolf in Sheep's Clothing"
+  - Wolf in Sheep's Clothing
 Cover: "[[Set It Off - Duality.jpg]]"
 Year: 2015
 Album: ""
 CoverOf: ""
 Creators:
   - "[[Set It Off (🎙️ 433)]]"
-  - "[[William Beckett (🎙️ 1089)]]"
+  - "[[William Beckett (🎙️ 1088)]]"
 Genres:
   - "[[Rock]]"
 ListenInSec: 204

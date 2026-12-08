@@ -1,13 +1,13 @@
 ---
 created: 2025-07-14T23:06:43+03:00
 aliases:
-  - "History Maker (TV Size)"
+  - History Maker (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2016
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Dean Fujioka (🎙️ 974)]]"
+  - "[[Dean Fujioka (🎙️ 973)]]"
 Genres: []
 ListenInSec: 291
 Marks: []

@@ -1,15 +1,15 @@
 ---
 created: 2025-01-07T20:02:48+03:00
 aliases:
-  - "Like Ships"
+  - Like Ships
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 916)]]"
-  - "[[Elijah Wood (🎙️ 924)]]"
-  - "[[Shannyn Sossamon (🎙️ 928)]]"
+  - "[[The Blasting Company (🎙️ 915)]]"
+  - "[[Elijah Wood (🎙️ 923)]]"
+  - "[[Shannyn Sossamon (🎙️ 927)]]"
 ListenInSec: 30
 NumberInAlbum: 0
 related: []

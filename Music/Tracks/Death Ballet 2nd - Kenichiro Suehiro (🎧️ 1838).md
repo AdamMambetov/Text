@@ -1,14 +1,14 @@
 ---
 created: 2025-11-19T01:48:50+03:00
 aliases:
-  - "Death Ballet 2nd"
-  - "Death Ballet -Reprise-"
+  - Death Ballet 2nd
+  - Death Ballet -Reprise-
 Cover: "[[ReZero 2 OST 1.jpg]]"
 Year: 2020
 Album: "[[ReZero 2 OST 1 (📀 47)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 351
 Marks:
   - "[[Anime]]"

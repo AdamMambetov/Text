@@ -1,13 +1,13 @@
 ---
 created: 2025-01-07T20:09:56+03:00
 aliases:
-  - "Halloween Halftime"
+  - Halloween Halftime
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 916)]]"
+  - "[[The Blasting Company (🎙️ 915)]]"
 ListenInSec: 282
 NumberInAlbum: 0
 related: []

@@ -9,7 +9,7 @@ Album: "[[Jackbox Party Pack 7 OST (📀 73)]]"
 CoverOf: ""
 Creators:
   - "[[Andy Poland (🎙️ 182)]]"
-  - "[[Mike Finney (🎙️ 1090)]]"
+  - "[[Mike Finney (🎙️ 1089)]]"
 ListenInSec: 2012
 Marks:
   - "[[OST]]"

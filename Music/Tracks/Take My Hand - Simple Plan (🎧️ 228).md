@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Simple Plan (🎙️ 436)]]"
-ListenInSec: 451
+ListenInSec: 682
 NumberInAlbum: 0
 related: []
 source: ""

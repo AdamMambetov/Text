@@ -1,13 +1,13 @@
 ---
 created: 2024-10-10T22:50:50+03:00
 aliases:
-  - "Bad To the Bone"
+  - Bad To the Bone
 Cover: "[[George Thorogood & The Destroyers - Bad To The Bone.jpg]]"
 Year: 1982
 Album: "[[The Baddest of George Thorogood and the Destroyers]]"
 CoverOf: ""
 Creators:
-  - "[[George Thorogood & The Destroyers (🎙️ 872)]]"
+  - "[[George Thorogood & The Destroyers (🎙️ 871)]]"
 ListenInSec: 679
 Marks:
   - "[[Meme]]"

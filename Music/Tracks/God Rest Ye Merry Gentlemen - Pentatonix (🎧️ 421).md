@@ -1,13 +1,13 @@
 ---
 created: 2022-06-15T22:19:36+03:00
 aliases:
-  - "God Rest Ye Merry Gentlemen"
+  - God Rest Ye Merry Gentlemen
 Cover: "[[Pentatonix - God Rest Ye Merry Gentlemen.jpg]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Pentatonix (🎙️ 571)]]"
+  - "[[Pentatonix (🎙️ 570)]]"
 ListenInSec: 298
 NumberInAlbum: 0
 related: []

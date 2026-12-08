@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T23:22:54+03:00
 aliases:
-  - "INERTIA"
+  - INERTIA
 Cover: "[[To Be Hero X OST - INTERTIA.jpg]]"
 Year: 2025
 Album: ""
 CoverOf: ""
 Creators:
   - "[[Hiroyuki Sawano (🎙️ 326)]]"
-  - "[[Rei (🎙️ 807)]]"
+  - "[[Rei (🎙️ 806)]]"
 Genres: []
 ListenInSec: 678
 Marks: []

@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T22:40:19+03:00
 aliases:
-  - "I Got You (I Feel Good)"
+  - I Got You (I Feel Good)
 Cover: "[[James Brown - I Got You (I Feel Good).jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[James Brown (🎙️ 1020)]]"
+  - "[[James Brown (🎙️ 1019)]]"
 ListenInSec: 560
 Marks:
   - "[[Meme]]"

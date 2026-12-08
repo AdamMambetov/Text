@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Sayuri (🎙️ 14)]]"
-ListenInSec: 1360
+ListenInSec: 1367
 Marks:
   - "[[OST]]"
-NumberInAlbum: 122
+NumberInAlbum: 154
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 154 Поле битвы.ogg]]"

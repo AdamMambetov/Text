@@ -1,13 +1,13 @@
 ---
 created: 2026-10-26T13:44:48+03:00
 aliases:
-  - "In the Hall of the Mountain King"
+  - In the Hall of the Mountain King
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Gaming Sound FX (🎙️ 1097)]]"
+  - "[[Gaming Sound FX (🎙️ 1096)]]"
 ListenInSec: 175
 NumberInAlbum: 0
 related: []

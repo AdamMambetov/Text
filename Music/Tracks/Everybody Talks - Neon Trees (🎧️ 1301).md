@@ -1,13 +1,13 @@
 ---
 created: 2024-10-23T15:03:06+03:00
 aliases:
-  - "Everybody Talks"
+  - Everybody Talks
 Cover: "[[Neon Trees - Picture Show.jpg]]"
 Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Neon Trees (🎙️ 755)]]"
+  - "[[Neon Trees (🎙️ 754)]]"
 ListenInSec: 179
 Marks:
   - "[[OST]]"

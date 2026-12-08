@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T22:44:42+03:00
 aliases:
-  - "К Элизе"
+  - К Элизе
 Cover: "[[Кот Мурлыка - К Элизе - Бетховен.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Beethoven (🎙️ 964)]]"
+  - "[[Beethoven (🎙️ 963)]]"
 ListenInSec: 306
 NumberInAlbum: 0
 related: []

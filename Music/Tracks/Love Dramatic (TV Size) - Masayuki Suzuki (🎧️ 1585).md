@@ -1,14 +1,14 @@
 ---
 created: 2025-01-08T22:29:11+03:00
 aliases:
-  - "Love Dramatic (TV Size)"
+  - Love Dramatic (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Masayuki Suzuki (🎙️ 665)]]"
-  - "[[Ihara Rikka (🎙️ 666)]]"
+  - "[[Masayuki Suzuki (🎙️ 664)]]"
+  - "[[Ihara Rikka (🎙️ 665)]]"
 Genres: []
 ListenInSec: 926
 Marks: []

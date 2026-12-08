@@ -11,7 +11,7 @@ Creators:
   - "[[sunny (🎙️ 18)]]"
   - "[[xaki (🎙️ 12)]]"
   - "[[Motoki Zakuro (🎙️ 16)]]"
-ListenInSec: 532
+ListenInSec: 534
 Marks:
   - "[[OST]]"
 NumberInAlbum: 83

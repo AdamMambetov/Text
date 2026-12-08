@@ -1,13 +1,13 @@
 ---
 created: 2025-06-02T23:56:53+03:00
 aliases:
-  - "Shinzou wo Sasageyo! (TV Size)"
+  - Shinzou wo Sasageyo! (TV Size)
 Cover: "[[Linked Horizon - Shinzou wo Sasageyo (TV Size).jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Linked Horizon (🎙️ 729)]]"
+  - "[[Linked Horizon (🎙️ 728)]]"
 Genres: []
 ListenInSec: 2119
 Marks: []

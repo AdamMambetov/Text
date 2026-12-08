@@ -1,15 +1,15 @@
 ---
 created: 2025-09-25T13:11:12+03:00
 aliases:
-  - "B-Side Wins Again (Game Version)"
+  - B-Side Wins Again (Game Version)
 Cover: "[[Toni's Music Library - Skinnyman (Game Version) (Clean).jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[DJ Spooky (🎙️ 985)]]"
-  - "[[Dave Lombardo (🎙️ 988)]]"
-  - "[[Chuck D (🎙️ 989)]]"
+  - "[[DJ Spooky (🎙️ 984)]]"
+  - "[[Dave Lombardo (🎙️ 987)]]"
+  - "[[Chuck D (🎙️ 988)]]"
 ListenInSec: 273
 NumberInAlbum: 0
 related: []

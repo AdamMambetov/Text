@@ -6,15 +6,13 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[Higurashi no Naku Koro Ni (TV Size) - Shimamiya Eiko (🎧️ 2397)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Tooniegirl (🎙️ 46)]]"
 Genres: []
-ListenInSec: 231
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+ListenInSec: 266
+Marks: []
 NumberInAlbum: 0
 related:
   - "[[Плач цикад - Radiant Records (🎧️ 1455)]]"

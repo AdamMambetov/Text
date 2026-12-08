@@ -1,15 +1,15 @@
 ---
 created: 2025-01-08T23:41:31+03:00
 aliases:
-  - "Tomadoi→Recipe (TV Size)"
-  - "Tomadoi Recipe (TV Size)"
+  - Tomadoi→Recipe (TV Size)
+  - Tomadoi Recipe (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Mikakuning! (🎙️ 950)]]"
-  - "[[Junky (🎙️ 949)]]"
+  - "[[Mikakuning! (🎙️ 949)]]"
+  - "[[Junky (🎙️ 948)]]"
 Genres:
   - "[[Dance]]"
   - "[[Pop]]"

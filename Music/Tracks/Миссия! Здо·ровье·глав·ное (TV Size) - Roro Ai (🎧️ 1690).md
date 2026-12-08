@@ -1,15 +1,15 @@
 ---
 created: 2025-06-03T01:48:18+03:00
 aliases:
-  - "Миссия! Здо·ровье·глав·ное (TV Size)"
-  - "Mission! Ken·Kou·Dai·Ichi (TV Size)"
+  - Миссия! Здо·ровье·глав·ное (TV Size)
+  - Mission! Ken·Kou·Dai·Ichi (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2018
 Album: ""
 CoverOf: "[[Mission! Ken·Kou·Dai·Ichi (TV Size) - Kana Hanazawa (🎧️ 1697)]]"
 Creators:
-  - "[[Roro Ai (🎙️ 714)]]"
-  - "[[Kari (🎙️ 661)]]"
+  - "[[Roro Ai (🎙️ 713)]]"
+  - "[[Kari (🎙️ 660)]]"
 ListenInSec: 465
 NumberInAlbum: 0
 related: []

@@ -1,14 +1,14 @@
 ---
 created: 2024-10-05T14:44:43+03:00
 aliases:
-  - "Danzai no Hana ~Guilty Sky~ (TV Size)"
+  - Danzai no Hana ~Guilty Sky~ (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[Danzai no Hana ~Guilty Sky~ (TV Size) - Kosaka Riyu (🎧️ 2379)]]"
 Creators:
-  - "[[Harmony Team (🎙️ 701)]]"
-  - "[[Len (🎙️ 702)]]"
+  - "[[Harmony Team (🎙️ 700)]]"
+  - "[[Len (🎙️ 701)]]"
 Genres: []
 ListenInSec: 626
 Marks: []

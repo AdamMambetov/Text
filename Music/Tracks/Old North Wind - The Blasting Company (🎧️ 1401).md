@@ -1,14 +1,14 @@
 ---
 created: 2025-01-07T20:03:22+03:00
 aliases:
-  - "Old North Wind"
+  - Old North Wind
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 916)]]"
-  - "[[Mark Bodnar (🎙️ 929)]]"
+  - "[[The Blasting Company (🎙️ 915)]]"
+  - "[[Mark Bodnar (🎙️ 928)]]"
 ListenInSec: 63
 NumberInAlbum: 0
 related: []

@@ -12,7 +12,7 @@ Creators:
   - "[[E. Kida (🎙️ 9)]]"
   - "[[pre-holder (🎙️ 5)]]"
   - "[[Motoki Zakuro (🎙️ 16)]]"
-ListenInSec: 491
+ListenInSec: 497
 Marks:
   - "[[OST]]"
 NumberInAlbum: 160

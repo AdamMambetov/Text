@@ -1,13 +1,13 @@
 ---
 created: 2026-06-01T14:19:37+03:00
 aliases:
-  - "About Face"
+  - About Face
 Cover: "[[nekocapo - Naku Naku Solo Guitar 2.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar 2 (📀 55)]]"
 CoverOf: "[[About Face - dai (🎧️ 1017)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1006)]]"
+  - "[[nekocapo (🎙️ 1005)]]"
 ListenInSec: 1604
 NumberInAlbum: 5
 related: []

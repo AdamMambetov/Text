@@ -1,14 +1,14 @@
 ---
 created: 2026-07-18T00:26:20+03:00
 aliases:
-  - "Ender Ember (TV Size)"
+  - Ender Ember (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2026
 Album: ""
 CoverOf: ""
 Creators:
   - "[[MYTH & ROID (🎙️ 381)]]"
-  - "[[TK from Ling tosite sigure (🎙️ 654)]]"
+  - "[[TK from Ling tosite sigure (🎙️ 653)]]"
 Genres: []
 ListenInSec: 2188
 Marks: []

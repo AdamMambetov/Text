@@ -1,13 +1,13 @@
 ---
 created: 2023-08-23T13:17:54+03:00
 aliases:
-  - "Lightship"
+  - Lightship
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[The Natsuyasumi Band (🎙️ 689)]]"
+  - "[[The Natsuyasumi Band (🎙️ 688)]]"
 ListenInSec: 1057
 Marks:
   - "[[Anime]]"

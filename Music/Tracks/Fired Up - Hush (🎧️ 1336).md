@@ -1,13 +1,13 @@
 ---
 created: 2024-10-30T19:16:28+03:00
 aliases:
-  - "Fired Up"
+  - Fired Up
 Cover: "[[Hush - Bulletproof.jpg]]"
 Year: 2005
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hush (🎙️ 896)]]"
+  - "[[Hush (🎙️ 895)]]"
 ListenInSec: 483
 NumberInAlbum: 0
 related:

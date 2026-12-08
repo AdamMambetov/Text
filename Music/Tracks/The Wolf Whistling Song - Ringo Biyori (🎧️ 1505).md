@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T17:42:30+03:00
 aliases:
-  - "The Wolf Whistling Song"
+  - The Wolf Whistling Song
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Ringo Biyori (🎙️ 734)]]"
+  - "[[Ringo Biyori (🎙️ 733)]]"
 Genres: []
 ListenInSec: 997
 Marks: []

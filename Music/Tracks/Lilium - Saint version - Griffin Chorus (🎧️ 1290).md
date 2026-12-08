@@ -1,13 +1,13 @@
 ---
 created: 2024-10-23T14:48:50+03:00
 aliases:
-  - "Lilium - Saint version"
+  - Lilium - Saint version
 Cover: "[[Elfen Lied OST.jpg]]"
 Year: 2004
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Griffin Chorus (🎙️ 891)]]"
+  - "[[Griffin Chorus (🎙️ 890)]]"
 Genres: []
 ListenInSec: 852
 Marks:

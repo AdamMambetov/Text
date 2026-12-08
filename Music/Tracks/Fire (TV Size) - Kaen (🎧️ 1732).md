@@ -1,13 +1,13 @@
 ---
 created: 2025-07-31T18:14:26+03:00
 aliases:
-  - "Fire (TV Size)"
+  - Fire (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kaen (🎙️ 686)]]"
+  - "[[Kaen (🎙️ 685)]]"
 Genres: []
 ListenInSec: 1934
 Marks: []

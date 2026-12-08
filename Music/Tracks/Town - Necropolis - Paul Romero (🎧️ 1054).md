@@ -1,13 +1,13 @@
 ---
 created: 2024-06-14T19:06:34+03:00
 aliases:
-  - "Town - Necropolis"
+  - Town - Necropolis
 Cover: "[[Heroes of Might and Magic V OST.jpg]]"
 Year: 2006
 Album: "[[Heroes of Might and Magic V OST (📀 82)]]"
 CoverOf: ""
 Creators:
-  - "[[Paul Romero (🎙️ 770)]]"
+  - "[[Paul Romero (🎙️ 769)]]"
 ListenInSec: 782
 Marks:
   - "[[OST]]"

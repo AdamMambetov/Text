@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T13:30:38+03:00
 aliases:
-  - "Cirno no Perfect Sansuu Kyoushitsu"
+  - Cirno no Perfect Sansuu Kyoushitsu
 Cover: "[[IOSYS - Cirno no Perfect Sansuu Kyoushitsu.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[IOSYS (🎙️ 583)]]"
+  - "[[IOSYS (🎙️ 582)]]"
 ListenInSec: 250
 NumberInAlbum: 0
 related: []

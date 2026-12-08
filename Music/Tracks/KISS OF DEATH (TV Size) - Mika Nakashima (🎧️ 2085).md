@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T23:38:42+03:00
 aliases:
-  - "KISS OF DEATH (TV Size)"
+  - KISS OF DEATH (TV Size)
 Cover: "[[Crunchyroll - DARLING in the FRANXX Opening 1 ｜ KISS OF DEATH.jpg]]"
 Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Mika Nakashima (🎙️ 827)]]"
-  - "[[HYDE (🎙️ 826)]]"
+  - "[[Mika Nakashima (🎙️ 826)]]"
+  - "[[HYDE (🎙️ 825)]]"
 Genres: []
 ListenInSec: 379
 Marks: []

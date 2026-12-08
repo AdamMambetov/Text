@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T22:41:31+03:00
 aliases:
-  - "Если в сердце живет любовь"
-  - "Не родись красивой OP 1"
+  - Если в сердце живет любовь
+  - Не родись красивой OP 1
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Rikani (🎙️ 798)]]"
+  - "[[Rikani (🎙️ 797)]]"
   - "[[Sati Akura (🎙️ 354)]]"
 ListenInSec: 376
 Marks:

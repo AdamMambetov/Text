@@ -1,13 +1,13 @@
 ---
 created: 2026-11-12T17:46:29+03:00
 aliases:
-  - "Base After Base"
+  - Base After Base
 Cover: "[[Geometry Dash OST.png]]"
 Year: 2013
 Album: "[[Geometry Dash OST (📀 86)]]"
 CoverOf: ""
 Creators:
-  - "[[RobTop (🎙️ 1105)]]"
+  - "[[RobTop (🎙️ 1104)]]"
 ListenInSec: 382
 Marks:
   - "[[OST]]"

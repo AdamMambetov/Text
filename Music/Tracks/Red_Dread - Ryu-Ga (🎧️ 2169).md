@@ -9,8 +9,8 @@ Year: 2007
 Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
-  - "[[Ryu-Ga (🎙️ 1067)]]"
-ListenInSec: 335
+  - "[[Ryu-Ga (🎙️ 1066)]]"
+ListenInSec: 337
 Marks:
   - "[[OST]]"
 NumberInAlbum: 50

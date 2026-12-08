@@ -1,13 +1,13 @@
 ---
 created: 2024-01-04T12:14:29+03:00
 aliases:
-  - "What You Make It"
+  - What You Make It
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[With Confidence (🎙️ 767)]]"
+  - "[[With Confidence (🎙️ 766)]]"
 ListenInSec: 371
 NumberInAlbum: 1
 related: []

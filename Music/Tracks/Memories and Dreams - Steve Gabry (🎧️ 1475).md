@@ -7,8 +7,8 @@ Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Steve Gabry (🎙️ 934)]]"
-ListenInSec: 217
+  - "[[Steve Gabry (🎙️ 933)]]"
+ListenInSec: 428
 NumberInAlbum: 0
 related: []
 source: ""

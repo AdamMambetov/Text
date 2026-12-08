@@ -1,13 +1,13 @@
 ---
 created: 2025-08-01T15:44:50+03:00
 aliases:
-  - "Megumeru (TV Size)"
+  - Megumeru (TV Size)
 Cover: "[[Eufonius - Megumeru (TV Size).jpg]]"
 Year: 2007
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Eufonius (🎙️ 703)]]"
+  - "[[Eufonius (🎙️ 702)]]"
 Genres: []
 ListenInSec: 566
 Marks: []

@@ -1,14 +1,14 @@
 ---
 created: 2024-06-14T19:02:53+03:00
 aliases:
-  - "Academy theme from HoMM V"
+  - Academy theme from HoMM V
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[Town - Academy - Paul Romero (🎧️ 1056)]]"
 Creators:
-  - "[[Heroes Orchestra (🎙️ 769)]]"
-  - "[[Paul Romero (🎙️ 770)]]"
+  - "[[Heroes Orchestra (🎙️ 768)]]"
+  - "[[Paul Romero (🎙️ 769)]]"
 Genres:
   - "[[Orchestral]]"
 ListenInSec: 262

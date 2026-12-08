@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T22:50:32+03:00
 aliases:
-  - "Grasswalk"
-  - "Day Stage"
+  - Grasswalk
+  - Day Stage
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"
 CoverOf: ""
 Creators:
-  - "[[Laura Shigihara (🎙️ 1025)]]"
+  - "[[Laura Shigihara (🎙️ 1024)]]"
 ListenInSec: 270
 Marks:
   - "[[OST]]"

@@ -1,13 +1,13 @@
 ---
 created: 2023-09-30T15:56:32+03:00
 aliases:
-  - "Broken Sword"
+  - Broken Sword
 Cover: "[[Evol Intent - Broken Sword.jpg]]"
 Year: 2006
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Evol Intent (🎙️ 855)]]"
+  - "[[Evol Intent (🎙️ 854)]]"
 ListenInSec: 357
 NumberInAlbum: 0
 related: []

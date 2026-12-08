@@ -1,14 +1,14 @@
 ---
 created: 2026-09-22T15:22:25+03:00
 aliases:
-  - "Dernière Danse"
-  - "Derniere Danse"
+  - Dernière Danse
+  - Derniere Danse
 Cover: "[[Indila - Dernière Danse.png]]"
 Year: 2013
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Indila (🎙️ 1083)]]"
+  - "[[Indila (🎙️ 1082)]]"
 ListenInSec: 2145
 NumberInAlbum: 0
 related: []

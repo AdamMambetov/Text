@@ -1,20 +1,20 @@
 ---
 created: 2022-10-05T13:34:14+03:00
 aliases:
-  - "Kan Saete Kuyashiiwa"
+  - Kan Saete Kuyashiiwa
 Cover: "[[ZUTOMAYO - Kan Saete Kuyashiiwa.png]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[ZUTOMAYO (🎙️ 585)]]"
-  - "[[ram seeni (🎙️ 586)]]"
-  - "[[Hyakkai Outo (🎙️ 587)]]"
-  - "[[Jun Murayama (🎙️ 588)]]"
-  - "[[ACANE (🎙️ 589)]]"
-  - "[[Yoshihiro Kawamura (🎙️ 590)]]"
-  - "[[Ryosuke Nikamoto (🎙️ 591)]]"
-  - "[[Takayuki Sasaki (🎙️ 592)]]"
+  - "[[ZUTOMAYO (🎙️ 584)]]"
+  - "[[ram seeni (🎙️ 585)]]"
+  - "[[Hyakkai Outo (🎙️ 586)]]"
+  - "[[Jun Murayama (🎙️ 587)]]"
+  - "[[ACANE (🎙️ 588)]]"
+  - "[[Yoshihiro Kawamura (🎙️ 589)]]"
+  - "[[Ryosuke Nikamoto (🎙️ 590)]]"
+  - "[[Takayuki Sasaki (🎙️ 591)]]"
 ListenInSec: 599
 NumberInAlbum: 0
 related: []

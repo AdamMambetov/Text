@@ -1,13 +1,13 @@
 ---
 created: 2025-11-14T03:43:22+03:00
 aliases:
-  - "Thirteen Moons"
+  - Thirteen Moons
 Cover: "[[Shiki OST.jpg]]"
 Year: 2011
 Album: "[[Shiki OST (📀 1)]]"
 CoverOf: ""
 Creators:
-  - "[[Yasuharu Takanashi (🎙️ 748)]]"
+  - "[[Yasuharu Takanashi (🎙️ 747)]]"
 ListenInSec: 444
 Marks:
   - "[[Anime]]"

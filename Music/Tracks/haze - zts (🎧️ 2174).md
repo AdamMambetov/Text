@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[zts (🎙️ 15)]]"
-ListenInSec: 1603
+ListenInSec: 1607
 Marks:
   - "[[OST]]"
-NumberInAlbum: 57
+NumberInAlbum: 67
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 067 haze.ogg]]"

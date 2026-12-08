@@ -1,15 +1,15 @@
 ---
 created: 2026-10-26T14:27:58+03:00
 aliases:
-  - "Grasswalk"
-  - "Plants vs. Zombies"
+  - Grasswalk
+  - Plants vs. Zombies
 Cover: "[[InstrumentManiac - Grasswalk.jpg]]"
 Year: 2026
 Album: ""
 CoverOf: "[[Grasswalk - Laura Shigihara (🎧️ 2020)]]"
 Creators:
-  - "[[InstrumentManiac (🎙️ 776)]]"
-  - "[[Moisés Niet (🎙️ 832)]]"
+  - "[[InstrumentManiac (🎙️ 775)]]"
+  - "[[Moisés Niet (🎙️ 831)]]"
 ListenInSec: 3770
 NumberInAlbum: 0
 related: []

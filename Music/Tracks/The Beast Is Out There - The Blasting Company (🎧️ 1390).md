@@ -1,14 +1,14 @@
 ---
 created: 2025-01-07T19:59:30+03:00
 aliases:
-  - "The Beast Is Out There"
+  - The Beast Is Out There
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 916)]]"
-  - "[[Audrey Wasilewski (🎙️ 926)]]"
+  - "[[The Blasting Company (🎙️ 915)]]"
+  - "[[Audrey Wasilewski (🎙️ 925)]]"
 ListenInSec: 46
 NumberInAlbum: 0
 related: []

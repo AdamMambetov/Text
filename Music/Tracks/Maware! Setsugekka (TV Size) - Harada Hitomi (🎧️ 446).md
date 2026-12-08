@@ -1,15 +1,15 @@
 ---
 created: 2022-10-05T13:27:32+03:00
 aliases:
-  - "Maware! Setsugekka (TV Size)"
+  - Maware! Setsugekka (TV Size)
 Cover: "[[Harada Hitomi, Kayano Ai & Ogura Yui - Maware! Setsugekka (TV Size).jpg]]"
 Year: 2013
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Harada Hitomi (🎙️ 577)]]"
-  - "[[Kayano Ai (🎙️ 578)]]"
-  - "[[Ogura Yui (🎙️ 579)]]"
+  - "[[Harada Hitomi (🎙️ 576)]]"
+  - "[[Kayano Ai (🎙️ 577)]]"
+  - "[[Ogura Yui (🎙️ 578)]]"
 Genres: []
 ListenInSec: 589
 Marks: []

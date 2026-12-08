@@ -1,13 +1,13 @@
 ---
 created: 2025-10-28T20:33:30+03:00
 aliases:
-  - "Ruler"
+  - Ruler
 Cover: "[[Mayu Maeshima - Ruler.jpg]]"
 Year: 2025
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Mayu Maeshima (🎙️ 678)]]"
+  - "[[Mayu Maeshima (🎙️ 677)]]"
 Genres: []
 ListenInSec: 786
 Marks: []

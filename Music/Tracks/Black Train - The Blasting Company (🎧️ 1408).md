@@ -1,14 +1,14 @@
 ---
 created: 2025-01-07T20:06:40+03:00
 aliases:
-  - "Black Train"
-  - "End Credits"
+  - Black Train
+  - End Credits
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 916)]]"
+  - "[[The Blasting Company (🎙️ 915)]]"
 ListenInSec: 185
 NumberInAlbum: 1
 related: []

@@ -375,6 +375,11 @@ tracklist:
   - "[[Kimi ga Yume o Tsuretekita (TV Size) - Kayano Ai (🎧️ 2380)]]"
   - "[[Kimi ga Yume wo Tsuretekita - Kayano Ai (🎧️ 2381)]]"
   - "[[Tabi no Tochuu (TV Size) - Natsumi Kiyoura (🎧️ 2384)]]"
+  - "[[COLORS (TV Size) - FLOW (🎧️ 2390)]]"
+  - "[[O2 (TV Size) - ORANGE RANGE (🎧️ 2391)]]"
+  - "[[O2 - ORANGE RANGE (🎧️ 2392)]]"
+  - "[[Sono Chi No Sadame - Coconut Dog (🎧️ 1428)]]"
+  - "[[Roundabout (TV Size) - Yes (🎧️ 2400)]]"
 ---
 
 # YouTube

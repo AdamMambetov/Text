@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T22:49:14+03:00
 aliases:
-  - "Loonboon"
-  - "Mini Games"
+  - Loonboon
+  - Mini Games
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"
 CoverOf: ""
 Creators:
-  - "[[Laura Shigihara (🎙️ 1025)]]"
+  - "[[Laura Shigihara (🎙️ 1024)]]"
 ListenInSec: 1281
 Marks:
   - "[[OST]]"

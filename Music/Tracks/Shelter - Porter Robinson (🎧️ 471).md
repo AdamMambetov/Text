@@ -1,14 +1,14 @@
 ---
 created: 2022-10-05T13:49:24+03:00
 aliases:
-  - "Shelter"
+  - Shelter
 Cover: "[[Porter Robinson & Madeon - Shelter.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Porter Robinson (🎙️ 600)]]"
-  - "[[Madeon (🎙️ 601)]]"
+  - "[[Porter Robinson (🎙️ 599)]]"
+  - "[[Madeon (🎙️ 600)]]"
 ListenInSec: 355
 NumberInAlbum: 0
 related: []

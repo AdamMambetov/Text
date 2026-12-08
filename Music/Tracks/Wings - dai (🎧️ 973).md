@@ -14,7 +14,7 @@ Creators:
   - "[[Luck Ganriki (🎙️ 4)]]"
   - "[[E. Kida (🎙️ 9)]]"
   - "[[Katakiri Rekka (🎙️ 10)]]"
-ListenInSec: 274
+ListenInSec: 276
 Marks:
   - "[[OST]]"
 NumberInAlbum: 134

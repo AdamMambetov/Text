@@ -10,7 +10,7 @@ Rating:
   - "[[®️16|R-17]]"
 Cover: "[[guimi_zhi_zhu_ranobe_cover.jpg]]"
 Year: 2020
-Episode: 1040
+Episode: 1080
 ---
 
 # Guimi Zhi Zhu

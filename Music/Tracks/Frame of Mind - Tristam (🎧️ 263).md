@@ -1,13 +1,13 @@
 ---
 created: 2022-04-22T21:49:34+03:00
 aliases:
-  - "Frame of Mind"
+  - Frame of Mind
 Cover: "[[Tristam - Frame of Mind.jpg]]"
 Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Tristam (🎙️ 712)]]"
+  - "[[Tristam (🎙️ 711)]]"
   - "[[Braken (🎙️ 234)]]"
 ListenInSec: 281
 NumberInAlbum: 0

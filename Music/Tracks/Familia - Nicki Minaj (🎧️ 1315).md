@@ -1,15 +1,15 @@
 ---
 created: 2024-10-23T15:16:18+03:00
 aliases:
-  - "Familia"
+  - Familia
 Cover: "[[Spider-Man Into the Spider-Verse OST.jpg]]"
 Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Nicki Minaj (🎙️ 757)]]"
-  - "[[Anuel AA (🎙️ 758)]]"
-  - "[[Bantu (🎙️ 759)]]"
+  - "[[Nicki Minaj (🎙️ 756)]]"
+  - "[[Anuel AA (🎙️ 757)]]"
+  - "[[Bantu (🎙️ 758)]]"
 ListenInSec: 201
 Marks:
   - "[[Film]]"

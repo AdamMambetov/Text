@@ -1,13 +1,13 @@
 ---
 created: 2026-06-01T14:13:35+03:00
 aliases:
-  - "In the Sun"
+  - In the Sun
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"
 CoverOf: "[[In the Sun - dai (🎧️ 1026)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1006)]]"
+  - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
 ListenInSec: 682
 Marks: []

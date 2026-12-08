@@ -1,13 +1,13 @@
 ---
 created: 2024-12-12T20:42:25+03:00
 aliases:
-  - "Majority Rules Orchestral Remix"
+  - Majority Rules Orchestral Remix
 Cover: "[[_No Album Art.jpg]]"
 Year: 2023
 Album: ""
 CoverOf: "[[Majority Vote - Nankidai (🎧️ 1360)]]"
 Creators:
-  - "[[Everything Fantasy (🎙️ 785)]]"
+  - "[[Everything Fantasy (🎙️ 784)]]"
 ListenInSec: 271
 Marks:
   - "[[Remix]]"

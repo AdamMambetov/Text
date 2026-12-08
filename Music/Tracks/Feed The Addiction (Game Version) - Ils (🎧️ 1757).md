@@ -1,13 +1,13 @@
 ---
 created: 2025-09-25T13:14:08+03:00
 aliases:
-  - "Feed The Addiction (Game Version)"
+  - Feed The Addiction (Game Version)
 Cover: "[[Toni's Music Library - Skinnyman (Game Version) (Clean).jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Ils (🎙️ 991)]]"
+  - "[[Ils (🎙️ 990)]]"
 ListenInSec: 240
 NumberInAlbum: 0
 related: []

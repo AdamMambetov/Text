@@ -1,13 +1,13 @@
 ---
 created: 2026-06-26T15:38:10+03:00
 aliases:
-  - "Reset (TV Size)"
+  - Reset (TV Size)
 Cover: "[[Yui Makino - Reset.jpg]]"
 Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yui Makino (🎙️ 823)]]"
+  - "[[Yui Makino (🎙️ 822)]]"
 ListenInSec: 828
 Marks:
 NumberInAlbum: 0

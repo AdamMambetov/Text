@@ -1,13 +1,13 @@
 ---
 created: 2026-10-26T13:57:01+03:00
 aliases:
-  - "I Keep Holding On (My Hope Will Never Die)"
+  - I Keep Holding On (My Hope Will Never Die)
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Dr (🎙️ 1101)]]"
+  - "[[Dr (🎙️ 1100)]]"
 ListenInSec: 1960
 NumberInAlbum: 0
 related: []

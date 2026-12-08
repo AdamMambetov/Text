@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Sumiisan (🎙️ 2)]]"
-ListenInSec: 1862
+ListenInSec: 1866
 Marks:
   - "[[OST]]"
-NumberInAlbum: 12
+NumberInAlbum: 13
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 013 Роза.ogg]]"

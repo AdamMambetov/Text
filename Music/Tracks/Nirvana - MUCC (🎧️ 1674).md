@@ -1,13 +1,13 @@
 ---
 created: 2025-06-02T23:47:12+03:00
 aliases:
-  - "Nirvana"
+  - Nirvana
 Cover: "[[MUCC - Nirvana.jpg]]"
 Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[MUCC (🎙️ 719)]]"
+  - "[[MUCC (🎙️ 718)]]"
 ListenInSec: 227
 NumberInAlbum: 0
 related:

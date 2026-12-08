@@ -1,13 +1,13 @@
 ---
 created: 2026-07-23T20:00:56+03:00
 aliases:
-  - "Skyreach (TV Size)"
+  - Skyreach (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sora Amamiya (🎙️ 815)]]"
+  - "[[Sora Amamiya (🎙️ 814)]]"
 Genres: []
 ListenInSec: 2628
 Marks: []

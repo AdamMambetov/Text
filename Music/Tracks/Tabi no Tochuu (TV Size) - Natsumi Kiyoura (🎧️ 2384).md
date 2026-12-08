@@ -7,9 +7,9 @@ Year: 2008
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Natsumi Kiyoura (🎙️ 773)]]"
+  - "[[Natsumi Kiyoura (🎙️ 772)]]"
 Genres: []
-ListenInSec: 1077
+ListenInSec: 1344
 Marks: []
 NumberInAlbum: 0
 related:

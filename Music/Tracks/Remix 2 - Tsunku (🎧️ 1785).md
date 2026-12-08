@@ -1,13 +1,13 @@
 ---
 created: 2025-10-28T22:45:42+03:00
 aliases:
-  - "Remix 2"
+  - Remix 2
 Cover: "[[Rhythm Tengoku OST.jpg]]"
 Year: 2006
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Tsunku (🎙️ 980)]]"
+  - "[[Tsunku (🎙️ 979)]]"
 ListenInSec: 1407
 Marks:
   - "[[Remix]]"

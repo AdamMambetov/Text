@@ -1,14 +1,14 @@
 ---
 created: 2025-01-08T22:51:32+03:00
 aliases:
-  - "Zenigata March"
+  - Zenigata March
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lupintic Five (🎙️ 727)]]"
-  - "[[Yuji Ohno (🎙️ 726)]]"
+  - "[[Lupintic Five (🎙️ 726)]]"
+  - "[[Yuji Ohno (🎙️ 725)]]"
 Genres:
   - "[[Jazz]]"
 ListenInSec: 512

@@ -1,13 +1,13 @@
 ---
 created: 2023-09-29T16:24:58+03:00
 aliases:
-  - "What is Love"
+  - What is Love
 Cover: "[[Haddaway - The Album.jpg]]"
 Year: 1993
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Haddaway (🎙️ 848)]]"
+  - "[[Haddaway (🎙️ 847)]]"
 ListenInSec: 343
 NumberInAlbum: 0
 related: []

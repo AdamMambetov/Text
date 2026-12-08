@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 4991
+ListenInSec: 4994
 Marks:
   - "[[OST]]"
-NumberInAlbum: 129
+NumberInAlbum: 162
 related:
   - "[[le4-octobre 〜piano inst ver.〜 - xaki (🎧️ 1954)]]"
 SourceFile: "[[Umineko no Naku Koro ni OST - 162 4 октября.ogg]]"

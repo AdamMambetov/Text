@@ -1,14 +1,14 @@
 ---
 created: 2022-10-05T13:29:42+03:00
 aliases:
-  - "Indoor Kei Nara Trackmaker"
+  - Indoor Kei Nara Trackmaker
 Cover: "[[Yunomi & nicamoq - Indoor Kei Nara Trackmaker.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yunomi (🎙️ 581)]]"
-  - "[[nicamoq (🎙️ 582)]]"
+  - "[[Yunomi (🎙️ 580)]]"
+  - "[[nicamoq (🎙️ 581)]]"
 ListenInSec: 203
 Marks:
   - "[[Remix]]"

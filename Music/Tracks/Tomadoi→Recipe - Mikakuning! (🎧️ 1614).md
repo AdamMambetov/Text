@@ -8,13 +8,13 @@ Year: 2014
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Mikakuning! (🎙️ 950)]]"
-  - "[[Junky (🎙️ 949)]]"
+  - "[[Mikakuning! (🎙️ 949)]]"
+  - "[[Junky (🎙️ 948)]]"
 Genres:
   - "[[Dance]]"
   - "[[Pop]]"
   - "[[Rock]]"
-ListenInSec: 5886
+ListenInSec: 6430
 Marks:
   - "[[Indie]]"
 NumberInAlbum: 0

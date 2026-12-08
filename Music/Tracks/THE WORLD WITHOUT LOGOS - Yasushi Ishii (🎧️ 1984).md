@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T22:24:31+03:00
 aliases:
-  - "THE WORLD WITHOUT LOGOS"
+  - THE WORLD WITHOUT LOGOS
 Cover: "[[Yasushi Ishii - The World without Logos.jpg]]"
 Year: 2001
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yasushi Ishii (🎙️ 1010)]]"
+  - "[[Yasushi Ishii (🎙️ 1009)]]"
 Genres: []
 ListenInSec: 5385
 Marks: []

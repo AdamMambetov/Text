@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 1350
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Walk like an Egyptian (TV Size) - The Bangles (🎧️ 2402)]]"
 SourceFile: "[[The Bangles - Walk Like an Egyptian.mp3]]"
 sources:
   - "[[JoJo's Bizarre Adventure 3. Stardust Crusaders (🇯🇵📺 486)|JoJo's Bizarre Adventure 3: Stardust Crusaders|ending:1]]"

@@ -1,14 +1,14 @@
 ---
 created: 2025-09-25T13:21:30+03:00
 aliases:
-  - "Tao Of The Machine (Scott Humphrey's Remix) (Game Version)"
+  - Tao Of The Machine (Scott Humphrey's Remix) (Game Version)
 Cover: "[[Toni's Music Library - Skinnyman (Game Version) (Clean).jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[BT (🎙️ 993)]]"
-  - "[[The Roots (🎙️ 994)]]"
+  - "[[BT (🎙️ 992)]]"
+  - "[[The Roots (🎙️ 993)]]"
 ListenInSec: 285
 Marks:
   - "[[Remix]]"

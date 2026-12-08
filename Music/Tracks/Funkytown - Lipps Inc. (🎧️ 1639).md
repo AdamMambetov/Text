@@ -1,13 +1,13 @@
 ---
 created: 2025-05-04T01:49:36+03:00
 aliases:
-  - "Funkytown"
+  - Funkytown
 Cover: "[[Shrek 2 OST.jpg]]"
 Year: 1980
 Album: "[[Shrek 2 OST (📀 78)]]"
 CoverOf: ""
 Creators:
-  - "[[Lipps Inc. (🎙️ 1087)]]"
+  - "[[Lipps Inc. (🎙️ 1086)]]"
 ListenInSec: 3138
 Marks:
   - "[[Film]]"

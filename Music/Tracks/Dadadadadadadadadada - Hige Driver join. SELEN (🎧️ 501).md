@@ -1,13 +1,13 @@
 ---
 created: 2022-12-05T23:26:28+03:00
 aliases:
-  - "Dadadadadadadadadada"
+  - Dadadadadadadadadada
 Cover: "[[_No Album Art.jpg]]"
 Year: 2016
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hige Driver join. SELEN (🎙️ 620)]]"
+  - "[[Hige Driver join. SELEN (🎙️ 619)]]"
 ListenInSec: 198
 NumberInAlbum: 0
 related: []

@@ -1,14 +1,14 @@
 ---
 created: 2025-01-08T23:27:46+03:00
 aliases:
-  - "Paradox"
+  - Paradox
 Cover: "[[BPM OST.jpg]]"
 Year: 2020
 Album: "[[BPM OST (📀 40)]]"
 CoverOf: ""
 Creators:
-  - "[[Sam Houghton (🎙️ 672)]]"
-  - "[[Joe Collinson (🎙️ 673)]]"
+  - "[[Sam Houghton (🎙️ 671)]]"
+  - "[[Joe Collinson (🎙️ 672)]]"
 Genres: []
 ListenInSec: 3784
 Marks:

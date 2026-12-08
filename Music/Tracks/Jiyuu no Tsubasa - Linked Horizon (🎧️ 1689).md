@@ -1,13 +1,13 @@
 ---
 created: 2025-06-03T00:48:26+03:00
 aliases:
-  - "Jiyuu no Tsubasa"
+  - Jiyuu no Tsubasa
 Cover: "[[Linked Horizon - Jiyuu no Tsubasa.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Linked Horizon (🎙️ 729)]]"
+  - "[[Linked Horizon (🎙️ 728)]]"
 Genres: []
 ListenInSec: 1689
 Marks: []

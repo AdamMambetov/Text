@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T13:57:04+03:00
 aliases:
-  - "The Pressure"
+  - The Pressure
 Cover: "[[Stonebank - The Pressure.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Stonebank (🎙️ 614)]]"
+  - "[[Stonebank (🎙️ 613)]]"
 ListenInSec: 277
 NumberInAlbum: 1
 related: []

@@ -1,13 +1,13 @@
 ---
 created: 2026-11-10T23:02:08+03:00
 aliases:
-  - "Graze the Roof (Game Version)"
+  - Graze the Roof (Game Version)
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"
 CoverOf: ""
 Creators:
-  - "[[Laura Shigihara (🎙️ 1025)]]"
+  - "[[Laura Shigihara (🎙️ 1024)]]"
 ListenInSec: 456
 Marks:
   - "[[OST]]"

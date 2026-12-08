@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T13:36:24+03:00
 aliases:
-  - "White Promise"
+  - White Promise
 Cover: "[[Nayugorou - White Promise.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Nayugorou (🎙️ 593)]]"
+  - "[[Nayugorou (🎙️ 592)]]"
 ListenInSec: 197
 NumberInAlbum: 0
 related: []

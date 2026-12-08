@@ -1,13 +1,13 @@
 ---
 created: 2024-07-21T15:06:44+03:00
 aliases:
-  - "Bravely You (TV Size)"
+  - Bravely You (TV Size)
 Cover: "[[Lia - Bravely You.jpg]]"
 Year: 2015
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Lia (🎙️ 655)]]"
+  - "[[Lia (🎙️ 654)]]"
 Genres: []
 ListenInSec: 1376
 Marks: []

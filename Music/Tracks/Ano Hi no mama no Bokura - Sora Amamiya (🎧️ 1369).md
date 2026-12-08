@@ -1,15 +1,15 @@
 ---
 created: 2024-12-12T21:23:46+03:00
 aliases:
-  - "Ano Hi no mama no Bokura"
+  - Ano Hi no mama no Bokura
 Cover: "[[Sora Amamiya, Rie Takahashi, Ai Kayano - Ano Hi no mama no Bokura.png]]"
 Year: 2024
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sora Amamiya (🎙️ 815)]]"
-  - "[[Rie Takahashi (🎙️ 680)]]"
-  - "[[Kayano Ai (🎙️ 578)]]"
+  - "[[Sora Amamiya (🎙️ 814)]]"
+  - "[[Rie Takahashi (🎙️ 679)]]"
+  - "[[Kayano Ai (🎙️ 577)]]"
 Genres: []
 ListenInSec: 1163
 Marks: []

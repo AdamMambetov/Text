@@ -1,14 +1,14 @@
 ---
 created: 2026-09-10T17:52:04+03:00
 aliases:
-  - "Madman"
-  - "kyoujin"
+  - Madman
+  - kyoujin
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
-  - "[[Nankidai (🎙️ 908)]]"
+  - "[[Nankidai (🎙️ 907)]]"
 ListenInSec: 387
 Marks:
   - "[[OST]]"

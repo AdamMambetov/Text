@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:02:34+03:00
 aliases:
-  - "Answer"
+  - Answer
 Cover: "[[no3b - Answer.jpg]]"
 Year: 2011
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[no3b (🎙️ 1032)]]"
+  - "[[no3b (🎙️ 1031)]]"
 Genres: []
 ListenInSec: 1132
 Marks: []

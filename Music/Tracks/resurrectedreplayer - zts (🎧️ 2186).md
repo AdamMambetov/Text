@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[zts (🎙️ 15)]]"
-ListenInSec: 731
+ListenInSec: 732
 Marks:
   - "[[OST]]"
-NumberInAlbum: 98
+NumberInAlbum: 128
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 128 resurrectedreplayer.ogg]]"

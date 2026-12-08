@@ -7,9 +7,9 @@ Year: 2022
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[InstrumentManiac (🎙️ 776)]]"
+  - "[[InstrumentManiac (🎙️ 775)]]"
 Genres: []
-ListenInSec: 8957
+ListenInSec: 9127
 Marks:
   - "[[Cover]]"
 NumberInAlbum: 0

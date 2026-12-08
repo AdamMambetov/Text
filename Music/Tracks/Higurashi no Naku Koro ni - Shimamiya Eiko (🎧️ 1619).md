@@ -9,10 +9,11 @@ CoverOf: ""
 Creators:
   - "[[Shimamiya Eiko (🎙️ 50)]]"
 Genres: []
-ListenInSec: 6133
+ListenInSec: 6400
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Higurashi no Naku Koro Ni (TV Size) - Shimamiya Eiko (🎧️ 2397)]]"
 SourceFile: "[[Shimamiya Eiko - Higurashi no Naku Koro ni.mp3]]"
 sources:
   - "[[Higurashi no Naku Koro ni (🇯🇵📺 36)|Higurashi no Naku Koro ni|opening:1]]"

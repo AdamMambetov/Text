@@ -7,9 +7,9 @@ Year: 2006
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hirano Aya (🎙️ 713)]]"
+  - "[[Hirano Aya (🎙️ 712)]]"
 Genres: []
-ListenInSec: 145
+ListenInSec: 591
 Marks: []
 NumberInAlbum: 0
 related: []

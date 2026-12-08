@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Sumiisan (🎙️ 2)]]"
-ListenInSec: 6158
+ListenInSec: 6745
 Marks:
   - "[[OST]]"
-NumberInAlbum: 6
+NumberInAlbum: 7
 related: []
 SourceFile: "[[Umineko no Naku Koro ni OST - 007 Новелетта.ogg]]"
 ---

@@ -8,7 +8,7 @@ Album: "[[Akoustika VI (📀 62)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 842
+ListenInSec: 964
 NumberInAlbum: 5
 related:
   - "[[en-counse (piano remaster) - xaki (🎧️ 1942)]]"

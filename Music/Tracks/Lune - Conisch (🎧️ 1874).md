@@ -1,13 +1,13 @@
 ---
 created: 2026-03-20T02:35:56+03:00
 aliases:
-  - "Lune"
+  - Lune
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Conisch (🎙️ 694)]]"
+  - "[[Conisch (🎙️ 693)]]"
 ListenInSec: 248
 Marks:
   - "[[Anime]]"

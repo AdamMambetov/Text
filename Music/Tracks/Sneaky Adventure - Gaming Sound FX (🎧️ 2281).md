@@ -1,13 +1,13 @@
 ---
 created: 2026-10-26T13:40:57+03:00
 aliases:
-  - "Sneaky Adventure"
+  - Sneaky Adventure
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Gaming Sound FX (🎙️ 1097)]]"
+  - "[[Gaming Sound FX (🎙️ 1096)]]"
 ListenInSec: 86
 NumberInAlbum: 0
 related: []

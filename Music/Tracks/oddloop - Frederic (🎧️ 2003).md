@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T22:38:45+03:00
 aliases:
-  - "oddloop"
+  - oddloop
 Cover: "[[Frederic - oddloop.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Frederic (🎙️ 737)]]"
+  - "[[Frederic (🎙️ 736)]]"
 Genres:
   - "[[Pop]]"
   - "[[Pop rock]]"

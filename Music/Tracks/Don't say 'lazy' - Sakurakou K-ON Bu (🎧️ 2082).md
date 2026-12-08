@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:37:12+03:00
 aliases:
-  - "Don't say 'lazy'"
+  - Don't say 'lazy'
 Cover: "[[Release - Don't say ＂lazy＂.jpg]]"
 Year: 2009
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sakurakou K-ON Bu (🎙️ 1054)]]"
+  - "[[Sakurakou K-ON Bu (🎙️ 1053)]]"
 Genres: []
 ListenInSec: 2795
 Marks: []

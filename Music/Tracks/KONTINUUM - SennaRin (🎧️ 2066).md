@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:24:57+03:00
 aliases:
-  - "KONTINUUM"
+  - KONTINUUM
 Cover: "[[SennaRin - KONTINUUM.jpg]]"
 Year: 2025
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[SennaRin (🎙️ 811)]]"
+  - "[[SennaRin (🎙️ 810)]]"
 Genres: []
 ListenInSec: 917
 Marks: []

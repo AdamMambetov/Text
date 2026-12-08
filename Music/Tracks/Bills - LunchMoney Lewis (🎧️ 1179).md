@@ -1,13 +1,13 @@
 ---
 created: 2024-10-10T22:58:20+03:00
 aliases:
-  - "Bills"
+  - Bills
 Cover: "[[LunchMoney Lewis - Bills.jpg]]"
 Year: 2015
 Album: "[[Bills]]"
 CoverOf: ""
 Creators:
-  - "[[LunchMoney Lewis (🎙️ 874)]]"
+  - "[[LunchMoney Lewis (🎙️ 873)]]"
 ListenInSec: 623
 NumberInAlbum: 1
 related: []

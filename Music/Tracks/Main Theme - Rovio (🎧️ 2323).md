@@ -1,13 +1,13 @@
 ---
 created: 2026-11-11T00:13:56+03:00
 aliases:
-  - "Main Theme"
+  - Main Theme
 Cover: "[[Angry Birds OST.png]]"
 Year: 2009
 Album: "[[Angry Birds OST (📀 84)]]"
 CoverOf: ""
 Creators:
-  - "[[Rovio (🎙️ 1103)]]"
+  - "[[Rovio (🎙️ 1102)]]"
 Genres: []
 ListenInSec: 176
 Marks:

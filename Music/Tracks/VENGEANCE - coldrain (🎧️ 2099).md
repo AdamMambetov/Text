@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:50:30+03:00
 aliases:
-  - "VENGEANCE"
+  - VENGEANCE
 Cover: "[[coldrain - VENGEANCE.jpg]]"
 Year: 2024
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[coldrain (🎙️ 819)]]"
+  - "[[coldrain (🎙️ 818)]]"
 Genres: []
 ListenInSec: 904
 Marks: []

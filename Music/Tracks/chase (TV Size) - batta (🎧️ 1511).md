@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T18:02:59+03:00
 aliases:
-  - "chase (TV Size)"
+  - chase (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[batta (🎙️ 741)]]"
+  - "[[batta (🎙️ 740)]]"
 Genres: []
 ListenInSec: 1037
 Marks: []

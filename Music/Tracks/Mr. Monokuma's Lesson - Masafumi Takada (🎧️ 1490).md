@@ -7,8 +7,8 @@ Year: 2011
 Album: "[[DANGANRONPA OST (📀 43)]]"
 CoverOf: ""
 Creators:
-  - "[[Masafumi Takada (🎙️ 789)]]"
-ListenInSec: 683
+  - "[[Masafumi Takada (🎙️ 788)]]"
+ListenInSec: 908
 Marks:
   - "[[OST]]"
 NumberInAlbum: 30

@@ -11,7 +11,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Shikata Akiko (🎙️ 22)]]"
-ListenInSec: 688
+ListenInSec: 704
 Marks:
   - "[[OST]]"
 NumberInAlbum: 196

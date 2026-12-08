@@ -1,15 +1,15 @@
 ---
 created: 2022-12-09T06:57:32+03:00
 aliases:
-  - "La Seine"
+  - La Seine
 Cover: "[[Hits Variété Pop - La Seine.jpg]]"
 Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
   - "[[Disney (🎙️ 283)]]"
-  - "[[Vanessa Paradis (🎙️ 840)]]"
-  - "[[-M- (🎙️ 841)]]"
+  - "[[Vanessa Paradis (🎙️ 839)]]"
+  - "[[-M- (🎙️ 840)]]"
 ListenInSec: 493
 Marks:
   - "[[Film]]"

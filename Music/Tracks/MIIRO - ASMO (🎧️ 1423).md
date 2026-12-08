@@ -1,13 +1,13 @@
 ---
 created: 2025-01-07T21:54:52+03:00
 aliases:
-  - "MIIRO"
+  - MIIRO
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[MIIRO - AKINO (🎧️ 449)]]"
 Creators:
-  - "[[ASMO (🎙️ 721)]]"
+  - "[[ASMO (🎙️ 720)]]"
 ListenInSec: 821
 NumberInAlbum: 0
 related: []

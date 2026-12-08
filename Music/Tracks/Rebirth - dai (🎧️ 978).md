@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[dai (🎙️ 3)]]"
-ListenInSec: 908
+ListenInSec: 915
 Marks:
   - "[[OST]]"
-NumberInAlbum: 123
+NumberInAlbum: 155
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 155 Перерождение.ogg]]"

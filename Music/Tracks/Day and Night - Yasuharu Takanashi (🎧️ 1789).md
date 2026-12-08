@@ -1,13 +1,13 @@
 ---
 created: 2025-11-14T03:24:12+03:00
 aliases:
-  - "Day and Night"
+  - Day and Night
 Cover: "[[Shiki OST.jpg]]"
 Year: 2011
 Album: "[[Shiki OST (📀 1)]]"
 CoverOf: ""
 Creators:
-  - "[[Yasuharu Takanashi (🎙️ 748)]]"
+  - "[[Yasuharu Takanashi (🎙️ 747)]]"
 ListenInSec: 1301
 Marks:
   - "[[Anime]]"

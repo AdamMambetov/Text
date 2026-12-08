@@ -1,13 +1,13 @@
 ---
 created: 2026-11-12T20:59:02+03:00
 aliases:
-  - "Campaign - Haven"
+  - Campaign - Haven
 Cover: "[[Heroes of Might and Magic V OST.jpg]]"
 Year: 2006
 Album: "[[Heroes of Might and Magic V OST (📀 82)]]"
 CoverOf: ""
 Creators:
-  - "[[Paul Romero (🎙️ 770)]]"
+  - "[[Paul Romero (🎙️ 769)]]"
 ListenInSec: 280
 Marks:
   - "[[OST]]"

@@ -1,13 +1,13 @@
 ---
 created: 2024-10-30T19:17:10+03:00
 aliases:
-  - "Firestarter"
+  - Firestarter
 Cover: "[[Manafest - Stones.jpg]]"
 Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Manafest (🎙️ 897)]]"
+  - "[[Manafest (🎙️ 896)]]"
 ListenInSec: 407
 NumberInAlbum: 0
 related: []

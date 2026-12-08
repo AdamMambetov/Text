@@ -1,13 +1,13 @@
 ---
 created: 2026-03-20T02:34:13+03:00
 aliases:
-  - "Beacon"
+  - Beacon
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Ogawa & Tokoro (🎙️ 692)]]"
+  - "[[Ogawa & Tokoro (🎙️ 691)]]"
 ListenInSec: 267
 Marks:
   - "[[OST]]"

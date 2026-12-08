@@ -1,13 +1,13 @@
 ---
 created: 2022-12-20T23:31:52+03:00
 aliases:
-  - "Tommy-Gun"
+  - Tommy-Gun
 Cover: "[[Royal Republic - Tommy-Gun.jpg]]"
 Year: 2010
 Album: "[[Tommy-Gun]]"
 CoverOf: ""
 Creators:
-  - "[[Royal Republic (🎙️ 639)]]"
+  - "[[Royal Republic (🎙️ 638)]]"
 ListenInSec: 314
 NumberInAlbum: 1
 related: []

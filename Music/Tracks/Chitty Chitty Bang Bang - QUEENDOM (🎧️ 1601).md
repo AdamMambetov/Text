@@ -1,14 +1,14 @@
 ---
 created: 2025-01-08T23:20:39+03:00
 aliases:
-  - "Chitty Chitty Bang Bang"
-  - "chiki chiki ban ban"
+  - Chitty Chitty Bang Bang
+  - chiki chiki ban ban
 Cover: "[[_No Album Art.jpg]]"
 Year: 2022
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[QUEENDOM (🎙️ 657)]]"
+  - "[[QUEENDOM (🎙️ 656)]]"
 Genres: []
 ListenInSec: 2661
 Marks: []

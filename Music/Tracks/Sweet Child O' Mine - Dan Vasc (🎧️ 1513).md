@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T18:07:48+03:00
 aliases:
-  - "Sweet Child O' Mine"
+  - Sweet Child O' Mine
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Dan Vasc (🎙️ 936)]]"
+  - "[[Dan Vasc (🎙️ 935)]]"
 ListenInSec: 436
 NumberInAlbum: 0
 related: []

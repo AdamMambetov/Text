@@ -1,14 +1,14 @@
 ---
 created: 2025-11-19T01:24:30+03:00
 aliases:
-  - "A Mixed-Blood Village"
-  - "The Place Where Half-Bloods Live"
+  - A Mixed-Blood Village
+  - The Place Where Half-Bloods Live
 Cover: "[[ReZero 2 OST 1.jpg]]"
 Year: 2020
 Album: "[[ReZero 2 OST 1 (📀 47)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 1225
 Marks:
   - "[[Anime]]"

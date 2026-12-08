@@ -1,13 +1,13 @@
 ---
 created: 2026-09-22T15:22:24+03:00
 aliases:
-  - "Beat It"
+  - Beat It
 Cover: "[[_No Album Art.jpg]]"
 Year: 1982
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Michael Jackson (🎙️ 1081)]]"
+  - "[[Michael Jackson (🎙️ 1080)]]"
 ListenInSec: 541
 NumberInAlbum: 0
 related: []

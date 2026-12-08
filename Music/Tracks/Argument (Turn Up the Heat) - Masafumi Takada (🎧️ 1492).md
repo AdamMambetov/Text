@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T16:58:08+03:00
 aliases:
-  - "Argument (Turn Up the Heat)"
+  - Argument (Turn Up the Heat)
 Cover: "[[DANGANRONPA 1 OST.jpg]]"
 Year: 2011
 Album: "[[DANGANRONPA OST (📀 43)]]"
 CoverOf: ""
 Creators:
-  - "[[Masafumi Takada (🎙️ 789)]]"
+  - "[[Masafumi Takada (🎙️ 788)]]"
 ListenInSec: 505
 Marks:
   - "[[OST]]"

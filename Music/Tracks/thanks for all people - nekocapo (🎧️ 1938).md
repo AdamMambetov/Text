@@ -1,13 +1,13 @@
 ---
 created: 2026-06-01T14:24:26+03:00
 aliases:
-  - "thanks for all people"
+  - thanks for all people
 Cover: "[[nekocapo - Naku Naku Solo Guitar 2.5.jpg]]"
 Year: 2010
 Album: "[[Naku Naku Solo Guitar 2.5 (📀 56)]]"
 CoverOf: "[[Thanks for all People - dai (🎧️ 949)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1006)]]"
+  - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
 ListenInSec: 396
 Marks: []

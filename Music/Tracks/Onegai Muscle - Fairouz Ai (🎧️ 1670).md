@@ -1,14 +1,14 @@
 ---
 created: 2025-06-02T23:17:27+03:00
 aliases:
-  - "Onegai Muscle"
+  - Onegai Muscle
 Cover: "[[Ai Fairouz - Onegai Muscle.jpg]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Fairouz Ai (🎙️ 604)]]"
-  - "[[Ishikawa Kaito (🎙️ 605)]]"
+  - "[[Fairouz Ai (🎙️ 603)]]"
+  - "[[Ishikawa Kaito (🎙️ 604)]]"
 Genres: []
 ListenInSec: 3060
 Marks: []

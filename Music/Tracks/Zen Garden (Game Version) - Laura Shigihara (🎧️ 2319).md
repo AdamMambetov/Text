@@ -1,13 +1,13 @@
 ---
 created: 2026-11-10T23:00:21+03:00
 aliases:
-  - "Zen Garden (Game Version)"
+  - Zen Garden (Game Version)
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"
 CoverOf: ""
 Creators:
-  - "[[Laura Shigihara (🎙️ 1025)]]"
+  - "[[Laura Shigihara (🎙️ 1024)]]"
 ListenInSec: 173
 Marks:
   - "[[OST]]"

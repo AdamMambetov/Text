@@ -1,13 +1,13 @@
 ---
 created: 2025-11-14T03:33:30+03:00
 aliases:
-  - "Dead Sea"
+  - Dead Sea
 Cover: "[[Shiki OST.jpg]]"
 Year: 2011
 Album: "[[Shiki OST (📀 1)]]"
 CoverOf: ""
 Creators:
-  - "[[Yasuharu Takanashi (🎙️ 748)]]"
+  - "[[Yasuharu Takanashi (🎙️ 747)]]"
 ListenInSec: 662
 Marks:
   - "[[Anime]]"

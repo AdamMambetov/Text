@@ -1,13 +1,13 @@
 ---
 created: 2025-11-20T23:19:46+03:00
 aliases:
-  - "STYX HELIX"
+  - STYX HELIX
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[STYX HELIX - MYTH & ROID (🎧️ 1854)]]"
 Creators:
-  - "[[LeeandLie (AmaLee) (🎙️ 725)]]"
+  - "[[LeeandLie (AmaLee) (🎙️ 724)]]"
 ListenInSec: 1198
 NumberInAlbum: 0
 related: []

@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T22:45:53+03:00
 aliases:
-  - "Spring"
-  - "Весна"
+  - Spring
+  - Весна
 Cover: "[[TheFeynmanParticle - Vivaldi - Spring.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Vivaldi (🎙️ 1023)]]"
+  - "[[Vivaldi (🎙️ 1022)]]"
 Genres:
   - "[[Classical]]"
 ListenInSec: 418

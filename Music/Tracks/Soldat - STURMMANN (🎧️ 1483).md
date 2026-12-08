@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T16:50:30+03:00
 aliases:
-  - "Soldat"
+  - Soldat
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[STURMMANN (🎙️ 783)]]"
+  - "[[STURMMANN (🎙️ 782)]]"
 ListenInSec: 432
 NumberInAlbum: 0
 related: []

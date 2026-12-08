@@ -1,13 +1,13 @@
 ---
 created: 2024-10-30T19:23:38+03:00
 aliases:
-  - "Lack of Caution"
+  - Lack of Caution
 Cover: "[[Gabriel Saban - Lack of Caution.jpg]]"
 Year: 2021
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Gabriel Saban (🎙️ 900)]]"
+  - "[[Gabriel Saban (🎙️ 899)]]"
 ListenInSec: 165
 NumberInAlbum: 0
 related: []

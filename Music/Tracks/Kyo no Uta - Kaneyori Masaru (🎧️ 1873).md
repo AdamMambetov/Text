@@ -1,13 +1,13 @@
 ---
 created: 2026-03-20T02:35:55+03:00
 aliases:
-  - "Kyo no Uta"
+  - Kyo no Uta
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Kaneyori Masaru (🎙️ 696)]]"
+  - "[[Kaneyori Masaru (🎙️ 695)]]"
 ListenInSec: 479
 Marks:
   - "[[Anime]]"

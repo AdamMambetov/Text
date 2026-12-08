@@ -1,7 +1,7 @@
 ---
 created: 2024-12-06T00:37:18+03:00
 aliases:
-  - "Friendzoned"
+  - Friendzoned
 Cover: "[[S3RL,Mixie Moon,MC Offside - Friendzoned.jpg]]"
 Year: 2013
 Album: ""
@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[S3RL (🎙️ 498)]]"
   - "[[Mixie Moon (🎙️ 499)]]"
-  - "[[MC Offside (🎙️ 905)]]"
+  - "[[MC Offside (🎙️ 904)]]"
 ListenInSec: 262
 NumberInAlbum: 0
 related: []

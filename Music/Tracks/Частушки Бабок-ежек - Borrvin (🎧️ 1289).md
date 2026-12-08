@@ -1,14 +1,14 @@
 ---
 created: 2024-10-23T14:40:04+03:00
 aliases:
-  - "Частушки Бабок-ежек"
+  - Частушки Бабок-ежек
 Cover: "[[_No Album Art.jpg]]"
 Year: 2024
 Album: ""
 CoverOf: "[[Частушки Бабок Ёжек - Женская группа Московского камерного хора (🎧️ 2262)]]"
 Creators:
-  - "[[Borrvin (🎙️ 889)]]"
-  - "[[Udio Ai (🎙️ 890)]]"
+  - "[[Borrvin (🎙️ 888)]]"
+  - "[[Udio Ai (🎙️ 889)]]"
 Genres: []
 ListenInSec: 295
 Marks:

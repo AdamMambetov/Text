@@ -1,13 +1,13 @@
 ---
 created: 2025-01-07T19:33:16+03:00
 aliases:
-  - "nana."
+  - nana.
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[heiakim (🎙️ 618)]]"
+  - "[[heiakim (🎙️ 617)]]"
 ListenInSec: 1708
 NumberInAlbum: 0
 related: []

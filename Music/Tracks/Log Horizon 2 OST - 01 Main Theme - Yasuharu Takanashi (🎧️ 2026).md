@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T22:54:26+03:00
 aliases:
-  - "Log Horizon 2 OST - 01 Main Theme"
+  - Log Horizon 2 OST - 01 Main Theme
 Cover: "[[Log Horizon 2 OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Yasuharu Takanashi (🎙️ 748)]]"
+  - "[[Yasuharu Takanashi (🎙️ 747)]]"
 Genres: []
 ListenInSec: 466
 Marks:

@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:23:24+03:00
 aliases:
-  - "KONTINUUM (TV Size)"
+  - KONTINUUM (TV Size)
 Cover: "[[To Be Hero X OST - KONTINUUM (TV Size).jpg]]"
 Year: 2025
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[SennaRin (🎙️ 811)]]"
+  - "[[SennaRin (🎙️ 810)]]"
 Genres: []
 ListenInSec: 1755
 Marks: []

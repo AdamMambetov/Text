@@ -12,10 +12,10 @@ Creators:
   - "[[sunny (🎙️ 18)]]"
   - "[[cap (🎙️ 19)]]"
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 3911
+ListenInSec: 3915
 Marks:
   - "[[OST]]"
-NumberInAlbum: 41
+NumberInAlbum: 49
 related:
   - "[[Melody - sunny (🎧️ 1035)]]"
 SourceFile: "[[Umineko no Naku Koro ni OST - 049 Мелодия (инстр. вер.).ogg]]"

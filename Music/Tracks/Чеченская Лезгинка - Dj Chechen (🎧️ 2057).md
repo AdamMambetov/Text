@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:19:05+03:00
 aliases:
-  - "Чеченская Лезгинка"
+  - Чеченская Лезгинка
 Cover: "[[Dj Chechen - Чеченская Лезгинка.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Dj Chechen (🎙️ 1040)]]"
+  - "[[Dj Chechen (🎙️ 1039)]]"
 ListenInSec: 4196
 NumberInAlbum: 0
 related: []

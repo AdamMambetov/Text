@@ -1,14 +1,14 @@
 ---
 created: 2025-06-05T00:38:20+03:00
 aliases:
-  - "Onegai Muscle (TV Size)"
+  - Onegai Muscle (TV Size)
 Cover: "[[Ai Fairouz - Onegai Muscle (TV Size).jpg]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Fairouz Ai (🎙️ 604)]]"
-  - "[[Ishikawa Kaito (🎙️ 605)]]"
+  - "[[Fairouz Ai (🎙️ 603)]]"
+  - "[[Ishikawa Kaito (🎙️ 604)]]"
 Genres: []
 ListenInSec: 1183
 Marks: []

@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T22:38:09+03:00
 aliases:
-  - "Aoi Shiori"
+  - Aoi Shiori
 Cover: "[[Galileo Galilei - Aoi Shiori.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Galileo Galilei (🎙️ 1016)]]"
+  - "[[Galileo Galilei (🎙️ 1015)]]"
 ListenInSec: 823
 NumberInAlbum: 0
 related: []

@@ -1,23 +1,21 @@
 ---
 created: 2026-06-11T23:45:25+03:00
 aliases:
-  - "Colors (Orchestral Version)"
-  - "Code Geass OP 1"
-  - "Код Гиас OP 1"
+  - Colors (Orchestral Version)
 Cover: "[[AVIAND - Colors.jpg]]"
 Year: 2022
 Album: ""
-CoverOf: ""
+CoverOf: "[[COLORS (TV Size) - FLOW (🎧️ 2390)]]"
 Creators:
-  - "[[AVIAND (🎙️ 1056)]]"
-ListenInSec: 430
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+  - "[[AVIAND (🎙️ 1055)]]"
+ListenInSec: 521
+Marks: []
 NumberInAlbum: 0
-related:
+related: []
 source: ""
 SourceFile: "[[AVIAND - Colors (Orchestral Version).mp3]]"
+Genres: []
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

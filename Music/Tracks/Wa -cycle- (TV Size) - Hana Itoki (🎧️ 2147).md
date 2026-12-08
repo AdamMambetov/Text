@@ -1,13 +1,13 @@
 ---
 created: 2026-09-10T15:44:40+03:00
 aliases:
-  - "Wa -cycle- (TV Size)"
+  - Wa -cycle- (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hana Itoki (🎙️ 1065)]]"
+  - "[[Hana Itoki (🎙️ 1064)]]"
 Genres: []
 ListenInSec: 2064
 Marks: []

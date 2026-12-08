@@ -1,14 +1,14 @@
 ---
 created: 2026-09-10T17:51:57+03:00
 aliases:
-  - "Intense Psychological Attack - Introless"
-  - "seme-KS-ZN"
+  - Intense Psychological Attack - Introless
+  - seme-KS-ZN
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
-  - "[[Nankidai (🎙️ 908)]]"
+  - "[[Nankidai (🎙️ 907)]]"
 ListenInSec: 480
 Marks:
   - "[[OST]]"

@@ -7,11 +7,11 @@ Year: 2012
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Kayano Ai (🎙️ 578)]]"
-  - "[[Nakatsu Mariko (🎙️ 1108)]]"
-  - "[[Takamori Natsumi (🎙️ 1109)]]"
+  - "[[Kayano Ai (🎙️ 577)]]"
+  - "[[Nakatsu Mariko (🎙️ 1107)]]"
+  - "[[Takamori Natsumi (🎙️ 1108)]]"
 Genres: []
-ListenInSec: 1392
+ListenInSec: 1748
 Marks: []
 NumberInAlbum: 0
 related:

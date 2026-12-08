@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[SB YUNE (🎙️ 27)]]"
-ListenInSec: 1013
+ListenInSec: 1021
 Marks:
   - "[[OST]]"
-NumberInAlbum: 80
+NumberInAlbum: 101
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 101 Victima procipiatoria.ogg]]"

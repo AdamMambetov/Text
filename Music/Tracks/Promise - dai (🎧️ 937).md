@@ -11,7 +11,7 @@ CoverOf: ""
 Creators:
   - "[[dai (🎙️ 3)]]"
   - "[[Yuudai (🎙️ 7)]]"
-ListenInSec: 381
+ListenInSec: 453
 Marks:
   - "[[OST]]"
 NumberInAlbum: 132

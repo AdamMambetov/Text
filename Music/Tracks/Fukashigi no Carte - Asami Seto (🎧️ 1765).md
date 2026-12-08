@@ -1,18 +1,18 @@
 ---
 created: 2025-10-23T16:00:20+03:00
 aliases:
-  - "Fukashigi no Carte"
+  - Fukashigi no Carte
 Cover: "[[_No Album Art.jpg]]"
 Year: 2018
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Asami Seto (🎙️ 778)]]"
-  - "[[Nao Touyama (🎙️ 777)]]"
-  - "[[Atsumi Tanezaki (🎙️ 779)]]"
-  - "[[Maaya Uchida (🎙️ 780)]]"
-  - "[[Yurika Kubo (🎙️ 781)]]"
-  - "[[Inori Minase (🎙️ 782)]]"
+  - "[[Asami Seto (🎙️ 777)]]"
+  - "[[Nao Touyama (🎙️ 776)]]"
+  - "[[Atsumi Tanezaki (🎙️ 778)]]"
+  - "[[Maaya Uchida (🎙️ 779)]]"
+  - "[[Yurika Kubo (🎙️ 780)]]"
+  - "[[Inori Minase (🎙️ 781)]]"
 Genres: []
 ListenInSec: 651
 Marks: []

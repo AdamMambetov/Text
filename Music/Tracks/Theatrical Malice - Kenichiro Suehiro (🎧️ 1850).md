@@ -1,13 +1,13 @@
 ---
 created: 2025-11-19T02:40:06+03:00
 aliases:
-  - "Theatrical Malice"
+  - Theatrical Malice
 Cover: "[[ReZero 3 OST.jpg]]"
 Year: 2025
 Album: "[[ReZero 3 OST (📀 48)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 477
 Marks:
   - "[[Anime]]"

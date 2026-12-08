@@ -1,14 +1,14 @@
 ---
 created: 2024-10-13T23:02:54+03:00
 aliases:
-  - "Contradiction"
+  - Contradiction
 Cover: "[[Ksuke - Contradiction.jpg]]"
 Year: 2020
 Album: ""
 CoverOf: ""
 Creators:
   - "[[KSUKE (🎙️ 351)]]"
-  - "[[Tyler Carter (🎙️ 795)]]"
+  - "[[Tyler Carter (🎙️ 794)]]"
 Genres: []
 ListenInSec: 508
 Marks: []

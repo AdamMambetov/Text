@@ -1,14 +1,14 @@
 ---
 created: 2025-01-27T19:39:14+03:00
 aliases:
-  - "SATSUGAI"
+  - SATSUGAI
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[K.A.Z (🎙️ 952)]]"
-  - "[[Yuji Ueda (🎙️ 953)]]"
+  - "[[K.A.Z (🎙️ 951)]]"
+  - "[[Yuji Ueda (🎙️ 952)]]"
 Genres: []
 ListenInSec: 1770
 Marks: []

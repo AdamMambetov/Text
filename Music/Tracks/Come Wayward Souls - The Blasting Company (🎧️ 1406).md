@@ -1,14 +1,14 @@
 ---
 created: 2025-01-07T20:05:04+03:00
 aliases:
-  - "Come Wayward Souls"
+  - Come Wayward Souls
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 916)]]"
-  - "[[Samuel Ramey (🎙️ 932)]]"
+  - "[[The Blasting Company (🎙️ 915)]]"
+  - "[[Samuel Ramey (🎙️ 931)]]"
 ListenInSec: 233
 NumberInAlbum: 0
 related: []

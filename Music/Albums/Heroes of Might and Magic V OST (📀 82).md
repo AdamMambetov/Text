@@ -1,117 +1,117 @@
 ---
 created: 2026-11-12T16:03:12+03:00
 aliases:
-  - "Heroes of Might and Magic V OST"
-  - "HoMM V OST"
-  - "Heroes of Might and Magic 5 OST"
-  - "HoMM 5 OST"
-  - "Герои меча и магии 5 OST"
+  - Heroes of Might and Magic V OST
+  - HoMM V OST
+  - Heroes of Might and Magic 5 OST
+  - HoMM 5 OST
+  - Герои меча и магии 5 OST
 Cover: "[[Heroes of Might and Magic V OST.jpg]]"
 Year: 2006
 Creators:
-  - "[[Paul Romero (🎙️ 770)]]"
+  - "[[Paul Romero (🎙️ 769)]]"
 tracklist:
   - "[[Main Menu Theme - Paul Romero (🎧️ 2346)]]"
-  - "Campaign - Academy"
-  - "Campaign - Dungeon"
+  - Campaign - Academy
+  - Campaign - Dungeon
   - "[[Campaign - Haven - Paul Romero (🎧️ 2347)]]"
-  - "Campaign - Inferno"
+  - Campaign - Inferno
   - "[[Campaign - Necropolis - Paul Romero (🎧️ 2348)]]"
-  - "Campaign - Sylvan"
+  - Campaign - Sylvan
   - "[[Heroes - Agrael - Paul Romero (🎧️ 2350)]]"
-  - "Heroes - Biara"
-  - "Heroes - Findan"
-  - "Heroes - Godric"
+  - Heroes - Biara
+  - Heroes - Findan
+  - Heroes - Godric
   - "[[Heroes - Isabel - Paul Romero (🎧️ 2349)]]"
-  - "Heroes - Kha-Beleth"
-  - "Heroes - Markal"
-  - "Heroes - Nicolai"
-  - "Heroes - Nicolai - Vampire"
-  - "Heroes - Raelag"
-  - "Heroes - Shadya"
-  - "Heroes - Tieru"
-  - "Heroes - Zehir"
+  - Heroes - Kha-Beleth
+  - Heroes - Markal
+  - Heroes - Nicolai
+  - Heroes - Nicolai - Vampire
+  - Heroes - Raelag
+  - Heroes - Shadya
+  - Heroes - Tieru
+  - Heroes - Zehir
   - "[[AI Theme - Academy - Paul Romero (🎧️ 2351)]]"
-  - "AI Theme - Dungeon"
+  - AI Theme - Dungeon
   - "[[AI Theme - Haven - Paul Romero (🎧️ 2352)]]"
-  - "AI Theme - Inferno"
+  - AI Theme - Inferno
   - "[[AI Theme - Necropolis - Paul Romero (🎧️ 2353)]]"
-  - "AI Theme - Sylvan"
-  - "Battle - Academy"
-  - "Battle - Dungeon"
+  - AI Theme - Sylvan
+  - Battle - Academy
+  - Battle - Dungeon
   - "[[Battle - Haven - Paul Romero (🎧️ 1527)]]"
   - "[[Battle - Haven 2 - Paul Romero (🎧️ 1529)]]"
   - "[[Battle - Inferno - Paul Romero (🎧️ 1528)]]"
-  - "Battle - Inferno 2"
-  - "Battle - Necropolis"
-  - "Battle - Neutral"
+  - Battle - Inferno 2
+  - Battle - Necropolis
+  - Battle - Neutral
   - "[[Battle - Sylvan - Paul Romero (🎧️ 2354)]]"
-  - "Grail - Theme"
-  - "MP - Main Menu - Theme"
-  - "Siege - Academy"
-  - "Siege - Dungeon"
-  - "Siege - Haven"
-  - "Siege - Inferno"
-  - "Siege - Necropolis"
-  - "Siege - Sylvan"
-  - "Dwelling - Academy"
-  - "Dwelling - Dungeon"
-  - "Dwelling - Haven"
-  - "Dwelling - Inferno"
-  - "Dwelling - Necropolis"
-  - "Dwelling - Neutral"
-  - "Dwelling - Sylvan"
-  - "Tavern - Academy"
-  - "Tavern - Dungeon"
-  - "Tavern - Haven"
-  - "Tavern - Inferno"
-  - "Tavern - Necropolis"
-  - "Tavern - Sylvan"
+  - Grail - Theme
+  - MP - Main Menu - Theme
+  - Siege - Academy
+  - Siege - Dungeon
+  - Siege - Haven
+  - Siege - Inferno
+  - Siege - Necropolis
+  - Siege - Sylvan
+  - Dwelling - Academy
+  - Dwelling - Dungeon
+  - Dwelling - Haven
+  - Dwelling - Inferno
+  - Dwelling - Necropolis
+  - Dwelling - Neutral
+  - Dwelling - Sylvan
+  - Tavern - Academy
+  - Tavern - Dungeon
+  - Tavern - Haven
+  - Tavern - Inferno
+  - Tavern - Necropolis
+  - Tavern - Sylvan
   - "[[Town - Academy - Paul Romero (🎧️ 1056)]]"
-  - "Town - Dungeon"
+  - Town - Dungeon
   - "[[Town - Haven - Paul Romero (🎧️ 1526)]]"
-  - "Town - Inferno"
+  - Town - Inferno
   - "[[Town - Necropolis - Paul Romero (🎧️ 1054)]]"
   - "[[Town - Sylvan - Paul Romero (🎧️ 1055)]]"
   - "[[Terrain - Dirt - Paul Romero (🎧️ 2355)]]"
   - "[[Terrain - Grass - Paul Romero (🎧️ 2356)]]"
   - "[[Terrain - Lava - Paul Romero (🎧️ 2357)]]"
-  - "Terrain - Rought"
+  - Terrain - Rought
   - "[[Terrain - Sand - Paul Romero (🎧️ 2358)]]"
-  - "Terrain - Swamp"
+  - Terrain - Swamp
   - "[[Terrain - Underground - Paul Romero (🎧️ 2359)]]"
-  - "Terrain - Water"
-  - "Retreat Battle - Academy"
-  - "Retreat Battle - Dungeon"
-  - "Retreat Battle - Haven"
-  - "Retreat Battle - Inferno"
-  - "Retreat Battle - Necropolis"
-  - "Retreat Battle - Sylvan"
-  - "Lose Battle - Academy"
-  - "Lose Battle - Dungeon"
-  - "Lose Battle - Haven"
-  - "Lose Battle - Inferno"
-  - "Lose Battle - Necropolis"
-  - "Lose Battle - Sylvan"
-  - "Lose Campaign - Academy"
-  - "Lose Campaign - Dungeon"
-  - "Lose Campaign - Haven"
-  - "Lose Campaign - Inferno"
-  - "Lose Campaign - Necropolis"
-  - "Lose Campaign - Sylvan"
-  - "Win Battle - Academy"
-  - "Win Battle - Dungeon"
-  - "Win Battle - Haven"
-  - "Win Battle - Inferno"
-  - "Win Battle - Necropolis"
-  - "Win Battle - Sylvan"
-  - "Win Campaign - Academy"
-  - "Win Campaign - Dungeon"
-  - "Win Campaign - Haven"
-  - "Win Campaign - Inferno"
-  - "Win Campaign - Necropolis"
-  - "Win Campaign - Sylvan"
-  - "Final - Credits"
+  - Terrain - Water
+  - Retreat Battle - Academy
+  - Retreat Battle - Dungeon
+  - Retreat Battle - Haven
+  - Retreat Battle - Inferno
+  - Retreat Battle - Necropolis
+  - Retreat Battle - Sylvan
+  - Lose Battle - Academy
+  - Lose Battle - Dungeon
+  - Lose Battle - Haven
+  - Lose Battle - Inferno
+  - Lose Battle - Necropolis
+  - Lose Battle - Sylvan
+  - Lose Campaign - Academy
+  - Lose Campaign - Dungeon
+  - Lose Campaign - Haven
+  - Lose Campaign - Inferno
+  - Lose Campaign - Necropolis
+  - Lose Campaign - Sylvan
+  - Win Battle - Academy
+  - Win Battle - Dungeon
+  - Win Battle - Haven
+  - Win Battle - Inferno
+  - Win Battle - Necropolis
+  - Win Battle - Sylvan
+  - Win Campaign - Academy
+  - Win Campaign - Dungeon
+  - Win Campaign - Haven
+  - Win Campaign - Inferno
+  - Win Campaign - Necropolis
+  - Win Campaign - Sylvan
+  - Final - Credits
 ---
 
 # Heroes of Might and Magic V OST

@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T13:22:52+03:00
 aliases:
-  - "Everything will freeze"
+  - Everything will freeze
 Cover: "[[Everything will freeze.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[UNDEAD CORPORATION (🎙️ 575)]]"
+  - "[[UNDEAD CORPORATION (🎙️ 574)]]"
 ListenInSec: 622
 NumberInAlbum: 0
 related: []

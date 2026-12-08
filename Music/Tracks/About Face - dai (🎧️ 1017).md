@@ -10,13 +10,13 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[dai (🎙️ 3)]]"
-ListenInSec: 5300
+ListenInSec: 5406
 Marks:
   - "[[OST]]"
-NumberInAlbum: 87
+NumberInAlbum: 110
 related:
-  - "[[Black Liliana - U2 Akiyama (🎧️ 1036)]]"
   - "[[Waltz Op.34 - Kitaouji Mizuki (🎧️ 964)]]"
+  - "[[Black Liliana - U2 Akiyama (🎧️ 1036)]]"
 SourceFile: "[[Umineko no Naku Koro ni OST - 110 Росчерк.ogg]]"
 ---
 

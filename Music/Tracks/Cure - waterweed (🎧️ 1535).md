@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T19:08:00+03:00
 aliases:
-  - "Cure"
+  - Cure
 Cover: "[[_No Album Art.jpg]]"
 Year: 2024
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[waterweed (🎙️ 751)]]"
+  - "[[waterweed (🎙️ 750)]]"
 Genres: []
 ListenInSec: 1345
 Marks: []

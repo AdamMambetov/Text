@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T16:51:42+03:00
 aliases:
-  - "Entertainment"
+  - Entertainment
 Cover: "[[_No Album Art.jpg]]"
 Year: 2023
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Mili (🎙️ 698)]]"
+  - "[[Mili (🎙️ 697)]]"
 Genres:
   - "[[Pop]]"
 ListenInSec: 3657

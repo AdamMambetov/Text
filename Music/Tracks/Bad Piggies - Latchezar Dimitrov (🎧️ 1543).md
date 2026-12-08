@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T19:24:01+03:00
 aliases:
-  - "Bad Piggies"
+  - Bad Piggies
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: "[[Main Theme - Ilmari Hakkola (🎧️ 1542)]]"
 Creators:
-  - "[[Latchezar Dimitrov (🎙️ 939)]]"
+  - "[[Latchezar Dimitrov (🎙️ 938)]]"
 ListenInSec: 561
 NumberInAlbum: 0
 related: []

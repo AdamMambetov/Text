@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T23:00:14+03:00
 aliases:
-  - "Sleep Walking Orchestra"
+  - Sleep Walking Orchestra
 Cover: "[[BUMP OF CHICKEN - Sleep Walking Orchestra.jpg]]"
 Year: 2024
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[BUMP OF CHICKEN (🎙️ 1028)]]"
+  - "[[BUMP OF CHICKEN (🎙️ 1027)]]"
 Genres: []
 ListenInSec: 1120
 Marks: []

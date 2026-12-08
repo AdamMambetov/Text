@@ -1,13 +1,13 @@
 ---
 created: 2025-11-19T03:21:10+03:00
 aliases:
-  - "Memento (TV Size)"
+  - Memento (TV Size)
 Cover: "[[nonoc - Memento.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[nonoc (🎙️ 791)]]"
+  - "[[nonoc (🎙️ 790)]]"
 Genres: []
 ListenInSec: 1311
 Marks: []

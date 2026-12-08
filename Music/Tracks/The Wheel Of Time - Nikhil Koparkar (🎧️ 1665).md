@@ -1,13 +1,13 @@
 ---
 created: 2025-06-02T22:44:57+03:00
 aliases:
-  - "The Wheel Of Time"
+  - The Wheel Of Time
 Cover: "[[Nikhil Koparkar - The Wheel Of Time.jpg]]"
 Year: 2019
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Nikhil Koparkar (🎙️ 962)]]"
+  - "[[Nikhil Koparkar (🎙️ 961)]]"
 ListenInSec: 174
 NumberInAlbum: 0
 related: []

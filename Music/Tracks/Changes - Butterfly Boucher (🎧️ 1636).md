@@ -1,14 +1,14 @@
 ---
 created: 2025-05-04T01:28:49+03:00
 aliases:
-  - "Changes"
+  - Changes
 Cover: "[[Shrek 2 OST.jpg]]"
 Year: 1971
 Album: "[[Shrek 2 OST (📀 78)]]"
 CoverOf: ""
 Creators:
   - "[[Butterfly Boucher (🎙️ 242)]]"
-  - "[[David Bowie (🎙️ 1086)]]"
+  - "[[David Bowie (🎙️ 1085)]]"
 ListenInSec: 3739
 Marks:
   - "[[Film]]"

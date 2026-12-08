@@ -1,13 +1,13 @@
 ---
 created: 2026-06-01T14:15:04+03:00
 aliases:
-  - "wingless"
+  - wingless
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"
 CoverOf: "[[wingless - zts (🎧️ 1025)]]"
 Creators:
-  - "[[nekocapo (🎙️ 1006)]]"
+  - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
 ListenInSec: 608
 Marks: []

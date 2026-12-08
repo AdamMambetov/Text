@@ -1,13 +1,13 @@
 ---
 created: 2026-06-11T22:32:26+03:00
 aliases:
-  - "Resonance"
+  - Resonance
 Cover: "[[Soul Eater OST.jpg]]"
 Year: 2008
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[T.M. Revolution (🎙️ 804)]]"
+  - "[[T.M. Revolution (🎙️ 803)]]"
 Genres: []
 ListenInSec: 4965
 Marks: []

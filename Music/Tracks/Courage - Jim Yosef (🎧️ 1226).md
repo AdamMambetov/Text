@@ -1,13 +1,13 @@
 ---
 created: 2024-10-13T23:05:14+03:00
 aliases:
-  - "Courage"
+  - Courage
 Cover: "[[Jim Yosef - Courage.jpg]]"
 Year: 2017
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Jim Yosef (🎙️ 682)]]"
+  - "[[Jim Yosef (🎙️ 681)]]"
   - "[[Anna Yvette (🎙️ 183)]]"
 ListenInSec: 228
 NumberInAlbum: 0

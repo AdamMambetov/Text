@@ -1,13 +1,13 @@
 ---
 created: 2026-11-12T17:46:49+03:00
 aliases:
-  - "Can't Let Go"
+  - Can't Let Go
 Cover: "[[Geometry Dash OST.png]]"
 Year: 2013
 Album: "[[Geometry Dash OST (📀 86)]]"
 CoverOf: ""
 Creators:
-  - "[[RobTop (🎙️ 1105)]]"
+  - "[[RobTop (🎙️ 1104)]]"
 ListenInSec: 368
 Marks:
   - "[[OST]]"

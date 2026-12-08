@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T19:02:56+03:00
 aliases:
-  - "Kami Nomi zo Shiru Sekai (TV Size)"
+  - Kami Nomi zo Shiru Sekai (TV Size)
 Cover: "[[_No Album Art.jpg]]"
 Year: 2010
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Hayato Matsuo (🎙️ 937)]]"
+  - "[[Hayato Matsuo (🎙️ 936)]]"
 Genres: []
 ListenInSec: 916
 Marks: []

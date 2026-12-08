@@ -1,13 +1,13 @@
 ---
 created: 2023-09-29T16:26:14+03:00
 aliases:
-  - "Rick and Morty Theme"
+  - Rick and Morty Theme
 Cover: "[[Rick and Morty.jpg]]"
 Year: 2018
 Album: "[[Rick and Morty OST (📀 23)]]"
 CoverOf: ""
 Creators:
-  - "[[Ryan Elder (🎙️ 851)]]"
+  - "[[Ryan Elder (🎙️ 850)]]"
 ListenInSec: 232
 Marks:
   - "[[Cartoon]]"

@@ -1,13 +1,13 @@
 ---
 created: 2025-11-19T01:07:34+03:00
 aliases:
-  - "Malicious Roar"
+  - Malicious Roar
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"
 CoverOf: ""
 Creators:
-  - "[[Kenichiro Suehiro (🎙️ 747)]]"
+  - "[[Kenichiro Suehiro (🎙️ 746)]]"
 ListenInSec: 362
 Marks:
   - "[[Anime]]"

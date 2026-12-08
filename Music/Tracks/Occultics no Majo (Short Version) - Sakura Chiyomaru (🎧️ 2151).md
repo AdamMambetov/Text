@@ -1,15 +1,15 @@
 ---
 created: 2026-09-10T16:44:11+03:00
 aliases:
-  - "Occultics no Majo (Short Version)"
+  - Occultics no Majo (Short Version)
 Cover: "[[Umineko no Naku Koro Ni OST 1.jpg]]"
 Year: 2009
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Sakura Chiyomaru (🎙️ 1069)]]"
-  - "[[Doi Hironori (🎙️ 1070)]]"
-  - "[[Ayumu (🎙️ 1071)]]"
+  - "[[Sakura Chiyomaru (🎙️ 1068)]]"
+  - "[[Doi Hironori (🎙️ 1069)]]"
+  - "[[Ayumu (🎙️ 1070)]]"
 ListenInSec: 242
 NumberInAlbum: 0
 related: []

@@ -1,14 +1,14 @@
 ---
 created: 2026-06-11T23:01:18+03:00
 aliases:
-  - "Baba Yetu"
+  - Baba Yetu
 Cover: "[[Christopher Tin - Baba Yetu.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Christopher Tin (🎙️ 1029)]]"
-  - "[[Soweto Gospel Choir (🎙️ 1030)]]"
+  - "[[Christopher Tin (🎙️ 1028)]]"
+  - "[[Soweto Gospel Choir (🎙️ 1029)]]"
 ListenInSec: 3686
 NumberInAlbum: 0
 related: []

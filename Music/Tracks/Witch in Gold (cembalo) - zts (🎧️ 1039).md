@@ -9,13 +9,13 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[zts (🎙️ 15)]]"
-ListenInSec: 1595
+ListenInSec: 1598
 Marks:
   - "[[OST]]"
-NumberInAlbum: 15
+NumberInAlbum: 17
 related:
-  - "[[worldend (bp) - zts (🎧️ 1024)]]"
   - "[[Worldend - dai (🎧️ 987)]]"
+  - "[[worldend (bp) - zts (🎧️ 1024)]]"
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 017 Ведьма в золоте (клавесин).ogg]]"
 ---

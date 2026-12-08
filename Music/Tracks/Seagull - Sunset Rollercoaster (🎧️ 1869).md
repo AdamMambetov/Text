@@ -1,13 +1,13 @@
 ---
 created: 2026-03-20T02:34:09+03:00
 aliases:
-  - "Seagull"
+  - Seagull
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
-  - "[[Sunset Rollercoaster (🎙️ 691)]]"
+  - "[[Sunset Rollercoaster (🎙️ 690)]]"
 ListenInSec: 295
 Marks:
   - "[[OST]]"

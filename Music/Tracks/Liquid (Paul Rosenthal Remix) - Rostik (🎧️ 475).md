@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T13:51:56+03:00
 aliases:
-  - "Liquid (Paul Rosenthal Remix)"
+  - Liquid (Paul Rosenthal Remix)
 Cover: "[[Rostik - Liquid (Paul Rosenthal Remix).jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Rostik (🎙️ 607)]]"
+  - "[[Rostik (🎙️ 606)]]"
 ListenInSec: 357
 Marks:
   - "[[Remix]]"

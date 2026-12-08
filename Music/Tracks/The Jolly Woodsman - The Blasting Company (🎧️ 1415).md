@@ -1,13 +1,13 @@
 ---
 created: 2025-01-07T20:11:12+03:00
 aliases:
-  - "The Jolly Woodsman"
+  - The Jolly Woodsman
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[The Blasting Company (🎙️ 916)]]"
+  - "[[The Blasting Company (🎙️ 915)]]"
 ListenInSec: 165
 NumberInAlbum: 0
 related: []

@@ -1,13 +1,13 @@
 ---
 created: 2025-01-08T19:25:27+03:00
 aliases:
-  - "IDOL"
+  - IDOL
 Cover: "[[_No Album Art.jpg]]"
 Year: 2023
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[YOASOBI (🎙️ 656)]]"
+  - "[[YOASOBI (🎙️ 655)]]"
 Genres: []
 ListenInSec: 821
 Marks: []

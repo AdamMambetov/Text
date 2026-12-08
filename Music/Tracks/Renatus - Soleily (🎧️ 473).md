@@ -1,13 +1,13 @@
 ---
 created: 2022-10-05T13:49:58+03:00
 aliases:
-  - "Renatus"
+  - Renatus
 Cover: "[[Renatus - Soleily.jpg]]"
 Year: 2013
 Album: ""
 CoverOf: ""
 Creators:
-  - "[[Soleily (🎙️ 606)]]"
+  - "[[Soleily (🎙️ 605)]]"
 ListenInSec: 1037
 NumberInAlbum: 0
 related: []

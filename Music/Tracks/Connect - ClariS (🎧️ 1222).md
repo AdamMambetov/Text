@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[ClariS (🎙️ 261)]]"
 Genres: []
-ListenInSec: 12120
+ListenInSec: 12390
 Marks: []
 NumberInAlbum: 0
 related:
