@@ -1,7 +1,7 @@
 ---
 created: 2025-10-28T21:51:43+03:00
 aliases:
-  - Spaceball
+  - "Spaceball"
 Cover: "[[Rhythm Tengoku OST.jpg]]"
 Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"

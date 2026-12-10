@@ -1,7 +1,7 @@
 ---
 created: 2024-10-23T15:16:18+03:00
 aliases:
-  - Familia
+  - "Familia"
 Cover: "[[Spider-Man Into the Spider-Verse OST.jpg]]"
 Year: 2018
 Album: ""

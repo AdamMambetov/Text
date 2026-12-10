@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T23:19:01+03:00
 aliases:
-  - KABANERI OF THE IRON FORTRESS
+  - "KABANERI OF THE IRON FORTRESS"
 Cover: "[[Kabaneri of the Iron Fortress OST.jpg]]"
 Year: 2016
 Album: ""

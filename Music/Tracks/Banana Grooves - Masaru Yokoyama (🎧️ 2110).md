@@ -1,7 +1,7 @@
 ---
 created: 2026-06-23T14:01:56+03:00
 aliases:
-  - Banana Grooves
+  - "Banana Grooves"
 Cover: "[[Classroom of the Elite 2-3 OST.jpg]]"
 Year: 2024
 Album: "[[Classroom of the Elite 2-3 OST (📀 69)]]"

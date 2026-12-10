@@ -1,7 +1,7 @@
 ---
 created: 2024-06-14T19:12:01+03:00
 aliases:
-  - Town - Academy
+  - "Town - Academy"
 Cover: "[[Heroes of Might and Magic V OST.jpg]]"
 Year: 2006
 Album: "[[Heroes of Might and Magic V OST (📀 82)]]"

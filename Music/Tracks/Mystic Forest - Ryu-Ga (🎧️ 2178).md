@@ -1,8 +1,8 @@
 ---
 created: 2026-09-10T16:58:50+03:00
 aliases:
-  - Mystic Forest
-  - Таинственный лес
+  - "Mystic Forest"
+  - "Таинственный лес"
 Cover: "[[Umineko no Naku Koro Ni OST 1.jpg]]"
 Year: 2007
 Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"

@@ -1,8 +1,8 @@
 ---
 created: 2026-09-10T17:52:21+03:00
 aliases:
-  - Step of Courage
-  - yuukinoasi
+  - "Step of Courage"
+  - "yuukinoasi"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

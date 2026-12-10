@@ -1,7 +1,7 @@
 ---
 created: 2026-09-10T15:44:41+03:00
 aliases:
-  - Wanna b (TV Size)
+  - "Wanna b (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2025
 Album: ""

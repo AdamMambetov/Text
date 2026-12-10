@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T00:15:47+03:00
 aliases:
-  - The Rumbling
+  - "The Rumbling"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

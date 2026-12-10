@@ -1,7 +1,7 @@
 ---
 created: 2026-06-01T14:18:09+03:00
 aliases:
-  - far
+  - "far"
 Cover: "[[nekocapo - Naku Naku Solo Guitar 2.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar 2 (📀 55)]]"

@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Natsumi Kiyoura (🎙️ 772)]]"
 Genres: []
-ListenInSec: 1344
+ListenInSec: 1433
 Marks: []
 NumberInAlbum: 0
 related:

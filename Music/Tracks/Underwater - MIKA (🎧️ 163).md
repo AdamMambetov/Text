@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[MIKA (🎙️ 516)]]"
-ListenInSec: 289
+ListenInSec: 480
 NumberInAlbum: 0
 related: []
 source: ""

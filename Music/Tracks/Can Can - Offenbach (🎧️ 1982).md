@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T22:23:01+03:00
 aliases:
-  - Can Can
+  - "Can Can"
 Cover: "[[Offenbach - Can Can Extended.jpg]]"
 Year: 0
 Album: ""

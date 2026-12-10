@@ -2,7 +2,7 @@
 created: 2025-11-19T23:37:36+03:00
 aliases:
   - "Lady Gaga"
-ListenInSec: 242
+ListenInSec: 317
 ---
 
 # Lady Gaga

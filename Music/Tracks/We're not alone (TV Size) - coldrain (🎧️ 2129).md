@@ -1,7 +1,7 @@
 ---
 created: 2026-07-18T00:36:06+03:00
 aliases:
-  - We're not alone (TV Size)
+  - "We're not alone (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2010
 Album: ""

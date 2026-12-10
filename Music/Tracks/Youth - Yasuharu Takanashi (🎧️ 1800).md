@@ -1,14 +1,14 @@
 ---
 created: 2025-11-14T03:46:36+03:00
 aliases:
-  - Youth
+  - "Youth"
 Cover: "[[Shiki OST.jpg]]"
 Year: 2011
 Album: "[[Shiki OST (📀 1)]]"
 CoverOf: ""
 Creators:
   - "[[Yasuharu Takanashi (🎙️ 747)]]"
-ListenInSec: 366
+ListenInSec: 526
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

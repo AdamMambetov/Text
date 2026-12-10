@@ -1,7 +1,7 @@
 ---
 created: 2026-06-01T14:20:41+03:00
 aliases:
-  - Happy Maria!
+  - "Happy Maria!"
 Cover: "[[nekocapo - Naku Naku Solo Guitar 2.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar 2 (📀 55)]]"

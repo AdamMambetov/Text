@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T22:57:55+03:00
 aliases:
-  - Papers, Please Theme Song
+  - "Papers, Please Theme Song"
 Cover: "[[Papers, Please OST.jpg]]"
 Year: 0
 Album: ""

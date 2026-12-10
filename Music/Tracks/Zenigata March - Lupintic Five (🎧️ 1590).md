@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T22:51:32+03:00
 aliases:
-  - Zenigata March
+  - "Zenigata March"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
@@ -11,7 +11,7 @@ Creators:
   - "[[Yuji Ohno (🎙️ 725)]]"
 Genres:
   - "[[Jazz]]"
-ListenInSec: 512
+ListenInSec: 615
 NumberInAlbum: 0
 related: []
 source: ""

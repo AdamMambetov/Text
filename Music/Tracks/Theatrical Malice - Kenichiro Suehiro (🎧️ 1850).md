@@ -1,7 +1,7 @@
 ---
 created: 2025-11-19T02:40:06+03:00
 aliases:
-  - Theatrical Malice
+  - "Theatrical Malice"
 Cover: "[[ReZero 3 OST.jpg]]"
 Year: 2025
 Album: "[[ReZero 3 OST (📀 48)]]"

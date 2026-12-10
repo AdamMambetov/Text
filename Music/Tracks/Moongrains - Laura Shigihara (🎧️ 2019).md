@@ -1,8 +1,8 @@
 ---
 created: 2026-06-11T22:49:47+03:00
 aliases:
-  - Moongrains
-  - Night Stage
+  - "Moongrains"
+  - "Night Stage"
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"

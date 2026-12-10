@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T19:31:19+03:00
 aliases:
-  - Main theme from HoMM V
+  - "Main theme from HoMM V"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

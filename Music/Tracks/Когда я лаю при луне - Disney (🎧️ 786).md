@@ -5,19 +5,21 @@ aliases:
 Cover: "[[Bolt.jpg]]"
 Year: 2008
 Album: "[[Bolt OST (📀 8)]]"
-CoverOf: ""
+CoverOf: "[[Barking At The Moon - Disney (🎧️ 705)]]"
 Creators:
   - "[[Disney (🎙️ 283)]]"
   - "[[Мария Иващенко (🎙️ 115)]]"
-ListenInSec: 348
+Genres: []
+ListenInSec: 426
 Marks:
   - "[[Film]]"
   - "[[OST]]"
+  - "[[Cartoon]]"
 NumberInAlbum: 2
-related:
-  - "[[Barking At The Moon - Disney (🎧️ 705)]]"
+related: []
 source: ""
 SourceFile: "[[Bolt OST - Когда я лаю при луне.m4a]]"
+sources: []
 ---
 
 # Bolt OST - Когда я лаю при луне

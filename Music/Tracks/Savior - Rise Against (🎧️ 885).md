@@ -1,7 +1,7 @@
 ---
 created: 2024-01-04T12:14:20+03:00
 aliases:
-  - Savior
+  - "Savior"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2009
 Album: ""

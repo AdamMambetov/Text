@@ -1,7 +1,7 @@
 ---
 created: 2026-06-23T14:00:47+03:00
 aliases:
-  - Smiling Shadow
+  - "Smiling Shadow"
 Cover: "[[Classroom of the Elite 2-3 OST.jpg]]"
 Year: 2024
 Album: "[[Classroom of the Elite 2-3 OST (📀 69)]]"

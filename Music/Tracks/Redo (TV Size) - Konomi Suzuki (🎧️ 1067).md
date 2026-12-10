@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Konomi Suzuki (🎙️ 350)]]"
 Genres: []
-ListenInSec: 3318
+ListenInSec: 3407
 Marks: []
 NumberInAlbum: 0
 related:

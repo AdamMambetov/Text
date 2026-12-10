@@ -8,13 +8,16 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Brad Breeck (🎙️ 232)]]"
-ListenInSec: 209
+Genres: []
+ListenInSec: 249
 Marks:
   - "[[Cartoon]]"
+  - "[[OST]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Brad Breeck - Gravity Falls Theme Song.mp3]]"
+sources: []
 ---
 
 # Brad Breeck - Gravity Falls Theme Song

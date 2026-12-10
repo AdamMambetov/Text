@@ -1,8 +1,8 @@
 ---
 created: 2026-09-10T17:51:44+03:00
 aliases:
-  - Day of Tragedy B
-  - nao2
+  - "Day of Tragedy B"
+  - "nao2"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

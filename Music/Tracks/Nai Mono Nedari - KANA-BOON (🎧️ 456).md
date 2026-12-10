@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[KANA-BOON (🎙️ 342)]]"
-ListenInSec: 179
+ListenInSec: 195
 NumberInAlbum: 0
 related: []
 source: ""

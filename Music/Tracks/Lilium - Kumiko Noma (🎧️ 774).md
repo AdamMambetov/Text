@@ -9,10 +9,11 @@ CoverOf: ""
 Creators:
   - "[[Kumiko Noma (🎙️ 353)]]"
 Genres: []
-ListenInSec: 3077
+ListenInSec: 3201
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Lilium (TV Size) - Kumiko Noma (🎧️ 2426)]]"
 SourceFile: "[[Elfen Lied OST - Lilium.mp3]]"
 sources:
   - "[[Elfen Lied (🇯🇵📺 56)|Elfen Lied|opening:1]]"

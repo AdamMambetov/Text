@@ -1,7 +1,7 @@
 ---
 created: 2026-10-26T13:44:08+03:00
 aliases:
-  - Spongebob Music
+  - "Spongebob Music"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

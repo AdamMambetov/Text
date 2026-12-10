@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T01:53:00+03:00
 aliases:
-  - Kuchizuke
+  - "Kuchizuke"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2010
 Album: ""

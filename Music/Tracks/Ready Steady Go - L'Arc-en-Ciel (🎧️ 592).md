@@ -1,7 +1,7 @@
 ---
 created: 2023-07-09T18:30:00+03:00
 aliases:
-  - Ready Steady Go
+  - "Ready Steady Go"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2004
 Album: ""

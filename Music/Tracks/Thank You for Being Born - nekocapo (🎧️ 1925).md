@@ -1,7 +1,7 @@
 ---
 created: 2026-06-01T14:15:33+03:00
 aliases:
-  - Thank You for Being Born
+  - "Thank You for Being Born"
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"

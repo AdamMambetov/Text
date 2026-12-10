@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Fall Out Boy (🎙️ 303)]]"
-ListenInSec: 219
+ListenInSec: 229
 NumberInAlbum: 0
 related: []
 source: ""

@@ -1,8 +1,8 @@
 ---
 created: 2025-10-28T22:05:48+03:00
 aliases:
-  - Marcher
-  - Marching Orders
+  - "Marcher"
+  - "Marching Orders"
 Cover: "[[Rhythm Tengoku OST.jpg]]"
 Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"

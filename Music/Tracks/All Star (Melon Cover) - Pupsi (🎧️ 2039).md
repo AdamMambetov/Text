@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:03:48+03:00
 aliases:
-  - All Star (Melon Cover)
+  - "All Star (Melon Cover)"
 Cover: "[[Pupsi - All Star (Melon Cover).jpg]]"
 Year: 0
 Album: ""

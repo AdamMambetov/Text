@@ -1,7 +1,7 @@
 ---
 created: 2025-12-13T16:27:08+03:00
 aliases:
-  - Trololo Song
+  - "Trololo Song"
 Cover: "[[Eduard Khil - Trololo Song.jpg]]"
 Year: 0
 Album: ""

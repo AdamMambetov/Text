@@ -2,7 +2,7 @@
 created: 2026-10-27T13:54:54+03:00
 aliases:
   - "World of Warcraft"
-ListenInSec: 3669
+ListenInSec: 3673
 ---
 
 # World of Warcraft

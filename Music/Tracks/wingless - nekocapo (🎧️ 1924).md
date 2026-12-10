@@ -1,7 +1,7 @@
 ---
 created: 2026-06-01T14:15:04+03:00
 aliases:
-  - wingless
+  - "wingless"
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"

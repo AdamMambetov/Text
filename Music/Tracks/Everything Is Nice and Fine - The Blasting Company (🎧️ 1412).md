@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T20:09:06+03:00
 aliases:
-  - Everything Is Nice and Fine
+  - "Everything Is Nice and Fine"
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""

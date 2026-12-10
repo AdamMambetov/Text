@@ -1,8 +1,8 @@
 ---
 created: 2025-06-03T01:48:18+03:00
 aliases:
-  - Миссия! Здо·ровье·глав·ное (TV Size)
-  - Mission! Ken·Kou·Dai·Ichi (TV Size)
+  - "Миссия! Здо·ровье·глав·ное (TV Size)"
+  - "Mission! Ken·Kou·Dai·Ichi (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2018
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2023-11-11T12:15:23+03:00
 aliases:
-  - Seven Doors
+  - "Seven Doors"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2013
 Album: ""

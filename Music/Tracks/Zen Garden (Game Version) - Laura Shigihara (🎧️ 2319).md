@@ -1,7 +1,7 @@
 ---
 created: 2026-11-10T23:00:21+03:00
 aliases:
-  - Zen Garden (Game Version)
+  - "Zen Garden (Game Version)"
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"

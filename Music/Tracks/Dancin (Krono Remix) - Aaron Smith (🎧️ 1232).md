@@ -1,7 +1,7 @@
 ---
 created: 2024-10-13T23:14:48+03:00
 aliases:
-  - Dancin (Krono Remix)
+  - "Dancin (Krono Remix)"
 Cover: "[[Krono - Dancin.jpg]]"
 Year: 2014
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2026-04-24T02:16:24+03:00
 aliases:
-  - Incredibox The Love
+  - "Incredibox The Love"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

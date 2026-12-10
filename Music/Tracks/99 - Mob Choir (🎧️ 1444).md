@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 3424
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[99 (TV Size) - Mob Choir (🎧️ 2419)]]"
 source: ""
 SourceFile: "[[Mob Choir - 99.mp3]]"
 sources:

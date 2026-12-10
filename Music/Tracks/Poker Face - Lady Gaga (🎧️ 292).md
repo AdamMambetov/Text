@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Lady Gaga (🎙️ 356)]]"
-ListenInSec: 242
+ListenInSec: 317
 NumberInAlbum: 0
 related: []
 source: ""

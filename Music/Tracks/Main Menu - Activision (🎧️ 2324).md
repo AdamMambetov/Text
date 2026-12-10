@@ -1,7 +1,7 @@
 ---
 created: 2026-11-12T15:38:00+03:00
 aliases:
-  - Main Menu
+  - "Main Menu"
 Cover: "[[Spider-Man 2000 OST.jpg]]"
 Year: 2000
 Album: "[[Spider-Man 2000 OST (📀 85)]]"

@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T19:27:00+03:00
 aliases:
-  - Guren no Yumiya (TV Size)
+  - "Guren no Yumiya (TV Size)"
 Cover: "[[21st Century Orchestra Tokyo - Guren no Yumiya.png]]"
 Year: 2018
 Album: ""

@@ -1,8 +1,8 @@
 ---
 created: 2026-09-10T16:39:12+03:00
 aliases:
-  - Moshimo Boku ga -hope-
-  - 01_titr
+  - "Moshimo Boku ga -hope-"
+  - "01_titr"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2016
 Album: ""

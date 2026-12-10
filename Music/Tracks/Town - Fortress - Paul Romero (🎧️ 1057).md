@@ -1,7 +1,7 @@
 ---
 created: 2024-06-14T19:19:24+03:00
 aliases:
-  - Town - Fortress
+  - "Town - Fortress"
 Cover: "[[Heroes of Might and Magic V OST.jpg]]"
 Year: 2006
 Album: ""

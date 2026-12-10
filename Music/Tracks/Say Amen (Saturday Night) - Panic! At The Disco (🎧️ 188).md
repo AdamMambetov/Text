@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Panic! At The Disco (🎙️ 407)]]"
-ListenInSec: 197
+ListenInSec: 280
 NumberInAlbum: 0
 related: []
 source: ""

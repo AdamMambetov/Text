@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[World of Warcraft (🎙️ 1101)]]"
-ListenInSec: 1912
+ListenInSec: 1916
 NumberInAlbum: 0
 related:
   - "[[Arthas My Son - World of Warcraft (🎧️ 2295)]]"

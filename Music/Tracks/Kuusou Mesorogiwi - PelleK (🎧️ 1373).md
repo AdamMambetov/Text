@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T18:46:55+03:00
 aliases:
-  - Kuusou Mesorogiwi
+  - "Kuusou Mesorogiwi"
 Cover: "[[PelleK & Raon Lee - Mirai Nikki.png]]"
 Year: 2015
 Album: ""

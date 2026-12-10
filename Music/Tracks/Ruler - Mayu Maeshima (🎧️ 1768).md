@@ -1,7 +1,7 @@
 ---
 created: 2025-10-28T20:33:30+03:00
 aliases:
-  - Ruler
+  - "Ruler"
 Cover: "[[Mayu Maeshima - Ruler.jpg]]"
 Year: 2025
 Album: ""

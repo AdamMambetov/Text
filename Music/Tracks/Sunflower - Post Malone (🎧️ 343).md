@@ -1,7 +1,7 @@
 ---
 created: 2022-04-28T14:57:50+03:00
 aliases:
-  - Sunflower
+  - "Sunflower"
 Cover: "[[Spider-Man Into the Spider-Verse OST.jpg]]"
 Year: 2018
 Album: ""

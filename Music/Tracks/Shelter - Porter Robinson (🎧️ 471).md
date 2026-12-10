@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T13:49:24+03:00
 aliases:
-  - Shelter
+  - "Shelter"
 Cover: "[[Porter Robinson & Madeon - Shelter.jpg]]"
 Year: 0
 Album: ""

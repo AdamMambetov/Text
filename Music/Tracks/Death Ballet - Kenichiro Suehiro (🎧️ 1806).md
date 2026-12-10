@@ -1,7 +1,7 @@
 ---
 created: 2025-11-14T11:56:02+03:00
 aliases:
-  - Death Ballet
+  - "Death Ballet"
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"

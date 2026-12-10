@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T01:16:18+03:00
 aliases:
-  - Kanashii Ureshii
+  - "Kanashii Ureshii"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2017
 Album: ""

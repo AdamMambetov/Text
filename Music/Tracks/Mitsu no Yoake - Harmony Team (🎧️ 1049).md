@@ -1,7 +1,7 @@
 ---
 created: 2024-06-14T18:43:04+03:00
 aliases:
-  - Mitsu no Yoake
+  - "Mitsu no Yoake"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

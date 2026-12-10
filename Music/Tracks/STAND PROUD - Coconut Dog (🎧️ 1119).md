@@ -5,10 +5,10 @@ aliases:
 Cover: "[[Coconut Dog - STAND PROUD.png]]"
 Year: 2023
 Album: ""
-CoverOf: ""
+CoverOf: "[[STAND PROUD - JIN (🎧️ 2411)]]"
 Creators:
   - "[[Coconut Dog (🎙️ 435)]]"
-ListenInSec: 488
+ListenInSec: 508
 NumberInAlbum: 0
 related: []
 source: ""

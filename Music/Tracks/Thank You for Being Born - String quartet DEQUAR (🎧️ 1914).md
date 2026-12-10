@@ -1,7 +1,7 @@
 ---
 created: 2026-06-01T14:01:38+03:00
 aliases:
-  - Thank You for Being Born
+  - "Thank You for Being Born"
 Cover: "[[String quartet DEQUAR - Music collection from 'Umineko' for Clarinet Quintet and piano.jpg]]"
 Year: 2017
 Album: "[[Music collection from 'Umineko' for Clarinet Quintet and piano (📀 53)]]"

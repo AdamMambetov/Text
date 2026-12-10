@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T14:00:22+03:00
 aliases:
-  - Dynamite (Extended Mix)
+  - "Dynamite (Extended Mix)"
 Cover: "[[USAO - Dynamite (Extended Mix).jpg]]"
 Year: 0
 Album: ""

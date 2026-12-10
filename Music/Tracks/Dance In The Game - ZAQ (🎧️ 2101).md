@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:52:07+03:00
 aliases:
-  - Dance In The Game
+  - "Dance In The Game"
 Cover: "[[ZAQ - Dance In The Game.jpg]]"
 Year: 2022
 Album: ""

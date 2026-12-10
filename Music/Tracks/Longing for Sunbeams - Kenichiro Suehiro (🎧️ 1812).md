@@ -1,7 +1,7 @@
 ---
 created: 2025-11-14T12:45:52+03:00
 aliases:
-  - Longing for Sunbeams
+  - "Longing for Sunbeams"
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"

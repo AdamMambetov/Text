@@ -1,7 +1,7 @@
 ---
 created: 2025-11-14T03:25:02+03:00
 aliases:
-  - Eau de Vie
+  - "Eau de Vie"
 Cover: "[[Shiki OST.jpg]]"
 Year: 2011
 Album: "[[Shiki OST (📀 1)]]"

@@ -1,7 +1,7 @@
 ---
 created: 2024-01-04T12:13:19+03:00
 aliases:
-  - Toumei Datta Sekai
+  - "Toumei Datta Sekai"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

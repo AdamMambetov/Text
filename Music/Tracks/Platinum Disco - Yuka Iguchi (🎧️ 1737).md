@@ -1,7 +1,7 @@
 ---
 created: 2025-08-01T15:09:54+03:00
 aliases:
-  - Platinum Disco
+  - "Platinum Disco"
 Cover: "[[Yuka Iguchi - Platinum Disco.jpg]]"
 Year: 0
 Album: ""

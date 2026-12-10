@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T20:07:08+03:00
 aliases:
-  - The Clouded Annals of History
+  - "The Clouded Annals of History"
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""

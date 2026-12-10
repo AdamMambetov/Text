@@ -1,8 +1,8 @@
 ---
 created: 2026-09-10T17:51:43+03:00
 aliases:
-  - Connecting Together B
-  - tunagu2
+  - "Connecting Together B"
+  - "tunagu2"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

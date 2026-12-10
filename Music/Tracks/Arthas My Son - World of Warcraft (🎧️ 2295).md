@@ -1,7 +1,7 @@
 ---
 created: 2026-10-26T14:01:02+03:00
 aliases:
-  - Arthas My Son
+  - "Arthas My Son"
 Cover: "[[World of Warcraft. Wrath of the Lich King.jpg]]"
 Year: 0
 Album: ""

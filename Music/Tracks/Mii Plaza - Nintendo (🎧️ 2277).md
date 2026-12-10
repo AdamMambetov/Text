@@ -1,7 +1,7 @@
 ---
 created: 2026-10-26T13:35:58+03:00
 aliases:
-  - Mii Plaza
+  - "Mii Plaza"
 Cover: "[[Wii Music Collection.png]]"
 Year: 2006
 Album: "[[Wii Music Collection (📀 88)]]"

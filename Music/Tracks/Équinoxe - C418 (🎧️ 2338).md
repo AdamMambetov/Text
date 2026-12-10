@@ -1,8 +1,8 @@
 ---
 created: 2026-11-12T18:07:31+03:00
 aliases:
-  - Équinoxe
-  - Equinoxe
+  - "Équinoxe"
+  - "Equinoxe"
 Cover: "[[Minecraft OST Alpha.jpg]]"
 Year: 2011
 Album: "[[Minecraft OST Alpha (📀 83)]]"

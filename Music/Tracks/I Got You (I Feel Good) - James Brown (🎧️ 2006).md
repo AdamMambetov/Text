@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T22:40:19+03:00
 aliases:
-  - I Got You (I Feel Good)
+  - "I Got You (I Feel Good)"
 Cover: "[[James Brown - I Got You (I Feel Good).jpg]]"
 Year: 0
 Album: ""

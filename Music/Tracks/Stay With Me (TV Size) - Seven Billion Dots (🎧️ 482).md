@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T13:56:44+03:00
 aliases:
-  - Stay With Me (TV Size)
+  - "Stay With Me (TV Size)"
 Cover: "[[Seven Billion Dots - Stay With Me (TV Size).jpg]]"
 Year: 2019
 Album: ""

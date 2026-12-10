@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:03:12+03:00
 aliases:
-  - Answer (TV Size)
+  - "Answer (TV Size)"
 Cover: "[[no3b - Answer.jpg]]"
 Year: 2011
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2023-09-29T16:27:00+03:00
 aliases:
-  - The Gipsy Dancer
+  - "The Gipsy Dancer"
 Cover: "[[The Rumpled - The Perfect Match.jpg]]"
 Year: 2021
 Album: ""

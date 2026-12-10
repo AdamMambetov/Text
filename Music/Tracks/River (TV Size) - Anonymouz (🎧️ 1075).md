@@ -1,7 +1,7 @@
 ---
 created: 2024-07-21T15:14:08+03:00
 aliases:
-  - River (TV Size)
+  - "River (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2023
 Album: ""

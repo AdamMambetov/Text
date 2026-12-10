@@ -1,8 +1,8 @@
 ---
 created: 2026-06-12T00:18:49+03:00
 aliases:
-  - Chiimu no Jiryoku
-  - Волейбол
+  - "Chiimu no Jiryoku"
+  - "Волейбол"
 Cover: "[[Haikyuu OST 2.jpg]]"
 Year: 2014
 Album: ""

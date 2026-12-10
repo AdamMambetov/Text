@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Hirano Aya (🎙️ 712)]]"
 Genres: []
-ListenInSec: 591
+ListenInSec: 680
 Marks: []
 NumberInAlbum: 0
 related: []

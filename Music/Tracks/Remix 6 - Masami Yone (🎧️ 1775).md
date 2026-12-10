@@ -1,7 +1,7 @@
 ---
 created: 2025-10-28T21:59:20+03:00
 aliases:
-  - Remix 6
+  - "Remix 6"
 Cover: "[[Rhythm Tengoku OST.jpg]]"
 Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"

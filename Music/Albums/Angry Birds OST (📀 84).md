@@ -1,7 +1,7 @@
 ---
 created: 2026-11-12T18:23:48+03:00
 aliases:
-  - Angry Birds OST
+  - "Angry Birds OST"
 Cover: "[[Angry Birds OST.png]]"
 Year: 2009
 Creators:

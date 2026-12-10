@@ -1,7 +1,7 @@
 ---
 created: 2024-10-13T22:58:06+03:00
 aliases:
-  - Compared Child
+  - "Compared Child"
 Cover: "[[Sati Akura - Compared Child.jpg]]"
 Year: 2020
 Album: ""

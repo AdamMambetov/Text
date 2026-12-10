@@ -1,7 +1,7 @@
 ---
 created: 2025-06-02T22:05:21+03:00
 aliases:
-  - Secunda
+  - "Secunda"
 Cover: "[[TES V Skyrim OST.jpg]]"
 Year: 0
 Album: ""

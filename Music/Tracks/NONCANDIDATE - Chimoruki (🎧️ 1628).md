@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Chimoruki (🎙️ 257)]]"
-ListenInSec: 2143
+ListenInSec: 2231
 Marks:
   - "[[Mashup]]"
 NumberInAlbum: 0

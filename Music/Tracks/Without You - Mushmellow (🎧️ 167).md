@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Mushmellow (🎙️ 519)]]"
-ListenInSec: 362
+ListenInSec: 540
 NumberInAlbum: 0
 related: []
 source: ""

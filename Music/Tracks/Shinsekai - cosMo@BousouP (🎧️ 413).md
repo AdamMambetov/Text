@@ -1,7 +1,7 @@
 ---
 created: 2022-05-02T04:09:34+03:00
 aliases:
-  - Shinsekai
+  - "Shinsekai"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

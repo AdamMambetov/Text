@@ -1,7 +1,7 @@
 ---
 created: 2025-10-28T21:11:32+03:00
 aliases:
-  - aLIEz
+  - "aLIEz"
 Cover: "[[Влад Токарев - aLIEz.jpg]]"
 Year: 0
 Album: ""

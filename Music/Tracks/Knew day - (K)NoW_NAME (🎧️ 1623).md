@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[(K)NoW_NAME (🎙️ 35)]]"
 Genres: []
-ListenInSec: 1639
+ListenInSec: 1873
 Marks: []
 NumberInAlbum: 0
 related: []

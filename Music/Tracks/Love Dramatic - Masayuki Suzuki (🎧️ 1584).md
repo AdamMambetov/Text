@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T22:28:43+03:00
 aliases:
-  - Love Dramatic
+  - "Love Dramatic"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2019
 Album: ""

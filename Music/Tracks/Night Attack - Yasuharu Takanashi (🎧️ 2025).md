@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T22:53:51+03:00
 aliases:
-  - Night Attack
+  - "Night Attack"
 Cover: "[[Yasuharu Takanashi - Night Attack.jpg]]"
 Year: 0
 Album: ""

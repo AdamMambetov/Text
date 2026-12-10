@@ -1,7 +1,7 @@
 ---
 created: 2025-06-02T22:50:49+03:00
 aliases:
-  - Moonlight Sonata
+  - "Moonlight Sonata"
 Cover: "[[Beethoven - Moonlight Sonata.jpg]]"
 Year: 0
 Album: ""

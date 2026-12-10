@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T20:01:40+03:00
 aliases:
-  - Over the Garden Wall
+  - "Over the Garden Wall"
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""

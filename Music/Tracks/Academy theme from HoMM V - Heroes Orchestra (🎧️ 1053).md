@@ -1,7 +1,7 @@
 ---
 created: 2024-06-14T19:02:53+03:00
 aliases:
-  - Academy theme from HoMM V
+  - "Academy theme from HoMM V"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

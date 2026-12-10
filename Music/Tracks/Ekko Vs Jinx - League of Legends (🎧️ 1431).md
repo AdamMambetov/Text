@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[League of Legends (🎙️ 73)]]"
-ListenInSec: 203
+ListenInSec: 225
 Marks:
   - "[[Cartoon]]"
   - "[[OST]]"

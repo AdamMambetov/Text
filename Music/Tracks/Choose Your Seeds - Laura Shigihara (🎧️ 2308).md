@@ -1,7 +1,7 @@
 ---
 created: 2026-11-10T22:45:37+03:00
 aliases:
-  - Choose Your Seeds
+  - "Choose Your Seeds"
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"

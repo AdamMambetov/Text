@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T18:39:23+03:00
 aliases:
-  - Battle - Inferno
+  - "Battle - Inferno"
 Cover: "[[Heroes of Might and Magic V OST.jpg]]"
 Year: 2006
 Album: "[[Heroes of Might and Magic V OST (📀 82)]]"

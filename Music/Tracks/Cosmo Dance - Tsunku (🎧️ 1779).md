@@ -1,8 +1,8 @@
 ---
 created: 2025-10-28T22:15:00+03:00
 aliases:
-  - Cosmo Dance
-  - Cosmic Dance
+  - "Cosmo Dance"
+  - "Cosmic Dance"
 Cover: "[[Rhythm Tengoku OST.jpg]]"
 Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"

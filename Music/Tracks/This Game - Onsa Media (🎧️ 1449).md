@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T00:47:00+03:00
 aliases:
-  - This Game
+  - "This Game"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

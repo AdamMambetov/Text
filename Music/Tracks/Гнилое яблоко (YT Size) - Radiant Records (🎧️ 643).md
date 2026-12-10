@@ -10,7 +10,7 @@ CoverOf: "[[Bad Apple - Touhou Project (🎧️ 1704)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Jully (🎙️ 42)]]"
-ListenInSec: 469
+ListenInSec: 479
 NumberInAlbum: 0
 related:
   - "[[Гнилое яблоко - Radiant Records (🎧️ 1327)]]"

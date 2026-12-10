@@ -2,7 +2,7 @@
 created: 2026-08-19T15:04:52+03:00
 aliases:
   - "The Blasting Company"
-ListenInSec: 8489
+ListenInSec: 8588
 ---
 
 # The Blasting Company

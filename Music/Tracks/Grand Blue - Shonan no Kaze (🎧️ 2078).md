@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:33:20+03:00
 aliases:
-  - Grand Blue
+  - "Grand Blue"
 Cover: "[[Shonan no Kaze - Grand Blue.jpg]]"
 Year: 2018
 Album: ""

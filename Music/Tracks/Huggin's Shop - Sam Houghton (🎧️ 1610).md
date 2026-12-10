@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T23:28:44+03:00
 aliases:
-  - Huggin's Shop
+  - "Huggin's Shop"
 Cover: "[[BPM OST.jpg]]"
 Year: 2020
 Album: "[[BPM OST (📀 40)]]"

@@ -1,7 +1,7 @@
 ---
 created: 2023-02-14T03:23:00+03:00
 aliases:
-  - Hola
+  - "Hola"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2008
 Album: ""

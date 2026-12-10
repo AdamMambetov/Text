@@ -180,7 +180,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "projects/ЕвроСервис/Ремонт копировально-множительной техники.md",
+            "file": "_inbox/Untitled.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -220,6 +220,8 @@
   },
   "active": "f093866d1d361769",
   "lastOpenFiles": [
+    "_inbox/Untitled.md",
+    "content/ffmpeg.md",
     "projects/homelab/homelab.md",
     "projects/ЕвроСервис/Ремонт копировально-множительной техники.md",
     "projects/ЕвроСервис/ЕвроСервис работа.md",
@@ -247,8 +249,6 @@
     "content/Маносфера.md",
     "_inbox/📰Гендерные активисты выступили против разделения археологами человеческих останков на мужские и женские.md",
     "_inbox/📰Coca-Cola провела ребрендинг в России.md",
-    "_inbox/📰Вот такой п&здаворот квартир в природе.md",
-    "_inbox/📰В Швеции девушка столкнула незнакомого ей мужчину прямо под приближающийся поезд.md",
     "scripts/termux-scripts/git-sync.sh",
     "scripts/termux-scripts/git-pull.sh",
     "scripts/termux-scripts",

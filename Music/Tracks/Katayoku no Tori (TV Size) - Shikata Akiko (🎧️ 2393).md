@@ -6,17 +6,17 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 2009
 Album: ""
+CoverOf: ""
 Creators:
   - "[[Shikata Akiko (🎙️ 22)]]"
+Genres: []
+ListenInSec: 1401
+Marks: []
 NumberInAlbum: 0
-source: ""
-SourceFile: "[[Shikata Akiko - Katayoku no Tori (TV Size).opus]]"
 related:
   - "[[Katayoku no Tori - Shikata Akiko (🎧️ 2032)]]"
-ListenInSec: 1391
-CoverOf: ""
-Genres: []
-Marks: []
+source: ""
+SourceFile: "[[Shikata Akiko - Katayoku no Tori (TV Size).opus]]"
 sources:
   - "[[Umineko no Naku Koro ni (🇯🇵📺 266)|Umineko no Naku Koro ni|opening:1]]"
 ---

@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T20:32:27+03:00
 aliases:
-  - "Warriors of the World"
+  - "Warriors Of The World"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T20:03:08+03:00
 aliases:
-  - More Bones to Sort
+  - "More Bones to Sort"
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""

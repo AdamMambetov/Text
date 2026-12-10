@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[P$C (🎙️ 402)]]"
   - "[[Young Dro (🎙️ 403)]]"
-ListenInSec: 352
+ListenInSec: 626
 NumberInAlbum: 0
 related:
   - "[[Do Ya Thing (Game Version) - P$C (🎧️ 1748)]]"

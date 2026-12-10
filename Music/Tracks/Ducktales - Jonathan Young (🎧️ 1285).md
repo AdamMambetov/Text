@@ -8,11 +8,16 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Jonathan Young (🎙️ 340)]]"
-ListenInSec: 238
+Genres: []
+ListenInSec: 248
+Marks:
+  - "[[Cover]]"
+  - "[[Cartoon]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Jonathan Young - Ducktales.mp3]]"
+sources: []
 ---
 
 # Jonathan Young - Ducktales

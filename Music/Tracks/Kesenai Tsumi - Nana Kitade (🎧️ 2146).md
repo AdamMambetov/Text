@@ -1,7 +1,7 @@
 ---
 created: 2026-09-10T15:44:39+03:00
 aliases:
-  - Kesenai Tsumi
+  - "Kesenai Tsumi"
 Cover: "[[Nana Kitade - 18 -eighteen-.jpg]]"
 Year: 2003
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T18:41:23+03:00
 aliases:
-  - Battle - Haven 2
+  - "Battle - Haven 2"
 Cover: "[[Heroes of Might and Magic V OST.jpg]]"
 Year: 2006
 Album: "[[Heroes of Might and Magic V OST (📀 82)]]"

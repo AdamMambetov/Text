@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T23:30:19+03:00
 aliases:
-  - The Crypt
+  - "The Crypt"
 Cover: "[[BPM OST.jpg]]"
 Year: 2021
 Album: "[[BPM OST (📀 40)]]"

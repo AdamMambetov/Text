@@ -1,7 +1,7 @@
 ---
 created: 2024-10-13T22:41:58+03:00
 aliases:
-  - Can't Be Touched
+  - "Can't Be Touched"
 Cover: "[[Roy Jones Jr - Body Head Bangerz, Vol. 1.jpg]]"
 Year: 2004
 Album: ""

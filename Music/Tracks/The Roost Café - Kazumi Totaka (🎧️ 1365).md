@@ -1,7 +1,7 @@
 ---
 created: 2024-12-12T21:09:01+03:00
 aliases:
-  - The Roost Café
+  - "The Roost Café"
 Cover: "[[Animal Crossing. New Leaf OST.jpg]]"
 Year: 2022
 Album: ""

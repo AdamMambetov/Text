@@ -1,8 +1,8 @@
 ---
 created: 2025-01-08T23:21:20+03:00
 aliases:
-  - Chitty Chitty Bang Bang (TV Size)
-  - chiki chiki ban ban
+  - "Chitty Chitty Bang Bang (TV Size)"
+  - "chiki chiki ban ban"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2022
 Album: ""

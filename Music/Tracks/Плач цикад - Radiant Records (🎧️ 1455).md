@@ -10,7 +10,7 @@ CoverOf: "[[Higurashi no Naku Koro ni - Shimamiya Eiko (🎧️ 1619)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Tooniegirl (🎙️ 46)]]"
-ListenInSec: 261
+ListenInSec: 269
 NumberInAlbum: 4
 related:
   - "[[Плач цикад (TV Size) - Radiant Records (🎧️ 1456)]]"

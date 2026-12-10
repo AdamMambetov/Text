@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[UVERworld (🎙️ 472)]]"
 Genres: []
-ListenInSec: 3719
+ListenInSec: 3976
 Marks: []
 NumberInAlbum: 0
 related: []

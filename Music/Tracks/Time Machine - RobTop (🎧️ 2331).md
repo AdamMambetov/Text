@@ -1,7 +1,7 @@
 ---
 created: 2026-11-12T17:47:39+03:00
 aliases:
-  - Time Machine
+  - "Time Machine"
 Cover: "[[Geometry Dash OST.png]]"
 Year: 2013
 Album: "[[Geometry Dash OST (📀 86)]]"

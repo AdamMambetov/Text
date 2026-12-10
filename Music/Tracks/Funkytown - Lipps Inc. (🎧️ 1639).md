@@ -1,7 +1,7 @@
 ---
 created: 2025-05-04T01:49:36+03:00
 aliases:
-  - Funkytown
+  - "Funkytown"
 Cover: "[[Shrek 2 OST.jpg]]"
 Year: 1980
 Album: "[[Shrek 2 OST (📀 78)]]"

@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T13:26:58+03:00
 aliases:
-  - Fubuki Guys
+  - "Fubuki Guys"
 Cover: "[[Hamburgaga - Fubuki Guys.jpg]]"
 Year: 0
 Album: ""

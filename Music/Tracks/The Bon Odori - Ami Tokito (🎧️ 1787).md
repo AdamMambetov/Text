@@ -1,7 +1,7 @@
 ---
 created: 2025-10-28T22:54:32+03:00
 aliases:
-  - The Bon Odori
+  - "The Bon Odori"
 Cover: "[[Rhythm Tengoku OST.jpg]]"
 Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"

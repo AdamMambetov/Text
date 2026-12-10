@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Hacking to the Gate (TV Size) - Itou Kanako (🎧️ 1091)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
-ListenInSec: 291
+ListenInSec: 297
 NumberInAlbum: 0
 related:
   - "[[Врата - Radiant Records (🎧️ 1328)]]"

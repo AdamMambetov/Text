@@ -1,7 +1,7 @@
 ---
 created: 2026-07-18T01:02:11+03:00
 aliases:
-  - Kenou (TV Size)
+  - "Kenou (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2025
 Album: ""

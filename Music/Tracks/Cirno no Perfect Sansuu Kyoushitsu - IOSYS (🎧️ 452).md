@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T13:30:38+03:00
 aliases:
-  - Cirno no Perfect Sansuu Kyoushitsu
+  - "Cirno no Perfect Sansuu Kyoushitsu"
 Cover: "[[IOSYS - Cirno no Perfect Sansuu Kyoushitsu.jpg]]"
 Year: 0
 Album: ""

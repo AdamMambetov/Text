@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T02:12:07+03:00
 aliases:
-  - Danger Danger
+  - "Danger Danger"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2023
 Album: ""
@@ -10,7 +10,7 @@ Creators:
   - "[[FZMZ (🎙️ 719)]]"
   - "[[icy (🎙️ 730)]]"
 Genres: []
-ListenInSec: 664
+ListenInSec: 882
 Marks: []
 NumberInAlbum: 0
 related: []

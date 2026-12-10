@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Sayaka Sasaki (🎙️ 430)]]"
 Genres: []
-ListenInSec: 777
+ListenInSec: 862
 Marks: []
 NumberInAlbum: 0
 related: []

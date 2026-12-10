@@ -1,7 +1,7 @@
 ---
 created: 2026-04-24T02:19:03+03:00
 aliases:
-  - Incredibox Little Miss
+  - "Incredibox Little Miss"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

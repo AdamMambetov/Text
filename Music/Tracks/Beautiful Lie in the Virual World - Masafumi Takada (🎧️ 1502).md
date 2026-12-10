@@ -1,8 +1,8 @@
 ---
 created: 2025-01-08T17:38:06+03:00
 aliases:
-  - Beautiful Lie in the Virual World
-  - Beautiful Lie in ProgramWorld
+  - "Beautiful Lie in the Virual World"
+  - "Beautiful Lie in ProgramWorld"
 Cover: "[[DANGANRONPA V3 OST BLACK.jpg]]"
 Year: 2017
 Album: "[[DANGANRONPA V3 OST BLACK (📀 45)]]"

@@ -1,7 +1,7 @@
 ---
 created: 2023-08-23T13:22:26+03:00
 aliases:
-  - Summer Storm
+  - "Summer Storm"
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"

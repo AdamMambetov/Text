@@ -1,7 +1,7 @@
 ---
 created: 2024-06-14T19:00:46+03:00
 aliases:
-  - Necropolis theme from HoMM V
+  - "Necropolis theme from HoMM V"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

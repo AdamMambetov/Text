@@ -1,7 +1,7 @@
 ---
 created: 2025-11-19T01:10:30+03:00
 aliases:
-  - Waltz of Rage
+  - "Waltz of Rage"
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"

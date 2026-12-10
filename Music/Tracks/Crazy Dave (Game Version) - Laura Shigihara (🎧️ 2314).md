@@ -1,9 +1,9 @@
 ---
 created: 2026-11-10T22:57:36+03:00
 aliases:
-  - Crazy Dave (Game Version)
-  - Intro Theme
-  - Main Menu
+  - "Crazy Dave (Game Version)"
+  - "Intro Theme"
+  - "Main Menu"
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"

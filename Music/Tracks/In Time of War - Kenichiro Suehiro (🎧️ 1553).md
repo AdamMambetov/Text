@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T19:47:50+03:00
 aliases:
-  - In Time of War
+  - "In Time of War"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

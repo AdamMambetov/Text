@@ -1,7 +1,7 @@
 ---
 created: 2025-02-03T08:24:20+03:00
 aliases:
-  - Kaze ni Naru
+  - "Kaze ni Naru"
 Cover: "[[Tak Kato - Kaze Ni Naru.png]]"
 Year: 2019
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2023-09-29T16:23:48+03:00
 aliases:
-  - Heartless Madness
+  - "Heartless Madness"
 Cover: "[[Dynazty - The Dark Delight.jpg]]"
 Year: 2020
 Album: ""

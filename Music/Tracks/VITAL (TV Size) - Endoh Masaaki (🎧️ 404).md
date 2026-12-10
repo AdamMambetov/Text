@@ -1,7 +1,7 @@
 ---
 created: 2022-05-02T03:39:54+03:00
 aliases:
-  - VITAL (TV Size)
+  - "VITAL (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2018
 Album: ""

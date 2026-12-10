@@ -11,12 +11,14 @@ Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Nibiru (🎙️ 44)]]"
   - "[[DiWilliam (🎙️ 60)]]"
-ListenInSec: 2101
+Genres: []
+ListenInSec: 2288
+Marks: []
 NumberInAlbum: 6
-related:
-  - "[[EASY GO (TV Size) - Kazuki Kato (🎧️ 1865)]]"
+related: []
 source: ""
 SourceFile: "[[Radiant Records - Полный ход.mp3]]"
+sources: []
 ---
 
 # Radiant Records - Полный ход

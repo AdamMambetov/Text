@@ -1,7 +1,7 @@
 ---
 created: 2025-10-28T20:46:28+03:00
 aliases:
-  - aLIEz
+  - "aLIEz"
 Cover: "[[ALDNOAH.ZERO OST.jpg]]"
 Year: 0
 Album: ""

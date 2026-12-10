@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[A Reason to Fight - Disturbed (🎧️ 1574)]]"
 Creators:
   - "[[RADIO TAPOK (🎙️ 418)]]"
-ListenInSec: 687
+ListenInSec: 979
 NumberInAlbum: 0
 related: []
 source: ""

@@ -1,7 +1,7 @@
 ---
 created: 2026-09-22T15:22:17+03:00
 aliases:
-  - They Don't Care About Us (Remastered Version)
+  - "They Don't Care About Us (Remastered Version)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2009
 Album: ""

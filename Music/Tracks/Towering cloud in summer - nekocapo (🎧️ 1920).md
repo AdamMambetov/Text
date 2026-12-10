@@ -1,7 +1,7 @@
 ---
 created: 2026-06-01T14:13:04+03:00
 aliases:
-  - Towering cloud in summer
+  - "Towering cloud in summer"
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"

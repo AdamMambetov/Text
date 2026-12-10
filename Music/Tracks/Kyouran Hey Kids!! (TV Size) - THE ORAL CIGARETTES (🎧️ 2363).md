@@ -2,7 +2,7 @@
 created: 2026-12-01T15:06:55+03:00
 aliases:
   - "Kyouran Hey Kids!! (TV Size)"
-Cover: "[[_No Album Art.jpg]]"
+Cover: "[[THE ORAL CIGARETTES - Kyouran Hey Kids!!.jpg]]"
 Year: 2015
 Album: ""
 CoverOf: ""

@@ -1,7 +1,7 @@
 ---
 created: 2024-07-21T15:19:28+03:00
 aliases:
-  - Guren no Yumiya (TV Size)
+  - "Guren no Yumiya (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2013
 Album: ""
@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 1374
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Guren no Yumiya - Linked Horizon (🎧️ 2425)]]"
 source: ""
 SourceFile: "[[Linked Horizon - Guren no Yumiya (TV Size).mp3]]"
 sources:

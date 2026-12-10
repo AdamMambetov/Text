@@ -1,7 +1,7 @@
 ---
 created: 2026-10-26T13:40:16+03:00
 aliases:
-  - Investigations
+  - "Investigations"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2023-07-09T18:21:40+03:00
 aliases:
-  - HIGHEST
+  - "HIGHEST"
 Cover: "[[OxT - HIGHEST.jpg]]"
 Year: 2022
 Album: ""

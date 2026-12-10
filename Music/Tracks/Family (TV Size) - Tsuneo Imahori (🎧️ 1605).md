@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T23:23:25+03:00
 aliases:
-  - Family (TV Size)
+  - "Family (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2003
 Album: ""

@@ -1,8 +1,8 @@
 ---
 created: 2025-10-28T22:03:00+03:00
 aliases:
-  - Vegeta Pull
-  - Rhythm Tweezers
+  - "Vegeta Pull"
+  - "Rhythm Tweezers"
 Cover: "[[Rhythm Tengoku OST.jpg]]"
 Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"

@@ -1,7 +1,7 @@
 ---
 created: 2024-10-13T23:36:52+03:00
 aliases:
-  - Teleology of Death
+  - "Teleology of Death"
 Cover: "[[Death Note OST I.jpg]]"
 Year: 2006
 Album: "[[Death Note OST (📀 76)]]"

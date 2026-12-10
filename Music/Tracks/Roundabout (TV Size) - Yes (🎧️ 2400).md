@@ -5,18 +5,18 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 2012
 Album: ""
+CoverOf: ""
 Creators:
   - "[[Yes (🎙️ 1113)]]"
-NumberInAlbum: 0
-source: ""
-SourceFile: "[[Yes - Roundabout (TV Size).opus]]"
-related:
-  - "[[Roundabout (2008 Remaster) - Yes (🎧️ 2401)]]"
-ListenInSec: 1516
-CoverOf: ""
 Genres: []
+ListenInSec: 1516
 Marks:
   - "[[Meme]]"
+NumberInAlbum: 0
+related:
+  - "[[Roundabout (2008 Remaster) - Yes (🎧️ 2401)]]"
+source: ""
+SourceFile: "[[Yes - Roundabout (TV Size).opus]]"
 sources:
   - "[[JoJo's Bizarre Adventure 1-2. Phantom BloodBattle Tendency (🇯🇵📺 485)|JoJo's Bizarre Adventure 1-2: Phantom Blood/Battle Tendency|ending:1]]"
 ---

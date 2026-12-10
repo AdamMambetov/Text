@@ -1,7 +1,7 @@
 ---
 created: 2026-06-01T13:59:28+03:00
 aliases:
-  - Happy Maria!
+  - "Happy Maria!"
 Cover: "[[String quartet DEQUAR - Music collection from 'Umineko' for Clarinet Quintet and piano.jpg]]"
 Year: 2017
 Album: "[[Music collection from 'Umineko' for Clarinet Quintet and piano (📀 53)]]"

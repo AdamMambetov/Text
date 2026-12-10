@@ -1,7 +1,7 @@
 ---
 created: 2026-10-26T13:38:44+03:00
 aliases:
-  - Scheming Weasel Faster
+  - "Scheming Weasel Faster"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

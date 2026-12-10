@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T19:46:29+03:00
 aliases:
-  - Magia
+  - "Magia"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

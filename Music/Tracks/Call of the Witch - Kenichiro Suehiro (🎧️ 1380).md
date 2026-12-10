@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T19:49:23+03:00
 aliases:
-  - Call of the Witch
+  - "Call of the Witch"
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"

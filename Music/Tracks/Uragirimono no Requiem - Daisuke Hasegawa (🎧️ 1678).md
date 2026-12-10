@@ -1,7 +1,7 @@
 ---
 created: 2025-06-03T00:02:24+03:00
 aliases:
-  - Uragirimono no Requiem
+  - "Uragirimono no Requiem"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
@@ -9,10 +9,11 @@ CoverOf: ""
 Creators:
   - "[[Daisuke Hasegawa (🎙️ 965)]]"
 Genres: []
-ListenInSec: 907
+ListenInSec: 934
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Uragirimono no Requiem (TV Size) - Daisuke Hasegawa (🎧️ 2418)]]"
 source: ""
 SourceFile: "[[Daisuke Hasegawa - Uragirimono no Requiem.mp3]]"
 sources:

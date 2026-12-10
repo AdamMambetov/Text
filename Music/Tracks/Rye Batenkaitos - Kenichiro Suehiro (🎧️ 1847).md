@@ -1,7 +1,7 @@
 ---
 created: 2025-11-19T02:32:58+03:00
 aliases:
-  - Rye Batenkaitos
+  - "Rye Batenkaitos"
 Cover: "[[ReZero 3 OST.jpg]]"
 Year: 2025
 Album: "[[ReZero 3 OST (📀 48)]]"

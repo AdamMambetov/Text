@@ -1,7 +1,7 @@
 ---
 created: 2026-09-10T16:44:11+03:00
 aliases:
-  - Occultics no Majo (Short Version)
+  - "Occultics no Majo (Short Version)"
 Cover: "[[Umineko no Naku Koro Ni OST 1.jpg]]"
 Year: 2009
 Album: ""

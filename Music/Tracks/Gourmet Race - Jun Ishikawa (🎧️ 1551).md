@@ -1,8 +1,8 @@
 ---
 created: 2025-01-08T19:45:12+03:00
 aliases:
-  - Gourmet Race
-  - Gourmet Race Theme 1
+  - "Gourmet Race"
+  - "Gourmet Race Theme 1"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

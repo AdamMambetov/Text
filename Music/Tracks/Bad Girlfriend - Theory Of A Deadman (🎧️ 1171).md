@@ -8,7 +8,7 @@ Album: "[[Scars & Souvenirs]]"
 CoverOf: ""
 Creators:
   - "[[Theory Of A Deadman (🎙️ 463)]]"
-ListenInSec: 397
+ListenInSec: 536
 NumberInAlbum: 46
 related: []
 source: ""

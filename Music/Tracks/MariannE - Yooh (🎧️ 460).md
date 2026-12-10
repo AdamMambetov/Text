@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T13:37:52+03:00
 aliases:
-  - MariannE
+  - "MariannE"
 Cover: "[[Yooh - MariannE.jpg]]"
 Year: 2014
 Album: ""

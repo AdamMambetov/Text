@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T17:46:34+03:00
 aliases:
-  - Stay Alive
+  - "Stay Alive"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2016
 Album: ""

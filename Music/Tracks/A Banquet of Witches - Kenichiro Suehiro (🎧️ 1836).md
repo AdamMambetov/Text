@@ -1,8 +1,8 @@
 ---
 created: 2025-11-19T01:32:48+03:00
 aliases:
-  - A Banquet of Witches
-  - Banquet of Witches
+  - "A Banquet of Witches"
+  - "Banquet of Witches"
 Cover: "[[ReZero 2 OST 1.jpg]]"
 Year: 2020
 Album: "[[ReZero 2 OST 1 (📀 47)]]"

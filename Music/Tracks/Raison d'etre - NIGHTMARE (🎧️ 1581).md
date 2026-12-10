@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T20:57:29+03:00
 aliases:
-  - Raison d'etre
+  - "Raison d'etre"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2007
 Album: ""
@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[NIGHTMARE (🎙️ 663)]]"
 Genres: []
-ListenInSec: 1425
+ListenInSec: 1426
 Marks: []
 NumberInAlbum: 0
 related:

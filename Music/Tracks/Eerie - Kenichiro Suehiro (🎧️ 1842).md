@@ -1,7 +1,7 @@
 ---
 created: 2025-11-19T02:13:30+03:00
 aliases:
-  - Eerie
+  - "Eerie"
 Cover: "[[ReZero The Frozen Bond OST.jpg]]"
 Year: 0
 Album: ""

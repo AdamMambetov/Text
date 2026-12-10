@@ -1,7 +1,7 @@
 ---
 created: 2025-10-28T22:50:10+03:00
 aliases:
-  - The Clappy Trio
+  - "The Clappy Trio"
 Cover: "[[Rhythm Tengoku OST.jpg]]"
 Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"

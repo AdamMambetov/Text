@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T18:44:28+03:00
 aliases:
-  - GTA San Andreas Theme
+  - "GTA San Andreas Theme"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

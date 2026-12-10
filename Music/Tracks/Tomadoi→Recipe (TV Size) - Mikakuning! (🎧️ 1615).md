@@ -1,8 +1,8 @@
 ---
 created: 2025-01-08T23:41:31+03:00
 aliases:
-  - Tomadoi→Recipe (TV Size)
-  - Tomadoi Recipe (TV Size)
+  - "Tomadoi→Recipe (TV Size)"
+  - "Tomadoi Recipe (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2014
 Album: ""

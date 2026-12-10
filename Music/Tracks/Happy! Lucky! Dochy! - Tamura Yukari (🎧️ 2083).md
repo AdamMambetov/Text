@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:37:45+03:00
 aliases:
-  - Happy! Lucky! Dochy!
+  - "Happy! Lucky! Dochy!"
 Cover: "[[Chi_exe - Happy! Lucky! Dochy! (Full Version).jpg]]"
 Year: 2011
 Album: ""

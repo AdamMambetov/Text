@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T17:35:46+03:00
 aliases:
-  - New World Order V3
+  - "New World Order V3"
 Cover: "[[DANGANRONPA V3 OST BLACK.jpg]]"
 Year: 2017
 Album: "[[DANGANRONPA V3 OST BLACK (📀 45)]]"

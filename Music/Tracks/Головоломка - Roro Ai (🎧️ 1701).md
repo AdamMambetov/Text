@@ -1,8 +1,8 @@
 ---
 created: 2025-06-06T16:34:50+03:00
 aliases:
-  - Головоломка
-  - Puzzle
+  - "Головоломка"
+  - "Puzzle"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

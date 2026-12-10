@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T14:08:44+03:00
 aliases:
-  - One Room Sugar Life
+  - "One Room Sugar Life"
 Cover: "[[Nanawo Akari - One Room Sugar Life.jpg]]"
 Year: 2018
 Album: ""

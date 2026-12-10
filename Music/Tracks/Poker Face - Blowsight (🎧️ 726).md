@@ -5,14 +5,17 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 2010
 Album: ""
-CoverOf: ""
+CoverOf: "[[Poker Face - Lady Gaga (🎧️ 292)]]"
 Creators:
   - "[[Blowsight (🎙️ 227)]]"
-ListenInSec: 393
+Genres: []
+ListenInSec: 410
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Blowsight - Poker Face.mp3]]"
+sources: []
 ---
 
 # Blowsight - Poker Face

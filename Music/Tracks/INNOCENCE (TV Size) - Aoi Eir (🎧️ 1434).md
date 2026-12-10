@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T00:20:52+03:00
 aliases:
-  - INNOCENCE (TV Size)
+  - "INNOCENCE (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2012
 Album: ""

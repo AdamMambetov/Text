@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:21:47+03:00
 aliases:
-  - stray
+  - "stray"
 Cover: "[[Steve Conte NYC - stray.jpg]]"
 Year: 0
 Album: ""

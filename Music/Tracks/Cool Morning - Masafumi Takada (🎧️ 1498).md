@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T17:21:37+03:00
 aliases:
-  - Cool Morning
+  - "Cool Morning"
 Cover: "[[DANGANRONPA V3 OST WHITE.jpg]]"
 Year: 2017
 Album: "[[DANGANRONPA V3 OST WHITE (📀 44)]]"

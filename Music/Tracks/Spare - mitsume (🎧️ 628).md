@@ -1,7 +1,7 @@
 ---
 created: 2023-08-23T13:19:20+03:00
 aliases:
-  - Spare
+  - "Spare"
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"

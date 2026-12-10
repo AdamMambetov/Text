@@ -1,7 +1,7 @@
 ---
 created: 2023-08-23T13:26:04+03:00
 aliases:
-  - Shounen Shoujo
+  - "Shounen Shoujo"
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"

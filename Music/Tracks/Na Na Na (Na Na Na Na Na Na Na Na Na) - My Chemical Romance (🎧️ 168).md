@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[My Chemical Romance (🎙️ 380)]]"
-ListenInSec: 335
+ListenInSec: 541
 NumberInAlbum: 0
 related: []
 source: ""

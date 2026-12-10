@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T22:32:26+03:00
 aliases:
-  - Resonance
+  - "Resonance"
 Cover: "[[Soul Eater OST.jpg]]"
 Year: 2008
 Album: ""

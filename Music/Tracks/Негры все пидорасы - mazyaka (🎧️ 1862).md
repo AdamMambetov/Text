@@ -1,7 +1,7 @@
 ---
 created: 2025-12-18T01:43:22+03:00
 aliases:
-  - Негры все пидорасы
+  - "Негры все пидорасы"
 Cover: "[[Luiz Henrique - Mas Que Nada.png]]"
 Year: 0
 Album: ""

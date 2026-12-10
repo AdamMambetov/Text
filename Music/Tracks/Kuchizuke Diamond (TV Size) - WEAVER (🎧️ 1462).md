@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T01:10:14+03:00
 aliases:
-  - Kuchizuke Diamond (TV Size)
+  - "Kuchizuke Diamond (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2015
 Album: ""

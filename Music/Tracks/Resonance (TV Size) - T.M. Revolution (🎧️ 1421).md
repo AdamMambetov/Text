@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T21:01:16+03:00
 aliases:
-  - Resonance (TV Size)
+  - "Resonance (TV Size)"
 Cover: "[[Soul Eater OST.jpg]]"
 Year: 2008
 Album: ""

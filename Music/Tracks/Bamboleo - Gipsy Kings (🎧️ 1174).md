@@ -1,7 +1,7 @@
 ---
 created: 2024-10-10T22:51:50+03:00
 aliases:
-  - Bamboleo
+  - "Bamboleo"
 Cover: "[[Gipsy Kings - Bamboleo.jpg]]"
 Year: 1988
 Album: ""

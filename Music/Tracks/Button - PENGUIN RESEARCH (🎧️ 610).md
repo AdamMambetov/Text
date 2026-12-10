@@ -1,7 +1,7 @@
 ---
 created: 2023-07-09T19:05:46+03:00
 aliases:
-  - Button
+  - "Button"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2016
 Album: ""

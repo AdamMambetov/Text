@@ -1,7 +1,7 @@
 ---
 created: 2026-09-10T15:44:42+03:00
 aliases:
-  - Yume no Ito (TV Size)
+  - "Yume no Ito (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2024
 Album: ""

@@ -1,8 +1,8 @@
 ---
 created: 2026-09-22T15:22:22+03:00
 aliases:
-  - Pizza Theme
-  - Finiculi
+  - "Pizza Theme"
+  - "Finiculi"
 Cover: "[[Spider-Man 2 The Game OST.jpg]]"
 Year: 2004
 Album: ""

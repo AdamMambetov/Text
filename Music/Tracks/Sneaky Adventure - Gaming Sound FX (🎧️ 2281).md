@@ -1,7 +1,7 @@
 ---
 created: 2026-10-26T13:40:57+03:00
 aliases:
-  - Sneaky Adventure
+  - "Sneaky Adventure"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

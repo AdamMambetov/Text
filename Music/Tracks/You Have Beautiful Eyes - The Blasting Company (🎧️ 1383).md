@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T19:56:04+03:00
 aliases:
-  - You Have Beautiful Eyes
+  - "You Have Beautiful Eyes"
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2025-09-25T13:11:12+03:00
 aliases:
-  - B-Side Wins Again (Game Version)
+  - "B-Side Wins Again (Game Version)"
 Cover: "[[Toni's Music Library - Skinnyman (Game Version) (Clean).jpg]]"
 Year: 0
 Album: ""

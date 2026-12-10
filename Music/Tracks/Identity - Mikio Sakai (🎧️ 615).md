@@ -1,7 +1,7 @@
 ---
 created: 2023-07-09T19:28:56+03:00
 aliases:
-  - Identity
+  - "Identity"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2015
 Album: ""

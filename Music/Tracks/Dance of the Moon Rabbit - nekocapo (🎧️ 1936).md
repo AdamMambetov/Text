@@ -1,8 +1,8 @@
 ---
 created: 2026-06-01T14:23:26+03:00
 aliases:
-  - Dance of the Moon Rabbit
-  - Танец лунных кроликов
+  - "Dance of the Moon Rabbit"
+  - "Танец лунных кроликов"
 Cover: "[[nekocapo - Naku Naku Solo Guitar 2.5.jpg]]"
 Year: 2010
 Album: "[[Naku Naku Solo Guitar 2.5 (📀 56)]]"

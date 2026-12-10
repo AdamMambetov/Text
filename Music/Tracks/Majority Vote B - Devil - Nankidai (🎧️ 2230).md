@@ -1,9 +1,9 @@
 ---
 created: 2026-09-10T17:52:06+03:00
 aliases:
-  - Majority Vote B - Devil
-  - Majority Rules B - Devil
-  - maou
+  - "Majority Vote B - Devil"
+  - "Majority Rules B - Devil"
+  - "maou"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

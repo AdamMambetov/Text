@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:05:00+03:00
 aliases:
-  - La Divina Tragedia ~Makyoku~
+  - "La Divina Tragedia ~Makyoku~"
 Cover: "[[JIMANG - La Divina Tragedia ~Makyoku~.jpg]]"
 Year: 2009
 Album: ""

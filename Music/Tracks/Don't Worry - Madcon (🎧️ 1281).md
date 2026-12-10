@@ -1,7 +1,7 @@
 ---
 created: 2024-10-23T14:30:18+03:00
 aliases:
-  - Don't Worry
+  - "Don't Worry"
 Cover: "[[Madcon - Don't Worry.jpg]]"
 Year: 2015
 Album: ""

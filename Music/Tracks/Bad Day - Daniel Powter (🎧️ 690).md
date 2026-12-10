@@ -8,7 +8,7 @@ Album: "[[Daniel Powter: The Essential Collection]]"
 CoverOf: ""
 Creators:
   - "[[Daniel Powter (🎙️ 273)]]"
-ListenInSec: 220
+ListenInSec: 233
 Marks:
   - "[[Film]]"
   - "[[OST]]"

@@ -8,11 +8,17 @@ Album: "[[Doom]]"
 CoverOf: ""
 Creators:
   - "[[Bobby Prince (🎙️ 230)]]"
-ListenInSec: 954
+Genres: []
+ListenInSec: 1008
+Marks:
+  - "[[Game]]"
+  - "[[OST]]"
+  - "[[Meme]]"
 NumberInAlbum: 3
 related: []
 source: ""
 SourceFile: "[[DOOM OST - 03 At Doom's Gate.mp3]]"
+sources: []
 ---
 
 # DOOM OST - 03 At Doom's Gate

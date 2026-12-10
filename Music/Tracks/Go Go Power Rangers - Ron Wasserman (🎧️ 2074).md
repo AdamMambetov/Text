@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:30:17+03:00
 aliases:
-  - Go Go Power Rangers
+  - "Go Go Power Rangers"
 Cover: "[[PowerRangers Brasil - Mighty Morphin Power Rangers Full Theme Song.jpg]]"
 Year: 1993
 Album: ""

@@ -8,11 +8,16 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Amatsuki (🎙️ 174)]]"
-ListenInSec: 546
+Genres: []
+ListenInSec: 591
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Chiisana Koi no Uta - Araki (🎧️ 425)]]"
 source: ""
 SourceFile: "[[Amatsuki - Chiisana Koi no Uta.mp3]]"
+sources: []
 ---
 
 # Amatsuki - Chiisana Koi no Uta

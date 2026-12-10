@@ -9,7 +9,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Kitaouji Mizuki (🎙️ 13)]]"
-ListenInSec: 572
+ListenInSec: 855
 Marks:
   - "[[OST]]"
 NumberInAlbum: 153

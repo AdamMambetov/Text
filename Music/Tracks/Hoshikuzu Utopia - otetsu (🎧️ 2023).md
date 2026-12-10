@@ -1,8 +1,8 @@
 ---
 created: 2026-06-11T22:52:30+03:00
 aliases:
-  - Hoshikuzu Utopia
-  - 星屑ユートピア
+  - "Hoshikuzu Utopia"
+  - "星屑ユートピア"
 Cover: "[[otetsu - Hoshikuzu Utopia.jpg]]"
 Year: 2009
 Album: ""

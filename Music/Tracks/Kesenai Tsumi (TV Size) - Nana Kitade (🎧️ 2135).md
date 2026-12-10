@@ -1,7 +1,7 @@
 ---
 created: 2026-07-18T01:08:03+03:00
 aliases:
-  - Kesenai Tsumi (TV Size)
+  - "Kesenai Tsumi (TV Size)"
 Cover: "[[Nana Kitade - 18 -eighteen-.jpg]]"
 Year: 2003
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2025-07-31T18:18:10+03:00
 aliases:
-  - Animal
+  - "Animal"
 Cover: "[[Jim Yosef x RIELL - Animal.jpg]]"
 Year: 0
 Album: ""

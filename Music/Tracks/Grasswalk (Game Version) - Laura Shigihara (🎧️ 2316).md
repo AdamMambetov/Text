@@ -1,8 +1,8 @@
 ---
 created: 2026-11-10T22:58:25+03:00
 aliases:
-  - Grasswalk (Game Version)
-  - Day Stage
+  - "Grasswalk (Game Version)"
+  - "Day Stage"
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"

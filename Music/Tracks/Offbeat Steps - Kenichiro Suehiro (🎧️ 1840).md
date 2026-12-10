@@ -1,14 +1,14 @@
 ---
 created: 2025-11-19T02:11:50+03:00
 aliases:
-  - Offbeat Steps
+  - "Offbeat Steps"
 Cover: "[[ReZero 2 OST 2.jpg]]"
 Year: 2021
 Album: "[[ReZero 2 OST 2 (📀 42)]]"
 CoverOf: ""
 Creators:
   - "[[Kenichiro Suehiro (🎙️ 746)]]"
-ListenInSec: 947
+ListenInSec: 1008
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

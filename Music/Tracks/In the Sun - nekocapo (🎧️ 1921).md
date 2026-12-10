@@ -1,7 +1,7 @@
 ---
 created: 2026-06-01T14:13:35+03:00
 aliases:
-  - In the Sun
+  - "In the Sun"
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"

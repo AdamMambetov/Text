@@ -1,7 +1,7 @@
 ---
 created: 2025-11-14T12:49:00+03:00
 aliases:
-  - Fur Craftsman
+  - "Fur Craftsman"
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"

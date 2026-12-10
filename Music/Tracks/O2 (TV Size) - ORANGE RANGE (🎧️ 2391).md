@@ -5,17 +5,17 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
+CoverOf: ""
 Creators:
   - "[[ORANGE RANGE (🎙️ 1111)]]"
+Genres: []
+ListenInSec: 423
+Marks: []
 NumberInAlbum: 0
-source: ""
-SourceFile: "[[ORANGE RANGE - O2 (TV Size).opus]]"
 related:
   - "[[O2 - ORANGE RANGE (🎧️ 2392)]]"
-ListenInSec: 423
-CoverOf: ""
-Genres: []
-Marks: []
+source: ""
+SourceFile: "[[ORANGE RANGE - O2 (TV Size).opus]]"
 sources:
   - "[[Code Geass. Hangyaku no Lelouch (🇯🇵📺 620)|Code Geass: Hangyaku no Lelouch|opening:4]]"
 ---

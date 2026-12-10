@@ -1,7 +1,7 @@
 ---
 created: 2025-06-03T00:34:30+03:00
 aliases:
-  - Courage
+  - "Courage"
 Cover: "[[Haruka Tomatsu - Courage.jpg]]"
 Year: 0
 Album: ""

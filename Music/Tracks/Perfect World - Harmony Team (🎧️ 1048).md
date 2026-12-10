@@ -1,7 +1,7 @@
 ---
 created: 2024-06-14T18:41:55+03:00
 aliases:
-  - Perfect World
+  - "Perfect World"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

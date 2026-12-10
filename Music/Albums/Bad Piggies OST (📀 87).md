@@ -1,7 +1,7 @@
 ---
 created: 2026-11-12T20:47:17+03:00
 aliases:
-  - Bad Piggies OST
+  - "Bad Piggies OST"
 Cover: "[[Bad Piggies OST.jpg]]"
 Year: 2012
 Creators:

@@ -1,8 +1,8 @@
 ---
 created: 2026-05-02T07:56:42+03:00
 aliases:
-  - Don't Be Daunted B
-  - reko-han2
+  - "Don't Be Daunted B"
+  - "reko-han2"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

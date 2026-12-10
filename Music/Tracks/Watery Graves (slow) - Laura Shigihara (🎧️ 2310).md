@@ -1,7 +1,7 @@
 ---
 created: 2026-11-10T22:47:07+03:00
 aliases:
-  - Watery Graves (slow)
+  - "Watery Graves (slow)"
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"

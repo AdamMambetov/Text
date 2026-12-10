@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Hikarunara - Goose House (🎧️ 114)]]"
 Creators:
   - "[[Onsa Media (🎙️ 399)]]"
-ListenInSec: 512
+ListenInSec: 763
 NumberInAlbum: 0
 related: []
 source: ""

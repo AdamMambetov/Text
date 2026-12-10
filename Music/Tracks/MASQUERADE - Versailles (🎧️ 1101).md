@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Versailles (🎙️ 33)]]"
-ListenInSec: 264
+ListenInSec: 624
 NumberInAlbum: 0
 related: []
 source: ""

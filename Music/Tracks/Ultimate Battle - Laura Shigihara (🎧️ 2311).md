@@ -1,7 +1,7 @@
 ---
 created: 2026-11-10T22:48:19+03:00
 aliases:
-  - Ultimate Battle
+  - "Ultimate Battle"
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"

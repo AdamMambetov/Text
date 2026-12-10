@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T22:38:09+03:00
 aliases:
-  - Aoi Shiori
+  - "Aoi Shiori"
 Cover: "[[Galileo Galilei - Aoi Shiori.jpg]]"
 Year: 0
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2025-11-19T01:08:08+03:00
 aliases:
-  - Start of Fate
+  - "Start of Fate"
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"

@@ -1,7 +1,7 @@
 ---
 created: 2026-06-26T15:31:08+03:00
 aliases:
-  - Tonari Au (TV Size)
+  - "Tonari Au (TV Size)"
 Cover: "[[THE ORAL CIGARETTES - Tonari Au (TV Size).jpg]]"
 Year: 2017
 Album: ""

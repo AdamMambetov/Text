@@ -1,8 +1,8 @@
 ---
 created: 2026-10-26T14:48:47+03:00
 aliases:
-  - Spider Dance
-  - Undertale
+  - "Spider Dance"
+  - "Undertale"
 Cover: "[[InstrumentManiac - Spider Dance.jpg]]"
 Year: 2023
 Album: ""

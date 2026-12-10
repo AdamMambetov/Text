@@ -1,7 +1,7 @@
 ---
 created: 2026-10-26T13:45:26+03:00
 aliases:
-  - Frolic
+  - "Frolic"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[RADIO TAPOK (🎙️ 418)]]"
-ListenInSec: 227
+ListenInSec: 308
 NumberInAlbum: 0
 related: []
 source: ""

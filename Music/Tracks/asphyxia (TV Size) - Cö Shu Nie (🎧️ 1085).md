@@ -1,7 +1,7 @@
 ---
 created: 2024-07-21T15:41:40+03:00
 aliases:
-  - asphyxia (TV Size)
+  - "asphyxia (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2015
 Album: ""

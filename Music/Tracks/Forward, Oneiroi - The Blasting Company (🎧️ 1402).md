@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T20:03:40+03:00
 aliases:
-  - Forward, Oneiroi
+  - "Forward, Oneiroi"
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""

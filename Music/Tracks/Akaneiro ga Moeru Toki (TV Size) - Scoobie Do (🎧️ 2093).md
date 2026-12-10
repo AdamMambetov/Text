@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:43:52+03:00
 aliases:
-  - Akaneiro ga Moeru Toki (TV Size)
+  - "Akaneiro ga Moeru Toki (TV Size)"
 Cover: "[[Frefo - Gungrave - Ending HD [1080p] Akane iro-Ga Moeru Toki.jpg]]"
 Year: 2003
 Album: ""

@@ -10,7 +10,7 @@ CoverOf: "[[Renai Circulation - Kana Hanazawa (🎧️ 297)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Lilaria (🎙️ 54)]]"
-ListenInSec: 3599
+ListenInSec: 3851
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Radiant Records - Круговорот любви.mp3]]"

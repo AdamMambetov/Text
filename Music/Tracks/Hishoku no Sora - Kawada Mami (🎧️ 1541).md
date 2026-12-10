@@ -1,8 +1,8 @@
 ---
 created: 2025-01-08T19:20:30+03:00
 aliases:
-  - Hishoku no Sora
-  - Soshite kono sora
+  - "Hishoku no Sora"
+  - "Soshite kono sora"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2005
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2026-04-24T02:29:09+03:00
 aliases:
-  - Incredibox Sunrise (hey, oh yeah)
+  - "Incredibox Sunrise (hey, oh yeah)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2025-11-14T03:25:58+03:00
 aliases:
-  - 13th Floor
+  - "13th Floor"
 Cover: "[[Shiki OST.jpg]]"
 Year: 2011
 Album: "[[Shiki OST (📀 1)]]"

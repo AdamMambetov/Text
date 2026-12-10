@@ -1,7 +1,7 @@
 ---
 created: 2025-11-19T02:33:38+03:00
 aliases:
-  - Capella Emerada Lugunica
+  - "Capella Emerada Lugunica"
 Cover: "[[ReZero 3 OST.jpg]]"
 Year: 2025
 Album: "[[ReZero 3 OST (📀 48)]]"

@@ -9,10 +9,11 @@ CoverOf: ""
 Creators:
   - "[[Ikimonogakari (🎙️ 57)]]"
 Genres: []
-ListenInSec: 2709
+ListenInSec: 2922
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Blue Bird (TV Size) - Ikimonogakari (🎧️ 2424)]]"
 source: ""
 SourceFile: "[[Ikimonogakari - Blue Bird.mp3]]"
 sources:

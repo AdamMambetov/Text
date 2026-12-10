@@ -5,17 +5,17 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 2006
 Album: ""
+CoverOf: ""
 Creators:
   - "[[Shimamiya Eiko (🎙️ 50)]]"
+Genres: []
+ListenInSec: 1915
+Marks: []
 NumberInAlbum: 0
-source: ""
-SourceFile: "[[Shimamiya Eiko - Higurashi no Naku Koro Ni (TV Size).opus]]"
 related:
   - "[[Higurashi no Naku Koro ni - Shimamiya Eiko (🎧️ 1619)]]"
-ListenInSec: 1915
-CoverOf: ""
-Genres: []
-Marks: []
+source: ""
+SourceFile: "[[Shimamiya Eiko - Higurashi no Naku Koro Ni (TV Size).opus]]"
 sources:
   - "[[Higurashi no Naku Koro ni (🇯🇵📺 36)|Higurashi no Naku Koro ni|opening:1]]"
 ---

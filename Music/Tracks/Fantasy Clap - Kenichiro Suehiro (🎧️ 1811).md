@@ -1,7 +1,7 @@
 ---
 created: 2025-11-14T12:43:54+03:00
 aliases:
-  - Fantasy Clap
+  - "Fantasy Clap"
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"

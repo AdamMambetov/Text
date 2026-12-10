@@ -1,7 +1,7 @@
 ---
 created: 2026-06-01T14:14:05+03:00
 aliases:
-  - worldend
+  - "worldend"
 Cover: "[[nekocapo - Naku Naku Solo Guitar.jpg]]"
 Year: 2017
 Album: "[[Naku Naku Solo Guitar (📀 54)]]"

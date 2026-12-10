@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T13:36:24+03:00
 aliases:
-  - White Promise
+  - "White Promise"
 Cover: "[[Nayugorou - White Promise.jpg]]"
 Year: 0
 Album: ""

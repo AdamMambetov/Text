@@ -1,7 +1,7 @@
 ---
 created: 2026-09-10T17:39:35+03:00
 aliases:
-  - Dance
+  - "Dance"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

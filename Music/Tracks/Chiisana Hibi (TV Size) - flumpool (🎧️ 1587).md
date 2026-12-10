@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T22:31:07+03:00
 aliases:
-  - Chiisana Hibi (TV Size)
+  - "Chiisana Hibi (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2020
 Album: ""

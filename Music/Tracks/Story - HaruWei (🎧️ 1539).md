@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Story - Mayu Maeshima (🎧️ 1540)]]"
 Creators:
   - "[[HaruWei (🎙️ 324)]]"
-ListenInSec: 888
+ListenInSec: 966
 NumberInAlbum: 0
 related: []
 source: ""

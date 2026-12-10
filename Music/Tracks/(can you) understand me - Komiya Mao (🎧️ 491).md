@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T14:04:48+03:00
 aliases:
-  - (can you) understand me?
+  - "(can you) understand me?"
 Cover: "[[Komiya Mao - (can you) understand me.jpg]]"
 Year: 2015
 Album: ""

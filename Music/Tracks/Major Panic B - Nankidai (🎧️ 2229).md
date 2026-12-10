@@ -1,8 +1,8 @@
 ---
 created: 2026-09-10T17:52:05+03:00
 aliases:
-  - Major Panic B
-  - pani2
+  - "Major Panic B"
+  - "pani2"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

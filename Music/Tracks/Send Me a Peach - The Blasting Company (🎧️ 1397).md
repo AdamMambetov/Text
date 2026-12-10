@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T20:02:18+03:00
 aliases:
-  - Send Me a Peach
+  - "Send Me a Peach"
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""

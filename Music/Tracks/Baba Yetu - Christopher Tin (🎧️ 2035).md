@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:01:18+03:00
 aliases:
-  - Baba Yetu
+  - "Baba Yetu"
 Cover: "[[Christopher Tin - Baba Yetu.jpg]]"
 Year: 0
 Album: ""

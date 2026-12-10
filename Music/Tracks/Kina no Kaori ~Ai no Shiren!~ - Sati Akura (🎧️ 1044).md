@@ -1,7 +1,7 @@
 ---
 created: 2024-05-27T23:53:51+03:00
 aliases:
-  - Kina no Kaori ~Ai no Shiren!~
+  - "Kina no Kaori ~Ai no Shiren!~"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2016
 Album: ""

@@ -1,8 +1,8 @@
 ---
 created: 2026-10-26T14:00:20+03:00
 aliases:
-  - Will Power
-  - Persona 5
+  - "Will Power"
+  - "Persona 5"
 Cover: "[[Persona 5 OST.jpg]]"
 Year: 0
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:28:32+03:00
 aliases:
-  - Kabaneri Of The Iron Fortress
+  - "Kabaneri Of The Iron Fortress"
 Cover: "[[Harmony Team - Kabaneri Of The Iron Fortress.jpg]]"
 Year: 0
 Album: ""

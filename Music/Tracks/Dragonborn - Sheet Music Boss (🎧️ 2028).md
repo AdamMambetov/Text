@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T22:56:42+03:00
 aliases:
-  - Dragonborn
+  - "Dragonborn"
 Cover: "[[Sheet Music Boss - DRAGONBORN.jpg]]"
 Year: 0
 Album: ""

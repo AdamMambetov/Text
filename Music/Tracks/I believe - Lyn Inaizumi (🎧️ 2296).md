@@ -1,8 +1,8 @@
 ---
 created: 2026-10-26T14:01:40+03:00
 aliases:
-  - I believe
-  - Persona 5 Royal
+  - "I believe"
+  - "Persona 5 Royal"
 Cover: "[[Persona 5 Royal OST.jpg]]"
 Year: 0
 Album: ""

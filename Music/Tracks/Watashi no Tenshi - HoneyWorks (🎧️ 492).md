@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T14:07:26+03:00
 aliases:
-  - Watashi no Tenshi
+  - "Watashi no Tenshi"
 Cover: "[[HoneyWorks - Watashi no Tenshi.jpg]]"
 Year: 0
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2022-12-20T23:24:44+03:00
 aliases:
-  - Telstar
+  - "Telstar"
 Cover: "[[The Tornados - Ridin' The Wind - The Anthology.jpg]]"
 Year: 2002
 Album: ""

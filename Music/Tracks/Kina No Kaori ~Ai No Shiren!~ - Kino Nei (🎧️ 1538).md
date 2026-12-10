@@ -8,6 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Kino Nei (🎙️ 17)]]"
+  - "[[Luck Ganriki (🎙️ 4)]]"
 ListenInSec: 1473
 NumberInAlbum: 0
 related:

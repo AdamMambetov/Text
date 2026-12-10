@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Crossing Field - LiSA (🎧️ 1436)]]"
 Creators:
   - "[[Jonathan Young (🎙️ 340)]]"
-ListenInSec: 245
+ListenInSec: 253
 NumberInAlbum: 0
 related:
   - "[[Crossing Field (TV Size) - Jonathan Young (🎧️ 1441)]]"

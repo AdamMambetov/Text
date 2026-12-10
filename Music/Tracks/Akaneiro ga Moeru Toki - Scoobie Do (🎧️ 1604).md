@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T23:22:35+03:00
 aliases:
-  - Akaneiro ga Moeru Toki
+  - "Akaneiro ga Moeru Toki"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2003
 Album: ""

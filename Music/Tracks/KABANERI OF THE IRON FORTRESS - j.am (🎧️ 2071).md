@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:27:57+03:00
 aliases:
-  - KABANERI OF THE IRON FORTRESS
+  - "KABANERI OF THE IRON FORTRESS"
 Cover: "[[higanbanban - KABANERI OF THE IRON FORTRESS.jpg]]"
 Year: 0
 Album: ""

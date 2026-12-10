@@ -1,15 +1,15 @@
 ---
 created: 2025-01-08T16:55:39+03:00
 aliases:
-  - Closing Argument
-  - Climax Reasoning
+  - "Closing Argument"
+  - "Climax Reasoning"
 Cover: "[[DANGANRONPA 1 OST.jpg]]"
 Year: 2011
 Album: "[[DANGANRONPA OST (📀 43)]]"
 CoverOf: ""
 Creators:
   - "[[Masafumi Takada (🎙️ 788)]]"
-ListenInSec: 259
+ListenInSec: 508
 Marks:
   - "[[OST]]"
 NumberInAlbum: 27

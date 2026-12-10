@@ -1,7 +1,7 @@
 ---
 created: 2024-10-23T14:24:40+03:00
 aliases:
-  - "Oingo Boingo Brothers"
+  - "Oingo Boingo Brothers (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
@@ -10,7 +10,7 @@ Creators:
   - "[[DiWilliam (🎙️ 60)]]"
   - "[[Felya (🎙️ 58)]]"
 Genres: []
-ListenInSec: 197
+ListenInSec: 216
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

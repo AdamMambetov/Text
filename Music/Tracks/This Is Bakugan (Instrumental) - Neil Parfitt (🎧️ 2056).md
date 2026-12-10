@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:18:36+03:00
 aliases:
-  - This Is Bakugan (Instrumental)
+  - "This Is Bakugan (Instrumental)"
 Cover: "[[Decepticon097 - Bakugan Ending season 1.jpg]]"
 Year: 0
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2023-07-09T19:29:46+03:00
 aliases:
-  - Baka Mitai
+  - "Baka Mitai"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

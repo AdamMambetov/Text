@@ -1,7 +1,7 @@
 ---
 created: 2026-07-18T00:23:49+03:00
 aliases:
-  - Be Strong (TV Size)
+  - "Be Strong (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2006
 Album: ""

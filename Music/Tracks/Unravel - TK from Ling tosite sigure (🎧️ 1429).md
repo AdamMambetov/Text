@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T00:08:26+03:00
 aliases:
-  - Unravel
+  - "Unravel"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2014
 Album: ""

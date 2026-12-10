@@ -1,14 +1,14 @@
 ---
 created: 2025-01-08T19:23:19+03:00
 aliases:
-  - Main Theme
+  - "Main Theme"
 Cover: "[[Bad Piggies OST.jpg]]"
 Year: 2012
 Album: "[[Bad Piggies OST (📀 87)]]"
 CoverOf: ""
 Creators:
   - "[[Ilmari Hakkola (🎙️ 937)]]"
-ListenInSec: 1236
+ListenInSec: 1360
 Marks:
   - "[[Game]]"
   - "[[Meme]]"

@@ -4,12 +4,12 @@ aliases:
   - "Bleak December"
 Cover: "[[Set It Off - Duality.jpg]]"
 Year: 2014
-Album: "[[Duality]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Set It Off (🎙️ 433)]]"
-ListenInSec: 365
-NumberInAlbum: 6
+ListenInSec: 551
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Set It Off - Bleak December.mp3]]"

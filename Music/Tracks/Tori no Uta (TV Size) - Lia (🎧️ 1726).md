@@ -1,7 +1,7 @@
 ---
 created: 2025-06-30T20:37:05+03:00
 aliases:
-  - Tori no Uta (TV Size)
+  - "Tori no Uta (TV Size)"
 Cover: "[[Air OST.jpg]]"
 Year: 2005
 Album: ""

@@ -1,8 +1,8 @@
 ---
 created: 2026-06-11T22:36:28+03:00
 aliases:
-  - Beneath the Mask
-  - Persona 5 OST
+  - "Beneath the Mask"
+  - "Persona 5 OST"
 Cover: "[[Persona 5 OST.jpg]]"
 Year: 0
 Album: ""

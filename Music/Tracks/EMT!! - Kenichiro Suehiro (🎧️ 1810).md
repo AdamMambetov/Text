@@ -1,7 +1,7 @@
 ---
 created: 2025-11-14T12:43:24+03:00
 aliases:
-  - EMT!!
+  - "EMT!!"
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"

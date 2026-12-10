@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T19:20:11+03:00
 aliases:
-  - Silhouette
+  - "Silhouette"
 Cover: "[[PelleK & Raon Lee - Silhouette.png]]"
 Year: 2016
 Album: ""

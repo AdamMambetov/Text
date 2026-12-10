@@ -1,7 +1,7 @@
 ---
 created: 2023-07-09T19:19:10+03:00
 aliases:
-  - the WORLD
+  - "the WORLD"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2006
 Album: ""

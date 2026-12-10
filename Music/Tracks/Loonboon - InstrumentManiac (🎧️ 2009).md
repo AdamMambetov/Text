@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T22:42:31+03:00
 aliases:
-  - Loonboon
+  - "Loonboon"
 Cover: "[[InstrumentManiac и Moisés Ni - Plants vs. Zombies - Loonboon.jpg]]"
 Year: 0
 Album: ""

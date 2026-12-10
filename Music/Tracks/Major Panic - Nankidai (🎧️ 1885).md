@@ -1,8 +1,8 @@
 ---
 created: 2026-05-02T07:28:23+03:00
 aliases:
-  - Major Panic
-  - pani
+  - "Major Panic"
+  - "pani"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

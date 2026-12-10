@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:37:12+03:00
 aliases:
-  - Don't say 'lazy'
+  - "Don't say 'lazy'"
 Cover: "[[Release - Don't say ＂lazy＂.jpg]]"
 Year: 2009
 Album: ""

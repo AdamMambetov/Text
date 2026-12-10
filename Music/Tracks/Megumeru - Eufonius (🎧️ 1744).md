@@ -1,7 +1,7 @@
 ---
 created: 2025-08-01T15:56:32+03:00
 aliases:
-  - Megumeru
+  - "Megumeru"
 Cover: "[[Eufonius - Megumeru.jpg]]"
 Year: 2007
 Album: ""

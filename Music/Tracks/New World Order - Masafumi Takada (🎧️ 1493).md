@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T17:11:01+03:00
 aliases:
-  - New World Order
+  - "New World Order"
 Cover: "[[DANGANRONPA 1 OST.jpg]]"
 Year: 2011
 Album: "[[DANGANRONPA OST (📀 43)]]"

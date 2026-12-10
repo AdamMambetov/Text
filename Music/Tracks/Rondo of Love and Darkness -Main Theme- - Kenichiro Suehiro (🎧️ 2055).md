@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:18:00+03:00
 aliases:
-  - Rondo of Love and Darkness -Main Theme-
+  - "Rondo of Love and Darkness -Main Theme-"
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"

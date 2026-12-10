@@ -1,7 +1,7 @@
 ---
 created: 2026-06-01T14:17:39+03:00
 aliases:
-  - Doorway of Summer
+  - "Doorway of Summer"
 Cover: "[[nekocapo - Naku Naku Solo Guitar 2.jpg]]"
 Year: 2009
 Album: "[[Naku Naku Solo Guitar 2 (📀 55)]]"

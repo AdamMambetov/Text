@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T19:52:32+03:00
 aliases:
-  - Taiko no Tatsujin - Classic Medley (Rock ver.)
+  - "Taiko no Tatsujin - Classic Medley (Rock ver.)"
 Cover: "[[Yuji Masabuchi - Taiko no Tatsujin - Classic Medley (Rock ver.).jpg]]"
 Year: 0
 Album: ""

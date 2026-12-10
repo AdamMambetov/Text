@@ -10,7 +10,7 @@ CoverOf: "[[Red Fraction - MELL (🎧️ 1560)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Tooniegirl (🎙️ 46)]]"
-ListenInSec: 929
+ListenInSec: 1061
 NumberInAlbum: 6
 related: []
 source: ""

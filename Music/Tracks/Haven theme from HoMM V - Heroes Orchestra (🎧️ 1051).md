@@ -1,7 +1,7 @@
 ---
 created: 2024-06-14T18:52:14+03:00
 aliases:
-  - Haven theme from HoMM V
+  - "Haven theme from HoMM V"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

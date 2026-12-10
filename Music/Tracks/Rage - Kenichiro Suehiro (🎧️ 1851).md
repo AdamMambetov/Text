@@ -1,7 +1,7 @@
 ---
 created: 2025-11-19T02:40:30+03:00
 aliases:
-  - Rage
+  - "Rage"
 Cover: "[[ReZero 3 OST.jpg]]"
 Year: 2025
 Album: "[[ReZero 3 OST (📀 48)]]"

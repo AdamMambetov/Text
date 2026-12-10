@@ -1,8 +1,8 @@
 ---
 created: 2026-09-10T17:52:02+03:00
 aliases:
-  - Liminal
-  - hazama1
+  - "Liminal"
+  - "hazama1"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

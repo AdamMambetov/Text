@@ -1,7 +1,7 @@
 ---
 created: 2024-10-23T14:34:48+03:00
 aliases:
-  - Drive By
+  - "Drive By"
 Cover: "[[Train - Drive By.jpg]]"
 Year: 2012
 Album: ""

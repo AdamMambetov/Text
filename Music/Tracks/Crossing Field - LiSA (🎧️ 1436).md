@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[LiSA (🎙️ 65)]]"
 Genres: []
-ListenInSec: 3795
+ListenInSec: 3802
 Marks: []
 NumberInAlbum: 0
 related:

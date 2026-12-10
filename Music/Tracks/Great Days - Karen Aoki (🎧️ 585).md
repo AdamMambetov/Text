@@ -1,7 +1,7 @@
 ---
 created: 2023-07-09T18:20:38+03:00
 aliases:
-  - Great Days
+  - "Great Days"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
@@ -9,10 +9,11 @@ CoverOf: ""
 Creators:
   - "[[Karen Aoki (🎙️ 645)]]"
 Genres: []
-ListenInSec: 968
+ListenInSec: 983
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Great Days (TV Size) - Karen Aoki (🎧️ 2415)]]"
 source: ""
 SourceFile: "[[Karen Aoki - Great Days.mp3]]"
 sources:

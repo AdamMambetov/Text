@@ -1,7 +1,7 @@
 ---
 created: 2025-06-02T23:41:52+03:00
 aliases:
-  - Sore wa Chiisana Hikari no Youna (TV Size)
+  - "Sore wa Chiisana Hikari no Youna (TV Size)"
 Cover: "[[Sayuri - Sore wa Chiisana Hikari no Youna (TV Size).jpg]]"
 Year: 2016
 Album: ""

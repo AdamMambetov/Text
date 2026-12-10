@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[cYsmix (🎙️ 269)]]"
-ListenInSec: 576
+ListenInSec: 680
 NumberInAlbum: 0
 related: []
 source: ""

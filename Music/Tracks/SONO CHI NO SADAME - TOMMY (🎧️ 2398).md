@@ -5,17 +5,17 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 2012
 Album: ""
+CoverOf: ""
 Creators:
   - "[[TOMMY (🎙️ 770)]]"
+Genres: []
+ListenInSec: 1041
+Marks: []
 NumberInAlbum: 0
+related:
+  - "[[SONO CHI NO SADAME (TV Size) - TOMMY (🎧️ 403)]]"
 source: ""
 SourceFile: "[[TOMMY - SONO CHI NO SADAME.opus]]"
-related:
-  - "[[Sono Chi no Sadame (TV Size) - TOMMY (🎧️ 403)]]"
-ListenInSec: 1041
-CoverOf: ""
-Genres: []
-Marks: []
 sources:
   - "[[JoJo's Bizarre Adventure 1-2. Phantom BloodBattle Tendency (🇯🇵📺 485)|JoJo's Bizarre Adventure 1-2: Phantom Blood/Battle Tendency|opening:1]]"
 ---

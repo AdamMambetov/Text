@@ -1,7 +1,7 @@
 ---
 created: 2025-11-19T02:35:12+03:00
 aliases:
-  - Operation to recapture
+  - "Operation to recapture"
 Cover: "[[ReZero 3 OST.jpg]]"
 Year: 2025
 Album: "[[ReZero 3 OST (📀 48)]]"

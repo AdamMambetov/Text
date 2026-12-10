@@ -9,10 +9,11 @@ CoverOf: ""
 Creators:
   - "[[Aoi Eir (🎙️ 651)]]"
 Genres: []
-ListenInSec: 1444
+ListenInSec: 1556
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[IGNITE - Aoi Eir (🎧️ 2420)]]"
 source: ""
 SourceFile: "[[Aoi Eir - IGNITE (TV Size).mp3]]"
 sources:

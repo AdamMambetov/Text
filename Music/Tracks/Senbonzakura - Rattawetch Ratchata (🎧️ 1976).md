@@ -1,7 +1,7 @@
 ---
 created: 2026-06-10T23:56:25+03:00
 aliases:
-  - Senbonzakura
+  - "Senbonzakura"
 Cover: "[[Rattawetch Ratchata - Senbonzakura.jpg]]"
 Year: 0
 Album: ""

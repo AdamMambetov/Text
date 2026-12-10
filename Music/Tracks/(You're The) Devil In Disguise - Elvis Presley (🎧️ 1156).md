@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Elvis Presley (🎙️ 298)]]"
-ListenInSec: 615
+ListenInSec: 755
 NumberInAlbum: 0
 related: []
 source: ""

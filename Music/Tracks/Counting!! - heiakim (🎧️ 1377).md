@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T19:34:30+03:00
 aliases:
-  - Counting!!
+  - "Counting!!"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

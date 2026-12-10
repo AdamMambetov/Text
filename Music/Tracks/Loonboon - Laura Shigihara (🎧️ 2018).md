@@ -1,8 +1,8 @@
 ---
 created: 2026-06-11T22:49:14+03:00
 aliases:
-  - Loonboon
-  - Mini Games
+  - "Loonboon"
+  - "Mini Games"
 Cover: "[[Plants vs Zombies OST.jpg]]"
 Year: 2009
 Album: "[[Plants vs. Zombies OST (📀 81)]]"

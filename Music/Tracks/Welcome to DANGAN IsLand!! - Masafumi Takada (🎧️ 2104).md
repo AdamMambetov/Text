@@ -1,7 +1,7 @@
 ---
 created: 2026-06-12T00:15:54+03:00
 aliases:
-  - Welcome to DANGAN IsLand!!
+  - "Welcome to DANGAN IsLand!!"
 Cover: "[[Masafumi Takada - Welcome to DANGAN IsLand!!.jpg]]"
 Year: 2016
 Album: ""

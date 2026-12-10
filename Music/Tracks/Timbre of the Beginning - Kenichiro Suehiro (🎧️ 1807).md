@@ -1,7 +1,7 @@
 ---
 created: 2025-11-14T11:58:26+03:00
 aliases:
-  - Timbre of the Beginning
+  - "Timbre of the Beginning"
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"

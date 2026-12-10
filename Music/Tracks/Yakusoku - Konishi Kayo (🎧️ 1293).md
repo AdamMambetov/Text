@@ -1,7 +1,7 @@
 ---
 created: 2024-10-23T14:54:58+03:00
 aliases:
-  - Yakusoku
+  - "Yakusoku"
 Cover: "[[Elfen Lied OST.jpg]]"
 Year: 0
 Album: ""

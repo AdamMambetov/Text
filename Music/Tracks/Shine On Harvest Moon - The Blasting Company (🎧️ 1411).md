@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T20:08:28+03:00
 aliases:
-  - Shine On Harvest Moon
+  - "Shine On Harvest Moon"
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""

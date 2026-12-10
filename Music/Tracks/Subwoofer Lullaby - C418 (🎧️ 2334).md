@@ -1,7 +1,7 @@
 ---
 created: 2026-11-12T18:01:42+03:00
 aliases:
-  - Subwoofer Lullaby
+  - "Subwoofer Lullaby"
 Cover: "[[Minecraft OST Alpha.jpg]]"
 Year: 2011
 Album: "[[Minecraft OST Alpha (📀 83)]]"

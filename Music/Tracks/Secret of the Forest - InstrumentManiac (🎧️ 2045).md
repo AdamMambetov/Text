@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:09:06+03:00
 aliases:
-  - Secret of the Forest
+  - "Secret of the Forest"
 Cover: "[[InstrumentManiac - Secret of the Forest (From 'Chrono Trigger').jpg]]"
 Year: 0
 Album: ""

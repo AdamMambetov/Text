@@ -1,7 +1,7 @@
 ---
 created: 2024-10-23T15:03:52+03:00
 aliases:
-  - Everybody Wants to Be an Astronaut
+  - "Everybody Wants to Be an Astronaut"
 Cover: "[[Royal Republic - Save the Nation.jpg]]"
 Year: 2012
 Album: ""

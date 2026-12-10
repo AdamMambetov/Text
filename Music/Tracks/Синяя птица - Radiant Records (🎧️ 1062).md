@@ -10,7 +10,7 @@ CoverOf: "[[Blue Bird - Ikimonogakari (🎧️ 1471)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Nanami (🎙️ 41)]]"
-ListenInSec: 877
+ListenInSec: 890
 NumberInAlbum: 10
 related:
   - "[[Синяя птица (TV Size) - Radiant Records (🎧️ 636)]]"

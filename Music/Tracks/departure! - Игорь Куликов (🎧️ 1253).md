@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[departure! - GALNERYUS (🎧️ 2134)]]"
 Creators:
   - "[[Игорь Куликов (🎙️ 71)]]"
-ListenInSec: 762
+ListenInSec: 910
 NumberInAlbum: 0
 related: []
 source: ""

@@ -1,7 +1,7 @@
 ---
 created: 2026-10-26T14:27:38+03:00
 aliases:
-  - The 111 Instruments Groove
+  - "The 111 Instruments Groove"
 Cover: "[[InstrumentManiac - The 111 Instruments Groove.jpg]]"
 Year: 2023
 Album: ""

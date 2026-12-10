@@ -1,8 +1,8 @@
 ---
 created: 2025-06-02T22:45:52+03:00
 aliases:
-  - Toccata and Fuga D minor BWV 565
-  - Токката и Фуга ре минор
+  - "Toccata and Fuga D minor BWV 565"
+  - "Токката и Фуга ре минор"
 Cover: "[[Jean-Baptiste Dupont - Toccata and Fuga D minor BWV 565.jpg]]"
 Year: 2019
 Album: ""

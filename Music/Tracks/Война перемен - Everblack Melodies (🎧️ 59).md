@@ -9,7 +9,7 @@ Album: ""
 CoverOf: "[[War of Change - Thousand Foot Krutch (🎧️ 255)]]"
 Creators:
   - "[[Everblack Melodies (🎙️ 302)]]"
-ListenInSec: 664
+ListenInSec: 874
 NumberInAlbum: 0
 related: []
 source: ""

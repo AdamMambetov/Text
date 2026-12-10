@@ -1,7 +1,7 @@
 ---
 created: 2026-06-12T00:05:48+03:00
 aliases:
-  - Shounen Shoujo (TV Size)
+  - "Shounen Shoujo (TV Size)"
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: ""

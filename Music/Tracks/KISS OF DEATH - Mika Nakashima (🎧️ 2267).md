@@ -1,7 +1,7 @@
 ---
 created: 2026-09-22T15:22:26+03:00
 aliases:
-  - KISS OF DEATH
+  - "KISS OF DEATH"
 Cover: "[[Mika Nakashima - Joker.jpg]]"
 Year: 2018
 Album: ""

@@ -10,7 +10,7 @@ CoverOf: "[[Шаг в темноту - Рок-Опера Орфей (🎧️ 843
 Creators:
   - "[[Plamenev (🎙️ 411)]]"
 Genres: []
-ListenInSec: 267
+ListenInSec: 274
 Marks: []
 NumberInAlbum: 0
 related:

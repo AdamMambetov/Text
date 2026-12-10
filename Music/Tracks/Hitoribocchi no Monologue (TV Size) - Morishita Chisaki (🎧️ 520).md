@@ -1,7 +1,7 @@
 ---
 created: 2022-12-14T10:35:50+03:00
 aliases:
-  - Hitoribocchi no Monologue (TV Size)
+  - "Hitoribocchi no Monologue (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2019
 Album: ""

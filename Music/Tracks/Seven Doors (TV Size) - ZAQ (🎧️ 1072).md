@@ -1,7 +1,7 @@
 ---
 created: 2024-07-21T15:08:44+03:00
 aliases:
-  - Seven Doors (TV Size)
+  - "Seven Doors (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2013
 Album: ""

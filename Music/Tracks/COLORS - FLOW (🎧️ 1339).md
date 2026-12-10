@@ -1,7 +1,7 @@
 ---
 created: 2024-10-30T19:18:46+03:00
 aliases:
-  - "Colors"
+  - "COLORS"
 Cover: "[[FLOW - Colors.jpg]]"
 Year: 2011
 Album: ""

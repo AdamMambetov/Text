@@ -1,7 +1,7 @@
 ---
 created: 2023-07-09T18:27:52+03:00
 aliases:
-  - Driver's High
+  - "Driver's High"
 Cover: "[[_No Album Art.jpg]]"
 Year: 1999
 Album: ""

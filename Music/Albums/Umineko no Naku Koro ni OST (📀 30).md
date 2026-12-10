@@ -1,14 +1,14 @@
 ---
 created: 2024-07-24T19:24:37+03:00
 aliases:
-  - Umineko no Naku Koro ni OST
-  - Когда плачут чайки OST
+  - "Umineko no Naku Koro ni OST"
+  - "Когда плачут чайки OST"
 Cover: "[[Umineko no Naku Koro Ni OST 1.jpg]]"
 Year: 2007
 Creators:
   - "[[07th Expansion (🎙️ 1073)]]"
 related:
-  - https://downloads.khinsider.com/game-soundtracks/album/umineko-no-naku-koro-ni-visual-novel-complete-ost
+  - "https://downloads.khinsider.com/game-soundtracks/album/umineko-no-naku-koro-ni-visual-novel-complete-ost"
 source: https://07th-expansion.fandom.com/wiki/Umineko_no_Naku_Koro_ni_Question_Arcs/Music
 tracklist:
   - "[[Sukashiyuri - Sumiisan (🎧️ 985)]]"
@@ -16,7 +16,7 @@ tracklist:
   - "[[HANE - dai (🎧️ 991)]]"
   - "[[Ride on - dai (🎧️ 1034)]]"
   - "[[sea - dai (🎧️ 2154)]]"
-  - В час угрюмый
+  - "В час угрюмый"
   - "[[Novelette - Sumiisan (🎧️ 1043)]]"
   - "[[hope - dai (🎧️ 1014)]]"
   - "[[White Shadow - dai (🎧️ 982)]]"
@@ -25,14 +25,14 @@ tracklist:
   - "[[Moonlit Night - Sumiisan (🎧️ 1030)]]"
   - "[[Rose - Sumiisan (🎧️ 992)]]"
   - "[[At Death's Door - Pureco (🎧️ 2155)]]"
-  - В тёмном лабиринте
+  - "В тёмном лабиринте"
   - "[[Fortitude - Arai Eriya (🎧️ 1012)]]"
   - "[[Witch in Gold (cembalo) - zts (🎧️ 1039)]]"
-  - Искушение
+  - "Искушение"
   - "[[Fishy Aroma - Luck Ganriki (🎧️ 1000)]]"
   - "[[stupefaction - zts (🎧️ 2156)]]"
   - "[[Praise - Sumiisan (🎧️ 1013)]]"
-  - Волшебный пасс
+  - "Волшебный пасс"
   - "[[Swallowtail butterfly - Sumiisan (🎧️ 2157)]]"
   - "[[goldenslaughterer - zts (🎧️ 1016)]]"
   - "[[worldend (bp) - zts (🎧️ 1024)]]"
@@ -40,18 +40,18 @@ tracklist:
   - "[[suspicion - zts (🎧️ 1002)]]"
   - "[[Scar Sound - pre-holder (🎧️ 2160)]]"
   - "[[Core - dai (🎧️ 2159)]]"
-  - Миг беспросветности
+  - "Миг беспросветности"
   - "[[nighteyes - U2 Akiyama (🎧️ 1003)]]"
-  - Бдящая душа
+  - "Бдящая душа"
   - "[[Requiem - dai (🎧️ 2161)]]"
   - "[[mind - dai (🎧️ 1005)]]"
   - "[[Worldend - dai (🎧️ 987)]]"
-  - Игра
+  - "Игра"
   - "[[system0 - -45 (🎧️ 2163)]]"
   - "[[Voiceless - zts (🎧️ 2162)]]"
   - "[[dead angle - zts (🎧️ 990)]]"
   - "[[Organ Short 600 Million in C Minor - Luck Ganriki (🎧️ 989)]]"
-  - Сброс ОКОВ
+  - "Сброс ОКОВ"
   - "[[String Quarter 1 in G Major - I. Allegro - Kitaouji Mizuki (🎧️ 2164)]]"
   - "[[cage - zts (🎧️ 2165)]]"
   - "[[Golden Sneer - Luck Ganriki (🎧️ 1001)]]"
@@ -66,7 +66,7 @@ tracklist:
   - "[[Dread of the grave - SB YUNE (🎧️ 1010)]]"
   - "[[worldenddominator - zts (🎧️ 1041)]]"
   - "[[Black Liliana - U2 Akiyama (🎧️ 1036)]]"
-  - Покой
+  - "Покой"
   - "[[Daydream's End - Luck Ganriki (🎧️ 1029)]]"
   - "[[Melody - sunny (🎧️ 1035)]]"
   - "[[Over_the_Sky - pre-holder (🎧️ 2172)]]"
@@ -75,11 +75,11 @@ tracklist:
   - "[[Distant - pre-holder (🎧️ 1006)]]"
   - "[[psy-chorus - xaki (🎧️ 1011)]]"
   - "[[far - zts (🎧️ 1037)]]"
-  - Красные башмачки. ФАЛЬШЬ
+  - "Красные башмачки. ФАЛЬШЬ"
   - "[[mother - dai (🎧️ 998)]]"
   - "[[haze - zts (🎧️ 2174)]]"
   - "[[Dancing Pipe - dai (🎧️ 2173)]]"
-  - Замогильный ужас
+  - "Замогильный ужас"
   - "[[Organ Short 200 Million in C Minor - Luck Ganriki (🎧️ 1019)]]"
   - "[[rhythm-changer - xaki (🎧️ 1099)]]"
   - "[[happiness_of_marionette (short) - dai (🎧️ 993)]]"
@@ -88,18 +88,18 @@ tracklist:
   - "[[Melting_away - dai (🎧️ 2175)]]"
   - "[[soul_of_soul - dai (🎧️ 1027)]]"
   - "[[miragecoordinator - zts (🎧️ 1028)]]"
-  - Темница
+  - "Темница"
   - "[[Thanks for Being Born - dai (🎧️ 1038)]]"
-  - Крылья
-  - Потерянный рай
+  - "Крылья"
+  - "Потерянный рай"
   - "[[wingless - zts (🎧️ 1025)]]"
   - "[[activepain - sunny (🎧️ 2177)]]"
   - "[[Dread of the grave -rhythm ver- - SB YUNE (🎧️ 1033)]]"
   - "[[Eternity - dai (🎧️ 997)]]"
   - "[[over - dai (🎧️ 1018)]]"
-  - Подобно вспышке
-  - F-стиль
-  - Чёрно-белые часы
+  - "Подобно вспышке"
+  - "F-стиль"
+  - "Чёрно-белые часы"
   - "[[apathy - zts (🎧️ 1021)]]"
   - "[[Mystic Forest - Ryu-Ga (🎧️ 2178)]]"
   - "[[Sakutarou's Adventure - dai (🎧️ 2180)]]"
@@ -107,43 +107,43 @@ tracklist:
   - "[[F_Style - pre-holder (🎧️ 1020)]]"
   - "[[599_million_ruins - Luck Ganriki (🎧️ 1007)]]"
   - "[[Happy Maria! (Instrumental) - Luck Ganriki (🎧️ 1022)]]"
-  - Собираются силы
-  - Искра и порох
-  - Смерть (исх. Ступор)
-  - Очертя голову
+  - "Собираются силы"
+  - "Искра и порох"
+  - "Смерть (исх. Ступор)"
+  - "Очертя голову"
   - "[[Victima procipiatoria - SB YUNE (🎧️ 2181)]]"
   - "[[Revolt - dai (🎧️ 986)]]"
-  - Катастрофа в чистилище. Рапсодия
+  - "Катастрофа в чистилище. Рапсодия"
   - "[[Happy Maria! - Luck Ganriki (🎧️ 1009)]]"
-  - К бою!
+  - "К бою!"
   - "[[dir - dai (🎧️ 1031)]]"
   - "[[Endless Nine - dai (🎧️ 2182)]]"
   - "[[dreamenddischarger - zts (🎧️ 999)]]"
   - "[[discode - sunny (🎧️ 2183)]]"
   - "[[About Face - dai (🎧️ 1017)]]"
-  - Будущее
+  - "Будущее"
   - "[[Deep Blue Jeer - Luck Ganriki (🎧️ 1040)]]"
   - "[[The Great Detective Knows - dai (🎧️ 996)]]"
   - "[[Smile-less Soiree - Luck Ganriki (🎧️ 1015)]]"
-  - Один
+  - "Один"
   - "[[Spiral - pre-holder (🎧️ 1032)]]"
   - "[[String Trio 600 Million in F Minor - Luck Ganriki (🎧️ 981)]]"
-  - Тотенблюме (Мёртвый цветок)
-  - ПРАВОСУДИЕ
+  - "Тотенблюме (Мёртвый цветок)"
+  - "ПРАВОСУДИЕ"
   - "[[ACI-L - -45 (🎧️ 2184)]]"
-  - Хищник
+  - "Хищник"
   - "[[Proud-dust - xaki (🎧️ 2185)]]"
   - "[[hello your dream - dai (🎧️ 945)]]"
   - "[[Solitary Deep Sea Fish - -45 (🎧️ 947)]]"
-  - Женская охота на ведьм
+  - "Женская охота на ведьм"
   - "[[Patchwork Chimera - -45 (🎧️ 936)]]"
-  - Искажение
+  - "Искажение"
   - "[[resurrectedreplayer - zts (🎧️ 2186)]]"
   - "[[Final Answer - dai (🎧️ 960)]]"
   - "[[Light - dai (🎧️ 968)]]"
   - "[[Bread of Life - dai (🎧️ 930)]]"
   - "[[Promise - dai (🎧️ 937)]]"
-  - Завтрашний день
+  - "Завтрашний день"
   - "[[Wings - dai (🎧️ 973)]]"
   - "[[Gray Empty Smile - Luck Ganriki (🎧️ 928)]]"
   - "[[Eternal Chains - pre-holder (🎧️ 953)]]"
@@ -157,7 +157,7 @@ tracklist:
   - "[[Waltz Op.34 - Kitaouji Mizuki (🎧️ 964)]]"
   - "[[ALIVE - dai (🎧️ 943)]]"
   - "[[birth_of_new_witch (inst) - Luck Ganriki (🎧️ 939)]]"
-  - Застывший лазурит
+  - "Застывший лазурит"
   - "[[Engage of marionette - dai (🎧️ 971)]]"
   - "[[Life - dai (🎧️ 934)]]"
   - "[[Loreley - dai (🎧️ 980)]]"
@@ -169,7 +169,7 @@ tracklist:
   - "[[Path - dai (🎧️ 963)]]"
   - "[[liberatedliberator - zts (🎧️ 965)]]"
   - "[[Thanks for all People - dai (🎧️ 949)]]"
-  - Пчелиная принцесса
+  - "Пчелиная принцесса"
   - "[[birth of new witch (Short Ver) - Luck Ganriki (🎧️ 970)]]"
   - "[[FISHY AROMA - Luck Ganriki (🎧️ 961)]]"
   - "[[le4-octobre - xaki (🎧️ 958)]]"
@@ -188,22 +188,22 @@ tracklist:
   - "[[terminal entrance - zts (🎧️ 959)]]"
   - "[[Puppet Show - dai (🎧️ 956)]]"
   - "[[she-end - xaki (🎧️ 932)]]"
-  - Bring The Fate
+  - "Bring The Fate"
   - "[[Song Without a Name (inst. ver) - sunny (🎧️ 962)]]"
   - "[[The End Of The World - xaki (🎧️ 2187)]]"
   - "[[goddess-gardena - xaki (🎧️ 926)]]"
-  - Золотая насмешка
-  - Насмешка
-  - Обвал на склоне мира мёртвых
+  - "Золотая насмешка"
+  - "Насмешка"
+  - "Обвал на склоне мира мёртвых"
   - "[[the executioner - zts (🎧️ 2188)]]"
   - "[[Song Without a Name (ver. sakura ED size) - sunny (🎧️ 952)]]"
   - "[[Stuffed Animal - dai (🎧️ 2190)]]"
   - "[[Bizarre Divertimento - Kitaouji Mizuki (🎧️ 2189)]]"
-  - Dread of the grave - more fear (remake)
+  - "Dread of the grave - more fear (remake)"
   - "[[en-counse - xaki (🎧️ 2191)]]"
   - "[[lixAxil - Kitaouji Mizuki (🎧️ 940)]]"
   - "[[Revelations (inst) - xaki (🎧️ 927)]]"
-  - В полёте
+  - "В полёте"
   - "[[lastendconductor - zts (🎧️ 2192)]]"
   - "[[Revelations - xaki (🎧️ 2193)]]"
   - "[[White Dream Cocoon ~Ricordando il passato~ (Short Version) - Shikata Akiko (🎧️ 1100)]]"

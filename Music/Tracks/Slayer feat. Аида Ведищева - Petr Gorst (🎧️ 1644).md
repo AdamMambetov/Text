@@ -1,7 +1,7 @@
 ---
 created: 2025-05-04T02:03:32+03:00
 aliases:
-  - Slayer feat. Аида Ведищева
+  - "Slayer feat. Аида Ведищева"
 Cover: "[[Petr Gorst - Slayer and Аида Ведищева Mashup.jpg]]"
 Year: 2020
 Album: ""

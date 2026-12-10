@@ -1,7 +1,7 @@
 ---
 created: 2026-07-18T00:30:02+03:00
 aliases:
-  - Recollect
+  - "Recollect"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2026
 Album: ""

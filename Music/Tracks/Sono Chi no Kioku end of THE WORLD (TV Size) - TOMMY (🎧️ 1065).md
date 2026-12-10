@@ -1,7 +1,7 @@
 ---
 created: 2024-07-12T16:46:30+03:00
 aliases:
-  - Sono Chi no Kioku end of THE WORLD (TV Size)
+  - "Sono Chi no Kioku end of THE WORLD (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2015
 Album: ""
@@ -11,10 +11,11 @@ Creators:
   - "[[Coda (🎙️ 262)]]"
   - "[[JIN (🎙️ 771)]]"
 Genres: []
-ListenInSec: 1331
+ListenInSec: 1332
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Sono Chi no Kioku. end of THE WORLD - TOMMY (🎧️ 2412)]]"
 source: ""
 SourceFile: "[[TOMMY, Coda, JIN - Sono Chi no Kioku end of THE WORLD (TV Size).mp3]]"
 sources:

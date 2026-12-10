@@ -1,7 +1,7 @@
 ---
 created: 2026-10-26T13:48:30+03:00
 aliases:
-  - Ghostpocalypse - 7 Master
+  - "Ghostpocalypse - 7 Master"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

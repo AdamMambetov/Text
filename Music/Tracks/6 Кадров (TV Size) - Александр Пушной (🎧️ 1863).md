@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Александр Пушной (🎙️ 80)]]"
-ListenInSec: 502
+ListenInSec: 550
 Marks:
   - "[[Series]]"
 NumberInAlbum: 0

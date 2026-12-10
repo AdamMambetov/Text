@@ -8,7 +8,7 @@ Album: "[[American Idiot]]"
 CoverOf: ""
 Creators:
   - "[[Green Day (🎙️ 319)]]"
-ListenInSec: 262
+ListenInSec: 263
 NumberInAlbum: 1
 related: []
 source: ""

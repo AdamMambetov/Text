@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:10:56+03:00
 aliases:
-  - Love is a Bitch
+  - "Love is a Bitch"
 Cover: "[[Two Feet - Love is a Bitch.jpg]]"
 Year: 0
 Album: ""

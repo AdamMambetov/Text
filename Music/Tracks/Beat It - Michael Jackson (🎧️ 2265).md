@@ -1,7 +1,7 @@
 ---
 created: 2026-09-22T15:22:24+03:00
 aliases:
-  - Beat It
+  - "Beat It"
 Cover: "[[_No Album Art.jpg]]"
 Year: 1982
 Album: ""

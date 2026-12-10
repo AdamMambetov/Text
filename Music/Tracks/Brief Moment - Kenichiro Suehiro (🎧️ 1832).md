@@ -1,8 +1,8 @@
 ---
 created: 2025-11-19T01:23:02+03:00
 aliases:
-  - Brief Moment
-  - A Fleeting Moment
+  - "Brief Moment"
+  - "A Fleeting Moment"
 Cover: "[[ReZero 2 OST 1.jpg]]"
 Year: 2020
 Album: "[[ReZero 2 OST 1 (📀 47)]]"

@@ -1,8 +1,8 @@
 ---
 created: 2026-10-26T14:27:58+03:00
 aliases:
-  - Grasswalk
-  - Plants vs. Zombies
+  - "Grasswalk"
+  - "Plants vs. Zombies"
 Cover: "[[InstrumentManiac - Grasswalk.jpg]]"
 Year: 2026
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2024-07-21T15:37:18+03:00
 aliases:
-  - Haruka Mirai (TV Size)
+  - "Haruka Mirai (TV Size)"
 Cover: "[[Kankaku Piero - HAL.jpg]]"
 Year: 2017
 Album: ""

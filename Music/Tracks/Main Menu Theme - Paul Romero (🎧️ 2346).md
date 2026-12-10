@@ -1,7 +1,7 @@
 ---
 created: 2026-11-12T20:56:47+03:00
 aliases:
-  - Main Menu Theme
+  - "Main Menu Theme"
 Cover: "[[Heroes of Might and Magic V OST.jpg]]"
 Year: 2006
 Album: "[[Heroes of Might and Magic V OST (📀 82)]]"

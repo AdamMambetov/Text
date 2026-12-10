@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:01:48+03:00
 aliases:
-  - Da Da Da! (TV Size)
+  - "Da Da Da! (TV Size)"
 Cover: "[[Gabriel Tozzi - Beelzebub Opening 1 - HD.jpg]]"
 Year: 2011
 Album: ""

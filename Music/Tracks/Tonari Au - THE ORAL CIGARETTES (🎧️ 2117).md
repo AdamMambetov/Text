@@ -1,7 +1,7 @@
 ---
 created: 2026-06-26T15:32:36+03:00
 aliases:
-  - Tonari Au
+  - "Tonari Au"
 Cover: "[[THE ORAL CIGARETTES - Tonari Au.jpg]]"
 Year: 2017
 Album: ""

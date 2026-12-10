@@ -1,14 +1,14 @@
 ---
 created: 2025-09-25T13:08:16+03:00
 aliases:
-  - Let's Move (Game Version)
+  - "Let's Move (Game Version)"
 Cover: "[[Toni's Music Library - Skinnyman (Game Version) (Clean).jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
   - "[[The Perceptionists (🎙️ 986)]]"
-ListenInSec: 313
+ListenInSec: 490
 NumberInAlbum: 0
 related: []
 source: ""

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Gym Class Heroes (🎙️ 321)]]"
-ListenInSec: 260
+ListenInSec: 440
 NumberInAlbum: 0
 related: []
 source: ""

@@ -1,7 +1,7 @@
 ---
 created: 2022-12-20T10:49:48+03:00
 aliases:
-  - Notion
+  - "Notion"
 Cover: "[[The Rare Occasions - Notion.jpg]]"
 Year: 2021
 Album: ""

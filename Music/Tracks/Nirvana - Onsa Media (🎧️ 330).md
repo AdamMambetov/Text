@@ -9,7 +9,7 @@ CoverOf: "[[Nirvana - MUCC (🎧️ 1674)]]"
 Creators:
   - "[[Onsa Media (🎙️ 399)]]"
   - "[[Coconut Dog (🎙️ 435)]]"
-ListenInSec: 238
+ListenInSec: 248
 NumberInAlbum: 0
 related: []
 source: ""

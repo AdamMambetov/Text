@@ -1,7 +1,7 @@
 ---
 created: 2025-10-28T20:32:06+03:00
 aliases:
-  - Destiny (TV Size)
+  - "Destiny (TV Size)"
 Cover: "[[Ellie Goulding - Destiny (TV Size).jpg]]"
 Year: 2025
 Album: ""

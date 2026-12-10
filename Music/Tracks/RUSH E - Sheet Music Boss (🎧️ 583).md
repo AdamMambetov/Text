@@ -1,7 +1,7 @@
 ---
 created: 2023-07-09T17:59:38+03:00
 aliases:
-  - RUSH E
+  - "RUSH E"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
@@ -10,7 +10,7 @@ Creators:
   - "[[Sheet Music Boss (🎙️ 644)]]"
 Genres:
   - "[[Orchestral]]"
-ListenInSec: 1015
+ListenInSec: 1143
 Marks:
   - "[[Instrumental]]"
   - "[[Meme]]"

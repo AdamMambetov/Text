@@ -1,7 +1,7 @@
 ---
 created: 2026-03-20T02:35:58+03:00
 aliases:
-  - Soleil
+  - "Soleil"
 Cover: "[[Sonny Boy OST.jpg]]"
 Year: 2021
 Album: "[[Sonny Boy OST (📀 41)]]"

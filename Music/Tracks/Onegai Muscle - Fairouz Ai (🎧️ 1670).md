@@ -1,7 +1,7 @@
 ---
 created: 2025-06-02T23:17:27+03:00
 aliases:
-  - Onegai Muscle
+  - "Onegai Muscle"
 Cover: "[[Ai Fairouz - Onegai Muscle.jpg]]"
 Year: 2019
 Album: ""

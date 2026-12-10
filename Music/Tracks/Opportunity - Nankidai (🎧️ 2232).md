@@ -1,8 +1,8 @@
 ---
 created: 2026-09-10T17:52:08+03:00
 aliases:
-  - Opportunity
-  - kikaion
+  - "Opportunity"
+  - "kikaion"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

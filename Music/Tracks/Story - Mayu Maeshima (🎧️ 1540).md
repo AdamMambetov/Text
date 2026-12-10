@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T19:14:56+03:00
 aliases:
-  - Story
+  - "Story"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2023
 Album: ""

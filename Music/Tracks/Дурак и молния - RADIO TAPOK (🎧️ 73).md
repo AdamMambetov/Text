@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Дурак и молния - Король и Шут (🎧️ 50)]]"
 Creators:
   - "[[RADIO TAPOK (🎙️ 418)]]"
-ListenInSec: 233
+ListenInSec: 286
 NumberInAlbum: 0
 related: []
 source: ""

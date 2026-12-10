@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T22:23:47+03:00
 aliases:
-  - DEDTALES
+  - "DEDTALES"
 Cover: "[[LINS - DEDTALES.jpg]]"
 Year: 2021
 Album: ""

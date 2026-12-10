@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:05:36+03:00
 aliases:
-  - Aporia (TV Size)
+  - "Aporia (TV Size)"
 Cover: "[[Yorushika - Aporia (TV Size).jpg]]"
 Year: 2024
 Album: ""
@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Yorushika (🎙️ 809)]]"
 Genres: []
-ListenInSec: 1553
+ListenInSec: 1643
 Marks: []
 NumberInAlbum: 0
 related: []

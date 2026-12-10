@@ -1,7 +1,7 @@
 ---
 created: 2025-06-30T20:59:18+03:00
 aliases:
-  - Tori no Uta (YT Size)
+  - "Tori no Uta (YT Size)"
 Cover: "[[Air OST.jpg]]"
 Year: 2000
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2024-10-30T19:21:02+03:00
 aliases:
-  - Freaks
+  - "Freaks"
 Cover: "[[Timmy Trumpet - Freaks.jpg]]"
 Year: 2014
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T13:34:14+03:00
 aliases:
-  - Kan Saete Kuyashiiwa
+  - "Kan Saete Kuyashiiwa"
 Cover: "[[ZUTOMAYO - Kan Saete Kuyashiiwa.png]]"
 Year: 2019
 Album: ""

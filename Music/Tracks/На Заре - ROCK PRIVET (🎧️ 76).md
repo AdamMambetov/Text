@@ -4,16 +4,20 @@ aliases:
   - "На Заре"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2020
-Album: "[[На заре ~ Альянс [2020] {ROCK PRIVET}]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[ROCK PRIVET (🎙️ 427)]]"
-ListenInSec: 245
-NumberInAlbum: 75
+Genres: []
+ListenInSec: 261
+Marks:
+  - "[[Cover]]"
+NumberInAlbum: 0
 related:
   - "[[На заре - Мэd Dог (🎧️ 75)]]"
 source: ""
 SourceFile: "[[ROCK PRIVET - На Заре.mp3]]"
+sources: []
 ---
 
 # ROCK PRIVET - На Заре

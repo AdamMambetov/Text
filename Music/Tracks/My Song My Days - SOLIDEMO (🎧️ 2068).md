@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:25:51+03:00
 aliases:
-  - My Song My Days
+  - "My Song My Days"
 Cover: "[[SOLIDEMO with Sakuramen - My Song My Days.jpg]]"
 Year: 2019
 Album: ""

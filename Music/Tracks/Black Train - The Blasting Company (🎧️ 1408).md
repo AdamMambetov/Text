@@ -1,8 +1,8 @@
 ---
 created: 2025-01-07T20:06:40+03:00
 aliases:
-  - Black Train
-  - End Credits
+  - "Black Train"
+  - "End Credits"
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 2014
 Album: ""

@@ -8,11 +8,16 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Araki (🎙️ 186)]]"
-ListenInSec: 233
+Genres: []
+ListenInSec: 249
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Chiisana Koi no Uta - Amatsuki (🎧️ 436)]]"
 source: ""
 SourceFile: "[[Araki - Chiisana Koi no Uta.mp3]]"
+sources: []
 ---
 
 # Araki - Chiisana Koi no Uta

@@ -1,7 +1,7 @@
 ---
 created: 2023-07-09T18:51:18+03:00
 aliases:
-  - Sugar Song to Bitter Step
+  - "Sugar Song to Bitter Step"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2014
 Album: ""

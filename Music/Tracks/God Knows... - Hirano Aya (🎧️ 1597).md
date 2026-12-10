@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T23:11:34+03:00
 aliases:
-  - God Knows...
+  - "God Knows..."
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Hirano Aya (🎙️ 712)]]"
 Genres: []
-ListenInSec: 1464
+ListenInSec: 1467
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

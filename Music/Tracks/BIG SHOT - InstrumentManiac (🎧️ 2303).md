@@ -1,8 +1,8 @@
 ---
 created: 2026-10-26T14:27:18+03:00
 aliases:
-  - BIG SHOT
-  - Deltarune
+  - "BIG SHOT"
+  - "Deltarune"
 Cover: "[[InstrumentManiac - BIG SHOT.jpg]]"
 Year: 2026
 Album: ""

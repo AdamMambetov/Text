@@ -1,8 +1,8 @@
 ---
 created: 2025-06-03T02:01:58+03:00
 aliases:
-  - Счастье! Радость! Дружба! (TV Size)
-  - Happy! Lucky! Dochy! (TV Size)
+  - "Счастье! Радость! Дружба! (TV Size)"
+  - "Happy! Lucky! Dochy! (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

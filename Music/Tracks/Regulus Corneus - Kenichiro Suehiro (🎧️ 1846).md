@@ -1,7 +1,7 @@
 ---
 created: 2025-11-19T02:31:28+03:00
 aliases:
-  - Regulus Corneus
+  - "Regulus Corneus"
 Cover: "[[ReZero 3 OST.jpg]]"
 Year: 2025
 Album: "[[ReZero 3 OST (📀 48)]]"

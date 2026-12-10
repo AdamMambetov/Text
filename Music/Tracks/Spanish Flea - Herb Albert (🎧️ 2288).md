@@ -1,7 +1,7 @@
 ---
 created: 2026-10-26T13:52:27+03:00
 aliases:
-  - Spanish Flea
+  - "Spanish Flea"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

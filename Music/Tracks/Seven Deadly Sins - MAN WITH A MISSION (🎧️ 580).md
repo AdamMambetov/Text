@@ -1,7 +1,7 @@
 ---
 created: 2023-07-09T17:56:20+03:00
 aliases:
-  - Seven Deadly Sins
+  - "Seven Deadly Sins"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2014
 Album: ""
@@ -9,10 +9,11 @@ CoverOf: ""
 Creators:
   - "[[MAN WITH A MISSION (🎙️ 643)]]"
 Genres: []
-ListenInSec: 457
+ListenInSec: 523
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Seven Deadly Sins (TV Size) - MAN WITH A MISSION (🎧️ 2423)]]"
 source: ""
 SourceFile: "[[MAN WITH A MISSION - Seven Deadly Sins.mp3]]"
 sources:

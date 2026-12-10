@@ -1,8 +1,8 @@
 ---
 created: 2026-09-10T17:51:53+03:00
 aliases:
-  - Hidden Knowledge
-  - kakure1
+  - "Hidden Knowledge"
+  - "kakure1"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

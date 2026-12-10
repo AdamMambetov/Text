@@ -1,7 +1,7 @@
 ---
 created: 2024-06-14T18:43:50+03:00
 aliases:
-  - Trip -innocent of D-
+  - "Trip -innocent of D-"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

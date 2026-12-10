@@ -1,7 +1,7 @@
 ---
 created: 2025-11-19T02:46:24+03:00
 aliases:
-  - Suffering
+  - "Suffering"
 Cover: "[[ReZero 3 OST.jpg]]"
 Year: 2025
 Album: "[[ReZero 3 OST (📀 48)]]"

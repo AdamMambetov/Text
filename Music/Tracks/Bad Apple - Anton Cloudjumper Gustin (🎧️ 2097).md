@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:47:42+03:00
 aliases:
-  - Bad Apple
+  - "Bad Apple"
 Cover: "[[Cloudjumper - Bad Apple.jpg]]"
 Year: 2018
 Album: ""

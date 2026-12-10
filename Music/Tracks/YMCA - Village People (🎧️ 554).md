@@ -1,7 +1,7 @@
 ---
 created: 2022-12-20T23:24:24+03:00
 aliases:
-  - YMCA
+  - "YMCA"
 Cover: "[[Village People - YMCA.jpg]]"
 Year: 1978
 Album: ""

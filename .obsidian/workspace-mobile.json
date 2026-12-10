@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
+                "file": "Music/Tracks/COLORS - FLOW (🎧️ 1339).md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Guimi Zhi Zhu (🇨🇳📘 1230)"
+              "title": "COLORS - FLOW (🎧️ 1339)"
             }
           }
         ],
@@ -174,7 +174,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
+            "file": "Music/Tracks/COLORS - FLOW (🎧️ 1339).md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -250,9 +250,15 @@
   },
   "active": "155c13bfd29c18a0",
   "lastOpenFiles": [
+    "Music/Tracks/SONO CHI NO SADAME (TV Size) - TOMMY (🎧️ 403).md",
+    "Music/Tracks/SONO CHI NO SADAME - Coconut Dog (🎧️ 1428).md",
+    "Music/Tracks/Warriors Of The World - RADIO TAPOK (🎧️ 1568).md",
+    "Music/Tracks/COLORS - FLOW (🎧️ 1339).md",
+    "Music/Creators/nayuta (🎙️ 1067).md",
+    "Music/Creators/nayuta (🎙️ 1067).md",
+    "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
     "Music/logs/2026-12-07-postgresql.log",
     "Music/bases/creators.base",
-    "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
     "Music/Creators/Kayano Ai (🎙️ 577).md",
     "Music/Creators/ROCKY CHACK (🎙️ 1109).md",
     "Music/Creators/Arai Akino (🎙️ 1110).md",
@@ -267,16 +273,11 @@
     "Music/Creators/TOMMY (🎙️ 770).md",
     "Music/Tracks/SONO CHI NO SADAME - TOMMY (🎧️ 2398).md",
     "Music/Creators/Tominaga Tommy Hiroaki (🎙️ 563).md",
-    "Music/Tracks/Sono Chi no Sadame (TV Size) - TOMMY (🎧️ 403).md",
     "Art/content/Higurashi no Naku Koro ni (🇯🇵📺 36).md",
     "Music/Tracks/Higurashi no Naku Koro Ni (TV Size) - Shimamiya Eiko (🎧️ 2397).md",
     "Art/content/Higurashi no Naku Koro ni Kai (🇯🇵📺 37).md",
     "Art/content/Higurashi no Naku Koro ni Rei (🇯🇵📺 138).md",
     "Art/content/Higurashi no Naku Koro ni Gou (🇯🇵📺 38).md",
-    "Music/Tracks/Happy! Lucky! Dochy! - Tamura Yukari (🎧️ 2083).md",
-    "Music/Tracks/Happy! Lucky! Dochy! (TV Size) - Tamura Yukari (🎧️ 2396).md",
-    "Music/Tracks/ReawakeR (TV Size) - LiSA (🎧️ 2394).md",
-    "Music/Tracks/ReawakeR - LiSA (🎧️ 2395).md",
     "Art/covers/sora_yori_mo_tooi_basho_anime_cover.jpg",
     "Music/logs/postgresql.log",
     "Music/logs/2026-12-02-postgresql.log",
@@ -294,7 +295,6 @@
     "Art/covers/старик_хоттабыч_film_cover.jpg",
     "Music/2026-11-23-postgresql.log",
     "Music/2026-11-17-postgresql.log",
-    "Music/postgresql.log",
-    "Music/playlists.base"
+    "Music/postgresql.log"
   ]
 }

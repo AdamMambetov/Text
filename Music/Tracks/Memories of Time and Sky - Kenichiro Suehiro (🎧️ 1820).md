@@ -1,7 +1,7 @@
 ---
 created: 2025-11-14T20:28:26+03:00
 aliases:
-  - Memories of Time and Sky
+  - "Memories of Time and Sky"
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"

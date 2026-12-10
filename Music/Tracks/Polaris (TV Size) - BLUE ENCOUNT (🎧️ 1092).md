@@ -1,7 +1,7 @@
 ---
 created: 2024-07-21T15:53:28+03:00
 aliases:
-  - Polaris (TV Size)
+  - "Polaris (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2019
 Album: ""

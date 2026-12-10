@@ -1,7 +1,7 @@
 ---
 created: 2025-11-19T01:29:56+03:00
 aliases:
-  - Abyss
+  - "Abyss"
 Cover: "[[ReZero 2 OST 1.jpg]]"
 Year: 2020
 Album: "[[ReZero 2 OST 1 (📀 47)]]"

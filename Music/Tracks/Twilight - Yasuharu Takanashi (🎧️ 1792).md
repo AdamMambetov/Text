@@ -1,7 +1,7 @@
 ---
 created: 2025-11-14T03:26:48+03:00
 aliases:
-  - Twilight
+  - "Twilight"
 Cover: "[[Shiki OST.jpg]]"
 Year: 2011
 Album: "[[Shiki OST (📀 1)]]"

@@ -1,7 +1,7 @@
 ---
 created: 2024-10-30T19:28:34+03:00
 aliases:
-  - Give It All
+  - "Give It All"
 Cover: "[[Rise Against - Give It All.jpg]]"
 Year: 2004
 Album: ""

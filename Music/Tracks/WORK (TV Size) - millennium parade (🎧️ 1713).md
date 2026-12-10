@@ -1,7 +1,7 @@
 ---
 created: 2025-06-30T18:11:26+03:00
 aliases:
-  - WORK (TV Size)
+  - "WORK (TV Size)"
 Cover: "[[millennium parade - WORK (TV Size).jpg]]"
 Year: 2023
 Album: ""

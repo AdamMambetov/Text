@@ -1,8 +1,8 @@
 ---
 created: 2025-07-31T15:52:12+03:00
 aliases:
-  - Vitality
-  - Helltaker
+  - "Vitality"
+  - "Helltaker"
 Cover: "[[Mittsies - Vitality.jpg]]"
 Year: 0
 Album: ""

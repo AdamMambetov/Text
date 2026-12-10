@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Thunder - Imagine Dragons (🎧️ 134)]]"
 Creators:
   - "[[RADIO TAPOK (🎙️ 418)]]"
-ListenInSec: 550
+ListenInSec: 727
 NumberInAlbum: 0
 related: []
 source: ""

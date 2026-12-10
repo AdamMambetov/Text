@@ -1,7 +1,7 @@
 ---
 created: 2022-04-22T21:49:34+03:00
 aliases:
-  - Frame of Mind
+  - "Frame of Mind"
 Cover: "[[Tristam - Frame of Mind.jpg]]"
 Year: 2014
 Album: ""

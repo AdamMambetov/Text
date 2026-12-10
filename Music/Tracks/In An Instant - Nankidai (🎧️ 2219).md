@@ -1,8 +1,8 @@
 ---
 created: 2026-09-10T17:51:55+03:00
 aliases:
-  - In An Instant
-  - setuna
+  - "In An Instant"
+  - "setuna"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

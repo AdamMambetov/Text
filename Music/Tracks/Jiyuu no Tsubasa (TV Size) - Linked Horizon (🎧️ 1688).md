@@ -1,7 +1,7 @@
 ---
 created: 2025-06-03T00:48:19+03:00
 aliases:
-  - Jiyuu no Tsubasa (TV Size)
+  - "Jiyuu no Tsubasa (TV Size)"
 Cover: "[[Linked Horizon - Jiyuu no Tsubasa.jpg]]"
 Year: 0
 Album: ""

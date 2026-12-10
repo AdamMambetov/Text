@@ -2,20 +2,20 @@
 created: 2026-12-05T13:12:12+03:00
 aliases:
   - "Goya wa Machiawase (TV Size)"
-Cover: "[[_No Album Art.jpg]]"
+Cover: "[[Hello Sleepwalkers - Masked Monkey Awakening.jpg]]"
 Year: 2010
 Album: ""
+CoverOf: ""
 Creators:
   - "[[Hello Sleepwalkers (🎙️ 325)]]"
+Genres: []
+ListenInSec: 1473
+Marks: []
 NumberInAlbum: 0
-source: ""
-SourceFile: "[[Hello Sleepwalkers - Goya wa Machiawase (TV Size).opus]]"
 related:
   - "[[Goya no Machiawase - Hello Sleepwalkers (🎧️ 14)]]"
-ListenInSec: 1437
-CoverOf: ""
-Genres: []
-Marks: []
+source: ""
+SourceFile: "[[Hello Sleepwalkers - Goya wa Machiawase (TV Size).opus]]"
 sources:
   - "[[Noragami (🇯🇵📺 4)|Noragami|opening:1]]"
 ---

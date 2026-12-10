@@ -1,8 +1,8 @@
 ---
 created: 2026-06-01T14:03:57+03:00
 aliases:
-  - Katayoku no Tori
-  - Птица с одним крылом
+  - "Katayoku no Tori"
+  - "Птица с одним крылом"
 Cover: "[[String quartet DEQUAR - Music collection from 'Umineko' for Clarinet Quintet and piano.jpg]]"
 Year: 2017
 Album: "[[Music collection from 'Umineko' for Clarinet Quintet and piano (📀 53)]]"

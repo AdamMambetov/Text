@@ -1,7 +1,7 @@
 ---
 created: 2026-10-26T13:37:26+03:00
 aliases:
-  - Monkeys Spinning Monkeys
+  - "Monkeys Spinning Monkeys"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

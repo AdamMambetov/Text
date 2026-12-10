@@ -1,8 +1,8 @@
 ---
 created: 2026-09-10T17:52:20+03:00
 aliases:
-  - South Island
-  - nangoku
+  - "South Island"
+  - "nangoku"
 Cover: "[[Your Turn To Die OST.jpg]]"
 Year: 2017
 Album: "[[Your Turn To Die OST (📀 70)]]"

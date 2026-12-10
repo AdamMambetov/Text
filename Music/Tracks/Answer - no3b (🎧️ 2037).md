@@ -1,7 +1,7 @@
 ---
 created: 2026-06-11T23:02:34+03:00
 aliases:
-  - Answer
+  - "Answer"
 Cover: "[[no3b - Answer.jpg]]"
 Year: 2011
 Album: ""

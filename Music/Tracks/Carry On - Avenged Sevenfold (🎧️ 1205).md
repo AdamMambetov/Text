@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Avenged Sevenfold (🎙️ 200)]]"
-ListenInSec: 256
+ListenInSec: 261
 NumberInAlbum: 0
 related: []
 source: ""

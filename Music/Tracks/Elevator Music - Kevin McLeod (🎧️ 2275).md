@@ -1,7 +1,7 @@
 ---
 created: 2026-10-26T13:34:18+03:00
 aliases:
-  - Elevator Music
+  - "Elevator Music"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""

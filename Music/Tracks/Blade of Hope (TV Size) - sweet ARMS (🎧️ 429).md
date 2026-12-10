@@ -1,7 +1,7 @@
 ---
 created: 2022-10-05T12:59:12+03:00
 aliases:
-  - Blade of Hope (TV Size)
+  - "Blade of Hope (TV Size)"
 Cover: "[[sweet ARMS - Blade of Hope (TV Size).jpg]]"
 Year: 2015
 Album: ""

@@ -1,7 +1,7 @@
 ---
 created: 2022-05-02T03:37:08+03:00
 aliases:
-  - "Sono Chi no Sadame (TV Size)"
+  - "SONO CHI NO SADAME (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2012
 Album: ""
@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[TOMMY (🎙️ 770)]]"
 Genres: []
-ListenInSec: 1550
+ListenInSec: 1630
 Marks: []
 NumberInAlbum: 0
 related:

@@ -1,7 +1,7 @@
 ---
 created: 2025-11-19T01:05:34+03:00
 aliases:
-  - Fantasy Lied
+  - "Fantasy Lied"
 Cover: "[[ReZero 1 OST.jpg]]"
 Year: 2016
 Album: "[[ReZero 1 OST (📀 46)]]"

@@ -1,7 +1,7 @@
 ---
 created: 2024-10-13T23:32:30+03:00
 aliases:
-  - Light's Theme
+  - "Light's Theme"
 Cover: "[[Death Note OST I.jpg]]"
 Year: 2006
 Album: "[[Death Note OST (📀 76)]]"

@@ -1,7 +1,7 @@
 ---
 created: 2025-01-08T01:53:14+03:00
 aliases:
-  - Kuchizuke (TV Size)
+  - "Kuchizuke (TV Size)"
 Cover: "[[Shiki OST.jpg]]"
 Year: 2011
 Album: "[[Shiki OST (📀 1)]]"

@@ -1,7 +1,7 @@
 ---
 created: 2025-01-07T19:57:58+03:00
 aliases:
-  - Money for School
+  - "Money for School"
 Cover: "[[Over the Garden Wall OST.jpg]]"
 Year: 0
 Album: ""

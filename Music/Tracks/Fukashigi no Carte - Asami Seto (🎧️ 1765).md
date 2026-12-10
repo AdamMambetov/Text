@@ -1,7 +1,7 @@
 ---
 created: 2025-10-23T16:00:20+03:00
 aliases:
-  - Fukashigi no Carte
+  - "Fukashigi no Carte"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2018
 Album: ""

@@ -5,17 +5,17 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 2006
 Album: ""
+CoverOf: ""
 Creators:
   - "[[FLOW (🎙️ 308)]]"
+Genres: []
+ListenInSec: 1534
+Marks: []
 NumberInAlbum: 0
+related:
+  - "[[COLORS - FLOW (🎧️ 1339)]]"
 source: ""
 SourceFile: "[[FLOW - COLORS (TV Size).opus]]"
-related:
-  - "[[Colors - FLOW (🎧️ 1339)]]"
-ListenInSec: 1534
-CoverOf: ""
-Genres: []
-Marks: []
 sources:
   - "[[Code Geass. Hangyaku no Lelouch (🇯🇵📺 620)|Code Geass: Hangyaku no Lelouch|opening:1]]"
 ---

@@ -5,15 +5,13 @@ aliases:
 Cover: "[[Onsa Media - Sono Chi no Kioku end of THE WORLD.jpg]]"
 Year: 2021
 Album: ""
-CoverOf: ""
+CoverOf: "[[Sono Chi no Kioku. end of THE WORLD - TOMMY (🎧️ 2412)]]"
 Creators:
   - "[[Onsa Media (🎙️ 399)]]"
   - "[[Coconut Dog (🎙️ 435)]]"
 Genres: []
-ListenInSec: 676
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+ListenInSec: 686
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""

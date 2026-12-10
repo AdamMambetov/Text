@@ -1,7 +1,7 @@
 ---
 created: 2025-05-04T01:28:49+03:00
 aliases:
-  - Changes
+  - "Changes"
 Cover: "[[Shrek 2 OST.jpg]]"
 Year: 1971
 Album: "[[Shrek 2 OST (📀 78)]]"

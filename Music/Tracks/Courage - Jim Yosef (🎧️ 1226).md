@@ -1,7 +1,7 @@
 ---
 created: 2024-10-13T23:05:14+03:00
 aliases:
-  - Courage
+  - "Courage"
 Cover: "[[Jim Yosef - Courage.jpg]]"
 Year: 2017
 Album: ""

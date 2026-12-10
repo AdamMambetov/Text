@@ -1,7 +1,7 @@
 ---
 created: 2025-06-05T00:38:20+03:00
 aliases:
-  - Onegai Muscle (TV Size)
+  - "Onegai Muscle (TV Size)"
 Cover: "[[Ai Fairouz - Onegai Muscle (TV Size).jpg]]"
 Year: 2019
 Album: ""

@@ -1,8 +1,8 @@
 ---
 created: 2026-03-15T19:04:29+03:00
 aliases:
-  - BPM OST
-  - Bullet Per Minute OST
+  - "BPM OST"
+  - "Bullet Per Minute OST"
 Cover: "[[BPM OST.jpg]]"
 Year: 2020
 Creators:
@@ -13,15 +13,15 @@ tracklist:
   - "[[Judgement - Sam Houghton (🎧️ 1607)]]"
   - "[[The Rhythm King - Sam Houghton (🎧️ 1608)]]"
   - "[[The Crypt - Sam Houghton (🎧️ 1612)]]"
-  - Corruption
-  - Depths of Helheim
+  - "Corruption"
+  - "Depths of Helheim"
   - "[[Huggin's Shop - Sam Houghton (🎧️ 1610)]]"
-  - Machinations
+  - "Machinations"
   - "[[Into Asgard - Sam Houghton (🎧️ 1606)]]"
   - "[[Paradox - Sam Houghton (🎧️ 1609)]]"
-  - Fight of the Valkyrie
+  - "Fight of the Valkyrie"
   - "[[Munnin's Armoury - Sam Houghton (🎧️ 1611)]]"
-  - Yggdrasil's Roots (Bonus Track)
+  - "Yggdrasil's Roots (Bonus Track)"
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

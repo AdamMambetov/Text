@@ -1,8 +1,8 @@
 ---
 created: 2025-10-28T22:09:50+03:00
 aliases:
-  - Turbo Tap Trial
-  - Tap Trial 2
+  - "Turbo Tap Trial"
+  - "Tap Trial 2"
 Cover: "[[Rhythm Tengoku OST.jpg]]"
 Year: 2006
 Album: "[[Rhythm Tengoku OST (📀 51)]]"
