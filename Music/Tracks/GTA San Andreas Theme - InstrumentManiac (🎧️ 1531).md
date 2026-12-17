@@ -8,11 +8,15 @@ Album: ""
 CoverOf: "[[GTA San Andreas Intro - Michael Hunter (🎧️ 2370)]]"
 Creators:
   - "[[InstrumentManiac (🎙️ 775)]]"
-ListenInSec: 878
+Genres: []
+ListenInSec: 945
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Luke Pickman - GTA San Andreas Theme.mp3]]"
+sources: []
 ---
 
 # Luke Pickman - GTA San Andreas Theme

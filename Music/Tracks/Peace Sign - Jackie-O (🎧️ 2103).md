@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Peace Sign - Kenshi Yonezu (🎧️ 141)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 809
+ListenInSec: 821
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Jackie-O - Peace Sign.mp3]]"

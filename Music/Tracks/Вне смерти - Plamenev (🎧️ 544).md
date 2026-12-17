@@ -11,7 +11,7 @@ Creators:
   - "[[Plamenev (🎙️ 411)]]"
 Genres:
   - "[[Metal]]"
-ListenInSec: 979
+ListenInSec: 1213
 NumberInAlbum: 0
 related:
   - "[[Out of Death - Plamenev (🎧️ 900)]]"

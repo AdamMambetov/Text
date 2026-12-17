@@ -9,7 +9,7 @@ CoverOf: "[[Irokousui - Yoh Kamiyama (🎧️ 1679)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
   - "[[B-Lion (🎙️ 203)]]"
-ListenInSec: 971
+ListenInSec: 1022
 NumberInAlbum: 0
 related: []
 source: ""

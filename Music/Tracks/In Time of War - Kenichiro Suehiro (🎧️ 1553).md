@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Kenichiro Suehiro (🎙️ 746)]]"
 Genres: []
-ListenInSec: 167
+ListenInSec: 230
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

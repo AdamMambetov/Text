@@ -4,15 +4,15 @@ aliases:
   - "Anastasia Hoshin"
 Cover: "[[ReZero 3 OST.jpg]]"
 Year: 2025
-Album: "[[ReZero 3 OST (📀 48)]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Kenichiro Suehiro (🎙️ 746)]]"
-ListenInSec: 903
+ListenInSec: 1032
 Marks:
   - "[[Anime]]"
   - "[[OST]]"
-NumberInAlbum: 3
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[ReZero 3 OST - 03 Anastasia Hoshin.mp3]]"

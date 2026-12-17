@@ -11,7 +11,7 @@ Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Nanami (🎙️ 41)]]"
 Genres: []
-ListenInSec: 475
+ListenInSec: 569
 Marks: []
 NumberInAlbum: 0
 related:

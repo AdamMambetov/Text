@@ -10,7 +10,7 @@ Creators:
   - "[[Jackie-O (🎙️ 336)]]"
 Genres:
   - "[[Pop rock]]"
-ListenInSec: 1002
+ListenInSec: 1077
 Marks: []
 NumberInAlbum: 0
 related: []

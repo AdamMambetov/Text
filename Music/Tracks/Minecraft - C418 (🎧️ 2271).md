@@ -8,7 +8,7 @@ Album: "[[Minecraft OST Alpha (📀 83)]]"
 CoverOf: ""
 Creators:
   - "[[C418 (🎙️ 1091)]]"
-ListenInSec: 3599
+ListenInSec: 3852
 Marks:
   - "[[Game]]"
   - "[[OST]]"

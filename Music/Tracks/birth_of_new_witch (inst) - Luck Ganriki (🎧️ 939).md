@@ -16,6 +16,7 @@ Marks:
 NumberInAlbum: 146
 related:
   - "[[birth of new witch (Short Ver) - Luck Ganriki (🎧️ 970)]]"
+  - "[[Birth of a new witch ～07thLIVE ver.～ (without vocal) - xaki (🎧️ 1950)]]"
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 146 Рождение новой ведьмы (инст.).ogg]]"
 ---

@@ -9,10 +9,11 @@ CoverOf: ""
 Creators:
   - "[[Rovio (🎙️ 1102)]]"
 Genres: []
-ListenInSec: 176
+ListenInSec: 225
 Marks:
   - "[[Game]]"
   - "[[OST]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 1
 related: []
 source: ""

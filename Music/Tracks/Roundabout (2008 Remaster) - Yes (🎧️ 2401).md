@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Yes (🎙️ 1113)]]"
 Genres: []
-ListenInSec: 543
+ListenInSec: 1125
 Marks:
   - "[[Meme]]"
 NumberInAlbum: 0

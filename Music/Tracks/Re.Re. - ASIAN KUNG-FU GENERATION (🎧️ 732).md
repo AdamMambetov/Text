@@ -10,10 +10,11 @@ CoverOf: ""
 Creators:
   - "[[ASIAN KUNG-FU GENERATION (🎙️ 192)]]"
 Genres: []
-ListenInSec: 5106
+ListenInSec: 5517
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Re.Re. (TV Size) - ASIAN KUNG-FU GENERATION (🎧️ 2434)]]"
 SourceFile: "[[ASIAN KUNG-FU GENERATION - ReRe.mp3]]"
 sources:
   - "[[Boku dake ga Inai Machi (🇯🇵📺 327)|Boku dake ga Inai Machi|opening:1]]"

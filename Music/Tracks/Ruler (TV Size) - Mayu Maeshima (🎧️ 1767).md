@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Mayu Maeshima (🎙️ 677)]]"
 Genres: []
-ListenInSec: 1159
+ListenInSec: 1249
 Marks: []
 NumberInAlbum: 0
 related:

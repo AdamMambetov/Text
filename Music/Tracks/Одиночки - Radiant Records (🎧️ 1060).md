@@ -10,7 +10,7 @@ Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Genji (🎙️ 43)]]"
 Genres: []
-ListenInSec: 293
+ListenInSec: 515
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

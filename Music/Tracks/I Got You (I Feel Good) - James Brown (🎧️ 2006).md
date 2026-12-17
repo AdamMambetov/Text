@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[James Brown (🎙️ 1019)]]"
-ListenInSec: 560
+ListenInSec: 564
 Marks:
   - "[[Meme]]"
 NumberInAlbum: 0

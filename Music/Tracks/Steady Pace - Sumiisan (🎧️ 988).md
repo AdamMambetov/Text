@@ -9,7 +9,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Sumiisan (🎙️ 2)]]"
-ListenInSec: 1703
+ListenInSec: 1704
 Marks:
   - "[[OST]]"
 NumberInAlbum: 10

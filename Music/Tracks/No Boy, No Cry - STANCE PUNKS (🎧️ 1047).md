@@ -9,10 +9,11 @@ CoverOf: ""
 Creators:
   - "[[STANCE PUNKS (🎙️ 442)]]"
 Genres: []
-ListenInSec: 1589
+ListenInSec: 1628
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[No Boy, No Cry (TV Size) - STANCE PUNKS (🎧️ 2433)]]"
 source: ""
 SourceFile: "[[STANCE PUNKS - No Boy, No Cry.mp3]]"
 sources:

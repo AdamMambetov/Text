@@ -9,8 +9,10 @@ CoverOf: "[[wingless - zts (🎧️ 1025)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 608
-Marks: []
+ListenInSec: 621
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 5
 related: []
 source: https://youtu.be/uvbgI9OQpWk?si=rGNdY5-rkCQ4-Aob

@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[SPYAIR (🎙️ 441)]]"
 Genres: []
-ListenInSec: 669
+ListenInSec: 691
 Marks: []
 NumberInAlbum: 0
 related:

@@ -4,15 +4,15 @@ aliases:
   - "The Sound of Silence"
 Cover: "[[Simon & Garfunkel - Old Friends.jpg]]"
 Year: 1997
-Album: "[[Old Friends]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Simon & Garfunkel (🎙️ 546)]]"
-ListenInSec: 479
+ListenInSec: 579
 Marks:
   - "[[Film]]"
   - "[[OST]]"
-NumberInAlbum: 14
+NumberInAlbum: 0
 related: []
 source:
 SourceFile: "[[Simon & Garfunkel - The Sound of Silence.mp3]]"

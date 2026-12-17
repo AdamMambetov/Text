@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[TK from Ling tosite sigure (🎙️ 653)]]"
 Genres: []
-ListenInSec: 1624
+ListenInSec: 1667
 Marks: []
 NumberInAlbum: 0
 related:

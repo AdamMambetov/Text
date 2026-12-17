@@ -13,7 +13,8 @@ Marks:
   - "[[Anime]]"
   - "[[OST]]"
 NumberInAlbum: 4
-related: []
+related:
+  - "[[Light's Theme - Hideki Taniuchi (🎧️ 1245)]]"
 source: ""
 SourceFile: "[[Death Note OST - 04 L's Theme.mp3]]"
 ---

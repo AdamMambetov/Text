@@ -11,7 +11,7 @@ CoverOf: "[[Re.Re. - ASIAN KUNG-FU GENERATION (🎧️ 732)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Radiant (🎙️ 40)]]"
-ListenInSec: 484
+ListenInSec: 526
 NumberInAlbum: 1
 related: []
 SourceFile: "[[Radiant Records - Снова.mp3]]"

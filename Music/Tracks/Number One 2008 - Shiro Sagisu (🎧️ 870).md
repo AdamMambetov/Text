@@ -8,11 +8,16 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Shiro Sagisu (🎙️ 855)]]"
-ListenInSec: 209
+Genres: []
+ListenInSec: 210
+Marks:
+  - "[[Anime]]"
+  - "[[OST]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Shiro Sagisu - Number One 2008.mp3]]"
+sources: []
 ---
 
 # Shiro Sagisu - Number One 2008

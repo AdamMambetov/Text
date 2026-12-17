@@ -10,7 +10,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 726
+ListenInSec: 788
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

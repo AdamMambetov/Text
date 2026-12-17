@@ -11,10 +11,11 @@ Creators:
   - "[[Rie Takahashi (🎙️ 679)]]"
   - "[[Kayano Ai (🎙️ 577)]]"
 Genres: []
-ListenInSec: 1163
+ListenInSec: 1354
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Ano Hi no mama no Bokura (TV Size) - Sora Amamiya (🎧️ 2435)]]"
 source: ""
 SourceFile: "[[Sora Amamiya, Rie Takahashi, Ai Kayano - Ano Hi no mama no Bokura.mp3]]"
 sources:

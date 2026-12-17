@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[PENGUIN RESEARCH (🎙️ 659)]]"
 Genres: []
-ListenInSec: 498
+ListenInSec: 500
 Marks: []
 NumberInAlbum: 0
 related: []

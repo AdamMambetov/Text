@@ -12,7 +12,7 @@ tracklist:
   - "[[Ougon no Kiseki wo Kanaeru Made ～guitar vocal ver.～ - xaki (🎧️ 1952)]]"
   - "Shoujo≠M ～piano inst ver.～"
   - "psy-chorus ～piano vocal ver.～ [without vocal]"
-  - "[[Ougon no Kiseki wo Kanaeru Made ～guitar vocal ver.～ (without vocal) - xaki (🎧️ 1953)]]"
+  - "[[Ougon no Kiseki wo Kanaeru Made ～guitar ver.～ - xaki (🎧️ 1953)]]"
   - "fatal-sessions"
   - "scenario-rider"
 ---

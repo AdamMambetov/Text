@@ -8,12 +8,16 @@ Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
   - "[[mitsume (🎙️ 689)]]"
-ListenInSec: 13609
+Genres: []
+ListenInSec: 14299
 Marks:
   - "[[OST]]"
+  - "[[Anime]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 12
 related: []
 SourceFile: "[[Sonny Boy OST - Sou and Seiji.mp3]]"
+sources: []
 ---
 
 # Sou and Seiji

@@ -4,12 +4,12 @@ aliases:
   - "Золото мёртвых"
 Cover: "[[Nagart - Вы это слышали.jpg]]"
 Year: 2021
-Album: "[[Вы это слышали?]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Nagart (🎙️ 383)]]"
-ListenInSec: 178
-NumberInAlbum: 1
+ListenInSec: 354
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Nagart - Золото мёртвых.mp3]]"

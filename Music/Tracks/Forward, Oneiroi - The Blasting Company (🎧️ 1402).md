@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[The Blasting Company (🎙️ 915)]]"
   - "[[Deborah Voigt (🎙️ 929)]]"
-ListenInSec: 168
+ListenInSec: 184
 NumberInAlbum: 0
 related: []
 source: ""

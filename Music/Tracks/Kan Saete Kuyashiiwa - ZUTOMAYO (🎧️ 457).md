@@ -15,7 +15,7 @@ Creators:
   - "[[Yoshihiro Kawamura (🎙️ 589)]]"
   - "[[Ryosuke Nikamoto (🎙️ 590)]]"
   - "[[Takayuki Sasaki (🎙️ 591)]]"
-ListenInSec: 599
+ListenInSec: 713
 NumberInAlbum: 0
 related: []
 source: ""

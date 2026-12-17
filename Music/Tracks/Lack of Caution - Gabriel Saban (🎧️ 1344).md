@@ -8,11 +8,16 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Gabriel Saban (🎙️ 899)]]"
-ListenInSec: 165
+Genres: []
+ListenInSec: 266
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Gabriel Saban - Lack of Caution.mp3]]"
+sources: []
 ---
 
 # Gabriel Saban - Lack of Caution

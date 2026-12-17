@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 2026
+ListenInSec: 2027
 Marks:
   - "[[OST]]"
-NumberInAlbum: 54
+NumberInAlbum: 63
 related: []
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 063 Пси-хор.ogg]]"

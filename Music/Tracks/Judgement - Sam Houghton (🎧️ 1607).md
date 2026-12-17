@@ -10,10 +10,11 @@ Creators:
   - "[[Sam Houghton (🎙️ 671)]]"
   - "[[Joe Collinson (🎙️ 672)]]"
 Genres: []
-ListenInSec: 3552
+ListenInSec: 3601
 Marks:
   - "[[Game]]"
   - "[[OST]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 1
 related: []
 SourceFile: "[[BPM OST - 02 Judgement.mp3]]"

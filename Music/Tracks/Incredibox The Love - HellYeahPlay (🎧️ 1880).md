@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[HellYeahPlay (🎙️ 868)]]"
-ListenInSec: 685
+ListenInSec: 868
 NumberInAlbum: 0
 related: []
 source: ""

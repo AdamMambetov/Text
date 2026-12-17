@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Driver's High - L'Arc-en-Ciel (🎧️ 591)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 533
+ListenInSec: 756
 NumberInAlbum: 0
 related: []
 source: ""

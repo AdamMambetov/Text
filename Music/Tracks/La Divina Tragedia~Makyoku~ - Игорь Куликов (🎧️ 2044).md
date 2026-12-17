@@ -10,7 +10,7 @@ Creators:
   - "[[Игорь Куликов (🎙️ 71)]]"
 Genres:
   - "[[Metal]]"
-ListenInSec: 1228
+ListenInSec: 1245
 Marks: []
 NumberInAlbum: 0
 related: []

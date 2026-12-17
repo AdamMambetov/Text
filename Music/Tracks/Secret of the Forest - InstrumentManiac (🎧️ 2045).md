@@ -8,9 +8,13 @@ Album: ""
 CoverOf: "[[Secret of the Forest - Yasunori Mitsuda (🎧️ 1564)]]"
 Creators:
   - "[[InstrumentManiac (🎙️ 775)]]"
-ListenInSec: 4037
+Genres: []
+ListenInSec: 4648
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 SourceFile: "[[InstrumentManiac - Secret of the Forest (From ＂Chrono Trigger＂).mp3]]"
+sources: []
 ---
 

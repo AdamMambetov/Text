@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[hitorie (🎙️ 634)]]"
 Genres: []
-ListenInSec: 392
+ListenInSec: 485
 Marks: []
 NumberInAlbum: 0
 related: []

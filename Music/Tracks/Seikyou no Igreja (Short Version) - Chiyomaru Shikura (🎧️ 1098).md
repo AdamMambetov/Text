@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Chiyomaru Shikura (🎙️ 863)]]"
   - "[[KOKOMI (🎙️ 864)]]"
-ListenInSec: 549
+ListenInSec: 574
 Marks:
   - "[[OST]]"
 NumberInAlbum: 0

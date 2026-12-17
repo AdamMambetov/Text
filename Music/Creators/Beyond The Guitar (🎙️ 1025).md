@@ -2,7 +2,7 @@
 created: 2026-09-09T18:11:55+03:00
 aliases:
   - "Beyond The Guitar"
-ListenInSec: 242
+ListenInSec: 289
 ---
 
 # Beyond The Guitar

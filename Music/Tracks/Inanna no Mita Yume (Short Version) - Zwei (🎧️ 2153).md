@@ -9,11 +9,11 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Zwei (🎙️ 834)]]"
-ListenInSec: 1518
+ListenInSec: 1550
 NumberInAlbum: 0
 related:
-  - "[[Inanna no Mita Yume - Zwei (🎧️ 1904)]]"
   - "[[Inanna no Mita Yume (off vocal) - Zwei (🎧️ 1905)]]"
+  - "[[Inanna no Mita Yume - Zwei (🎧️ 1904)]]"
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST_ - Inanna no Mita Yume (Short Version).ogg]]"
 sources:

@@ -8,11 +8,16 @@ Album: "[[Akoustika III (📀 59)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 980
+Genres: []
+ListenInSec: 1002
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 1
 related: []
 source: https://youtu.be/bbeZWxZ1FRY?si=wchE3nQ6sVUVpzwh
 SourceFile: "[[xaki - ballade-continue ~piano inst ver.~.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

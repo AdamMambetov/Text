@@ -15,11 +15,15 @@ Creators:
   - "[[Natsumi Machida (🎙️ 1004)]]"
   - "[[Masakazu Kurihara (🎙️ 999)]]"
   - "[[Naoki Kudo (🎙️ 1000)]]"
-ListenInSec: 1289
+Genres: []
+ListenInSec: 1365
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 14
 related: []
 source: https://youtu.be/tKOfkbvkdVQ?si=P8PoUC2qo6L6YKOa
 SourceFile: "[[String quartet DEQUAR - Katayoku no Tori.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

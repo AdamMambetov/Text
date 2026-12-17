@@ -8,7 +8,7 @@ Album: "[[Naruto OST 3 (📀 17)]]"
 CoverOf: ""
 Creators:
   - "[[Toshio Masuda (🎙️ 556)]]"
-ListenInSec: 581
+ListenInSec: 878
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

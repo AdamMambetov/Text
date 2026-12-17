@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Michael Hunter (🎙️ 1106)]]"
 Genres: []
-ListenInSec: 1951
+ListenInSec: 2127
 Marks:
   - "[[Game]]"
   - "[[OST]]"

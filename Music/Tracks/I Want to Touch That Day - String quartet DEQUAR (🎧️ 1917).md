@@ -15,9 +15,10 @@ Creators:
   - "[[Masakazu Kurihara (🎙️ 999)]]"
   - "[[Naoki Kudo (🎙️ 1000)]]"
 Genres: []
-ListenInSec: 496
+ListenInSec: 507
 Marks:
   - "[[Cover]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 12
 related:
   - "[[I Want to Touch That Day (Vocal Version) - String quartet DEQUAR (🎧️ 1918)]]"

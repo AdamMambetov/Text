@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Twisted Sister (🎙️ 471)]]"
-ListenInSec: 177
+ListenInSec: 179
 NumberInAlbum: 0
 related: []
 source: ""

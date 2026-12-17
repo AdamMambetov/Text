@@ -8,12 +8,12 @@ Album: "[[Moana OST (📀 13)]]"
 CoverOf: ""
 Creators:
   - "[[Disney (🎙️ 283)]]"
-ListenInSec: 170
+ListenInSec: 171
 Marks:
   - "[[Cartoon]]"
   - "[[Film]]"
   - "[[OST]]"
-NumberInAlbum: 7
+NumberInAlbum: 1
 related: []
 SourceFile: "[[Moana OST - You're Welcome.mp3]]"
 ---

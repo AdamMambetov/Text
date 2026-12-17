@@ -9,8 +9,10 @@ CoverOf: "[[Doorway of Summer - dai (🎧️ 1008)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 634
-Marks: []
+ListenInSec: 654
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 1
 related: []
 source: https://youtu.be/5khDncy38jw?si=eTuMyevSEZhoh4c6

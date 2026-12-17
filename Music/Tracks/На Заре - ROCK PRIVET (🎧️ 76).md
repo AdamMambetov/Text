@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[ROCK PRIVET (🎙️ 427)]]"
 Genres: []
-ListenInSec: 261
+ListenInSec: 456
 Marks:
   - "[[Cover]]"
 NumberInAlbum: 0

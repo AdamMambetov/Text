@@ -9,8 +9,10 @@ CoverOf: "[[The Great Detective Knows - dai (🎧️ 996)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 1813
-Marks: []
+ListenInSec: 1833
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 6
 related: []
 source: https://youtu.be/EiNObHKxGF8?si=OTEVDSRJWx04aeLy

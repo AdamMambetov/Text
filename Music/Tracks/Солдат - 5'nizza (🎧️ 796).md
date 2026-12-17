@@ -4,12 +4,12 @@ aliases:
   - "Солдат"
 Cover: "[[5'nizza - Пятница.jpg]]"
 Year: 2003
-Album: "[[Пятница]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[5'nizza (🎙️ 75)]]"
-ListenInSec: 169
-NumberInAlbum: 14
+ListenInSec: 190
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[5'nizza - Солдат.mp3]]"

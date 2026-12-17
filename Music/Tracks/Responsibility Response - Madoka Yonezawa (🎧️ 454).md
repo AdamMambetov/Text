@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Madoka Yonezawa (🎙️ 335)]]"
-ListenInSec: 169
+ListenInSec: 172
 NumberInAlbum: 0
 related: []
 source: ""

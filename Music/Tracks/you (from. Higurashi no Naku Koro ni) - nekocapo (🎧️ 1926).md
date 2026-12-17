@@ -9,9 +9,11 @@ CoverOf: ""
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 1057
+ListenInSec: 1109
 Marks:
   - "[[Cover]]"
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 7
 related: []
 source: https://youtu.be/Vqe0capSamQ?si=vP7eIgitWICatiz1

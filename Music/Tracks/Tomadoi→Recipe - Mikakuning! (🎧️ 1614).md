@@ -14,7 +14,7 @@ Genres:
   - "[[Dance]]"
   - "[[Pop]]"
   - "[[Rock]]"
-ListenInSec: 6430
+ListenInSec: 6440
 Marks:
   - "[[Indie]]"
 NumberInAlbum: 0

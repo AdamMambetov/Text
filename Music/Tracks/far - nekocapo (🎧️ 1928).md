@@ -9,8 +9,10 @@ CoverOf: "[[far - zts (🎧️ 1037)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 897
-Marks: []
+ListenInSec: 1134
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 2
 related: []
 SourceFile: "[[nekocapo - far.mp3]]"

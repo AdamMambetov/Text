@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Maneskin (🎙️ 370)]]"
-ListenInSec: 174
+ListenInSec: 346
 NumberInAlbum: 0
 related: []
 source: ""

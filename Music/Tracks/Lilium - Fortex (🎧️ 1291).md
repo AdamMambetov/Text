@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Lilium - Kumiko Noma (🎧️ 774)]]"
 Creators:
   - "[[Fortex (🎙️ 310)]]"
-ListenInSec: 226
+ListenInSec: 446
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Fortex - Lilium.mp3]]"

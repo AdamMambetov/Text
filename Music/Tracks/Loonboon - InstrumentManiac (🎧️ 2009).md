@@ -9,11 +9,15 @@ CoverOf: "[[Loonboon - Laura Shigihara (🎧️ 2018)]]"
 Creators:
   - "[[InstrumentManiac (🎙️ 775)]]"
   - "[[Moisés Niet (🎙️ 831)]]"
-ListenInSec: 2061
+Genres: []
+ListenInSec: 2231
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[InstrumentManiac и Moisés Ni - Plants vs. Zombies - Loonboon.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

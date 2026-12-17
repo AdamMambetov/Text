@@ -8,11 +8,16 @@ Album: ""
 CoverOf: "[[Fire (TV Size) - Kaen (🎧️ 1732)]]"
 Creators:
   - "[[Leon Alex (🎙️ 358)]]"
-ListenInSec: 196
+Genres: []
+ListenInSec: 282
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Leon Alex - Fire.mp3]]"
+sources: []
 ---
 
 # Leon Alex - Fire

@@ -13,12 +13,13 @@ Creators:
   - "[[cap (🎙️ 19)]]"
   - "[[xaki (🎙️ 12)]]"
   - "[[Kimura Kazumi (🎙️ 28)]]"
-ListenInSec: 3411
+ListenInSec: 3412
 Marks:
   - "[[OST]]"
 NumberInAlbum: 58
 related:
   - "[[Melody (inst. ver) - sunny (🎧️ 983)]]"
+  - "[[Senritsu -Sirabe- ~guitar vocal ver.~ - xaki (🎧️ 1948)]]"
 SourceFile: "[[Umineko no Naku Koro ni OST - 058 Мелодия.ogg]]"
 ---
 

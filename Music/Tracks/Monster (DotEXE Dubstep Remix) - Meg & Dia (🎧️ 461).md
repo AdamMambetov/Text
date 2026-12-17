@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Meg & Dia (🎙️ 594)]]"
-ListenInSec: 270
+ListenInSec: 299
 Marks:
   - "[[Remix]]"
 NumberInAlbum: 0

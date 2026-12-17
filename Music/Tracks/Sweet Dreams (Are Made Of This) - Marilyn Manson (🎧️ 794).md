@@ -5,10 +5,10 @@ aliases:
 Cover: "[[Marilyn Manson - Smells Like Children.jpg]]"
 Year: 1995
 Album: ""
-CoverOf: ""
+CoverOf: "[[Sweet Dreams (Are Made of This) - Eurythmics (🎧️ 748)]]"
 Creators:
   - "[[Marilyn Manson (🎙️ 849)]]"
-ListenInSec: 203
+ListenInSec: 206
 NumberInAlbum: 0
 related: []
 source: ""

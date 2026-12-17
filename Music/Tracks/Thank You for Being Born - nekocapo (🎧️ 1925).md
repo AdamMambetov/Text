@@ -9,8 +9,10 @@ CoverOf: "[[Thanks for Being Born - dai (🎧️ 1038)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 825
-Marks: []
+ListenInSec: 844
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 6
 related: []
 source: https://youtu.be/1XnaDT9gOKQ?si=aJBCUIcb2JETUJx4

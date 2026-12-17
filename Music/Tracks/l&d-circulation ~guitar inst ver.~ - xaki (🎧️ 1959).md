@@ -9,10 +9,15 @@ Album: "[[Akoustika VII (📀 63)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 7261
+Genres: []
+ListenInSec: 7586
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 4
 related:
   - "[[l&d-circulation - xaki (🎧️ 929)]]"
 SourceFile: "[[xaki - l&d-circulation ~guitar inst ver.~.mp3]]"
+sources: []
 ---
 

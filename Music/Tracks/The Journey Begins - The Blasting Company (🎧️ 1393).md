@@ -8,8 +8,8 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[The Blasting Company (🎙️ 915)]]"
-ListenInSec: 193
-NumberInAlbum: 1
+ListenInSec: 255
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Over the Garden Wall OST - 15 The Journey Begins.mp3]]"

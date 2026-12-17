@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Hush (🎙️ 895)]]"
-ListenInSec: 483
+ListenInSec: 518
 NumberInAlbum: 0
 related:
   - "[[Fired Up (Game Version) - Hush (🎧️ 1753)]]"

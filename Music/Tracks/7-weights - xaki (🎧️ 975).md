@@ -14,7 +14,7 @@ Marks:
   - "[[OST]]"
 NumberInAlbum: 133
 related:
-  - "[[7-weights 〜piano inst ver.〜 - xaki (🎧️ 1958)]]"
+  - "[[7-weights ~piano inst ver.~ - xaki (🎧️ 1958)]]"
 SourceFile: "[[Umineko no Naku Koro ni OST - 166 7 весов.ogg]]"
 ---
 

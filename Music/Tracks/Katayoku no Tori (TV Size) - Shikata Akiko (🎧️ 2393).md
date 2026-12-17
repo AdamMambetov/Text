@@ -10,7 +10,7 @@ CoverOf: ""
 Creators:
   - "[[Shikata Akiko (🎙️ 22)]]"
 Genres: []
-ListenInSec: 1401
+ListenInSec: 1491
 Marks: []
 NumberInAlbum: 0
 related:

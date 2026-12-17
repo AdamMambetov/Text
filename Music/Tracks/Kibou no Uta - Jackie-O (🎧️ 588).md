@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Kibou no Uta - ULTRA TOWER (🎧️ 1514)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 1244
+ListenInSec: 1252
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Jackie-O - Kibou no Uta.mp3]]"

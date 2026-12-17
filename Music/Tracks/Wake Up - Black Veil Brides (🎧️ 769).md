@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Black Veil Brides (🎙️ 221)]]"
-ListenInSec: 167
+ListenInSec: 168
 NumberInAlbum: 0
 related: []
 source: ""

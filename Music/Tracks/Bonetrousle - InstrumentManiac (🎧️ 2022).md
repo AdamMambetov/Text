@@ -9,9 +9,11 @@ CoverOf: ""
 Creators:
   - "[[InstrumentManiac (🎙️ 775)]]"
 Genres: []
-ListenInSec: 9127
+ListenInSec: 9490
 Marks:
   - "[[Cover]]"
+  - "[[Game]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 SourceFile: "[[InstrumentManiac - UNDERTALE - Bonetrousle.mp3]]"

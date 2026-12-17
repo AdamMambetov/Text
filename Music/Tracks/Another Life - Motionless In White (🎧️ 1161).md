@@ -8,7 +8,7 @@ Album: "[[Disguise (📀 90)]]"
 CoverOf: ""
 Creators:
   - "[[Motionless In White (🎙️ 518)]]"
-ListenInSec: 317
+ListenInSec: 522
 NumberInAlbum: 8
 related: []
 source:

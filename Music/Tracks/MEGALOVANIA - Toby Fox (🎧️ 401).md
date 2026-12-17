@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Toby Fox (🎙️ 562)]]"
-ListenInSec: 184
+ListenInSec: 312
 Marks:
   - "[[Game]]"
   - "[[Meme]]"

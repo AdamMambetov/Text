@@ -5,10 +5,10 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 2016
 Album: ""
-CoverOf: "[[Let Me Hear (TV Size) - Fear and Loathing in Las Vegas (🎧️ 1068)]]"
+CoverOf: "[[Let Me Hear (TV Size) - Fear, and Loathing in Las Vegas (🎧️ 1068)]]"
 Creators:
   - "[[ElliMarshmallow (🎙️ 703)]]"
-ListenInSec: 179
+ListenInSec: 180
 NumberInAlbum: 0
 related: []
 source: ""

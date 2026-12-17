@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[The Kids Aren't Alright - The Offspring (🎧️ 31)]]"
 Creators:
   - "[[RADIO TAPOK (🎙️ 418)]]"
-ListenInSec: 351
+ListenInSec: 530
 NumberInAlbum: 0
 related: []
 source: ""

@@ -9,8 +9,10 @@ CoverOf: "[[Answer - dai (🎧️ 2166)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 430
-Marks: []
+ListenInSec: 449
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 8
 related: []
 source: https://youtu.be/c6__oiKOwjU?si=3xdjHFayDGyof3GY

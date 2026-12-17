@@ -11,7 +11,7 @@ Creators:
   - "[[J.I.D (🎙️ 332)]]"
   - "[[League of Legends (🎙️ 73)]]"
 Genres: []
-ListenInSec: 905
+ListenInSec: 1087
 Marks:
   - "[[Cartoon]]"
   - "[[OST]]"

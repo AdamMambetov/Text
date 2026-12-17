@@ -10,11 +10,11 @@ CoverOf: ""
 Creators:
   - "[[C418 (🎙️ 1091)]]"
 Genres: []
-ListenInSec: 233
+ListenInSec: 239
 Marks:
-  - "[[OST]]"
   - "[[Game]]"
-NumberInAlbum: 8
+  - "[[OST]]"
+NumberInAlbum: 10
 related: []
 source: ""
 SourceFile: "[[Minecraft OST Alpha - 10 Équinoxe.mp3]]"

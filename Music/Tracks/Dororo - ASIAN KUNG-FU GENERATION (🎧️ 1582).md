@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 864
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Dororo (TV Size) - ASIAN KUNG-FU GENERATION (🎧️ 2431)]]"
 source: ""
 SourceFile: "[[ASIAN KUNG-FU GENERATION - Dororo.mp3]]"
 sources:

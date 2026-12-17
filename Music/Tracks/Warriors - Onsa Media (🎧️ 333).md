@@ -9,7 +9,7 @@ CoverOf: "[[Warriors - Imagine Dragons (🎧️ 289)]]"
 Creators:
   - "[[Onsa Media (🎙️ 399)]]"
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 516
+ListenInSec: 560
 NumberInAlbum: 0
 related: []
 source: ""

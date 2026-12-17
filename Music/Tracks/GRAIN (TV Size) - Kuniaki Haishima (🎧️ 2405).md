@@ -9,19 +9,19 @@ CoverOf: ""
 Creators:
   - "[[Kuniaki Haishima (🎙️ 1115)]]"
 Genres: []
-ListenInSec: 1105
+ListenInSec: 1278
 Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
-SourceFile: "[[Kuniaki Haishima - GRAIN.opus]]"
+SourceFile: "[[Kuniaki Haishima - GRAIN (TV Size).opus]]"
 sources:
   - "[[Monster (🇯🇵📺 482)|Monster|opening:1]]"
 ---
 
 # GRAIN
 
-![[Kuniaki Haishima - GRAIN.opus]]
+![[Kuniaki Haishima - GRAIN (TV Size).opus]]
 
 ## Related Tracks
 

@@ -10,7 +10,7 @@ Creators:
   - "[[MIKA (🎙️ 516)]]"
 Genres:
   - "[[Pop]]"
-ListenInSec: 476
+ListenInSec: 495
 Marks:
   - "[[Meme]]"
 NumberInAlbum: 0

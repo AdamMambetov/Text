@@ -8,15 +8,18 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 897
+Genres: []
+ListenInSec: 918
 Marks:
   - "[[OST]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 190
 related:
-  - "[[en-counse 〜guitar vocal ver.〜 (without vocal) - xaki (🎧️ 1956)]]"
+  - "[[en-counse ~guitar ver.~ - xaki (🎧️ 1956)]]"
   - "[[en-counse (piano remaster) - xaki (🎧️ 1942)]]"
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 190 en-counse.ogg]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

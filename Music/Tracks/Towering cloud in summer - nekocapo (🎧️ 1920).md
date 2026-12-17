@@ -9,8 +9,10 @@ CoverOf: "[[Towering cloud in summer - dai (🎧️ 995)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 1264
-Marks: []
+ListenInSec: 1284
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 1
 related: []
 source: https://youtu.be/0yLoCBXFdFw?si=jZcUhd8mAeqpDgKr

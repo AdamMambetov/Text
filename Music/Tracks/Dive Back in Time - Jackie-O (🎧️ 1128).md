@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
 Genres: []
-ListenInSec: 195
+ListenInSec: 213
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

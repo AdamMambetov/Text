@@ -9,13 +9,13 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[zts (🎙️ 15)]]"
-ListenInSec: 3051
+ListenInSec: 3052
 Marks:
   - "[[OST]]"
 NumberInAlbum: 25
 related:
-  - "[[Worldend - dai (🎧️ 987)]]"
   - "[[Witch in Gold (cembalo) - zts (🎧️ 1039)]]"
+  - "[[Worldend - dai (🎧️ 987)]]"
 SourceFile: "[[Umineko no Naku Koro ni OST - 025 Конец сказки (ксилофон).ogg]]"
 ---
 

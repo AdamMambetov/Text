@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Hiroyuki Sawano (🎙️ 326)]]"
-ListenInSec: 689
+ListenInSec: 720
 NumberInAlbum: 0
 related: []
 source: ""

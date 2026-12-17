@@ -10,10 +10,11 @@ Creators:
   - "[[Sam Houghton (🎙️ 671)]]"
   - "[[Joe Collinson (🎙️ 672)]]"
 Genres: []
-ListenInSec: 3784
+ListenInSec: 3793
 Marks:
   - "[[Game]]"
   - "[[OST]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 9
 related: []
 SourceFile: "[[BPM OST - 05 Paradox.mp3]]"

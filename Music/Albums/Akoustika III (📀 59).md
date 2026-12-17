@@ -12,7 +12,7 @@ tracklist:
   - "[[Senritsu -Sirabe- ~guitar vocal ver.~ - xaki (🎧️ 1948)]]"
   - "257-ban Nantoka bun no 1 ~piano&guitar inst ver.~"
   - "Parallel World ~piano vocal ver.~"
-  - "[[Senritsu -Sirabe- ~guitar vocal ver.~ (without vocal) - xaki (🎧️ 1949)]]"
+  - "[[Senritsu -Sirabe- ~guitar ver.~ - xaki (🎧️ 1949)]]"
   - "Parallel World ~piano vocal ver.~ (without vocal)"
   - "visita-le"
   - "dazzle-dazed"

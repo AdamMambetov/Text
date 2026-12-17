@@ -8,14 +8,17 @@ Album: "[[Death Note OST (📀 76)]]"
 CoverOf: ""
 Creators:
   - "[[Hideki Taniuchi (🎙️ 883)]]"
-ListenInSec: 166
+Genres: []
+ListenInSec: 406
 Marks:
   - "[[Anime]]"
   - "[[OST]]"
 NumberInAlbum: 3
-related: []
+related:
+  - "[[L's Theme - Hideki Taniuchi (🎧️ 1246)]]"
 source: ""
 SourceFile: "[[Death Note OST - 03 Light's Theme.mp3]]"
+sources: []
 ---
 
 # Death Note OST - 03 Light's Theme

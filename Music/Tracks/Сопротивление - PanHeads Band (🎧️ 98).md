@@ -9,7 +9,7 @@ Album: ""
 CoverOf: "[[The Resistance - Skillet (🎧️ 317)]]"
 Creators:
   - "[[PanHeads Band (🎙️ 406)]]"
-ListenInSec: 181
+ListenInSec: 195
 NumberInAlbum: 0
 related: []
 source: ""

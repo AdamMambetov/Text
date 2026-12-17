@@ -4,12 +4,12 @@ aliases:
   - "Trust In You"
 Cover: "[[The Offspring - Rise And Fall, Rage And Grace.jpg]]"
 Year: 2008
-Album: "[[Rise And Fall, Rage And Grace [2008] {The Offspring}]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[The Offspring (🎙️ 456)]]"
-ListenInSec: 280
-NumberInAlbum: 2
+ListenInSec: 469
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[The Offspring - Trust In You.mp3]]"

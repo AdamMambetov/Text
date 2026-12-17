@@ -8,7 +8,7 @@ Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
   - "[[Conisch (🎙️ 693)]]"
-ListenInSec: 1159
+ListenInSec: 1455
 Marks:
   - "[[OST]]"
 NumberInAlbum: 21

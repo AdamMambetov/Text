@@ -4,13 +4,13 @@ aliases:
   - "Beat It"
 Cover: "[[Fall Out Boy - Greatest Hits. Believers Never Die.jpg]]"
 Year: 2008
-Album: "[[Believers Never Die - Greatest Hits]]"
+Album: ""
 CoverOf: "[[Beat It - Michael Jackson (🎧️ 2265)]]"
 Creators:
   - "[[Fall Out Boy (🎙️ 303)]]"
   - "[[John Mayer (🎙️ 1081)]]"
-ListenInSec: 457
-NumberInAlbum: 9
+ListenInSec: 684
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Fall Out Boy - Beat It.mp3]]"

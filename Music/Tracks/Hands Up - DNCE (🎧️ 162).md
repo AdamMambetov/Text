@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[DNCE (🎙️ 288)]]"
-ListenInSec: 172
+ListenInSec: 176
 NumberInAlbum: 0
 related: []
 source: ""

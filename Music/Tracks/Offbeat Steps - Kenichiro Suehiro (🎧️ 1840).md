@@ -8,7 +8,7 @@ Album: "[[ReZero 2 OST 2 (📀 42)]]"
 CoverOf: ""
 Creators:
   - "[[Kenichiro Suehiro (🎙️ 746)]]"
-ListenInSec: 1008
+ListenInSec: 1128
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

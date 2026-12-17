@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[JIN (🎙️ 771)]]"
 Genres: []
-ListenInSec: 305
+ListenInSec: 581
 Marks: []
 NumberInAlbum: 0
 related:

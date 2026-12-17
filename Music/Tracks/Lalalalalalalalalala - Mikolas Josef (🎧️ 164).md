@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Mikolas Josef (🎙️ 517)]]"
-ListenInSec: 166
+ListenInSec: 330
 NumberInAlbum: 0
 related: []
 source: ""

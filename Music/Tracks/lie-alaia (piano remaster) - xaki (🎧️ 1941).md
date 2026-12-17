@@ -8,12 +8,17 @@ Album: "[[Akoustika (📀 57)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 1289
+Genres: []
+ListenInSec: 1341
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 8
 related:
   - "[[lie-alaia - xaki (🎧️ 935)]]"
 source: https://youtu.be/i9VloZ_UdWk?si=9BRepwALbQDekWYM
 SourceFile: "[[xaki - lie-alaia (piano remaster).mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

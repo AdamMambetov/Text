@@ -9,8 +9,10 @@ CoverOf: "[[Sakutarou's Adventure - dai (🎧️ 2180)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 3370
-Marks: []
+ListenInSec: 3658
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 4
 related: []
 SourceFile: "[[nekocapo - Sakutarou's Adventure.mp3]]"

@@ -9,11 +9,15 @@ CoverOf: ""
 Creators:
   - "[[cosMo@BousouP (🎙️ 567)]]"
   - "[[Hatsune Miku (🎙️ 568)]]"
-ListenInSec: 390
+Genres: []
+ListenInSec: 392
+Marks:
+  - "[[Vocaloid]]"
 NumberInAlbum: 0
 related: []
 source:
 SourceFile: "[[cosMo@BousouP feat. Hatsune Miku - Shinsekai.mp3]]"
+sources: []
 ---
 
 # cosMo@BousouP feat. Hatsune Miku - Shinsekai

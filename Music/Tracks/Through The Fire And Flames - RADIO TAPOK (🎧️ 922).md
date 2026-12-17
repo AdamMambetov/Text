@@ -11,7 +11,7 @@ Creators:
   - "[[Эпидемия (🎙️ 139)]]"
 Genres:
   - "[[Metal]]"
-ListenInSec: 237
+ListenInSec: 316
 Marks: []
 NumberInAlbum: 0
 related: []

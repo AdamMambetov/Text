@@ -10,7 +10,7 @@ CoverOf: ""
 Creators:
   - "[[Kawada Mami (🎙️ 741)]]"
 Genres: []
-ListenInSec: 1260
+ListenInSec: 1439
 Marks: []
 NumberInAlbum: 0
 related:

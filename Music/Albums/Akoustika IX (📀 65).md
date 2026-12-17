@@ -11,7 +11,7 @@ tracklist:
   - "achro-eye ~guitar inst ver.~"
   - "[[rainy-report ~piano guitar vocal ver.~ - xaki (🎧️ 1965)]]"
   - "1000-tours ~piano inst ver.~"
-  - "[[rainy-report ~piano guitar vocal ver.~ (without vocal) - xaki (🎧️ 1966)]]"
+  - "[[rainy-report ~piano guitar ver.~ - xaki (🎧️ 1966)]]"
   - "a-symmetry ~piano vocal ver.~"
   - "a-symmetry ~piano vocal ver.~ (without vocal)"
 ---

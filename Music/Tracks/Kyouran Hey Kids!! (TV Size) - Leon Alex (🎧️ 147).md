@@ -11,8 +11,10 @@ CoverOf: "[[Kyouran Hey Kids!! (TV Size) - THE ORAL CIGARETTES (🎧️ 2363)]]"
 Creators:
   - "[[Leon Alex (🎙️ 358)]]"
 Genres: []
-ListenInSec: 219
-Marks: []
+ListenInSec: 294
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 0
 related: []
 source: ""

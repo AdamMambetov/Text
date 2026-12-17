@@ -15,6 +15,7 @@ Marks:
 NumberInAlbum: 192
 related:
   - "[[Revelations - xaki (🎧️ 2193)]]"
+  - "[[Revelations ～07thLIVE ver.～ (without vocal) - xaki (🎧️ 1951)]]"
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 192 Откровение (инст.).ogg]]"
 ---

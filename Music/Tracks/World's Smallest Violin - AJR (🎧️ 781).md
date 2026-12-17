@@ -4,12 +4,12 @@ aliases:
   - "World's Smallest Violin"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2021
-Album: "[[OK Orchestra]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[AJR (🎙️ 148)]]"
-ListenInSec: 286
-NumberInAlbum: 11
+ListenInSec: 360
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[AJR - World's Smallest Violin.mp3]]"

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Neon Trees (🎙️ 754)]]"
-ListenInSec: 179
+ListenInSec: 354
 Marks:
   - "[[OST]]"
   - "[[Series]]"

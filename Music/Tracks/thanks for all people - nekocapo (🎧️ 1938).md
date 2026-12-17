@@ -9,8 +9,10 @@ CoverOf: "[[Thanks for all People - dai (🎧️ 949)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 396
-Marks: []
+ListenInSec: 417
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 3
 related: []
 source: https://youtu.be/bNWx1cBlklc?si=oHqgrzjiDBYp0YED

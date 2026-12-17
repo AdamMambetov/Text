@@ -8,11 +8,16 @@ Album: "[[Akoustika VIII (📀 64)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 402
+Genres: []
+ListenInSec: 444
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 3
 related: []
 source: https://youtu.be/hq6wPisadYM?si=NsDHO28Xud_sJ-K3
 SourceFile: "[[xaki - The Moon to Night ~guitar inst ver.~.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

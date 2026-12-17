@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Bruno Mars (🎙️ 237)]]"
-ListenInSec: 443
+ListenInSec: 866
 NumberInAlbum: 0
 related: []
 source: ""

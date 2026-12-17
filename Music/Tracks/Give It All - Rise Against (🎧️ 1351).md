@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Rise Against (🎙️ 765)]]"
-ListenInSec: 170
+ListenInSec: 171
 NumberInAlbum: 0
 related: []
 source: ""

@@ -2,7 +2,7 @@
 created: 2026-08-19T15:08:50+03:00
 aliases:
   - "Janet Klein"
-ListenInSec: 294
+ListenInSec: 298
 ---
 
 # Janet Klein

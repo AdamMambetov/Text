@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Solence (🎙️ 440)]]"
-ListenInSec: 206
+ListenInSec: 226
 NumberInAlbum: 0
 related: []
 source: ""

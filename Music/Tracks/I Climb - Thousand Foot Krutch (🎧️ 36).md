@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Thousand Foot Krutch (🎙️ 465)]]"
-ListenInSec: 201
+ListenInSec: 405
 NumberInAlbum: 0
 related: []
 source: ""

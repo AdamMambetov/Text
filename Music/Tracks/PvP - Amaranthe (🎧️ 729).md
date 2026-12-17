@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Amaranthe (🎙️ 173)]]"
-ListenInSec: 179
+ListenInSec: 180
 NumberInAlbum: 0
 related: []
 source: ""

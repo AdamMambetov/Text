@@ -15,8 +15,9 @@ Creators:
   - "[[Masakazu Kurihara (🎙️ 999)]]"
   - "[[Naoki Kudo (🎙️ 1000)]]"
 Genres: []
-ListenInSec: 309
-Marks: []
+ListenInSec: 320
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 10
 related: []
 source: https://youtu.be/bx6GAPZfP54?si=sRu8pqp6wbZVC8S0

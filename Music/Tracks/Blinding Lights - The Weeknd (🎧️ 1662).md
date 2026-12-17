@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[The Weeknd (🎙️ 462)]]"
-ListenInSec: 1010
+ListenInSec: 1061
 NumberInAlbum: 0
 related: []
 SourceFile: "[[The Weeknd - Blinding Lights.mp3]]"

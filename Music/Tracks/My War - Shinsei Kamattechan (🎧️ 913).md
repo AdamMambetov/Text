@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 1234
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[My War (TV Size) - Shinsei Kamattechan (🎧️ 2427)]]"
 source: ""
 SourceFile: "[[Shinsei Kamattechan - My War.mp3]]"
 sources:

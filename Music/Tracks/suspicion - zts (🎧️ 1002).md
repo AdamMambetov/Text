@@ -9,10 +9,10 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[zts (🎙️ 15)]]"
-ListenInSec: 5216
+ListenInSec: 5217
 Marks:
   - "[[OST]]"
-NumberInAlbum: 23
+NumberInAlbum: 27
 related: []
 SourceFile: "[[Umineko no Naku Koro ni OST - 027 Подозрение.ogg]]"
 ---

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[WORK - millennium parade (🎧️ 1703)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 997
+ListenInSec: 1029
 NumberInAlbum: 0
 related: []
 source: ""

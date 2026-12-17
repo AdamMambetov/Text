@@ -4,12 +4,12 @@ aliases:
   - "Astral Dogma"
 Cover: "[[Yousei Teikoku - Pax Vesania.jpg]]"
 Year: 2013
-Album: "[[Pax Vesania]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Yousei Teikoku (🎙️ 274)]]"
-ListenInSec: 1118
-NumberInAlbum: 2
+ListenInSec: 1125
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Yousei Teikoku - Astral Dogma.mp3]]"

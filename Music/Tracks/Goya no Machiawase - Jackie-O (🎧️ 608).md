@@ -9,7 +9,7 @@ CoverOf: "[[Goya no Machiawase - Hello Sleepwalkers (🎧️ 14)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
 Genres: []
-ListenInSec: 346
+ListenInSec: 390
 Marks: []
 NumberInAlbum: 0
 related:

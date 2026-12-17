@@ -9,11 +9,16 @@ Album: "[[Akoustika XI (📀 67)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 401
+Genres: []
+ListenInSec: 430
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 2
 related: []
 source: https://youtu.be/3iic55VuUS4?si=hgB15DdviX3Y5d4E
 SourceFile: "[[xaki - Fushigi Gatari ~guitar inst ver.~.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

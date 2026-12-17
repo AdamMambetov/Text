@@ -9,7 +9,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[U2 Akiyama (🎙️ 26)]]"
-ListenInSec: 15305
+ListenInSec: 15627
 Marks:
   - "[[OST]]"
 NumberInAlbum: 55

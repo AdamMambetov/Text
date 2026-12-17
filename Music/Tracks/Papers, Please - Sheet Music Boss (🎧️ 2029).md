@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Papers, Please Theme Song - Lucas Pope (🎧️ 2030)]]"
 Creators:
   - "[[Sheet Music Boss (🎙️ 644)]]"
-ListenInSec: 172
+ListenInSec: 178
 NumberInAlbum: 0
 related: []
 source: ""

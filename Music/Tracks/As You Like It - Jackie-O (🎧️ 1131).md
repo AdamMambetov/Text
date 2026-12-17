@@ -13,7 +13,7 @@ Creators:
 Genres:
   - "[[Pop]]"
   - "[[Pop rock]]"
-ListenInSec: 499
+ListenInSec: 560
 Marks: []
 NumberInAlbum: 0
 related: []

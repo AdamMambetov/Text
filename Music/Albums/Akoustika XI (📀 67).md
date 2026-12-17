@@ -12,7 +12,7 @@ tracklist:
   - "[[Fushigi Gatari ~guitar inst ver.~ - xaki (🎧️ 1971)]]"
   - "廻る咎人たち ~piano vocal ver.~"
   - "がらくたもの ~piano inst ver.~"
-  - "[[Higurashi Breakout! ~guitar vocal ver.~ (without vocals) - xaki (🎧️ 1972)]]"
+  - "[[Higurashi Breakout! ~guitar ver.~ - xaki (🎧️ 1972)]]"
   - "廻る咎人たち ~piano vocal ver.~ [without vocal]"
   - "You ~piano & guitar inst ver.~"
 ---

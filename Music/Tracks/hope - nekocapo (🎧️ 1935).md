@@ -9,8 +9,10 @@ CoverOf: "[[hope - dai (🎧️ 1014)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 1602
-Marks: []
+ListenInSec: 1637
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 9
 related: []
 source: https://youtu.be/b6TEnX0gk7w?si=ckdTPmkB8GSjE129

@@ -8,7 +8,7 @@ Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
   - "[[Sunset Rollercoaster (🎙️ 690)]]"
-ListenInSec: 232
+ListenInSec: 459
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

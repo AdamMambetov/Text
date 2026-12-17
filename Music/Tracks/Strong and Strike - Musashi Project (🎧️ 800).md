@@ -9,7 +9,7 @@ Album: "[[Naruto OST 1 (📀 15)]]"
 CoverOf: ""
 Creators:
   - "[[Musashi Project (🎙️ 557)]]"
-ListenInSec: 277
+ListenInSec: 304
 Marks:
   - "[[Anime]]"
   - "[[Meme]]"

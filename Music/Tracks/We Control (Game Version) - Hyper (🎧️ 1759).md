@@ -4,11 +4,11 @@ aliases:
   - "We Control (Game Version)"
 Cover: "[[Toni's Music Library - Skinnyman (Game Version) (Clean).jpg]]"
 Year: 0
-Album: "[[Need For Speed Most Wanted OST (📀 52)]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Hyper (🎙️ 537)]]"
-ListenInSec: 168
+ListenInSec: 186
 NumberInAlbum: 0
 related:
   - "[[We Control - Hyper (🎧️ 288)]]"

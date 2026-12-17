@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Eiffel 65 (🎙️ 297)]]"
-ListenInSec: 303
+ListenInSec: 585
 Marks:
   - "[[Meme]]"
 NumberInAlbum: 0

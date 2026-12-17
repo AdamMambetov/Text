@@ -10,10 +10,11 @@ Creators:
   - "[[Sam Houghton (🎙️ 671)]]"
   - "[[Joe Collinson (🎙️ 672)]]"
 Genres: []
-ListenInSec: 10034
+ListenInSec: 10118
 Marks:
   - "[[Game]]"
   - "[[OST]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 8
 related: []
 SourceFile: "[[BPM OST - 01 Into Asgard.mp3]]"

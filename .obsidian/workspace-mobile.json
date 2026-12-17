@@ -22,20 +22,6 @@
             }
           },
           {
-            "id": "e320899e8cddbf70",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Note/content/цели в жизни.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "цели в жизни"
-            }
-          },
-          {
             "id": "2781876bad4a2b32",
             "type": "leaf",
             "state": {
@@ -69,16 +55,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Music/Tracks/COLORS - FLOW (🎧️ 1339).md",
+                "file": "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "COLORS - FLOW (🎧️ 1339)"
+              "title": "Guimi Zhi Zhu (🇨🇳📘 1230)"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -174,7 +160,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Music/Tracks/COLORS - FLOW (🎧️ 1339).md",
+            "file": "Personal/Ахмед.md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -250,34 +236,35 @@
   },
   "active": "155c13bfd29c18a0",
   "lastOpenFiles": [
+    "Music/Tracks/GRAIN (TV Size) - Kuniaki Haishima (🎧️ 2405).md",
+    "Personal/Ахмед.md",
+    "Music/Creators/ASIAN KUNG-FU GENERATION (🎙️ 192).md",
+    "Music/Tracks/Ano Hi no mama no Bokura - Sora Amamiya (🎧️ 1369).md",
+    "Music/Tracks/Ano Hi no mama no Bokura (TV Size) - Sora Amamiya (🎧️ 2435).md",
+    "Art/content/Monster (🇯🇵📺 482).md",
+    "Music/Tracks/Re.Re. (TV Size) - ASIAN KUNG-FU GENERATION (🎧️ 2434).md",
+    "Note/Untitled 1.md",
+    "Music/Tracks/No Boy, No Cry (TV Size) - STANCE PUNKS (🎧️ 2433).md",
+    "Music/Tracks/V.I.P (TV Size) - SID (🎧️ 2432).md",
+    "Music/Tracks/Dororo (TV Size) - ASIAN KUNG-FU GENERATION (🎧️ 2431).md",
+    "Music/Creators/Felix (🎙️ 1112).md",
+    "Music/Tracks/TOP - Stray Kids (🎧️ 2430).md",
+    "Music/Creators/Fear, and Loathing in Las Vegas (🎙️ 304).md",
+    "Music/Tracks/TOP (TV Size) - Stray Kids (🎧️ 2429).md",
+    "Music/Creators/Stray Kids (🎙️ 1122).md",
+    "Note/content/цели в жизни.md",
+    "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
+    "Music/logs/2026-12-14-postgresql.log",
+    "Music/Tracks/COLORS - FLOW (🎧️ 1339).md",
+    "Music/Albums/Creepin' Towards the Door (📀 9).md",
+    "Note/Untitled.md",
+    "Music/Creators/Hiroyuki Sawano (🎙️ 326).md",
     "Music/Tracks/SONO CHI NO SADAME (TV Size) - TOMMY (🎧️ 403).md",
     "Music/Tracks/SONO CHI NO SADAME - Coconut Dog (🎧️ 1428).md",
     "Music/Tracks/Warriors Of The World - RADIO TAPOK (🎧️ 1568).md",
-    "Music/Tracks/COLORS - FLOW (🎧️ 1339).md",
     "Music/Creators/nayuta (🎙️ 1067).md",
-    "Music/Creators/nayuta (🎙️ 1067).md",
-    "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
     "Music/logs/2026-12-07-postgresql.log",
     "Music/bases/creators.base",
-    "Music/Creators/Kayano Ai (🎙️ 577).md",
-    "Music/Creators/ROCKY CHACK (🎙️ 1109).md",
-    "Music/Creators/Arai Akino (🎙️ 1110).md",
-    "Art/content/JoJo's Bizarre Adventure 3. Stardust Crusaders (🇯🇵📺 486).md",
-    "Art/content/Solo Leveling 2. Arise from the Shadow (🇯🇵📺 795).md",
-    "Music/Tracks/Walk like an Egyptian (TV Size) - The Bangles (🎧️ 2402).md",
-    "Music/Tracks/Roundabout (2008 Remaster) - Yes (🎧️ 2401).md",
-    "Music/Tracks/Roundabout (TV Size) - Yes (🎧️ 2400).md",
-    "Music/Creators/Yes (🎙️ 1113).md",
-    "Art/content/JoJo's Bizarre Adventure 1-2. Phantom BloodBattle Tendency (🇯🇵📺 485).md",
-    "Music/Tracks/UN-APEX (TV Size) - TK from Ling tosite sigure (🎧️ 2399).md",
-    "Music/Creators/TOMMY (🎙️ 770).md",
-    "Music/Tracks/SONO CHI NO SADAME - TOMMY (🎧️ 2398).md",
-    "Music/Creators/Tominaga Tommy Hiroaki (🎙️ 563).md",
-    "Art/content/Higurashi no Naku Koro ni (🇯🇵📺 36).md",
-    "Music/Tracks/Higurashi no Naku Koro Ni (TV Size) - Shimamiya Eiko (🎧️ 2397).md",
-    "Art/content/Higurashi no Naku Koro ni Kai (🇯🇵📺 37).md",
-    "Art/content/Higurashi no Naku Koro ni Rei (🇯🇵📺 138).md",
-    "Art/content/Higurashi no Naku Koro ni Gou (🇯🇵📺 38).md",
     "Art/covers/sora_yori_mo_tooi_basho_anime_cover.jpg",
     "Music/logs/postgresql.log",
     "Music/logs/2026-12-02-postgresql.log",
@@ -294,7 +281,6 @@
     "Music/2026-11-30-postgresql.log",
     "Art/covers/старик_хоттабыч_film_cover.jpg",
     "Music/2026-11-23-postgresql.log",
-    "Music/2026-11-17-postgresql.log",
-    "Music/postgresql.log"
+    "Music/2026-11-17-postgresql.log"
   ]
 }

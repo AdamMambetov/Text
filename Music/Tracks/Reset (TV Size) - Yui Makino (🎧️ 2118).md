@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Yui Makino (🎙️ 822)]]"
-ListenInSec: 828
+ListenInSec: 917
 Marks:
 NumberInAlbum: 0
 related:

@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Cö Shu Nie (🎙️ 684)]]"
 Genres: []
-ListenInSec: 1544
+ListenInSec: 1558
 Marks: []
 NumberInAlbum: 0
 related: []

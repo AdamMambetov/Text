@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[9mm Parabellum Bullet (🎙️ 76)]]"
 Genres: []
-ListenInSec: 342
+ListenInSec: 403
 Marks: []
 NumberInAlbum: 0
 related: []

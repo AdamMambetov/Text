@@ -13,7 +13,8 @@ ListenInSec: 1
 Marks:
   - "[[OST]]"
 NumberInAlbum: 18
-related: []
+related:
+  - "[[Don't Be Daunted A - Nankidai (🎧️ 1894)]]"
 source: ""
 SourceFile: "[[Your Turn To Die OST - 18 Don't Be Daunted B.ogg]]"
 ---

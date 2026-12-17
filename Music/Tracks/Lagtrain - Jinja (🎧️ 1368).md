@@ -11,7 +11,7 @@ Creators:
 Genres:
   - "[[Electronic]]"
   - "[[Pop]]"
-ListenInSec: 516
+ListenInSec: 767
 Marks: []
 NumberInAlbum: 0
 related: []

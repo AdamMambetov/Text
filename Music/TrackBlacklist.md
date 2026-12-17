@@ -86,3 +86,5 @@
 - [Поколение — ADDicted\!](Tracks/%D0%9F%D0%BE%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20-%20ADDicted%21%20%28%F0%9F%8E%A7%EF%B8%8F%20789%29.md)
 - [Не влюбляйся — Arslan](Tracks/%D0%9D%D0%B5%20%D0%B2%D0%BB%D1%8E%D0%B1%D0%BB%D1%8F%D0%B9%D1%81%D1%8F%20-%20Arslan%20%28%F0%9F%8E%A7%EF%B8%8F%20788%29.md)
 - [Anti-Demon Sequentia — Kitaouji Mizuki](Tracks/Anti-Demon%20Sequentia%20-%20Kitaouji%20Mizuki%20%28%F0%9F%8E%A7%EF%B8%8F%20951%29.md)
+- [Zen Garden (Game Version) — Laura Shigihara](Tracks/Zen%20Garden%20%28Game%20Version%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202319%29.md)
+- [Choose Your Seeds (Game Version) — Laura Shigihara](Tracks/Choose%20Your%20Seeds%20%28Game%20Version%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202315%29.md)

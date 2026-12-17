@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[The Bangles (🎙️ 531)]]"
 Genres: []
-ListenInSec: 1626
+ListenInSec: 1802
 Marks: []
 NumberInAlbum: 0
 related:

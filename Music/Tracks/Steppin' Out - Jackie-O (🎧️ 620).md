@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Steppin' Out - FLOW (🎧️ 109)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 1093
+ListenInSec: 1166
 NumberInAlbum: 0
 related: []
 source: ""

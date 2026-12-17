@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/ffmpeg.md",
+                "file": "Untitled.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "ffmpeg"
+              "title": "Untitled"
             }
           }
         ],
@@ -220,8 +220,8 @@
   },
   "active": "f093866d1d361769",
   "lastOpenFiles": [
-    "_inbox/Untitled.md",
     "content/ffmpeg.md",
+    "_inbox/Untitled.md",
     "projects/homelab/homelab.md",
     "projects/ЕвроСервис/Ремонт копировально-множительной техники.md",
     "projects/ЕвроСервис/ЕвроСервис работа.md",

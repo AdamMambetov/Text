@@ -8,7 +8,7 @@ Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
   - "[[The Natsuyasumi Band (🎙️ 688)]]"
-ListenInSec: 556
+ListenInSec: 566
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

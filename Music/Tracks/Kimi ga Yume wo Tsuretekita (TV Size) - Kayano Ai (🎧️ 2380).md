@@ -1,7 +1,7 @@
 ---
 created: 2026-12-05T02:23:43+03:00
 aliases:
-  - "Kimi ga Yume o Tsuretekita (TV Size)"
+  - "Kimi ga Yume wo Tsuretekita (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2012
 Album: ""
@@ -11,7 +11,7 @@ Creators:
   - "[[Nakatsu Mariko (🎙️ 1107)]]"
   - "[[Takamori Natsumi (🎙️ 1108)]]"
 Genres: []
-ListenInSec: 1748
+ListenInSec: 1837
 Marks: []
 NumberInAlbum: 0
 related:

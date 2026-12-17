@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Yasunori Mitsuda (🎙️ 941)]]"
-ListenInSec: 4522
+ListenInSec: 4795
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Chrono Trigger OST - Secret of the Forest.mp3]]"

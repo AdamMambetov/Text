@@ -2,22 +2,20 @@
 created: 2024-10-05T15:48:24+03:00
 aliases:
   - "TOP"
-  - "Tower of God OP 1"
-  - "Башня Бога OP 1"
 Cover: "[[Jackie-O - TOP.jpg]]"
 Year: 2020
 Album: ""
-CoverOf: ""
+CoverOf: "[[TOP - Stray Kids (🎧️ 2430)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 566
-Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+Genres: []
+ListenInSec: 680
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Jackie-O - TOP.mp3]]"
+sources: []
 ---
 
 # Jackie-O - TOP

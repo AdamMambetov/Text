@@ -8,11 +8,15 @@ Album: "[[Akoustika IX (📀 65)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 608
+Genres: []
+ListenInSec: 653
+Marks: []
 NumberInAlbum: 2
-related: []
+related:
+  - "[[rainy-report ~piano guitar ver.~ - xaki (🎧️ 1966)]]"
 source: https://youtu.be/HMY9IH438GY?si=BNGoYs5mnuR2JipH
 SourceFile: "[[xaki - rainy-report ~piano guitar vocal ver.~.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

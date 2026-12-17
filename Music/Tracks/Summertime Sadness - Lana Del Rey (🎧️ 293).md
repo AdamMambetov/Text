@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Lana Del Rey (🎙️ 540)]]"
-ListenInSec: 289
+ListenInSec: 308
 NumberInAlbum: 0
 related: []
 source:

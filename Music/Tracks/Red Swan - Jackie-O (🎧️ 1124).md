@@ -8,11 +8,15 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 299
+Genres: []
+ListenInSec: 407
+Marks:
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Jackie-O - Red Swan.mp3]]"
+sources: []
 ---
 
 # Jackie-O - Red Swan

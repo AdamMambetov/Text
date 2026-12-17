@@ -8,14 +8,17 @@ Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
   - "[[mitsume (🎙️ 689)]]"
-ListenInSec: 373
+Genres: []
+ListenInSec: 579
 Marks:
   - "[[Anime]]"
   - "[[OST]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 6
 related: []
 source: ""
 SourceFile: "[[Sonny Boy OST - Night Fishing.mp3]]"
+sources: []
 ---
 
 # Sonny Boy OST - Night Fishing

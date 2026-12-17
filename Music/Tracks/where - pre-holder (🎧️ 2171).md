@@ -10,7 +10,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[pre-holder (🎙️ 5)]]"
-ListenInSec: 509
+ListenInSec: 518
 Marks:
   - "[[OST]]"
 NumberInAlbum: 52

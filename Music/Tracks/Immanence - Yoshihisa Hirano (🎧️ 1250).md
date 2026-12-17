@@ -8,7 +8,7 @@ Album: "[[Death Note OST (📀 76)]]"
 CoverOf: ""
 Creators:
   - "[[Yoshihisa Hirano (🎙️ 884)]]"
-ListenInSec: 242
+ListenInSec: 246
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

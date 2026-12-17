@@ -10,11 +10,15 @@ CoverOf: "[[Grasswalk - Laura Shigihara (🎧️ 2020)]]"
 Creators:
   - "[[InstrumentManiac (🎙️ 775)]]"
   - "[[Moisés Niet (🎙️ 831)]]"
-ListenInSec: 3770
+Genres: []
+ListenInSec: 3787
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/LCoVk_VjAGQ?si=9cE81-7VwzpiciR9
 SourceFile: "[[InstrumentManiac - Grasswalk.opus]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

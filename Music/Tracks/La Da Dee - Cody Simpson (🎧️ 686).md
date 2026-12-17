@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Cody Simpson (🎙️ 263)]]"
-ListenInSec: 234
+ListenInSec: 392
 NumberInAlbum: 0
 related: []
 source: ""

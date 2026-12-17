@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Kana Yazumi (🎙️ 819)]]"
 Genres: []
-ListenInSec: 7260
+ListenInSec: 7529
 Marks: []
 NumberInAlbum: 0
 related:

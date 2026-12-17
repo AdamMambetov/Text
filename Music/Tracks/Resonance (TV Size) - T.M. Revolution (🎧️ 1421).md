@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[T.M. Revolution (🎙️ 803)]]"
 Genres: []
-ListenInSec: 736
+ListenInSec: 826
 Marks: []
 NumberInAlbum: 0
 related:

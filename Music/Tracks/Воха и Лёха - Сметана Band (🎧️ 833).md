@@ -4,12 +4,12 @@ aliases:
   - "Воха и Лёха"
 Cover: "[[Сметана band - Всё очень плохо.jpg]]"
 Year: 2017
-Album: "[[Всё очень плохо]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Сметана Band (🎙️ 132)]]"
-ListenInSec: 288
-NumberInAlbum: 8
+ListenInSec: 312
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Сметана band - Воха и Лёха.mp3]]"

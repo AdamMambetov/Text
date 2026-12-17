@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Europe (🎙️ 1018)]]"
-ListenInSec: 1536
+ListenInSec: 1673
 NumberInAlbum: 0
 related: []
 source: ""

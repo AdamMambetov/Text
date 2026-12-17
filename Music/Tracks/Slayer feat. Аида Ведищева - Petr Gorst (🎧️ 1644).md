@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Petr Gorst (🎙️ 956)]]"
-ListenInSec: 340
+ListenInSec: 351
 Marks:
   - "[[Mashup]]"
 NumberInAlbum: 0

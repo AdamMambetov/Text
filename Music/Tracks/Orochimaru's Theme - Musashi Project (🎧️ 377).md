@@ -8,7 +8,7 @@ Album: "[[Naruto OST 2 (📀 16)]]"
 CoverOf: ""
 Creators:
   - "[[Musashi Project (🎙️ 557)]]"
-ListenInSec: 175
+ListenInSec: 306
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

@@ -9,7 +9,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Arai Eriya (🎙️ 25)]]"
-ListenInSec: 5120
+ListenInSec: 5121
 Marks:
   - "[[OST]]"
 NumberInAlbum: 16

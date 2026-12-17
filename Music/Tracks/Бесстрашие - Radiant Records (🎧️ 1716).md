@@ -10,7 +10,7 @@ CoverOf: "[[Bravely You - Lia (🎧️ 1739)]]"
 Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Camellia (🎙️ 53)]]"
-ListenInSec: 12214
+ListenInSec: 12216
 NumberInAlbum: 11
 related: []
 SourceFile: "[[Radiant Records - Бесстрашие.mp3]]"

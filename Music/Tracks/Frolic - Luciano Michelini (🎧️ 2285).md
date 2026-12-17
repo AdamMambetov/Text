@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Luciano Michelini (🎙️ 1097)]]"
-ListenInSec: 94
+ListenInSec: 96
 NumberInAlbum: 0
 related: []
 source: ""

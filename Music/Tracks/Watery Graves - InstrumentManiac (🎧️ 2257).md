@@ -1,7 +1,7 @@
 ---
 created: 2026-09-22T15:22:16+03:00
 aliases:
-  - "Plants vs. Zombies - Watery Graves"
+  - "Watery Graves"
 Cover: "[[_No Album Art.jpg]]"
 Year: 2026
 Album: ""
@@ -10,8 +10,9 @@ Creators:
   - "[[InstrumentManiac (🎙️ 775)]]"
   - "[[Moisés Niet (🎙️ 831)]]"
 Genres: []
-ListenInSec: 1695
-Marks: []
+ListenInSec: 1782
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 source: ""

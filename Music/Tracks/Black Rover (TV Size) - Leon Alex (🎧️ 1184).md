@@ -8,11 +8,16 @@ Album: ""
 CoverOf: "[[Black Rover (TV Size) - Vickeblanka (🎧️ 1066)]]"
 Creators:
   - "[[Leon Alex (🎙️ 358)]]"
-ListenInSec: 294
+Genres: []
+ListenInSec: 372
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Leon Alex - Black Rover.mp3]]"
+sources: []
 ---
 
 # Leon Alex - Black Rover (TV Size)

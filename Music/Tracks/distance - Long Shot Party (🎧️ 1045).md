@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Long Shot Party (🎙️ 363)]]"
 Genres: []
-ListenInSec: 2591
+ListenInSec: 2618
 Marks: []
 NumberInAlbum: 0
 related: []

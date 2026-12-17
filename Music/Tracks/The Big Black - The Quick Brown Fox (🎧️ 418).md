@@ -10,7 +10,7 @@ Creators:
   - "[[The Quick Brown Fox (🎙️ 459)]]"
 Genres:
   - "[[Dance]]"
-ListenInSec: 399
+ListenInSec: 543
 NumberInAlbum: 0
 related: []
 source: ""

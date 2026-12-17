@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Григорий Лепс (🎙️ 99)]]"
-ListenInSec: 263
+ListenInSec: 282
 NumberInAlbum: 0
 related: []
 source: ""

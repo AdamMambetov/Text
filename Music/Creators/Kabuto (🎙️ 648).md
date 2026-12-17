@@ -4,7 +4,7 @@ aliases:
   - "Kabuto"
   - "Kabuto Onsa Media"
 Cover: https://onsa.media/uploads/avatar/kabuto.png
-ListenInSec: 227
+ListenInSec: 234
 source: https://onsa.media/user/kabuto
 ---
 

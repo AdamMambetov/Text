@@ -10,7 +10,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Pureco (🎙️ 1065)]]"
-ListenInSec: 272
+ListenInSec: 273
 Marks:
   - "[[OST]]"
 NumberInAlbum: 14

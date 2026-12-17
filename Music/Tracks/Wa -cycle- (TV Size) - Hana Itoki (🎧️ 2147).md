@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Hana Itoki (🎙️ 1064)]]"
 Genres: []
-ListenInSec: 2064
+ListenInSec: 2153
 Marks: []
 NumberInAlbum: 0
 related: []

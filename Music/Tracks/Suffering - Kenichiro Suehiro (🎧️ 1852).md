@@ -8,7 +8,7 @@ Album: "[[ReZero 3 OST (📀 48)]]"
 CoverOf: ""
 Creators:
   - "[[Kenichiro Suehiro (🎙️ 746)]]"
-ListenInSec: 813
+ListenInSec: 817
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

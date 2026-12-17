@@ -10,7 +10,7 @@ Album: "[[Plants vs. Zombies OST (📀 81)]]"
 CoverOf: ""
 Creators:
   - "[[Laura Shigihara (🎙️ 1024)]]"
-ListenInSec: 464
+ListenInSec: 551
 Marks:
   - "[[OST]]"
 NumberInAlbum: 2

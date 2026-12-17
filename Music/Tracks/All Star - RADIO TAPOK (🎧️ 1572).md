@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[All Star - Smash Mouth (🎧️ 25)]]"
 Creators:
   - "[[RADIO TAPOK (🎙️ 418)]]"
-ListenInSec: 469
+ListenInSec: 474
 NumberInAlbum: 0
 related: []
 source: ""

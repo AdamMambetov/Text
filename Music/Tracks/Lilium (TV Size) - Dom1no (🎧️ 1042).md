@@ -9,7 +9,7 @@ CoverOf: "[[Lilium (TV Size) - Kumiko Noma (🎧️ 2426)]]"
 Creators:
   - "[[Dom1no (🎙️ 669)]]"
 Genres: []
-ListenInSec: 340
+ListenInSec: 351
 Marks: []
 NumberInAlbum: 0
 related: []

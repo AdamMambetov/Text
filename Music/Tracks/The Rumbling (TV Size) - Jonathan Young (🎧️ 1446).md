@@ -5,14 +5,17 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[The Rumbling (TV Size) - SiM (🎧️ 1432)]]"
 Creators:
   - "[[Jonathan Young (🎙️ 340)]]"
-ListenInSec: 190
-NumberInAlbum: 1
+Genres: []
+ListenInSec: 193
+Marks: []
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Jonathan Young, RichaadEB & Tre Watson - The Rumbling (TV Size).mp3]]"
+sources: []
 ---
 
 # Jonathan Young, RichaadEB & Tre Watson - The Rumbling (TV Size)

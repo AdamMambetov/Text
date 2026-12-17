@@ -11,7 +11,7 @@ CoverOf: ""
 Creators:
   - "[[Luck Ganriki (🎙️ 4)]]"
   - "[[Kino Nei (🎙️ 17)]]"
-ListenInSec: 694
+ListenInSec: 695
 Marks:
   - "[[OST]]"
 NumberInAlbum: 57

@@ -10,7 +10,7 @@ Album: ""
 CoverOf: "[[Kawaki wo Ameku - Minami (🎧️ 8)]]"
 Creators:
   - "[[Sati Akura (🎙️ 354)]]"
-ListenInSec: 514
+ListenInSec: 764
 NumberInAlbum: 0
 related: []
 source: ""

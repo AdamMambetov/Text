@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Button - PENGUIN RESEARCH (🎧️ 610)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 486
+ListenInSec: 519
 NumberInAlbum: 0
 related: []
 source: ""

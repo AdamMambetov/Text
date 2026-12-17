@@ -8,8 +8,9 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Linked Horizon (🎙️ 728)]]"
-Genres: []
-ListenInSec: 633
+Genres:
+  - "[[Orchestral]]"
+ListenInSec: 1258
 Marks: []
 NumberInAlbum: 0
 related:

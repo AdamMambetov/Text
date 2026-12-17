@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[GALNERYUS (🎙️ 312)]]"
 Genres: []
-ListenInSec: 1510
+ListenInSec: 1535
 Marks: []
 NumberInAlbum: 0
 related: []

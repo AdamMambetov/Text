@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Stereopony (🎙️ 56)]]"
-ListenInSec: 672
+ListenInSec: 764
 Marks:
 NumberInAlbum: 0
 related:

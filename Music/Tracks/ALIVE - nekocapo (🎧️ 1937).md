@@ -9,8 +9,10 @@ CoverOf: "[[ALIVE - dai (🎧️ 943)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 723
-Marks: []
+ListenInSec: 736
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 2
 related: []
 source: https://youtu.be/IK9u2ZlBTAQ?si=tc_YoF4d5omX7W0v

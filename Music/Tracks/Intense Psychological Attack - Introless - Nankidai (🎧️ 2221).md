@@ -9,11 +9,13 @@ Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
   - "[[Nankidai (🎙️ 907)]]"
-ListenInSec: 480
+ListenInSec: 486
 Marks:
   - "[[OST]]"
 NumberInAlbum: 56
-related: []
+related:
+  - "[[Psychological Attack - Nankidai (🎧️ 2235)]]"
+  - "[[Intense Psychological Attack - Nankidai (🎧️ 2222)]]"
 source: ""
 SourceFile: "[[Your Turn To Die OST - 56 Intense Psychological Attack - Introless.ogg]]"
 ---

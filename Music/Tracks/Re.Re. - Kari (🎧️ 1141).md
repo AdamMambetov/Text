@@ -5,14 +5,17 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 2019
 Album: ""
-CoverOf: ""
+CoverOf: "[[Re.Re. - ASIAN KUNG-FU GENERATION (🎧️ 732)]]"
 Creators:
   - "[[Kari (🎙️ 346)]]"
-ListenInSec: 184
+Genres: []
+ListenInSec: 207
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Kari - Re Re.mp3]]"
+sources: []
 ---
 
 # Kari - Re Re

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Three Days Grace (🎙️ 466)]]"
-ListenInSec: 184
+ListenInSec: 199
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Three Days Grace - Time of Dying.mp3]]"

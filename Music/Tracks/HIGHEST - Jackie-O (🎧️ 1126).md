@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[HIGHEST - OxT (🎧️ 587)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 673
+ListenInSec: 736
 NumberInAlbum: 0
 related: []
 source: ""

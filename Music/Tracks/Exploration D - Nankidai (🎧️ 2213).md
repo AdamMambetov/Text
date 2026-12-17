@@ -9,11 +9,17 @@ Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
   - "[[Nankidai (🎙️ 907)]]"
-ListenInSec: 9005
+Genres: []
+ListenInSec: 9062
 Marks:
   - "[[OST]]"
 NumberInAlbum: 45
-related: []
+related:
+  - "[[Exploration A - Nankidai (🎧️ 1364)]]"
+  - "[[Exploration B - Nankidai (🎧️ 1361)]]"
+  - "[[Exploration C - Nankidai (🎧️ 2212)]]"
+  - "[[Exploration E - Nankidai (🎧️ 2214)]]"
 SourceFile: "[[Your Turn To Die OST - 45 Exploration D.ogg]]"
+sources: []
 ---
 

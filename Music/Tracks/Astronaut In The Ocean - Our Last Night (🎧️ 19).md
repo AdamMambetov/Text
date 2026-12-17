@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Our Last Night (🎙️ 490)]]"
-ListenInSec: 182
+ListenInSec: 184
 NumberInAlbum: 0
 related: []
 source: ""

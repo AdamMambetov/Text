@@ -2,7 +2,7 @@
 created: 2026-01-24T13:43:43+03:00
 aliases:
   - "Lana Del Rey"
-ListenInSec: 289
+ListenInSec: 308
 ---
 
 # Lana Del Rey

@@ -9,7 +9,7 @@ Album: ""
 CoverOf: "[[Never Too Late - Three Days Grace (🎧️ 256)]]"
 Creators:
   - "[[RADIO TAPOK (🎙️ 418)]]"
-ListenInSec: 625
+ListenInSec: 833
 NumberInAlbum: 0
 related: []
 source: ""

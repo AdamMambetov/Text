@@ -8,7 +8,7 @@ Album: "[[Classroom of the Elite 2-3 OST (📀 69)]]"
 CoverOf: ""
 Creators:
   - "[[Masaru Yokoyama (🎙️ 995)]]"
-ListenInSec: 180
+ListenInSec: 182
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

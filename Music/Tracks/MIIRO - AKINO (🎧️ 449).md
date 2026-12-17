@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[AKINO (🎙️ 159)]]"
-ListenInSec: 255
+ListenInSec: 507
 NumberInAlbum: 0
 related:
   - "[[MIIRO (TV Size) - AKINO (🎧️ 1424)]]"

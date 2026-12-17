@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Sora Amamiya (🎙️ 814)]]"
 Genres: []
-ListenInSec: 2628
+ListenInSec: 2648
 Marks: []
 NumberInAlbum: 0
 related:

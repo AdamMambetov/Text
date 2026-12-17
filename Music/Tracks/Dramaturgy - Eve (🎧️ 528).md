@@ -10,7 +10,7 @@ Creators:
   - "[[Eve (🎙️ 34)]]"
 Genres:
   - "[[Pop rock]]"
-ListenInSec: 557
+ListenInSec: 600
 Marks:
   - "[[Indie]]"
 NumberInAlbum: 0

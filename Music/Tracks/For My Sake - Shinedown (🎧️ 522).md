@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Shinedown (🎙️ 627)]]"
-ListenInSec: 228
+ListenInSec: 240
 NumberInAlbum: 0
 related: []
 source: ""

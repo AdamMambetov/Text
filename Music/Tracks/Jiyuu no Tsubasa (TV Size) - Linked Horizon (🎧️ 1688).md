@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Linked Horizon (🎙️ 728)]]"
 Genres: []
-ListenInSec: 1346
+ListenInSec: 1349
 Marks: []
 NumberInAlbum: 0
 related:

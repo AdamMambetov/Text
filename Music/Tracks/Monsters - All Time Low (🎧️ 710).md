@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[All Time Low (🎙️ 168)]]"
   - "[[blackbear (🎙️ 222)]]"
-ListenInSec: 174
+ListenInSec: 176
 NumberInAlbum: 0
 related: []
 source: ""

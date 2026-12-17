@@ -9,13 +9,16 @@ Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
   - "[[Nankidai (🎙️ 907)]]"
-ListenInSec: 629
+Genres: []
+ListenInSec: 642
 Marks:
   - "[[OST]]"
 NumberInAlbum: 17
-related: []
+related:
+  - "[[Don't Be Daunted B - Nankidai (🎧️ 1895)]]"
 source: ""
 SourceFile: "[[Your Turn To Die OST - 17 Don't Be Daunted A.ogg]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

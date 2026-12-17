@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[The Score (🎙️ 460)]]"
-ListenInSec: 474
+ListenInSec: 724
 NumberInAlbum: 0
 related: []
 source: ""

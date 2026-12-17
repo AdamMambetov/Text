@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[The Blasting Company (🎙️ 915)]]"
   - "[[Jack Jones (🎙️ 916)]]"
-ListenInSec: 180
+ListenInSec: 182
 NumberInAlbum: 0
 related: []
 source: ""

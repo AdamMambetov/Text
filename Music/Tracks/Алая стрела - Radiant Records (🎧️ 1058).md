@@ -15,8 +15,9 @@ Creators:
   - "[[Felya (🎙️ 58)]]"
   - "[[Lord_D (🎙️ 62)]]"
   - "[[Misato (🎙️ 63)]]"
-Genres: []
-ListenInSec: 816
+Genres:
+  - "[[Orchestral]]"
+ListenInSec: 914
 Marks: []
 NumberInAlbum: 11
 related: []

@@ -9,8 +9,10 @@ CoverOf: "[[New Page (TV Size) - INTERSECTION (🎧️ 2422)]]"
 Creators:
   - "[[Leon Alex (🎙️ 358)]]"
 Genres: []
-ListenInSec: 213
-Marks: []
+ListenInSec: 270
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 0
 related: []
 source: ""

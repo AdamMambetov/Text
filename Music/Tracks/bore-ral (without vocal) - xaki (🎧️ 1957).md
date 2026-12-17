@@ -8,11 +8,15 @@ Album: "[[Akoustika VI (📀 62)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 8643
+Genres: []
+ListenInSec: 8683
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 7
 related:
   - "[[bore-ral - xaki (🎧️ 972)]]"
 source: https://youtu.be/iVaugOCzl2I?si=bn9k4-cpD9aqbFkg
 SourceFile: "[[xaki - bore-ral (without vocal).mp3]]"
+sources: []
 ---
 

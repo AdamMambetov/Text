@@ -4,12 +4,12 @@ aliases:
   - "Не умрем"
 Cover: "[[PANHEADS BAND - Не умрем.jpg]]"
 Year: 2021
-Album: "[[Не умрем]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[PanHeads Band (🎙️ 406)]]"
-ListenInSec: 305
-NumberInAlbum: 1
+ListenInSec: 308
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[PANHEADS BAND - Не умрем.mp3]]"

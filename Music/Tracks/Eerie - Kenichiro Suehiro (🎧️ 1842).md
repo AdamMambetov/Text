@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Kenichiro Suehiro (🎙️ 746)]]"
-ListenInSec: 334
+ListenInSec: 336
 Marks:
   - "[[Anime]]"
   - "[[Film]]"

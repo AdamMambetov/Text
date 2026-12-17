@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Hot Hot Heat (🎙️ 845)]]"
-ListenInSec: 336
+ListenInSec: 501
 NumberInAlbum: 0
 related: []
 source: ""

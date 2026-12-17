@@ -15,7 +15,7 @@ tracklist:
   - "[[Chandelier - King - Cranky (🎧️ 1260)]]"
   - "[[Cross Time!! - Brandy (🎧️ 1259)]]"
   - "[[Alien Alien (Nhato Remix) - NayutalieN (🎧️ 1148)]]"
-  - "[[Just Awake (TV Size) - Fear and Loathing in Las Vegas (🎧️ 1096)]]"
+  - "[[Just Awake (TV Size) - Fear, and Loathing in Las Vegas (🎧️ 1096)]]"
   - "[[Violet Perfume - SHK (🎧️ 1087)]]"
   - "[[snooze - wotaku (🎧️ 1064)]]"
   - "[[HIKARI (TV Size) - ViViD (🎧️ 1063)]]"

@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Kosaka Riyu (🎙️ 699)]]"
 Genres: []
-ListenInSec: 2269
+ListenInSec: 2341
 Marks: []
 NumberInAlbum: 0
 related:

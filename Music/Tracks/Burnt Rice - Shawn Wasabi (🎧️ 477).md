@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Shawn Wasabi (🎙️ 608)]]"
   - "[[YUNG GEMMY (🎙️ 609)]]"
-ListenInSec: 169
+ListenInSec: 244
 NumberInAlbum: 0
 related: []
 source: ""

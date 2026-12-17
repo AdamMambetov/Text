@@ -9,7 +9,7 @@ CoverOf: "[[Perfect World (TV Size) - ROCKY CHACK (🎧️ 2385)]]"
 Creators:
   - "[[Reanimedia (🎙️ 1105)]]"
 Genres: []
-ListenInSec: 2478
+ListenInSec: 2658
 Marks: []
 NumberInAlbum: 0
 related: []

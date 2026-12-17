@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[The Blasting Company (🎙️ 915)]]"
   - "[[Janet Klein (🎙️ 924)]]"
-ListenInSec: 294
+ListenInSec: 298
 NumberInAlbum: 0
 related: []
 source: ""

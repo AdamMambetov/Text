@@ -10,7 +10,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Onsa Media (🎙️ 399)]]"
-ListenInSec: 269
+ListenInSec: 271
 Marks:
   - "[[Anime]]"
   - "[[Cover]]"

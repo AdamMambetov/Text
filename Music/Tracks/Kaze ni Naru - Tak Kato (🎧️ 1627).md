@@ -8,11 +8,15 @@ Album: ""
 CoverOf: "[[Kaze Ni Naru - Ayano Tsuji (🎧️ 815)]]"
 Creators:
   - "[[Tak Kato (🎙️ 662)]]"
-ListenInSec: 531
+Genres: []
+ListenInSec: 560
+Marks:
+  - "[[Solo instrument]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Tak Kato - Kaze Ni Naru.mp3]]"
+sources: []
 ---
 
 # Tak Kato - Kaze Ni Naru

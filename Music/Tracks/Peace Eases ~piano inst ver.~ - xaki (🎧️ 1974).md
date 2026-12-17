@@ -8,11 +8,19 @@ Album: "[[Akoustika XII (📀 68)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 463
+Genres: []
+ListenInSec: 497
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 4
-related: []
+related:
+  - "[[peace-eases - xaki (🎧️ 1946)]]"
+  - "[[Peace Eases ~guitar vocal ver.~ - xaki (🎧️ 1968)]]"
+  - "[[Peace Eases ~guitar ver.~ - xaki (🎧️ 1969)]]"
 source: https://youtu.be/aS8xhzeJ-XA?si=jrj2S0tV1dTinp0X
 SourceFile: "[[xaki - Peace Eases ~piano inst ver.~.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

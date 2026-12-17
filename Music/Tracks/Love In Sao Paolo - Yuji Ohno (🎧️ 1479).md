@@ -10,7 +10,7 @@ Creators:
   - "[[Yuji Ohno (🎙️ 725)]]"
 Genres:
   - "[[Jazz]]"
-ListenInSec: 1223
+ListenInSec: 1438
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

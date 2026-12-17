@@ -8,11 +8,12 @@ Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
   - "[[Nankidai (🎙️ 907)]]"
-ListenInSec: 166
+ListenInSec: 248
 Marks:
   - "[[OST]]"
 NumberInAlbum: 49
-related: []
+related:
+  - "[[Rythme Cardiogram - Nankidai (🎧️ 2240)]]"
 source: ""
 SourceFile: "[[Your Turn To Die OST - 49 Dance.ogg]]"
 ---

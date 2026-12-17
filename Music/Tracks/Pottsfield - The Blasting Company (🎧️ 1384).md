@@ -12,7 +12,7 @@ Creators:
   - "[[Justin Rubenstein (🎙️ 918)]]"
   - "[[J.R. Kaufman (🎙️ 919)]]"
   - "[[Brandon Armstrong (🎙️ 920)]]"
-ListenInSec: 193
+ListenInSec: 200
 NumberInAlbum: 0
 related: []
 source: ""

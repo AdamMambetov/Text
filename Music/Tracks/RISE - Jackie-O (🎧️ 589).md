@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[RISE - MADKID (🎧️ 2088)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 467
+ListenInSec: 716
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Jackie-O - RISE.mp3]]"

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Silhouette - KANA-BOON (🎧️ 140)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 483
+ListenInSec: 547
 NumberInAlbum: 0
 related: []
 source: ""

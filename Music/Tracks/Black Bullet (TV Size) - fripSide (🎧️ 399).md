@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[fripSide (🎙️ 561)]]"
 Genres: []
-ListenInSec: 1430
+ListenInSec: 1520
 Marks: []
 NumberInAlbum: 0
 related:

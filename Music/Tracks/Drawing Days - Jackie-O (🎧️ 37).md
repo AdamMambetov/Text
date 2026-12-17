@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Drawing Days - SPLAY (🎧️ 1977)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 825
+ListenInSec: 912
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Jackie-O - Drawing Days.mp3]]"

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[BLUE ENCOUNT (🎙️ 862)]]"
-ListenInSec: 307
+ListenInSec: 396
 Marks:
 NumberInAlbum: 0
 related: []

@@ -8,11 +8,15 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Lindsey Stirling (🎙️ 509)]]"
-ListenInSec: 203
+Genres: []
+ListenInSec: 364
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Lindsey Stirling - Roundtable Rival.mp3]]"
+sources: []
 ---
 
 # Lindsey Stirling - Roundtable Rival

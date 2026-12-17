@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Sum 41 (🎙️ 444)]]"
-ListenInSec: 175
+ListenInSec: 177
 NumberInAlbum: 0
 related: []
 source: ""

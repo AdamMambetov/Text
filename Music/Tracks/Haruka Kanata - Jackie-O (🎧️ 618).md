@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Haruka Kanata - ASIAN KUNG-FU GENERATION (🎧️ 640)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 278
+ListenInSec: 343
 NumberInAlbum: 0
 related: []
 source: ""

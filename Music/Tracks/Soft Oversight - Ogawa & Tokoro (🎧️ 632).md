@@ -8,7 +8,7 @@ Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
   - "[[Ogawa & Tokoro (🎙️ 691)]]"
-ListenInSec: 506
+ListenInSec: 619
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

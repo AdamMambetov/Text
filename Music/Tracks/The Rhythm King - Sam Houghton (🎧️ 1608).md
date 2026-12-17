@@ -10,10 +10,11 @@ Creators:
   - "[[Sam Houghton (🎙️ 671)]]"
   - "[[Joe Collinson (🎙️ 672)]]"
 Genres: []
-ListenInSec: 7827
+ListenInSec: 7846
 Marks:
   - "[[Game]]"
   - "[[OST]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 2
 related: []
 SourceFile: "[[BPM OST - 03 The Rhythm King.mp3]]"

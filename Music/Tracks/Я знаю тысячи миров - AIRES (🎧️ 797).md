@@ -4,12 +4,12 @@ aliases:
   - "Я знаю тысячи миров"
 Cover: "[[AIRES - Цена войны.jpg]]"
 Year: 2017
-Album: "[[Цена войны]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[AIRES (🎙️ 149)]]"
-ListenInSec: 244
-NumberInAlbum: 7
+ListenInSec: 254
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[AIRES - Я знаю тысячи миров.mp3]]"

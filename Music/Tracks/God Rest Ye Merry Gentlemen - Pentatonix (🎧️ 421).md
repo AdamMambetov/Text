@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Pentatonix (🎙️ 570)]]"
-ListenInSec: 298
+ListenInSec: 447
 NumberInAlbum: 0
 related: []
 source:

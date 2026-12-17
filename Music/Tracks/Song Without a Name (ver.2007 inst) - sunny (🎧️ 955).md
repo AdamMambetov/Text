@@ -12,7 +12,7 @@ Creators:
   - "[[xaki (🎙️ 12)]]"
   - "[[cap (🎙️ 19)]]"
   - "[[pyon (🎙️ 20)]]"
-ListenInSec: 644
+ListenInSec: 647
 Marks:
   - "[[OST]]"
 NumberInAlbum: 170

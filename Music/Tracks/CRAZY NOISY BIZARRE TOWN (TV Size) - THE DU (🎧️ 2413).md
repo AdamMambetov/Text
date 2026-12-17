@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[THE DU (🎙️ 1118)]]"
 Genres: []
-ListenInSec: 924
+ListenInSec: 1078
 Marks: []
 NumberInAlbum: 0
 related:

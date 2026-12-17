@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Nana Kitade (🎙️ 816)]]"
 Genres: []
-ListenInSec: 2065
+ListenInSec: 2318
 Marks: []
 NumberInAlbum: 0
 related:

@@ -9,7 +9,7 @@ Album: "[[Jackbox Party Pack 7 OST (📀 73)]]"
 CoverOf: ""
 Creators:
   - "[[Andy Poland (🎙️ 182)]]"
-ListenInSec: 608
+ListenInSec: 685
 Marks:
   - "[[OST]]"
 NumberInAlbum: 28

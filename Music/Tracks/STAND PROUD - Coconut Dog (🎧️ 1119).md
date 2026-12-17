@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[STAND PROUD - JIN (🎧️ 2411)]]"
 Creators:
   - "[[Coconut Dog (🎙️ 435)]]"
-ListenInSec: 508
+ListenInSec: 517
 NumberInAlbum: 0
 related: []
 source: ""

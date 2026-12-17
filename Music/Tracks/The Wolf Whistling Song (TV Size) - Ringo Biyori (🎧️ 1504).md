@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Ringo Biyori (🎙️ 733)]]"
 Genres: []
-ListenInSec: 517
+ListenInSec: 613
 Marks: []
 NumberInAlbum: 0
 related:

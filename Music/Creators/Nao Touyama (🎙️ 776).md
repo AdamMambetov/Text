@@ -2,7 +2,7 @@
 created: 2026-07-11T11:12:28+03:00
 aliases:
   - "Nao Touyama"
-ListenInSec: 957
+ListenInSec: 969
 ---
 
 # Nao Touyama

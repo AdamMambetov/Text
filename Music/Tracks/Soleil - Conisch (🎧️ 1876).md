@@ -8,13 +8,18 @@ Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
   - "[[Conisch (🎙️ 693)]]"
-ListenInSec: 241
+Genres: []
+ListenInSec: 400
 Marks:
   - "[[OST]]"
+  - "[[Anime]]"
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 20
 related: []
 source: ""
 SourceFile: "[[Sonny Boy OST - Soleil.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

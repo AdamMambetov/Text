@@ -8,11 +8,16 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 381
+Genres: []
+ListenInSec: 473
+Marks:
+  - "[[Anime]]"
+  - "[[Cover]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Jackie-O - Shaman King.mp3]]"
+sources: []
 ---
 
 # Jackie-O - Shaman King

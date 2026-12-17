@@ -10,7 +10,7 @@ Creators:
   - "[[Fairouz Ai (🎙️ 603)]]"
   - "[[Ishikawa Kaito (🎙️ 604)]]"
 Genres: []
-ListenInSec: 3060
+ListenInSec: 3148
 Marks: []
 NumberInAlbum: 0
 related:

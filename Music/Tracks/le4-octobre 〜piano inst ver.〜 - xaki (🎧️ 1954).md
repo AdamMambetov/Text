@@ -9,11 +9,17 @@ Album: "[[Akoustika VI (📀 62)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 505
+Genres: []
+ListenInSec: 579
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 2
-related: []
+related:
+  - "[[le4-octobre - xaki (🎧️ 958)]]"
 source: https://youtu.be/aRRaH7yjq0I?si=kuaG0Mhpd5-dNCKX
 SourceFile: "[[xaki - le4-octobre ~piano inst ver.~.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

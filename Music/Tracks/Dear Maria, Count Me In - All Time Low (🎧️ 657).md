@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[All Time Low (🎙️ 168)]]"
-ListenInSec: 543
+ListenInSec: 725
 NumberInAlbum: 0
 related: []
 source: ""

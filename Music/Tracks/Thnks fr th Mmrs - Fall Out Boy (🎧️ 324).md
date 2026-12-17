@@ -4,14 +4,14 @@ aliases:
   - "Thnks fr th Mmrs"
 Cover: "[[Fall Out Boy - Greatest Hits. Believers Never Die.jpg]]"
 Year: 2007
-Album: "[[Infinity on High [2007] {Fall Out Boy}]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Fall Out Boy (🎙️ 303)]]"
 Genres:
   - "[[Pop rock]]"
-ListenInSec: 205
-NumberInAlbum: 7
+ListenInSec: 214
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Fall Out Boy - Thnks fr th Mmrs.mp3]]"

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Imagine Dragons (🎙️ 331)]]"
-ListenInSec: 347
+ListenInSec: 522
 NumberInAlbum: 0
 related: []
 source: ""

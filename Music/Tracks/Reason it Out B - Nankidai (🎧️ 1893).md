@@ -9,11 +9,12 @@ Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
   - "[[Nankidai (🎙️ 907)]]"
-ListenInSec: 551
+ListenInSec: 552
 Marks:
   - "[[OST]]"
 NumberInAlbum: 16
-related: []
+related:
+  - "[[Reason it Out A - Nankidai (🎧️ 1892)]]"
 source: ""
 SourceFile: "[[Your Turn To Die OST - 16 Reason it Out B.ogg]]"
 ---

@@ -14,11 +14,15 @@ Creators:
   - "[[Natsumi Machida (🎙️ 1004)]]"
   - "[[Masakazu Kurihara (🎙️ 999)]]"
   - "[[Naoki Kudo (🎙️ 1000)]]"
-ListenInSec: 340
+Genres: []
+ListenInSec: 357
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 3
 related: []
 source: https://youtu.be/hQlNoyivx0I?si=iqY8F1vevHmyKHaV
 SourceFile: "[[String quartet DEQUAR - Dance of the Moon Rabbits.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

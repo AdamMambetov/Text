@@ -8,7 +8,7 @@ Album: "[[Naruto OST 1 (📀 15)]]"
 CoverOf: ""
 Creators:
   - "[[Toshio Masuda (🎙️ 556)]]"
-ListenInSec: 168
+ListenInSec: 182
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

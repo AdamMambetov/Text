@@ -3,14 +3,14 @@ created: 2024-10-31T16:37:50+03:00
 aliases:
   - "Monster"
   - "Монстр"
-Status: complete
+Status: watch
 Type: anime
 Rating:
   - "[[®️18|R+]]"
   - "[[®️18|18+]]"
 Cover: "[[monster_anime_cover.jpg]]"
 Year: 2004
-Episode: 74
+Episode: 23
 Views: 1
 tags:
   - "❤"

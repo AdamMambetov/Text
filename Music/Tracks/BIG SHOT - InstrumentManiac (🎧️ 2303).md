@@ -10,9 +10,10 @@ CoverOf: ""
 Creators:
   - "[[InstrumentManiac (🎙️ 775)]]"
 Genres: []
-ListenInSec: 1367
+ListenInSec: 1391
 Marks:
   - "[[Cover]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/phuesHf8Mzs?si=bRvLZsEhSIcVzZsN

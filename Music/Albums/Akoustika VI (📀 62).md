@@ -12,7 +12,7 @@ tracklist:
   - "[[le4-octobre 〜piano inst ver.〜 - xaki (🎧️ 1954)]]"
   - "Intellectual Rapist 〜piano vocal ver.〜"
   - "[[axelle-ratio 〜guitar inst ver.〜 - xaki (🎧️ 1955)]]"
-  - "[[en-counse 〜guitar vocal ver.〜 (without vocal) - xaki (🎧️ 1956)]]"
+  - "[[en-counse ~guitar ver.~ - xaki (🎧️ 1956)]]"
   - "Intellectual Rapist 〜piano vocal ver.〜[without vocal]"
   - "[[bore-ral (without vocal) - xaki (🎧️ 1957)]]"
 ---

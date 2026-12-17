@@ -9,7 +9,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Sayuri (🎙️ 14)]]"
-ListenInSec: 1367
+ListenInSec: 1369
 Marks:
   - "[[OST]]"
 NumberInAlbum: 154

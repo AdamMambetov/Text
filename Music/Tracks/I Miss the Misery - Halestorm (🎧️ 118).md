@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Halestorm (🎙️ 504)]]"
-ListenInSec: 191
+ListenInSec: 193
 NumberInAlbum: 0
 related: []
 source: ""

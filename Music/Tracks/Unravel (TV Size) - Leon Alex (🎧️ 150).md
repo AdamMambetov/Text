@@ -8,11 +8,16 @@ Album: ""
 CoverOf: "[[Unravel (TV Size) - TK from Ling tosite sigure (🎧️ 1081)]]"
 Creators:
   - "[[Leon Alex (🎙️ 358)]]"
-ListenInSec: 197
+Genres: []
+ListenInSec: 270
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Leon Alex - Unravel.mp3]]"
+sources: []
 ---
 
 # Leon Alex - Unravel

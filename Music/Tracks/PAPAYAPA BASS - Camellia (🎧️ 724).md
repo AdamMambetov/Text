@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Camellia (🎙️ 53)]]"
   - "[[Nanahira (🎙️ 245)]]"
-ListenInSec: 308
+ListenInSec: 610
 NumberInAlbum: 0
 related: []
 source: ""

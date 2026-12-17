@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Fitz and The Tantrums (🎙️ 632)]]"
-ListenInSec: 140
+ListenInSec: 193
 NumberInAlbum: 0
 related: []
 source: ""

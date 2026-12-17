@@ -9,11 +9,18 @@ Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
   - "[[Nankidai (🎙️ 907)]]"
-ListenInSec: 133
+ListenInSec: 167
 Marks:
   - "[[OST]]"
 NumberInAlbum: 48
-related: []
+related:
+  - "[[Cardiogram Prelude - Nankidai (🎧️ 1888)]]"
+  - "[[Cardiogram Peak - Nankidai (🎧️ 1889)]]"
+  - "[[Cardiogram Third Peak - Nankidai (🎧️ 2205)]]"
+  - "[[Cardiogram Intense - Nankidai (🎧️ 1890)]]"
+  - "[[Cardiogram Second Peak - Nankidai (🎧️ 2204)]]"
+  - "[[Cardiogram Rise - Nankidai (🎧️ 2203)]]"
+  - "[[Rythme Cardiogram - Nankidai (🎧️ 2240)]]"
 source: ""
 SourceFile: "[[Your Turn To Die OST - 48 Cardiogram Climax.ogg]]"
 ---

@@ -9,13 +9,16 @@ Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
   - "[[Nankidai (🎙️ 907)]]"
-ListenInSec: 163
+Genres: []
+ListenInSec: 184
 Marks:
   - "[[OST]]"
 NumberInAlbum: 19
-related: []
+related:
+  - "[[Not So, Sou B - Nankidai (🎧️ 1897)]]"
 source: ""
 SourceFile: "[[Your Turn To Die OST - 19 Not So, Sou A.ogg]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

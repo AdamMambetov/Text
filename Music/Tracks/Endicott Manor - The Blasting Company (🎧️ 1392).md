@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[The Blasting Company (🎙️ 915)]]"
-ListenInSec: 180
+ListenInSec: 186
 NumberInAlbum: 0
 related: []
 source: ""

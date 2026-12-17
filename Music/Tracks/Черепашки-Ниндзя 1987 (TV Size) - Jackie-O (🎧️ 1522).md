@@ -1,14 +1,14 @@
 ---
 created: 2025-01-08T18:26:14+03:00
 aliases:
-  - "Черепашки-Ниндзя 1987"
+  - "Черепашки-Ниндзя 1987 (TV Size)"
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
 CoverOf: ""
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 290
+ListenInSec: 351
 Marks:
   - "[[Cartoon]]"
   - "[[Cover]]"

@@ -8,7 +8,8 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Chamillionaire (🎙️ 251)]]"
-ListenInSec: 379
+  - "[[Krayzie Bone (🎙️ 1121)]]"
+ListenInSec: 605
 NumberInAlbum: 0
 related: []
 source: ""

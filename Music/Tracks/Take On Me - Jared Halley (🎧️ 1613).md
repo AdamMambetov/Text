@@ -5,14 +5,17 @@ aliases:
 Cover: "[[_No Album Art.jpg]]"
 Year: 0
 Album: ""
-CoverOf: ""
+CoverOf: "[[Take On Me - a-ha (🎧️ 1142)]]"
 Creators:
   - "[[Jared Halley (🎙️ 947)]]"
-ListenInSec: 500
+Genres: []
+ListenInSec: 510
+Marks: []
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Jared Halley - Take On Me.mp3]]"
+sources: []
 ---
 
 # Jared Halley - Take On Me

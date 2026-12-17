@@ -11,7 +11,7 @@ Creators:
   - "[[xaki (🎙️ 12)]]"
   - "[[amiry (🎙️ 1071)]]"
   - "[[IZNA (🎙️ 1072)]]"
-ListenInSec: 714
+ListenInSec: 763
 Marks:
   - "[[OST]]"
 NumberInAlbum: 195

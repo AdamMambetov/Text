@@ -13,16 +13,19 @@ Creators:
   - "[[sunny (🎙️ 18)]]"
   - "[[cap (🎙️ 19)]]"
   - "[[pyon (🎙️ 20)]]"
-ListenInSec: 1014
+Genres: []
+ListenInSec: 1037
 Marks:
   - "[[OST]]"
-NumberInAlbum: 146
+  - "[[Instrumental]]"
+NumberInAlbum: 180
 related:
+  - "[[The End Of The World ~piano inst ver.~ - xaki (🎧️ 1939)]]"
   - "[[The End Of The World ~guitar vocal ver.~ - xaki (🎧️ 1943)]]"
   - "[[The End Of The World (without vocal) - xaki (🎧️ 1944)]]"
-  - "[[The End Of The World ~piano inst ver.~ - xaki (🎧️ 1939)]]"
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 180 The End Of The World.ogg]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

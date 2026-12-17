@@ -9,7 +9,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[SB YUNE (🎙️ 27)]]"
-ListenInSec: 1021
+ListenInSec: 1025
 Marks:
   - "[[OST]]"
 NumberInAlbum: 101

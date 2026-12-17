@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Lilium - Kumiko Noma (🎧️ 774)]]"
 Creators:
   - "[[Nerissa Ravencroft (🎙️ 650)]]"
-ListenInSec: 993
+ListenInSec: 1250
 NumberInAlbum: 0
 related: []
 source: ""

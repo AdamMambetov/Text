@@ -8,7 +8,7 @@ Album: "[[The Sacrament of Sin (📀 39)]]"
 CoverOf: ""
 Creators:
   - "[[Powerwolf (🎙️ 415)]]"
-ListenInSec: 4492
+ListenInSec: 4741
 NumberInAlbum: 3
 related: []
 SourceFile: "[[Powerwolf - Killers with the Cross.mp3]]"

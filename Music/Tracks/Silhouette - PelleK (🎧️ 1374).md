@@ -9,7 +9,7 @@ CoverOf: "[[Silhouette - KANA-BOON (🎧️ 140)]]"
 Creators:
   - "[[PelleK (🎙️ 709)]]"
   - "[[Raon Lee (🎙️ 710)]]"
-ListenInSec: 458
+ListenInSec: 485
 NumberInAlbum: 0
 related: []
 source: ""

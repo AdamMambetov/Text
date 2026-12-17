@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[STANCE PUNKS (🎙️ 442)]]"
 Genres: []
-ListenInSec: 1672
+ListenInSec: 1675
 Marks: []
 NumberInAlbum: 0
 related: []

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Audio Bullys (🎙️ 196)]]"
-ListenInSec: 217
+ListenInSec: 242
 Marks:
   - "[[OST]]"
   - "[[Series]]"

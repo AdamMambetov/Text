@@ -4,12 +4,12 @@ aliases:
   - "Whatever It Takes"
 Cover: "[[Imagine Dragons - Evolve.jpg]]"
 Year: 2017
-Album: "[[Evolve [2017] {Imagine Dragons}]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Imagine Dragons (🎙️ 331)]]"
-ListenInSec: 398
-NumberInAlbum: 2
+ListenInSec: 602
+NumberInAlbum: 0
 related: []
 SourceFile: "[[Imagine Dragons - Whatever It Takes.mp3]]"
 ---

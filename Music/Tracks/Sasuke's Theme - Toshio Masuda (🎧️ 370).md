@@ -8,7 +8,7 @@ Album: "[[Naruto OST 2 (📀 16)]]"
 CoverOf: ""
 Creators:
   - "[[Toshio Masuda (🎙️ 556)]]"
-ListenInSec: 660
+ListenInSec: 882
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[David Sylvian (🎙️ 1114)]]"
 Genres: []
-ListenInSec: 802
+ListenInSec: 942
 Marks: []
 NumberInAlbum: 0
 related:

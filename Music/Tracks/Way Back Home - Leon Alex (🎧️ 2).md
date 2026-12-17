@@ -8,11 +8,16 @@ Album: ""
 CoverOf: "[[Way Back Home - Shaun (🎧️ 225)]]"
 Creators:
   - "[[Leon Alex (🎙️ 358)]]"
-ListenInSec: 1223
+Genres: []
+ListenInSec: 1244
+Marks:
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/dgMzfkLTGnI?si=Oh9qFYpyMcfap-hZ
 SourceFile: "[[Leon Alex - Way Back Home.mp3]]"
+sources: []
 ---
 
 # Leon Alex - Way Back Home

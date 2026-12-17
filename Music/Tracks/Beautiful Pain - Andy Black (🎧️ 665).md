@@ -4,12 +4,12 @@ aliases:
   - "Beautiful Pain"
 Cover: "[[Andy Black - The Shadow Side.jpg]]"
 Year: 2016
-Album: "[[The Shadow Side]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Andy Black (🎙️ 181)]]"
-ListenInSec: 178
-NumberInAlbum: 6
+ListenInSec: 212
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Andy Black - Beautiful Pain.mp3]]"

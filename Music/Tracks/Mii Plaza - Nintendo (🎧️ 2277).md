@@ -8,7 +8,7 @@ Album: "[[Wii Music Collection (📀 88)]]"
 CoverOf: ""
 Creators:
   - "[[Nintendo (🎙️ 1095)]]"
-ListenInSec: 183
+ListenInSec: 269
 NumberInAlbum: 4
 related: []
 source: ""

@@ -10,7 +10,7 @@ Creators:
   - "[[K.A.Z (🎙️ 951)]]"
   - "[[Yuji Ueda (🎙️ 952)]]"
 Genres: []
-ListenInSec: 121
+ListenInSec: 164
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

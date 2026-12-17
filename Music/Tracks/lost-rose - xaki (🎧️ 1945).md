@@ -8,11 +8,15 @@ Album: "[[Akoustika II (📀 58)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 1245
+Genres: []
+ListenInSec: 1284
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 7
 related: []
 source: https://youtu.be/TYX_L63fCAw?si=g9Jz6XiY23944uIX
 SourceFile: "[[xaki - lost-rose.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

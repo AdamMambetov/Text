@@ -9,8 +9,10 @@ CoverOf: "[[Worldend - dai (🎧️ 987)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 717
-Marks: []
+ListenInSec: 731
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 3
 related: []
 source: https://youtu.be/3Le_73NkACI?si=yBK1O7X6_wjgK9LL

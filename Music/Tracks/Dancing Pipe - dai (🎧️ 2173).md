@@ -10,7 +10,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[dai (🎙️ 3)]]"
-ListenInSec: 988
+ListenInSec: 989
 Marks:
   - "[[OST]]"
 NumberInAlbum: 68

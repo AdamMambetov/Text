@@ -2,7 +2,7 @@
 created: 2026-08-19T15:07:43+03:00
 aliases:
   - "Chris Isaak"
-ListenInSec: 272
+ListenInSec: 348
 ---
 
 # Chris Isaak

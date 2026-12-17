@@ -9,7 +9,7 @@ CoverOf: "[[Mitsu no Yoake (TV Size) - Arai Akino (🎧️ 2387)]]"
 Creators:
   - "[[Reanimedia (🎙️ 1105)]]"
 Genres: []
-ListenInSec: 2436
+ListenInSec: 2526
 Marks: []
 NumberInAlbum: 0
 related: []

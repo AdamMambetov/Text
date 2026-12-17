@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Kaen (🎙️ 685)]]"
 Genres: []
-ListenInSec: 1934
+ListenInSec: 2023
 Marks: []
 NumberInAlbum: 0
 related: []

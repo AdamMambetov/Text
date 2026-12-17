@@ -9,7 +9,7 @@ CoverOf: "[[Inferno - Mrs. GREEN APPLE (🎧️ 166)]]"
 Creators:
   - "[[Onsa Media (🎙️ 399)]]"
   - "[[Kabuto (🎙️ 648)]]"
-ListenInSec: 227
+ListenInSec: 234
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/A9iPw3-qor4?si=7W0dS--PdLUCqIev

@@ -14,11 +14,15 @@ Creators:
   - "[[Natsumi Machida (🎙️ 1004)]]"
   - "[[Masakazu Kurihara (🎙️ 999)]]"
   - "[[Naoki Kudo (🎙️ 1000)]]"
-ListenInSec: 327
+Genres: []
+ListenInSec: 335
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 5
 related: []
 source: https://youtu.be/4o2ldUgeftE?si=t1g5V6ufjSFak1yu
 SourceFile: "[[String quartet DEQUAR - Organ short 600 million in C minor.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

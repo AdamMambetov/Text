@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Hanasaka Yui (🎙️ 560)]]"
-ListenInSec: 175
+ListenInSec: 210
 NumberInAlbum: 0
 related: []
 source:

@@ -9,14 +9,17 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 2085
+Genres: []
+ListenInSec: 2099
 Marks:
   - "[[OST]]"
-NumberInAlbum: 138
+  - "[[Instrumental]]"
+NumberInAlbum: 171
 related:
   - "[[lie-alaia (piano remaster) - xaki (🎧️ 1941)]]"
 source: ""
 SourceFile: "[[Umineko no Naku Koro ni OST - 171 Путальница-ложь.ogg]]"
+sources: []
 ---
 
 # Umineko no Naku Koro ni OST - 171 Путальница-ложь

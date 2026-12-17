@@ -9,8 +9,10 @@ CoverOf: "[[In the Sun - dai (🎧️ 1026)]]"
 Creators:
   - "[[nekocapo (🎙️ 1005)]]"
 Genres: []
-ListenInSec: 682
-Marks: []
+ListenInSec: 712
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 2
 related: []
 source: https://youtu.be/g-csAaGNFTM?si=1i8zOK0L_k858not

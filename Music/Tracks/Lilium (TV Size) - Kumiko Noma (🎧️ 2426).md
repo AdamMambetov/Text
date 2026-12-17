@@ -9,12 +9,12 @@ CoverOf: ""
 Creators:
   - "[[Kumiko Noma (🎙️ 353)]]"
 Genres: []
-ListenInSec: 2014
+ListenInSec: 2192
 Marks: []
 NumberInAlbum: 0
 related:
-  - "[[Lilium - Saint version - Griffin Chorus (🎧️ 1290)]]"
   - "[[Lilium - Kumiko Noma (🎧️ 774)]]"
+  - "[[Lilium - Saint version - Griffin Chorus (🎧️ 1290)]]"
 source: ""
 SourceFile: "[[Kumiko Noma - Lilium (TV Size).opus]]"
 sources:

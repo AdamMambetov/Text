@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Du Hast - Rammstein (🎧️ 1566)]]"
 Creators:
   - "[[RADIO TAPOK (🎙️ 418)]]"
-ListenInSec: 420
+ListenInSec: 460
 NumberInAlbum: 0
 related: []
 source: ""

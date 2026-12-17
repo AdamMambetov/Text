@@ -8,11 +8,15 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[InstrumentManiac (🎙️ 775)]]"
-ListenInSec: 1811
+Genres: []
+ListenInSec: 1828
+Marks:
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/qOvPWvJaMuc?si=YiVwbI-NDFb37kLG
 SourceFile: "[[InstrumentManiac - The 111 Instruments Groove.opus]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

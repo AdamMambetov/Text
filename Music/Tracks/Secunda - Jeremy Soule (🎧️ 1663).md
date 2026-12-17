@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Jeremy Soule (🎙️ 913)]]"
-ListenInSec: 376
+ListenInSec: 499
 NumberInAlbum: 0
 related: []
 source: ""

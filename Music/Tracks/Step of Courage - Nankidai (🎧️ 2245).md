@@ -9,7 +9,7 @@ Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
   - "[[Nankidai (🎙️ 907)]]"
-ListenInSec: 303
+ListenInSec: 309
 Marks:
   - "[[OST]]"
 NumberInAlbum: 64

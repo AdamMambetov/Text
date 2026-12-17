@@ -10,7 +10,7 @@ Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
 CoverOf: ""
 Creators:
   - "[[Luck Ganriki (🎙️ 4)]]"
-ListenInSec: 1855
+ListenInSec: 1856
 Marks:
   - "[[OST]]"
 NumberInAlbum: 45

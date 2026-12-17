@@ -8,11 +8,18 @@ Album: "[[Akoustika XII (📀 68)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 508
+Genres: []
+ListenInSec: 549
+Marks:
+  - "[[Solo instrument]]"
 NumberInAlbum: 3
-related: []
+related:
+  - "[[Last Note ~Full piano vocal ver.~ - xaki (🎧️ 1961)]]"
+  - "[[Last Note ~Full piano ver.~ - xaki (🎧️ 1962)]]"
+  - "[[Last Note ~guitar ver.~ - xaki (🎧️ 1975)]]"
 source: https://youtu.be/wH3Ge7ZInYc?si=4uREoNYJGc3RgPkq
 SourceFile: "[[xaki - Last Note ~guitar vocal ver.~.mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

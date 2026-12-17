@@ -9,10 +9,10 @@ Album: "[[Rhythm Tengoku OST (📀 51)]]"
 CoverOf: ""
 Creators:
   - "[[Tsunku (🎙️ 979)]]"
-ListenInSec: 889
+ListenInSec: 977
 Marks:
   - "[[OST]]"
-NumberInAlbum: 0
+NumberInAlbum: 13
 related: []
 source: ""
 SourceFile: "[[Rhythm Tengoku OST - Turbo Tap Trial.mp3]]"

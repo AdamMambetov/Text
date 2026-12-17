@@ -2,6 +2,7 @@
 created: 2024-07-18T15:34:52
 aliases:
   - "Creepin' Towards the Door"
+Cover: "[[Griffinilla - Creepin' Towards the Door.jpg]]"
 Year: 2015
 Creators:
   - "[[Griffinilla (🎙️ 320)]]"

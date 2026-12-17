@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Hollywood Undead (🎙️ 327)]]"
-ListenInSec: 250
+ListenInSec: 256
 NumberInAlbum: 0
 related: []
 source: ""

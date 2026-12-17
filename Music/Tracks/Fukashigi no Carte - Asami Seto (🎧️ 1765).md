@@ -14,7 +14,7 @@ Creators:
   - "[[Yurika Kubo (🎙️ 780)]]"
   - "[[Inori Minase (🎙️ 781)]]"
 Genres: []
-ListenInSec: 651
+ListenInSec: 663
 Marks: []
 NumberInAlbum: 0
 related:

@@ -9,7 +9,7 @@ Album: "[[Jackbox Party Pack 4 OST (📀 71)]]"
 CoverOf: ""
 Creators:
   - "[[Andy Poland (🎙️ 182)]]"
-ListenInSec: 719
+ListenInSec: 809
 Marks:
   - "[[OST]]"
 NumberInAlbum: 50

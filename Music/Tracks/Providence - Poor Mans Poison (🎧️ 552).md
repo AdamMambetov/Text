@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Poor Mans Poison (🎙️ 412)]]"
-ListenInSec: 171
+ListenInSec: 183
 NumberInAlbum: 0
 related: []
 source: ""

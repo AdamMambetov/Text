@@ -9,11 +9,12 @@ Album: "[[Your Turn To Die OST (📀 70)]]"
 CoverOf: ""
 Creators:
   - "[[Nankidai (🎙️ 907)]]"
-ListenInSec: 223
+ListenInSec: 291
 Marks:
   - "[[OST]]"
 NumberInAlbum: 82
-related: []
+related:
+  - "[[Connecting Together A - Nankidai (🎧️ 2206)]]"
 source: ""
 SourceFile: "[[Your Turn To Die OST - 82 Connecting Together B.ogg]]"
 ---

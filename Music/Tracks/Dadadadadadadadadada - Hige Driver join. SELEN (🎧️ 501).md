@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Hige Driver join. SELEN (🎙️ 619)]]"
-ListenInSec: 198
+ListenInSec: 202
 NumberInAlbum: 0
 related: []
 source: https://osu.ppy.sh/beatmapsets/2473608#osu/5421590

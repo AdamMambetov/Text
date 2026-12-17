@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Summertime Sadness - Lana Del Rey (🎧️ 293)]]"
 Creators:
   - "[[MajorVoice (🎙️ 369)]]"
-ListenInSec: 505
+ListenInSec: 528
 NumberInAlbum: 0
 related: []
 source:

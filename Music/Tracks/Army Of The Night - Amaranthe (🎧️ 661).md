@@ -8,8 +8,8 @@ Album: ""
 CoverOf: "[[Army of the Night - Powerwolf (🎧️ 1164)]]"
 Creators:
   - "[[Amaranthe (🎙️ 173)]]"
-ListenInSec: 179
-NumberInAlbum: 21
+ListenInSec: 181
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Amaranthe - Army Of The Night.mp3]]"

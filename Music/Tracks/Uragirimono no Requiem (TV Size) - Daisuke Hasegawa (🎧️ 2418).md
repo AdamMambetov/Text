@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Daisuke Hasegawa (🎙️ 965)]]"
 Genres: []
-ListenInSec: 1087
+ListenInSec: 1180
 Marks: []
 NumberInAlbum: 0
 related:

@@ -8,7 +8,7 @@ Album: "[[Sonny Boy OST (📀 41)]]"
 CoverOf: ""
 Creators:
   - "[[Mid-Air Thief (🎙️ 694)]]"
-ListenInSec: 479
+ListenInSec: 675
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

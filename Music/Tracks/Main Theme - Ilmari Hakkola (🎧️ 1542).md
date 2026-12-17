@@ -8,15 +8,18 @@ Album: "[[Bad Piggies OST (📀 87)]]"
 CoverOf: ""
 Creators:
   - "[[Ilmari Hakkola (🎙️ 937)]]"
-ListenInSec: 1360
+Genres: []
+ListenInSec: 1553
 Marks:
   - "[[Game]]"
   - "[[Meme]]"
   - "[[OST]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 1
 related: []
 source: ""
 SourceFile: "[[Rovio - Bad Piggies.mp3]]"
+sources: []
 ---
 
 # Rovio - Bad Piggies

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Fukashigi no Carte - Asami Seto (🎧️ 1765)]]"
 Creators:
   - "[[Onsa Media (🎙️ 399)]]"
-ListenInSec: 262
+ListenInSec: 500
 NumberInAlbum: 0
 related: []
 source: ""

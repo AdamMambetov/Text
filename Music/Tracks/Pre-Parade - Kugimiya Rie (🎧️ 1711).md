@@ -11,7 +11,7 @@ Creators:
   - "[[Horie Yui (🎙️ 329)]]"
   - "[[Kitamura Eri (🎙️ 330)]]"
 Genres: []
-ListenInSec: 7897
+ListenInSec: 8101
 Marks: []
 NumberInAlbum: 0
 related: []

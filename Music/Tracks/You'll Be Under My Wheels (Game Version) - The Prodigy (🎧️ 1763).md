@@ -8,7 +8,7 @@ Album: "[[Need For Speed Most Wanted OST (📀 52)]]"
 CoverOf: ""
 Creators:
   - "[[The Prodigy (🎙️ 458)]]"
-ListenInSec: 259
+ListenInSec: 496
 NumberInAlbum: 0
 related:
   - "[[You'll Be Under My Wheels - The Prodigy (🎧️ 304)]]"

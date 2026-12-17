@@ -8,13 +8,18 @@ Album: "[[Akoustika (📀 57)]]"
 CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 1089
+Genres: []
+ListenInSec: 1485
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 9
 related:
+  - "[[en-counse ~guitar ver.~ - xaki (🎧️ 1956)]]"
   - "[[en-counse - xaki (🎧️ 2191)]]"
-  - "[[en-counse 〜guitar vocal ver.〜 (without vocal) - xaki (🎧️ 1956)]]"
 source: https://youtu.be/tRsAOvCX75U?si=F3x-h1d0yR5z7kGp
 SourceFile: "[[xaki - en-counse (piano remaster).mp3]]"
+sources: []
 ---
 
 `$=dv.header(1, dv.current().aliases[0])`

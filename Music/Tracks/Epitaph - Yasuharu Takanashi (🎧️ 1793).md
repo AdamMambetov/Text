@@ -8,7 +8,7 @@ Album: "[[Shiki OST (📀 1)]]"
 CoverOf: ""
 Creators:
   - "[[Yasuharu Takanashi (🎙️ 747)]]"
-ListenInSec: 785
+ListenInSec: 787
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

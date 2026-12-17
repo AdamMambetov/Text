@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[ULTRA TOWER (🎙️ 760)]]"
 Genres: []
-ListenInSec: 6592
+ListenInSec: 6837
 Marks: []
 NumberInAlbum: 0
 related:

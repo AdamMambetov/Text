@@ -2,22 +2,22 @@
 created: 2022-04-22T21:03:26+03:00
 aliases:
   - "TOP (TV Size)"
-  - "Tower of God OP 1"
-  - "Башня Бога OP 1"
 Cover: "[[Leon Alex - TOP.jpg]]"
 Year: 2020
 Album: ""
-CoverOf: ""
+CoverOf: "[[TOP (TV Size) - Stray Kids (🎧️ 2429)]]"
 Creators:
   - "[[Leon Alex (🎙️ 358)]]"
-ListenInSec: 222
+Genres: []
+ListenInSec: 367
 Marks:
-  - "[[Anime]]"
-  - "[[Cover]]"
+  - "[[Solo instrument]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Leon Alex - TOP.mp3]]"
+sources: []
 ---
 
 # Leon Alex - TOP

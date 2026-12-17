@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Moby (🎙️ 377)]]"
-ListenInSec: 642
+ListenInSec: 648
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Moby - Why Does My Heart Feel So Bad.mp3]]"

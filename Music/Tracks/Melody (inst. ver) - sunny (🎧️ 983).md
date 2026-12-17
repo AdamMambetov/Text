@@ -4,20 +4,26 @@ aliases:
   - "Melody (inst. ver)"
   - "Мелодия (инстр. вер.)"
   - "sirabe_oche"
+  - "Senritsu"
 Cover: "[[Umineko no Naku Koro Ni OST 1.jpg]]"
 Year: 2007
-Album: "[[Umineko no Naku Koro ni OST (📀 30)]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[sunny (🎙️ 18)]]"
   - "[[cap (🎙️ 19)]]"
   - "[[xaki (🎙️ 12)]]"
-ListenInSec: 3915
+Genres: []
+ListenInSec: 4547
 Marks:
+  - "[[Instrumental]]"
   - "[[OST]]"
-NumberInAlbum: 49
+NumberInAlbum: 0
 related:
+  - "[[Senritsu -Sirabe- ~guitar ver.~ - xaki (🎧️ 1949)]]"
   - "[[Melody - sunny (🎧️ 1035)]]"
+  - "[[Senritsu (旋律) (piano remaster) - xaki (🎧️ 1940)]]"
 SourceFile: "[[Umineko no Naku Koro ni OST - 049 Мелодия (инстр. вер.).ogg]]"
+sources: []
 ---
 

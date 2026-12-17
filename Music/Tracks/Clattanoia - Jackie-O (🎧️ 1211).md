@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Clattanoia - OxT (🎧️ 1468)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 470
+ListenInSec: 731
 NumberInAlbum: 0
 related: []
 source: ""

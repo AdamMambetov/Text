@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Reol (🎙️ 424)]]"
-ListenInSec: 178
+ListenInSec: 342
 NumberInAlbum: 0
 related: []
 source: ""

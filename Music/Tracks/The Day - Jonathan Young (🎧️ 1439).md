@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[The Day - Porno Graffitti (🎧️ 196)]]"
 Creators:
   - "[[Jonathan Young (🎙️ 340)]]"
-ListenInSec: 218
+ListenInSec: 473
 NumberInAlbum: 0
 related:
   - "[[The Day (TV Size) - Jonathan Young (🎧️ 1440)]]"

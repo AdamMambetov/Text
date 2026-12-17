@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Toshio Masuda (🎙️ 556)]]"
 Genres: []
-ListenInSec: 178
+ListenInSec: 179
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

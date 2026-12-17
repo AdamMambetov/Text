@@ -10,7 +10,7 @@ CoverOf: ""
 Creators:
   - "[[MYTH & ROID (🎙️ 381)]]"
 Genres: []
-ListenInSec: 1514
+ListenInSec: 1729
 Marks: []
 NumberInAlbum: 0
 related: []

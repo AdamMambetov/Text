@@ -8,11 +8,11 @@ Album: "[[Van Helsing OST (📀 26)]]"
 CoverOf: ""
 Creators:
   - "[[Alan Silvestri (🎙️ 161)]]"
-ListenInSec: 240
+ListenInSec: 416
 Marks:
   - "[[Film]]"
   - "[[OST]]"
-NumberInAlbum: 8
+NumberInAlbum: 9
 related: []
 source: ""
 SourceFile: "[[Van Helsing OST - Transylvanian Horses.mp3]]"

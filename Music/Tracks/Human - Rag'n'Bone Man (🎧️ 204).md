@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Rag'n'Bone Man (🎙️ 522)]]"
-ListenInSec: 570
+ListenInSec: 594
 NumberInAlbum: 0
 related: []
 source: ""

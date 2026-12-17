@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Tsuneo Imahori (🎙️ 946)]]"
 Genres: []
-ListenInSec: 2981
+ListenInSec: 3079
 Marks: []
 NumberInAlbum: 0
 related: []

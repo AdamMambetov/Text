@@ -9,8 +9,10 @@ CoverOf: "[[Dragonborn Song - Jeremy Soule (🎧️ 1370)]]"
 Creators:
   - "[[Beyond The Guitar (🎙️ 1025)]]"
 Genres: []
-ListenInSec: 242
-Marks: []
+ListenInSec: 289
+Marks:
+  - "[[Instrumental]]"
+  - "[[Solo instrument]]"
 NumberInAlbum: 0
 related: []
 source: ""

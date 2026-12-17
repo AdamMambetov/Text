@@ -8,9 +8,10 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Panic! At The Disco (🎙️ 407)]]"
-ListenInSec: 178
+ListenInSec: 179
 NumberInAlbum: 0
-related: []
+related:
+  - "[[This Is Gospel - Panic! At The Disco (🎧️ 1357)]]"
 source: ""
 SourceFile: "[[Panic! At The Disco - Emperor's New Clothes.mp3]]"
 ---

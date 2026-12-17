@@ -4,7 +4,7 @@ aliases:
   - "Kayano Ai"
   - "Харухи Судзумия"
   - "Haruhi Suzumiya"
-ListenInSec: 5165
+ListenInSec: 6752
 ---
 
 # Kayano Ai

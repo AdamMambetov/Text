@@ -13,7 +13,7 @@ tracklist:
   - "[[The Moon to Night ~guitar inst ver.~ - xaki (🎧️ 1963)]]"
   - "Song Without a Name ~piano inst ver.~"
   - "s/he-end ~guitar vocal ver~ (without vocal)"
-  - "[[13th-dystopia ~piano vocal ver.~ (without vocal) - xaki (🎧️ 1964)]]"
+  - "[[13th-dystopia ~piano ver.~ - xaki (🎧️ 1964)]]"
   - "Lanede Bell ~guitar vocal ver.~"
   - "Lanede Bell ~guitar vocal ver.~ (without vocal)"
 ---

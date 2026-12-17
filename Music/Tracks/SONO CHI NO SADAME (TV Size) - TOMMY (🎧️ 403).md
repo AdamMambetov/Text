@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[TOMMY (🎙️ 770)]]"
 Genres: []
-ListenInSec: 1630
+ListenInSec: 1718
 Marks: []
 NumberInAlbum: 0
 related:
