@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Beethoven (🎙️ 963)]]"
-ListenInSec: 306
+ListenInSec: 313
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Бетховен - К Элизе.mp3]]"

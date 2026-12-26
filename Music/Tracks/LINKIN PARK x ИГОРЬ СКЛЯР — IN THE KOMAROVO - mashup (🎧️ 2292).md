@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[mashup (🎙️ 74)]]"
-ListenInSec: 1172
+ListenInSec: 1268
 Marks:
   - "[[Mashup]]"
 NumberInAlbum: 0

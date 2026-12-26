@@ -10,7 +10,7 @@ CoverOf: ""
 Creators:
   - "[[Shoji Meguro (🎙️ 1014)]]"
 Genres: []
-ListenInSec: 2222
+ListenInSec: 2387
 Marks:
   - "[[Anime]]"
   - "[[Game]]"

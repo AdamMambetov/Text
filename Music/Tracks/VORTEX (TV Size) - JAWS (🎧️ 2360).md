@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[JAWS (🎙️ 676)]]"
 Genres: []
-ListenInSec: 2401
+ListenInSec: 2601
 Marks: []
 NumberInAlbum: 0
 related:

@@ -9,7 +9,7 @@ CoverOf: "[[Main Theme - Ilmari Hakkola (🎧️ 1542)]]"
 Creators:
   - "[[mazyaka (🎙️ 997)]]"
 Genres: []
-ListenInSec: 888
+ListenInSec: 896
 Marks:
   - "[[Meme]]"
 NumberInAlbum: 0

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[League of Legends (🎙️ 73)]]"
-ListenInSec: 213
+ListenInSec: 426
 NumberInAlbum: 0
 related: []
 source: ""

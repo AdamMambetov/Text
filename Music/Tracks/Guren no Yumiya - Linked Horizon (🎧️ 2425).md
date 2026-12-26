@@ -10,7 +10,7 @@ Creators:
   - "[[Linked Horizon (🎙️ 728)]]"
 Genres:
   - "[[Orchestral]]"
-ListenInSec: 1258
+ListenInSec: 2206
 Marks: []
 NumberInAlbum: 0
 related:

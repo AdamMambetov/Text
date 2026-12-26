@@ -10,7 +10,7 @@ CoverOf: ""
 Creators:
   - "[[Nankidai (🎙️ 907)]]"
 Genres: []
-ListenInSec: 3189
+ListenInSec: 3241
 Marks:
   - "[[OST]]"
 NumberInAlbum: 29

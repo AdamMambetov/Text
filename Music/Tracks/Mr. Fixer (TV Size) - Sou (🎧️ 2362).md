@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Sou (🎙️ 704)]]"
 Genres: []
-ListenInSec: 2124
+ListenInSec: 2302
 Marks: []
 NumberInAlbum: 0
 related:

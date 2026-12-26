@@ -43,7 +43,10 @@
               "state": {
                 "file": "Note/content/@Адам Мамбетов.md",
                 "mode": "preview",
-                "source": true
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "@Адам Мамбетов"
@@ -57,7 +60,10 @@
               "state": {
                 "file": "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
                 "mode": "preview",
-                "source": true
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Guimi Zhi Zhu (🇨🇳📘 1230)"
@@ -160,7 +166,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Personal/Ахмед.md",
+            "file": "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
             "collapseAll": true,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -236,6 +242,11 @@
   },
   "active": "155c13bfd29c18a0",
   "lastOpenFiles": [
+    "Note/content/@Адам Мамбетов.md",
+    "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
+    "Art/content/Мир отомэ-игр - это тяжёлый мир для мобов (🇯🇵📺 43).md",
+    "Music/logs/postgresql.log",
+    "Music/logs",
     "Music/Tracks/GRAIN (TV Size) - Kuniaki Haishima (🎧️ 2405).md",
     "Personal/Ахмед.md",
     "Music/Creators/ASIAN KUNG-FU GENERATION (🎙️ 192).md",
@@ -253,7 +264,6 @@
     "Music/Tracks/TOP (TV Size) - Stray Kids (🎧️ 2429).md",
     "Music/Creators/Stray Kids (🎙️ 1122).md",
     "Note/content/цели в жизни.md",
-    "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
     "Music/logs/2026-12-14-postgresql.log",
     "Music/Tracks/COLORS - FLOW (🎧️ 1339).md",
     "Music/Albums/Creepin' Towards the Door (📀 9).md",
@@ -261,14 +271,10 @@
     "Music/Creators/Hiroyuki Sawano (🎙️ 326).md",
     "Music/Tracks/SONO CHI NO SADAME (TV Size) - TOMMY (🎧️ 403).md",
     "Music/Tracks/SONO CHI NO SADAME - Coconut Dog (🎧️ 1428).md",
-    "Music/Tracks/Warriors Of The World - RADIO TAPOK (🎧️ 1568).md",
-    "Music/Creators/nayuta (🎙️ 1067).md",
     "Music/logs/2026-12-07-postgresql.log",
     "Music/bases/creators.base",
     "Art/covers/sora_yori_mo_tooi_basho_anime_cover.jpg",
-    "Music/logs/postgresql.log",
     "Music/logs/2026-12-02-postgresql.log",
-    "Music/logs",
     "Art/covers/hitoribocchi_no_marumaru_seikatsu_anime_cover .jpg",
     "Art/covers/mushoku_tensei_3_anime_cover.jpg",
     "Art/art.base",

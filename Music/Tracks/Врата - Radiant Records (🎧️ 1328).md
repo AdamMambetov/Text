@@ -11,7 +11,7 @@ Creators:
   - "[[Radiant Records (🎙️ 39)]]"
   - "[[Hono (🎙️ 51)]]"
 Genres: []
-ListenInSec: 895
+ListenInSec: 1150
 Marks: []
 NumberInAlbum: 12
 related:

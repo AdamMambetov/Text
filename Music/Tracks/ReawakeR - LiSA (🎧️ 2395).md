@@ -10,7 +10,7 @@ Creators:
   - "[[LiSA (🎙️ 65)]]"
   - "[[Felix (🎙️ 1112)]]"
 Genres: []
-ListenInSec: 1263
+ListenInSec: 1455
 Marks: []
 NumberInAlbum: 0
 related:

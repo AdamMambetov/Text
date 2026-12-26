@@ -11,7 +11,7 @@ Creators:
   - "[[Kanai Mika (🎙️ 828)]]"
   - "[[Horie Yui (🎙️ 329)]]"
 Genres: []
-ListenInSec: 903
+ListenInSec: 992
 Marks: []
 NumberInAlbum: 0
 related:

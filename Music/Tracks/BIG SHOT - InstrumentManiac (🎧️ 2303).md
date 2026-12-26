@@ -10,7 +10,7 @@ CoverOf: ""
 Creators:
   - "[[InstrumentManiac (🎙️ 775)]]"
 Genres: []
-ListenInSec: 1391
+ListenInSec: 1541
 Marks:
   - "[[Cover]]"
   - "[[Instrumental]]"

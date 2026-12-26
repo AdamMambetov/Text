@@ -10,7 +10,7 @@ CoverOf: ""
 Creators:
   - "[[otetsu (🎙️ 400)]]"
   - "[[Megurine Luka (🎙️ 1062)]]"
-ListenInSec: 5720
+ListenInSec: 5980
 Marks:
   - "[[Vocaloid]]"
 NumberInAlbum: 0

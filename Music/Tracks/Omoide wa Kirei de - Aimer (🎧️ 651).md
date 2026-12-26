@@ -9,7 +9,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Aimer (🎙️ 158)]]"
-ListenInSec: 2405
+ListenInSec: 2614
 NumberInAlbum: 0
 related: []
 SourceFile: "[[Aimer - Omoide wa Kirei de.mp3]]"

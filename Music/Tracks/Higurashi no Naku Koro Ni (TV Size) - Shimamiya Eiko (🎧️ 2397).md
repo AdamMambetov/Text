@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Shimamiya Eiko (🎙️ 50)]]"
 Genres: []
-ListenInSec: 2026
+ListenInSec: 2118
 Marks: []
 NumberInAlbum: 0
 related:

@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Karen Aoki (🎙️ 645)]]"
 Genres: []
-ListenInSec: 1017
+ListenInSec: 1181
 Marks: []
 NumberInAlbum: 0
 related:

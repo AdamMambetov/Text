@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Stray Kids (🎙️ 1122)]]"
 Genres: []
-ListenInSec: 979
+ListenInSec: 1068
 Marks: []
 NumberInAlbum: 0
 related:

@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Go Sakabe (🎙️ 314)]]"
 Genres: []
-ListenInSec: 690
+ListenInSec: 888
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

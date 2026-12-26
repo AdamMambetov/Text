@@ -11,7 +11,7 @@ Creators:
   - "[[Rie Takahashi (🎙️ 679)]]"
   - "[[Kayano Ai (🎙️ 577)]]"
 Genres: []
-ListenInSec: 1147
+ListenInSec: 1415
 Marks: []
 NumberInAlbum: 0
 related:
@@ -19,8 +19,8 @@ related:
 source: ""
 SourceFile: "[[Sora Amamiya, Rie Takahashi, Ai Kayano - Ano Hi no mama no Bokura (TV Size).opus]]"
 sources:
-  - "[[Kono Subarashii Sekai ni Shukufuku wo! (🇯🇵📺 334)|Kono Subarashii Sekai ni Shukufuku wo!|ending:3]]"
   - "[[Kono Subarashii Sekai ni Shukufuku wo! 3 (🇯🇵📺 337)|Kono Subarashii Sekai ni Shukufuku wo! 3|ending:1]]"
+  - "[[Kono Subarashii Sekai ni Shukufuku wo! (🇯🇵📺 334)|Kono Subarashii Sekai ni Shukufuku wo!|ending:3]]"
 ---
 
 # Ano Hi no mama no Bokura (TV Size)

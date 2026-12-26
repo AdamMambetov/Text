@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Arai Akino (🎙️ 1110)]]"
 Genres: []
-ListenInSec: 2117
+ListenInSec: 2699
 Marks: []
 NumberInAlbum: 0
 related:

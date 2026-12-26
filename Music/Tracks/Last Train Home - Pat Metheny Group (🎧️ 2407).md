@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Pat Metheny Group (🎙️ 1116)]]"
 Genres: []
-ListenInSec: 473
+ListenInSec: 1149
 Marks: []
 NumberInAlbum: 0
 related:

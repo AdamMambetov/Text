@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Eufonius (🎙️ 702)]]"
 Genres: []
-ListenInSec: 4730
+ListenInSec: 5012
 Marks: []
 NumberInAlbum: 0
 related:

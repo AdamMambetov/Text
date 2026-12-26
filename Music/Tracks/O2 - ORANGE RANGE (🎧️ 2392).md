@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[ORANGE RANGE (🎙️ 1111)]]"
 Genres: []
-ListenInSec: 678
+ListenInSec: 913
 Marks: []
 NumberInAlbum: 0
 related:

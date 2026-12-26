@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[World of Warcraft (🎙️ 1101)]]"
 Genres: []
-ListenInSec: 1757
+ListenInSec: 1949
 Marks:
   - "[[Game]]"
   - "[[OST]]"

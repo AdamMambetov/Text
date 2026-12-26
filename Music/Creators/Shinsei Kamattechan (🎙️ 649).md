@@ -2,7 +2,7 @@
 created: 2026-03-09T13:18:59+03:00
 aliases:
   - "Shinsei Kamattechan"
-ListenInSec: 3305
+ListenInSec: 3853
 ---
 
 # Shinsei Kamattechan

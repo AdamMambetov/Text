@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Plamenev (🎙️ 411)]]"
-ListenInSec: 338
+ListenInSec: 570
 NumberInAlbum: 0
 related: []
 source: ""

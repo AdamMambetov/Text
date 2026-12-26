@@ -8,7 +8,7 @@ Album: "[[Heroes of Might and Magic V OST (📀 82)]]"
 CoverOf: ""
 Creators:
   - "[[Paul Romero (🎙️ 769)]]"
-ListenInSec: 760
+ListenInSec: 1028
 Marks:
   - "[[OST]]"
 NumberInAlbum: 67

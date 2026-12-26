@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Hiroyuki Sawano (🎙️ 326)]]"
 Genres: []
-ListenInSec: 1889
+ListenInSec: 1979
 Marks: []
 NumberInAlbum: 0
 related: []

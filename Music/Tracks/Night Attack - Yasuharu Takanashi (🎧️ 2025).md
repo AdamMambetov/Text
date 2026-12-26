@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Yasuharu Takanashi (🎙️ 747)]]"
 Genres: []
-ListenInSec: 275
+ListenInSec: 514
 Marks:
   - "[[Anime]]"
   - "[[OST]]"

@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Black GryphOn (🎙️ 220)]]"
   - "[[Baasik (🎙️ 204)]]"
-ListenInSec: 488
+ListenInSec: 647
 Marks:
   - "[[Cartoon]]"
   - "[[OST]]"

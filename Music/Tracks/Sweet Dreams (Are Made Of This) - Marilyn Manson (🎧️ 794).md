@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[Sweet Dreams (Are Made of This) - Eurythmics (🎧️ 748)]]"
 Creators:
   - "[[Marilyn Manson (🎙️ 849)]]"
-ListenInSec: 206
+ListenInSec: 214
 NumberInAlbum: 0
 related: []
 source: ""

@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Savage Garden (🎙️ 1117)]]"
 Genres: []
-ListenInSec: 884
+ListenInSec: 1020
 Marks: []
 NumberInAlbum: 0
 related:

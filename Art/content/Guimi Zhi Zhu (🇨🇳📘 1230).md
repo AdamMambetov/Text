@@ -4,13 +4,14 @@ aliases:
   - "Guimi Zhi Zhu"
   - "Повелитель тайн"
   - "Lord of the Mysteries"
-Status: watch
+Status: complete
 Type: ranobe
 Rating:
   - "[[®️16|R-17]]"
 Cover: "[[guimi_zhi_zhu_ranobe_cover.jpg]]"
 Year: 2020
-Episode: 1250
+Episode: 1430
+Views: 1
 ---
 
 # Guimi Zhi Zhu

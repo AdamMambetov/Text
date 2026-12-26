@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Aoi Eir (🎙️ 651)]]"
 Genres: []
-ListenInSec: 1633
+ListenInSec: 2609
 Marks: []
 NumberInAlbum: 0
 related:

@@ -9,7 +9,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Sabaton (🎙️ 429)]]"
-ListenInSec: 241
+ListenInSec: 476
 NumberInAlbum: 0
 related: []
 source: ""

@@ -8,10 +8,10 @@ Album: "[[Geometry Dash OST (📀 86)]]"
 CoverOf: ""
 Creators:
   - "[[RobTop (🎙️ 1104)]]"
-ListenInSec: 677
+ListenInSec: 953
 Marks:
   - "[[OST]]"
-NumberInAlbum: 7
+NumberInAlbum: 9
 related: []
 source: ""
 SourceFile: "[[Geometry Dash OST - 09 Time Machine.mp3]]"

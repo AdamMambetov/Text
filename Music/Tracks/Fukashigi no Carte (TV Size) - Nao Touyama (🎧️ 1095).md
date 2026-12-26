@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Nao Touyama (🎙️ 776)]]"
 Genres: []
-ListenInSec: 306
+ListenInSec: 365
 Marks: []
 NumberInAlbum: 0
 related:

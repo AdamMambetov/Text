@@ -10,7 +10,7 @@ Creators:
   - "[[cosMo@BousouP (🎙️ 567)]]"
   - "[[Hatsune Miku (🎙️ 568)]]"
 Genres: []
-ListenInSec: 392
+ListenInSec: 429
 Marks:
   - "[[Vocaloid]]"
 NumberInAlbum: 0

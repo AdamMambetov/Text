@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Kuniaki Haishima (🎙️ 1115)]]"
 Genres: []
-ListenInSec: 1278
+ListenInSec: 1448
 Marks: []
 NumberInAlbum: 0
 related: []

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[ONE OK ROCK (🎙️ 397)]]"
-ListenInSec: 221
+ListenInSec: 439
 NumberInAlbum: 0
 related: []
 source: ""

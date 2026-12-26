@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[MAN WITH A MISSION (🎙️ 643)]]"
 Genres: []
-ListenInSec: 1440
+ListenInSec: 1710
 Marks: []
 NumberInAlbum: 0
 related:

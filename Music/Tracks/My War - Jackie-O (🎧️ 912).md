@@ -8,7 +8,7 @@ Album: ""
 CoverOf: "[[My War - Shinsei Kamattechan (🎧️ 913)]]"
 Creators:
   - "[[Jackie-O (🎙️ 336)]]"
-ListenInSec: 646
+ListenInSec: 921
 NumberInAlbum: 0
 related: []
 source: ""

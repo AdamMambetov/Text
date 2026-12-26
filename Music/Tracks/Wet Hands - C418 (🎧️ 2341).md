@@ -9,11 +9,11 @@ CoverOf: ""
 Creators:
   - "[[C418 (🎙️ 1091)]]"
 Genres: []
-ListenInSec: 185
+ListenInSec: 452
 Marks:
-  - "[[OST]]"
   - "[[Game]]"
-NumberInAlbum: 11
+  - "[[OST]]"
+NumberInAlbum: 13
 related: []
 source: ""
 SourceFile: "[[Minecraft OST Alpha - 13 Wet Hands.mp3]]"

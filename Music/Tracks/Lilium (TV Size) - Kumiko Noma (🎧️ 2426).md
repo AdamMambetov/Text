@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Kumiko Noma (🎙️ 353)]]"
 Genres: []
-ListenInSec: 2192
+ListenInSec: 2459
 Marks: []
 NumberInAlbum: 0
 related:

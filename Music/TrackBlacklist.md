@@ -88,3 +88,4 @@
 - [Anti-Demon Sequentia — Kitaouji Mizuki](Tracks/Anti-Demon%20Sequentia%20-%20Kitaouji%20Mizuki%20%28%F0%9F%8E%A7%EF%B8%8F%20951%29.md)
 - [Zen Garden (Game Version) — Laura Shigihara](Tracks/Zen%20Garden%20%28Game%20Version%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202319%29.md)
 - [Choose Your Seeds (Game Version) — Laura Shigihara](Tracks/Choose%20Your%20Seeds%20%28Game%20Version%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202315%29.md)
+- [Fighting Gold — Coda](Tracks/Fighting%20Gold%20-%20Coda%20%28%F0%9F%8E%A7%EF%B8%8F%202417%29.md)

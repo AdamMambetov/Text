@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Ikimonogakari (🎙️ 57)]]"
-ListenInSec: 1219
+ListenInSec: 1309
 NumberInAlbum: 0
 related:
   - "[[Netsujou no Spectrum - Ikimonogakari (🎧️ 1699)]]"

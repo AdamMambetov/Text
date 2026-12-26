@@ -14,7 +14,7 @@ Creators:
   - "[[cap (🎙️ 19)]]"
   - "[[pyon (🎙️ 20)]]"
 Genres: []
-ListenInSec: 1037
+ListenInSec: 1054
 Marks:
   - "[[OST]]"
   - "[[Instrumental]]"

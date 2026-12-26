@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Ikimonogakari (🎙️ 57)]]"
 Genres: []
-ListenInSec: 2160
+ListenInSec: 2431
 Marks: []
 NumberInAlbum: 0
 related:

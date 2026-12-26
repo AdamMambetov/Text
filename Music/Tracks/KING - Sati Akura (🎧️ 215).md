@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Sati Akura (🎙️ 354)]]"
 Genres: []
-ListenInSec: 299
+ListenInSec: 433
 Marks:
   - "[[Cover]]"
 NumberInAlbum: 0

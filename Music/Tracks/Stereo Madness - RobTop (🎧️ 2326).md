@@ -8,7 +8,7 @@ Album: "[[Geometry Dash OST (📀 86)]]"
 CoverOf: ""
 Creators:
   - "[[RobTop (🎙️ 1104)]]"
-ListenInSec: 447
+ListenInSec: 448
 Marks:
   - "[[OST]]"
 NumberInAlbum: 2

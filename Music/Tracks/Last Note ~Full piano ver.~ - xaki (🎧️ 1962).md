@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[xaki (🎙️ 12)]]"
 Genres: []
-ListenInSec: 579
+ListenInSec: 660
 Marks:
   - "[[Solo instrument]]"
   - "[[Instrumental]]"

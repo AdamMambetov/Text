@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Juvenile (🎙️ 538)]]"
   - "[[Wacko (🎙️ 539)]]"
-ListenInSec: 960
+ListenInSec: 1182
 NumberInAlbum: 0
 related:
   - "[[Sets Go Up - Juvenile (🎧️ 291)]]"

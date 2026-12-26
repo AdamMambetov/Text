@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Falcom Sound Team jdk (🎙️ 597)]]"
-ListenInSec: 911
+ListenInSec: 1125
 NumberInAlbum: 0
 related: []
 source: ""

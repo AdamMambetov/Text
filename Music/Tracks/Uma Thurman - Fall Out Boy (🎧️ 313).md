@@ -8,7 +8,7 @@ Album: "[[American Beauty/American Psycho [2015] {Fall Out Boy}]]"
 CoverOf: ""
 Creators:
   - "[[Fall Out Boy (🎙️ 303)]]"
-ListenInSec: 335
+ListenInSec: 546
 NumberInAlbum: 5
 related: []
 source: ""

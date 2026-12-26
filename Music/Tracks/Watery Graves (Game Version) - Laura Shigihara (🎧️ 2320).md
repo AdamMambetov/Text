@@ -8,10 +8,10 @@ Album: "[[Plants vs. Zombies OST (📀 81)]]"
 CoverOf: ""
 Creators:
   - "[[Laura Shigihara (🎙️ 1024)]]"
-ListenInSec: 441
+ListenInSec: 662
 Marks:
   - "[[OST]]"
-NumberInAlbum: 17
+NumberInAlbum: 24
 related:
   - "[[Watery Graves (slow) - Laura Shigihara (🎧️ 2310)]]"
 source: ""

@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Masami Mitsuoka (🎙️ 795)]]"
 Genres: []
-ListenInSec: 1531
+ListenInSec: 1806
 Marks: []
 NumberInAlbum: 0
 related: []

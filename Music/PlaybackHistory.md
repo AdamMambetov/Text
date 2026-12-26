@@ -2,8 +2,6 @@
 
 - 2026-12-02T11:47:16.744235Z — [Снова — Sati Akura](Tracks/%D0%A1%D0%BD%D0%BE%D0%B2%D0%B0%20-%20Sati%20Akura%20%28%F0%9F%8E%A7%EF%B8%8F%20307%29.md)
 
-- 2026-12-02T11:47:19.996384Z — [KING — Sati Akura](Tracks/KING%20-%20Sati%20Akura%20%28%F0%9F%8E%A7%EF%B8%8F%20215%29.md)
-
 - 2026-12-02T11:48:19.614674Z — [Whispers in the Dark — Skillet](Tracks/Whispers%20in%20the%20Dark%20-%20Skillet%20%28%F0%9F%8E%A7%EF%B8%8F%20808%29.md)
 
 - 2026-12-02T11:48:29.341602Z — [Шёпот в темноте — Everblack Melodies](Tracks/%D0%A8%D1%91%D0%BF%D0%BE%D1%82%20%D0%B2%20%D1%82%D0%B5%D0%BC%D0%BD%D0%BE%D1%82%D0%B5%20-%20Everblack%20Melodies%20%28%F0%9F%8E%A7%EF%B8%8F%20341%29.md)
@@ -131,8 +129,6 @@
 - 2026-12-02T12:52:46.364241Z — [Kimi no Shiranai Monogatari (TV Size) — ClariS](Tracks/Kimi%20no%20Shiranai%20Monogatari%20%28TV%20Size%29%20-%20ClariS%20%28%F0%9F%8E%A7%EF%B8%8F%20439%29.md)
 
 - 2026-12-02T13:01:33.323558Z — [SOVIET MARCH — RADIO TAPOK](Tracks/SOVIET%20MARCH%20-%20RADIO%20TAPOK%20%28%F0%9F%8E%A7%EF%B8%8F%202291%29.md)
-
-- 2026-12-02T13:01:41.486891Z — [Негры все пидорасы — mazyaka](Tracks/%D0%9D%D0%B5%D0%B3%D1%80%D1%8B%20%D0%B2%D1%81%D0%B5%20%D0%BF%D0%B8%D0%B4%D0%BE%D1%80%D0%B0%D1%81%D1%8B%20-%20mazyaka%20%28%F0%9F%8E%A7%EF%B8%8F%201862%29.md)
 
 - 2026-12-02T13:02:02.270850Z — [In The End — RADIO TAPOK](Tracks/In%20The%20End%20-%20RADIO%20TAPOK%20%28%F0%9F%8E%A7%EF%B8%8F%201579%29.md)
 
@@ -276,12 +272,6 @@
 
 - 2026-12-02T14:22:11.331110Z — [Hidden Knowledge — Nankidai](Tracks/Hidden%20Knowledge%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202217%29.md)
 
-- 2026-12-02T14:31:23.964883Z — [Crazy Dave (Game Version) — Laura Shigihara](Tracks/Crazy%20Dave%20%28Game%20Version%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202314%29.md)
-
-- 2026-12-02T14:37:42.608467Z — [Ultimate Battle — Laura Shigihara](Tracks/Ultimate%20Battle%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202311%29.md)
-
-- 2026-12-02T14:40:41.287241Z — [Watery Graves (slow) — Laura Shigihara](Tracks/Watery%20Graves%20%28slow%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202310%29.md)
-
 - 2026-12-02T14:42:47.412989Z — [I Said I'm Naruto — Toshio Masuda](Tracks/I%20Said%20I%27m%20Naruto%20-%20Toshio%20Masuda%20%28%F0%9F%8E%A7%EF%B8%8F%20352%29.md)
 
 - 2026-12-02T14:45:02.806835Z — [Prickling Pain — Nankidai](Tracks/Prickling%20Pain%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202234%29.md)
@@ -300,21 +290,15 @@
 
 - 2026-12-02T14:46:34.365454Z — [Spanish Flea — Herb Albert](Tracks/Spanish%20Flea%20-%20Herb%20Albert%20%28%F0%9F%8E%A7%EF%B8%8F%202288%29.md)
 
-- 2026-12-02T14:46:52.261336Z — [Dry Hands — C418](Tracks/Dry%20Hands%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202340%29.md)
-
 - 2026-12-02T14:48:19.518574Z — [Продолжаем бой — Аберрация](Tracks/%D0%9F%D1%80%D0%BE%D0%B4%D0%BE%D0%BB%D0%B6%D0%B0%D0%B5%D0%BC%20%D0%B1%D0%BE%D0%B9%20-%20%D0%90%D0%B1%D0%B5%D1%80%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%28%F0%9F%8E%A7%EF%B8%8F%2091%29.md)
 
 - 2026-12-02T14:51:17.499885Z — [Potatus Et Molassus — The Blasting Company, Audio Clayton](Tracks/Potatus%20Et%20Molassus%20-%20The%20Blasting%20Company%20%28%F0%9F%8E%A7%EF%B8%8F%201407%29.md)
 
 - 2026-12-02T14:53:53.549429Z — [Reflections — We Are The In Crowd](Tracks/Reflections%20-%20We%20Are%20The%20In%20Crowd%20%28%F0%9F%8E%A7%EF%B8%8F%20547%29.md)
 
-- 2026-12-02T14:56:20.975935Z — [Zombies on Your Lawn — Laura Shigihara](Tracks/Zombies%20on%20Your%20Lawn%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202313%29.md)
-
 - 2026-12-02T14:59:07.459436Z — [Lost Equilibrium — Nankidai](Tracks/Lost%20Equilibrium%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202227%29.md)
 
 - 2026-12-02T14:59:26.849716Z — [Kosatu — Nankidai](Tracks/Kosatu%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202225%29.md)
-
-- 2026-12-02T14:59:48.259538Z — [McLaughlin Bros. Jug Band — The Blasting Company](Tracks/McLaughlin%20Bros.%20Jug%20Band%20-%20The%20Blasting%20Company%20%28%F0%9F%8E%A7%EF%B8%8F%201395%29.md)
 
 - 2026-12-02T15:04:27.492126Z — [Teenagers — My Chemical Romance](Tracks/Teenagers%20-%20My%20Chemical%20Romance%20%28%F0%9F%8E%A7%EF%B8%8F%20169%29.md)
 
@@ -373,8 +357,6 @@
 - 2026-12-04T13:28:43.685716Z — [Circus for a Psycho — Skillet](Tracks/Circus%20for%20a%20Psycho%20-%20Skillet%20%28%F0%9F%8E%A7%EF%B8%8F%201210%29.md)
 
 - 2026-12-04T13:33:15.846877Z — [Become Friends — Masafumi Takada](Tracks/Become%20Friends%20-%20Masafumi%20Takada%20%28%F0%9F%8E%A7%EF%B8%8F%201495%29.md)
-
-- 2026-12-04T13:37:39.941253Z — [Arthas My Son — World of Warcraft](Tracks/Arthas%20My%20Son%20-%20World%20of%20Warcraft%20%28%F0%9F%8E%A7%EF%B8%8F%202295%29.md)
 
 - 2026-12-04T13:40:52.689468Z — [Пишем историю — Radiant Records, Radiant](Tracks/%D0%9F%D0%B8%D1%88%D0%B5%D0%BC%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8E%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201720%29.md)
 
@@ -446,8 +428,6 @@
 
 - 2026-12-04T18:07:49.340913Z — [I'm On My Way — The Proclaimers](Tracks/I%27m%20On%20My%20Way%20-%20The%20Proclaimers%20%28%F0%9F%8E%A7%EF%B8%8F%201637%29.md)
 
-- 2026-12-04T19:19:17.094587Z — [Sore wa Chiisana Hikari no Youna (TV Size) — Sayuri](Tracks/Sore%20wa%20Chiisana%20Hikari%20no%20Youna%20%28TV%20Size%29%20-%20Sayuri%20%28%F0%9F%8E%A7%EF%B8%8F%201672%29.md)
-
 - 2026-12-04T23:33:01.137688Z — [Kimi ga Yume wo Tsuretekita](Tracks/Kimi%20ga%20Yume%20wo%20Tsuretekita%20-%20Kayano%20Ai%2C%20Nakatsu%20Mariko%20%26%20Takamori%20Natsumi%20%28%F0%9F%8E%A7%EF%B8%8F%202381%29.md)
 
 - 2026-12-04T23:37:16.031329Z — [Kimi ga Yume o Tsuretekita (TV Size) — Kayano Ai, Nakatsu Mariko, Takamori Natsumi](Tracks/Kimi%20ga%20Yume%20o%20Tsuretekita%20%28TV%20Size%29%20-%20Kayano%20Ai%2C%20Nakatsu%20Mariko%20%26%20Takamori%20Natsumi%20%28%F0%9F%8E%A7%EF%B8%8F%202380%29.md)
@@ -468,30 +448,6 @@
 
 - 2026-12-05T13:04:16.192286Z — [ReawakeR — LiSA, Felix](ReawakeR%20-%20LiSA%20(🎧️%202395).md)
 
-- 2026-12-06T22:39:55.751913Z — [Kyouran Hey Kids\!\! (TV Size) — THE ORAL CIGARETTES](Tracks/Kyouran%20Hey%20Kids%21%21%20%28TV%20Size%29%20-%20THE%20ORAL%20CIGARETTES%20%28%F0%9F%8E%A7%EF%B8%8F%202363%29.md)
-
-- 2026-12-06T22:41:26.008218Z — [Mr. Fixer (TV Size) — Sou](Tracks/Mr.%20Fixer%20%28TV%20Size%29%20-%20Sou%20%28%F0%9F%8E%A7%EF%B8%8F%202362%29.md)
-
-- 2026-12-06T22:42:55.842150Z — [Signal (TV Size) — TK from Ling tosite sigure](Tracks/Signal%20%28TV%20Size%29%20-%20TK%20from%20Ling%20tosite%20sigure%20%28%F0%9F%8E%A7%EF%B8%8F%202361%29.md)
-
-- 2026-12-06T22:44:29.364210Z — [VORTEX (TV Size) — JAWS](Tracks/VORTEX%20%28TV%20Size%29%20-%20JAWS%20%28%F0%9F%8E%A7%EF%B8%8F%202360%29.md)
-
-- 2026-12-06T22:48:13.927216Z — [Terrain - Sand — Paul Romero](Tracks/Terrain%20-%20Sand%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202358%29.md)
-
-- 2026-12-06T22:50:28.497637Z — [Terrain - Lava — Paul Romero](Tracks/Terrain%20-%20Lava%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202357%29.md)
-
-- 2026-12-06T22:55:59.070034Z — [Terrain - Dirt — Paul Romero](Tracks/Terrain%20-%20Dirt%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202355%29.md)
-
-- 2026-12-06T22:59:15.293185Z — [Battle - Sylvan — Paul Romero](Tracks/Battle%20-%20Sylvan%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202354%29.md)
-
-- 2026-12-06T23:02:24.252271Z — [AI Theme - Necropolis — Paul Romero](Tracks/AI%20Theme%20-%20Necropolis%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202353%29.md)
-
-- 2026-12-06T23:04:40.366222Z — [AI Theme - Academy — Paul Romero](Tracks/AI%20Theme%20-%20Academy%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202351%29.md)
-
-- 2026-12-06T23:05:45.650536Z — [Heroes - Agrael — Paul Romero](Tracks/Heroes%20-%20Agrael%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202350%29.md)
-
-- 2026-12-06T23:06:47.832010Z — [Heroes - Isabel — Paul Romero](Tracks/Heroes%20-%20Isabel%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202349%29.md)
-
 - 2026-12-07T11:30:54.991270Z — [Птичья песнь — Radiant Records, Camellia](Tracks/%D0%9F%D1%82%D0%B8%D1%87%D1%8C%D1%8F%20%D0%BF%D0%B5%D1%81%D0%BD%D1%8C%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201722%29.md)
 
 - 2026-12-07T11:51:12.674719Z — [Black Bullet — fripSide](Tracks/Black%20Bullet%20-%20fripSide%20%28%F0%9F%8E%A7%EF%B8%8F%201563%29.md)
@@ -506,8 +462,6 @@
 
 - 2026-12-07T13:06:42.434077Z — [Сорванный плод — Radiant Records, Nanami](Tracks/%D0%A1%D0%BE%D1%80%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%BB%D0%BE%D0%B4%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201724%29.md)
 
-- 2026-12-07T13:12:02.890328Z — [Between Two Worlds — Mili](Tracks/Between%20Two%20Worlds%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202297%29.md)
-
 - 2026-12-07T13:12:04.989642Z — [Parade (Live Hybrid Phonon) — Susumu Hirasawa](Tracks/Parade%20%28Live%20Hybrid%20Phonon%29%20-%20Susumu%20Hirasawa%20%28%F0%9F%8E%A7%EF%B8%8F%202112%29.md)
 
 - 2026-12-07T13:12:07.782699Z — [A FAR-OFF DISTANCE — GALNERYUS](Tracks/A%20FAR-OFF%20DISTANCE%20-%20GALNERYUS%20%28%F0%9F%8E%A7%EF%B8%8F%202131%29.md)
@@ -521,8 +475,6 @@
 - 2026-12-07T14:20:22.299765Z — [Ты принёс мечту — Radiant Records, Anyoka, Felya, Jully](Tracks/%D0%A2%D1%8B%20%D0%BF%D1%80%D0%B8%D0%BD%D1%91%D1%81%20%D0%BC%D0%B5%D1%87%D1%82%D1%83%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201725%29.md)
 
 - 2026-12-07T14:29:15.165347Z — [Reset — Yui Makino](Tracks/Reset%20-%20Yui%20Makino%20%28%F0%9F%8E%A7%EF%B8%8F%202119%29.md)
-
-- 2026-12-07T14:33:23.262940Z — [Bravely You — Lia](Tracks/Bravely%20You%20-%20Lia%20%28%F0%9F%8E%A7%EF%B8%8F%201739%29.md)
 
 - 2026-12-07T17:08:51.155907Z — [Магадан — Вася Обломов](Tracks/%D0%9C%D0%B0%D0%B3%D0%B0%D0%B4%D0%B0%D0%BD%20-%20%D0%92%D0%B0%D1%81%D1%8F%20%D0%9E%D0%B1%D0%BB%D0%BE%D0%BC%D0%BE%D0%B2%20%28%F0%9F%8E%A7%EF%B8%8F%201998%29.md)
 
@@ -543,8 +495,6 @@
 - 2026-12-07T18:11:15.995454Z — [Personal Jesus — RADIO TAPOK](Tracks/Personal%20Jesus%20-%20RADIO%20TAPOK%20%28%F0%9F%8E%A7%EF%B8%8F%20804%29.md)
 
 - 2026-12-07T18:17:09.118698Z — [Mr. Monokuma's Lesson — Masafumi Takada](Tracks/Mr.%20Monokuma%27s%20Lesson%20-%20Masafumi%20Takada%20%28%F0%9F%8E%A7%EF%B8%8F%201490%29.md)
-
-- 2026-12-07T18:28:23.255999Z — [Movies — Alien Ant Farm](Tracks/Movies%20-%20Alien%20Ant%20Farm%20%28%F0%9F%8E%A7%EF%B8%8F%20716%29.md)
 
 - 2026-12-07T18:34:40.499757Z — [Yoru Naku Usagi wa Yume o Miru — UNDEAD CORPORATION](Tracks/Yoru%20Naku%20Usagi%20wa%20Yume%20o%20Miru%20-%20UNDEAD%20CORPORATION%20%28%F0%9F%8E%A7%EF%B8%8F%20487%29.md)
 
@@ -572,13 +522,9 @@
 
 - 2026-12-07T19:29:54.857664Z — [My Soul, Your Beats\! — Lia](Tracks/My%20Soul%2C%20Your%20Beats%21%20-%20Lia%20%28%F0%9F%8E%A7%EF%B8%8F%201740%29.md)
 
-- 2026-12-07T20:41:10.715914Z — [Kina no Kaori — Luck Ganriki](Tracks/Kina%20no%20Kaori%20-%20Luck%20Ganriki%20%28%F0%9F%8E%A7%EF%B8%8F%20954%29.md)
-
 - 2026-12-07T20:41:31.031492Z — [The first and The last — pre-holder](Tracks/The%20first%20and%20The%20last%20-%20pre-holder%20%28%F0%9F%8E%A7%EF%B8%8F%20938%29.md)
 
 - 2026-12-07T20:42:05.147212Z — [Life — dai](Tracks/Life%20-%20dai%20%28%F0%9F%8E%A7%EF%B8%8F%20934%29.md)
-
-- 2026-12-07T20:42:55.678193Z — [Happy Maria\! (Instrumental) — Luck Ganriki](Tracks/Happy%20Maria%21%20%28Instrumental%29%20-%20Luck%20Ganriki%20%28%F0%9F%8E%A7%EF%B8%8F%201022%29.md)
 
 - 2026-12-07T20:43:43.855234Z — [Engage of marionette — dai](Tracks/Engage%20of%20marionette%20-%20dai%20%28%F0%9F%8E%A7%EF%B8%8F%20971%29.md)
 
@@ -636,8 +582,6 @@
 
 - 2026-12-07T20:58:58.474738Z — [discode — sunny, xaki, cap, pyon, Sakura Kanae](Tracks/discode%20-%20sunny%20%28%F0%9F%8E%A7%EF%B8%8F%202183%29.md)
 
-- 2026-12-07T20:59:00.762853Z — [l\&d-circulation — xaki](Tracks/l%26d-circulation%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%20929%29.md)
-
 - 2026-12-07T21:00:04.736679Z — [Loreley — dai](Tracks/Loreley%20-%20dai%20%28%F0%9F%8E%A7%EF%B8%8F%20980%29.md)
 
 - 2026-12-07T21:00:09.578744Z — [Look Back — pre-holder](Tracks/Look%20Back%20-%20pre-holder%20%28%F0%9F%8E%A7%EF%B8%8F%20946%29.md)
@@ -666,10 +610,6 @@
 
 - 2026-12-07T21:07:34.380792Z — [F\_Style — pre-holder](Tracks/F_Style%20-%20pre-holder%20%28%F0%9F%8E%A7%EF%B8%8F%201020%29.md)
 
-- 2026-12-07T21:08:51.391779Z — [Stereo Madness — RobTop](Tracks/Stereo%20Madness%20-%20RobTop%20%28%F0%9F%8E%A7%EF%B8%8F%202326%29.md)
-
-- 2026-12-07T21:09:43.191141Z — [Back On Track — RobTop](Tracks/Back%20On%20Track%20-%20RobTop%20%28%F0%9F%8E%A7%EF%B8%8F%202327%29.md)
-
 - 2026-12-08T16:48:02.248946Z — [Kibou no Uta (TV Size) — ULTRA TOWER](Tracks/Kibou%20no%20Uta%20%28TV%20Size%29%20-%20ULTRA%20TOWER%20%28%F0%9F%8E%A7%EF%B8%8F%201515%29.md)
 
 - 2026-12-08T20:28:07.918990Z — ['Shape of You' but it's Smash Mouth singing 'All Star' — Engval Music](Tracks/%27Shape%20of%20You%27%20but%20it%27s%20Smash%20Mouth%20singing%20%27All%20Star%27%20-%20Engval%20Music%20%28%F0%9F%8E%A7%EF%B8%8F%201643%29.md)
@@ -677,8 +617,6 @@
 - 2026-12-08T20:28:12.190918Z — [VENGEANCE — coldrain](Tracks/VENGEANCE%20-%20coldrain%20%28%F0%9F%8E%A7%EF%B8%8F%202099%29.md)
 
 - 2026-12-08T20:28:14.256581Z — [6 Кадров (TV Size) — Александр Пушной](Tracks/6%20%D0%9A%D0%B0%D0%B4%D1%80%D0%BE%D0%B2%20%28TV%20Size%29%20-%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%20%D0%9F%D1%83%D1%88%D0%BD%D0%BE%D0%B9%20%28%F0%9F%8E%A7%EF%B8%8F%201863%29.md)
-
-- 2026-12-08T20:29:03.278337Z — [Ripple — Toshio Masuda](Tracks/Ripple%20-%20Toshio%20Masuda%20%28%F0%9F%8E%A7%EF%B8%8F%20388%29.md)
 
 - 2026-12-08T20:31:01.762350Z — [Danger Danger — FZMZ, icy](Tracks/Danger%20Danger%20-%20FZMZ%20%28%F0%9F%8E%A7%EF%B8%8F%201482%29.md)
 
@@ -706,8 +644,6 @@
 
 - 2026-12-08T21:16:49.381942Z — [A Reason to Fight — RADIO TAPOK](Tracks/A%20Reason%20to%20Fight%20-%20RADIO%20TAPOK%20%28%F0%9F%8E%A7%EF%B8%8F%201575%29.md)
 
-- 2026-12-08T21:21:45.961177Z — [It's Time — Imagine Dragons](Tracks/It%27s%20Time%20-%20Imagine%20Dragons%20%28%F0%9F%8E%A7%EF%B8%8F%20128%29.md)
-
 - 2026-12-08T21:25:46.482815Z — [Closing Argument — Masafumi Takada](Tracks/Closing%20Argument%20-%20Masafumi%20Takada%20%28%F0%9F%8E%A7%EF%B8%8F%201489%29.md)
 
 - 2026-12-08T21:29:56.165449Z — [Without You — Mushmellow](Tracks/Without%20You%20-%20Mushmellow%20%28%F0%9F%8E%A7%EF%B8%8F%20167%29.md)
@@ -732,8 +668,6 @@
 
 - 2026-12-09T10:51:05.904629Z — [Zenigata March — Lupintic Five, Yuji Ohno](Tracks/Zenigata%20March%20-%20Lupintic%20Five%20%28%F0%9F%8E%A7%EF%B8%8F%201590%29.md)
 
-- 2026-12-09T10:52:49.660186Z — [Guren (TV Size) — DOES](Tracks/Guren%20%28TV%20Size%29%20-%20DOES%20%28%F0%9F%8E%A7%EF%B8%8F%201464%29.md)
-
 - 2026-12-09T10:54:20.714748Z — [Redo (TV Size) — Konomi Suzuki](Tracks/Redo%20%28TV%20Size%29%20-%20Konomi%20Suzuki%20%28%F0%9F%8E%A7%EF%B8%8F%201067%29.md)
 
 - 2026-12-09T10:55:50.742621Z — [Head Up — The Score](Tracks/Head%20Up%20-%20The%20Score%20%28%F0%9F%8E%A7%EF%B8%8F%20246%29.md)
@@ -745,8 +679,6 @@
 - 2026-12-09T11:09:08.331091Z — [Hikarunara — Onsa Media](Tracks/Hikarunara%20-%20Onsa%20Media%20%28%F0%9F%8E%A7%EF%B8%8F%20332%29.md)
 
 - 2026-12-09T11:20:14.996982Z — [Eternity — dai](Tracks/Eternity%20-%20dai%20%28%F0%9F%8E%A7%EF%B8%8F%20997%29.md)
-
-- 2026-12-09T11:22:43.020606Z — [Door — C418](Tracks/Door%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202333%29.md)
 
 - 2026-12-09T11:24:34.735050Z — [Let's Move (Game Version) — The Perceptionists](Tracks/Let%27s%20Move%20%28Game%20Version%29%20-%20The%20Perceptionists%20%28%F0%9F%8E%A7%EF%B8%8F%201751%29.md)
 
@@ -770,8 +702,6 @@
 
 - 2026-12-09T12:07:33.112402Z — [CHOIR JAIL (TV Size) — Konomi Suzuki](Tracks/CHOIR%20JAIL%20%28TV%20Size%29%20-%20Konomi%20Suzuki%20%28%F0%9F%8E%A7%EF%B8%8F%201559%29.md)
 
-- 2026-12-09T12:07:53.026047Z — [Crossing Field — Jonathan Young](Tracks/Crossing%20Field%20-%20Jonathan%20Young%20%28%F0%9F%8E%A7%EF%B8%8F%201442%29.md)
-
 - 2026-12-09T12:08:01.361729Z — [Crossing Field — LiSA](Tracks/Crossing%20Field%20-%20LiSA%20%28%F0%9F%8E%A7%EF%B8%8F%201436%29.md)
 
 - 2026-12-09T12:08:09.435427Z — [Crossing Field (TV Size) — Jonathan Young](Tracks/Crossing%20Field%20%28TV%20Size%29%20-%20Jonathan%20Young%20%28%F0%9F%8E%A7%EF%B8%8F%201441%29.md)
@@ -789,8 +719,6 @@
 - 2026-12-09T12:10:27.831153Z — [Flyers (TV Size) — BRADIO](Tracks/Flyers%20%28TV%20Size%29%20-%20BRADIO%20%28%F0%9F%8E%A7%EF%B8%8F%201677%29.md)
 
 - 2026-12-09T12:11:57.550836Z — [FriendZoned (osu\! ver) — S3RL, Mixie Moon, MC Offside](Tracks/FriendZoned%20%28osu%21%20ver%29%20-%20S3RL%20%28%F0%9F%8E%A7%EF%B8%8F%20496%29.md)
-
-- 2026-12-09T12:12:47.023401Z — [Goya no Machiawase (TV Size) — Reanimedia, Jackie-O](Tracks/Goya%20no%20Machiawase%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202364%29.md)
 
 - 2026-12-09T12:13:40.122404Z — [Hitorigoto — ClariS](Tracks/Hitorigoto%20-%20ClariS%20%28%F0%9F%8E%A7%EF%B8%8F%201426%29.md)
 
@@ -810,8 +738,6 @@
 
 - 2026-12-09T12:18:43.780640Z — [Katayoku no Tori (TV Size) — Free Flight, Delvirta](Tracks/Katayoku%20no%20Tori%20%28TV%20Size%29%20-%20Free%20Flight%20%28%F0%9F%8E%A7%EF%B8%8F%202042%29.md)
 
-- 2026-12-09T12:20:10.360655Z — [Netsujou no Spectrum (TV Size) — Ikimonogakari](Tracks/Netsujou%20no%20Spectrum%20%28TV%20Size%29%20-%20Ikimonogakari%20%28%F0%9F%8E%A7%EF%B8%8F%201698%29.md)
-
 - 2026-12-09T12:21:40.564306Z — [Sono Chi no Sadame (TV Size) — TOMMY](SONO%20CHI%20NO%20SADAME%20(TV%20Size)%20-%20TOMMY%20(🎧️%20403).md)
 
 - 2026-12-09T12:23:09.101304Z — [The Day — Porno Graffitti](Tracks/The%20Day%20-%20Porno%20Graffitti%20%28%F0%9F%8E%A7%EF%B8%8F%20196%29.md)
@@ -820,8 +746,6 @@
 
 - 2026-12-09T12:23:20.152418Z — [The Day (TV Size) — Porno Graffitti](Tracks/The%20Day%20%28TV%20Size%29%20-%20Porno%20Graffitti%20%28%F0%9F%8E%A7%EF%B8%8F%201074%29.md)
 
-- 2026-12-09T12:25:19.316932Z — [Врата — Radiant Records, Hono](Tracks/%D0%92%D1%80%D0%B0%D1%82%D0%B0%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201328%29.md)
-
 - 2026-12-09T12:25:27.853799Z — [Врата (TV Size) — Radiant Records](Tracks/%D0%92%D1%80%D0%B0%D1%82%D0%B0%20%28TV%20Size%29%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%20639%29.md)
 
 - 2026-12-09T12:25:34.239559Z — [Выбор есть\! (инструментал) — Эпидемия](Tracks/%D0%92%D1%8B%D0%B1%D0%BE%D1%80%20%D0%B5%D1%81%D1%82%D1%8C%21%20%28%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D0%BB%29%20-%20%D0%AD%D0%BF%D0%B8%D0%B4%D0%B5%D0%BC%D0%B8%D1%8F%20%28%F0%9F%8E%A7%EF%B8%8F%20905%29.md)
@@ -829,8 +753,6 @@
 - 2026-12-09T12:25:49.689135Z — [Гнилое яблоко — Radiant Records, Jully](Tracks/%D0%93%D0%BD%D0%B8%D0%BB%D0%BE%D0%B5%20%D1%8F%D0%B1%D0%BB%D0%BE%D0%BA%D0%BE%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201327%29.md)
 
 - 2026-12-09T12:26:01.827952Z — [Гнилое яблоко (YT Size) — Radiant Records, Jully](Tracks/%D0%93%D0%BD%D0%B8%D0%BB%D0%BE%D0%B5%20%D1%8F%D0%B1%D0%BB%D0%BE%D0%BA%D0%BE%20%28YT%20Size%29%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%20643%29.md)
-
-- 2026-12-09T12:26:34.516655Z — [Когда я лаю при луне — Disney, Мария Иващенко](Tracks/%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D1%8F%20%D0%BB%D0%B0%D1%8E%20%D0%BF%D1%80%D0%B8%20%D0%BB%D1%83%D0%BD%D0%B5%20-%20Disney%20%28%F0%9F%8E%A7%EF%B8%8F%20786%29.md)
 
 - 2026-12-09T12:28:05.133282Z — [Падение — Гаснет Свет](Tracks/%D0%9F%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20-%20%D0%93%D0%B0%D1%81%D0%BD%D0%B5%D1%82%20%D0%A1%D0%B2%D0%B5%D1%82%20%28%F0%9F%8E%A7%EF%B8%8F%20908%29.md)
 
@@ -841,8 +763,6 @@
 - 2026-12-09T12:28:25.241246Z — [Плач цикад (TV Size) — Radiant Records, Tooniegirl](Tracks/%D0%9F%D0%BB%D0%B0%D1%87%20%D1%86%D0%B8%D0%BA%D0%B0%D0%B4%20%28TV%20Size%29%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201456%29.md)
 
 - 2026-12-09T12:28:52.481675Z — [Синяя птица — Radiant Records, Nanami](Tracks/%D0%A1%D0%B8%D0%BD%D1%8F%D1%8F%20%D0%BF%D1%82%D0%B8%D1%86%D0%B0%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201062%29.md)
-
-- 2026-12-09T12:29:12.114227Z — [Трейлер World of Warcraft: Wrath of the Lich King — World of Warcraft](Tracks/%D0%A2%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80%20World%20of%20Warcraft.%20Wrath%20of%20the%20Lich%20King%20-%20World%20of%20Warcraft%20%28%F0%9F%8E%A7%EF%B8%8F%202306%29.md)
 
 - 2026-12-09T12:29:16.411326Z — [Шаг в темноту\! — Plamenev](Tracks/%D0%A8%D0%B0%D0%B3%20%D0%B2%20%D1%82%D0%B5%D0%BC%D0%BD%D0%BE%D1%82%D1%83%21%20-%20Plamenev%20%28%F0%9F%8E%A7%EF%B8%8F%20902%29.md)
 
@@ -994,8 +914,6 @@
 
 - 2026-12-10T00:24:49.561421Z — [Chou no Tobu Suisou (TV Size) — TK from Ling tosite sigure](Tracks/Chou%20no%20Tobu%20Suisou%20%28TV%20Size%29%20-%20TK%20from%20Ling%20tosite%20sigure%20%28%F0%9F%8E%A7%EF%B8%8F%201469%29.md)
 
-- 2026-12-10T00:26:20.199295Z — [Chris — C418](Tracks/Chris%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202343%29.md)
-
 - 2026-12-10T00:34:11.093076Z — [GO\!\!\! (TV Size) — FLOW](Tracks/GO%21%21%21%20%28TV%20Size%29%20-%20FLOW%20%28%F0%9F%8E%A7%EF%B8%8F%20398%29.md)
 
 - 2026-12-10T00:38:17.840665Z — [Guardian of the Galaxy OST - The Rubberband Man — The Spinners](Tracks/Guardian%20of%20the%20Galaxy%20OST%20-%20The%20Rubberband%20Man%20-%20The%20Spinners%20%28%F0%9F%8E%A7%EF%B8%8F%201669%29.md)
@@ -1036,10 +954,6 @@
 
 - 2026-12-10T19:59:58.737757Z — [Sweet Dreams (Are Made of This) — Annie Lennox, Dave Stewart](Sweet%20Dreams%20(Are%20Made%20of%20This)%20-%20Eurythmics%20(🎧️%20748).md)
 
-- 2026-12-10T20:01:23.497461Z — [Sweet Dreams (Are Made Of This) — Marilyn Manson](Tracks/Sweet%20Dreams%20%28Are%20Made%20Of%20This%29%20-%20Marilyn%20Manson%20%28%F0%9F%8E%A7%EF%B8%8F%20794%29.md)
-
-- 2026-12-10T20:04:13.856791Z — [Shinsekai — cosMo@BousouP, Hatsune Miku](Tracks/Shinsekai%20-%20cosMo%40BousouP%20%28%F0%9F%8E%A7%EF%B8%8F%20413%29.md)
-
 - 2026-12-10T20:09:18.998617Z — [Red Riding Blues — Blowsight](Tracks/Red%20Riding%20Blues%20-%20Blowsight%20%28%F0%9F%8E%A7%EF%B8%8F%20731%29.md)
 
 - 2026-12-10T20:10:40.139809Z — [Ranbu no Melody (TV Size) — SID](Tracks/Ranbu%20no%20Melody%20%28TV%20Size%29%20-%20SID%20%28%F0%9F%8E%A7%EF%B8%8F%201094%29.md)
@@ -1048,103 +962,9 @@
 
 - 2026-12-10T20:16:34.370498Z — [Number One 2008 — Shiro Sagisu](Tracks/Number%20One%202008%20-%20Shiro%20Sagisu%20%28%F0%9F%8E%A7%EF%B8%8F%20870%29.md)
 
-- 2026-12-12T04:33:18.787301Z — [Seven Deadly Sins (TV Size) — MAN WITH A MISSION](Tracks/Seven%20Deadly%20Sins%20%28TV%20Size%29%20-%20MAN%20WITH%20A%20MISSION%20%28%F0%9F%8E%A7%EF%B8%8F%202423%29.md)
-
-- 2026-12-12T04:34:49.162015Z — [New Page (TV Size) — INTERSECTION](Tracks/New%20Page%20%28TV%20Size%29%20-%20INTERSECTION%20%28%F0%9F%8E%A7%EF%B8%8F%202422%29.md)
-
-- 2026-12-12T04:37:49.821155Z — [IGNITE — Aoi Eir](Tracks/IGNITE%20-%20Aoi%20Eir%20%28%F0%9F%8E%A7%EF%B8%8F%202420%29.md)
-
-- 2026-12-12T04:46:43.437757Z — [99 (TV Size) — Mob Choir](Tracks/99%20%28TV%20Size%29%20-%20Mob%20Choir%20%28%F0%9F%8E%A7%EF%B8%8F%202419%29.md)
-
-- 2026-12-12T04:48:15.767446Z — [Uragirimono no Requiem (TV Size) — Daisuke Hasegawa](Tracks/Uragirimono%20no%20Requiem%20%28TV%20Size%29%20-%20Daisuke%20Hasegawa%20%28%F0%9F%8E%A7%EF%B8%8F%202418%29.md)
-
-- 2026-12-12T04:55:11.918296Z — [Fighting Gold (TV Size) — Coda](Tracks/Fighting%20Gold%20%28TV%20Size%29%20-%20Coda%20%28%F0%9F%8E%A7%EF%B8%8F%202416%29.md)
-
-- 2026-12-12T04:58:01.410802Z — [Great Days (TV Size) — Karen Aoki](Tracks/Great%20Days%20%28TV%20Size%29%20-%20Karen%20Aoki%20%28%F0%9F%8E%A7%EF%B8%8F%202415%29.md)
-
-- 2026-12-12T05:05:34.613804Z — [Sono Chi no Kioku: end of THE WORLD — TOMMY, Coda, JIN](Tracks/Sono%20Chi%20no%20Kioku.%20end%20of%20THE%20WORLD%20-%20TOMMY%20%28%F0%9F%8E%A7%EF%B8%8F%202412%29.md)
-
-- 2026-12-12T05:09:58.514529Z — [STAND PROUD — JIN](Tracks/STAND%20PROUD%20-%20JIN%20%28%F0%9F%8E%A7%EF%B8%8F%202411%29.md)
-
-- 2026-12-12T05:14:35.137031Z — [STAND PROUD (TV Size) — JIN](Tracks/STAND%20PROUD%20%28TV%20Size%29%20-%20JIN%20%28%F0%9F%8E%A7%EF%B8%8F%202410%29.md)
-
-- 2026-12-12T05:16:05.395822Z — [I Want You — Savage Garden](Tracks/I%20Want%20You%20-%20Savage%20Garden%20%28%F0%9F%8E%A7%EF%B8%8F%202409%29.md)
-
-- 2026-12-12T06:59:19.059995Z — [Happy\! Lucky\! Dochy\! (TV Size) — Tamura Yukari, Kanai Mika, Horie Yui](Tracks/Happy%21%20Lucky%21%20Dochy%21%20%28TV%20Size%29%20-%20Tamura%20Yukari%20%28%F0%9F%8E%A7%EF%B8%8F%202396%29.md)
-
-- 2026-12-12T07:00:48.775207Z — [ReawakeR — LiSA, Felix](Tracks/ReawakeR%20-%20LiSA%20%28%F0%9F%8E%A7%EF%B8%8F%202395%29.md)
-
-- 2026-12-12T07:04:01.497222Z — [ReawakeR (TV Size) — LiSA, Felix](Tracks/ReawakeR%20%28TV%20Size%29%20-%20LiSA%20%28%F0%9F%8E%A7%EF%B8%8F%202394%29.md)
-
-- 2026-12-12T07:05:31.794021Z — [Katayoku no Tori (TV Size) — Shikata Akiko](Tracks/Katayoku%20no%20Tori%20%28TV%20Size%29%20-%20Shikata%20Akiko%20%28%F0%9F%8E%A7%EF%B8%8F%202393%29.md)
-
-- 2026-12-12T07:07:03.094805Z — [O2 — ORANGE RANGE](Tracks/O2%20-%20ORANGE%20RANGE%20%28%F0%9F%8E%A7%EF%B8%8F%202392%29.md)
-
-- 2026-12-12T07:10:58.477659Z — [O2 (TV Size) — ORANGE RANGE](Tracks/O2%20%28TV%20Size%29%20-%20ORANGE%20RANGE%20%28%F0%9F%8E%A7%EF%B8%8F%202391%29.md)
-
-- 2026-12-12T15:46:11.808099Z — [COLORS (TV Size) — FLOW](Tracks/COLORS%20%28TV%20Size%29%20-%20FLOW%20%28%F0%9F%8E%A7%EF%B8%8F%202390%29.md)
-
-- 2026-12-12T15:47:41.926692Z — [Goya wa Machiawase (TV Size) — Hello Sleepwalkers](Tracks/Goya%20wa%20Machiawase%20%28TV%20Size%29%20-%20Hello%20Sleepwalkers%20%28%F0%9F%8E%A7%EF%B8%8F%202389%29.md)
-
-- 2026-12-12T15:49:12.418702Z — [Mitsu no Yoake — Arai Akino](Tracks/Mitsu%20no%20Yoake%20-%20Arai%20Akino%20%28%F0%9F%8E%A7%EF%B8%8F%202388%29.md)
-
-- 2026-12-12T15:54:04.007531Z — [Mitsu no Yoake (TV Size) — Arai Akino](Tracks/Mitsu%20no%20Yoake%20%28TV%20Size%29%20-%20Arai%20Akino%20%28%F0%9F%8E%A7%EF%B8%8F%202387%29.md)
-
-- 2026-12-12T15:55:34.555380Z — [Perfect World — ROCKY CHACK](Tracks/Perfect%20World%20-%20ROCKY%20CHACK%20%28%F0%9F%8E%A7%EF%B8%8F%202386%29.md)
-
-- 2026-12-12T16:01:29.684968Z — [Perfect World (TV Size) — ROCKY CHACK](Tracks/Perfect%20World%20%28TV%20Size%29%20-%20ROCKY%20CHACK%20%28%F0%9F%8E%A7%EF%B8%8F%202385%29.md)
-
-- 2026-12-12T16:03:00.060681Z — [Tabi no Tochuu (TV Size) — Natsumi Kiyoura](Tracks/Tabi%20no%20Tochuu%20%28TV%20Size%29%20-%20Natsumi%20Kiyoura%20%28%F0%9F%8E%A7%EF%B8%8F%202384%29.md)
-
-- 2026-12-12T16:06:00.419298Z — [Bouken Desho Desho? (TV Size) — Hirano Aya](Tracks/Bouken%20Desho%20Desho%20%28TV%20Size%29%20-%20Hirano%20Aya%20%28%F0%9F%8E%A7%EF%B8%8F%202382%29.md)
-
-- 2026-12-12T16:07:30.764294Z — [Kimi ga Yume wo Tsuretekita — Kayano Ai, Nakatsu Mariko, Takamori Natsumi](Tracks/Kimi%20ga%20Yume%20wo%20Tsuretekita%20-%20Kayano%20Ai%20%28%F0%9F%8E%A7%EF%B8%8F%202381%29.md)
-
 - 2026-12-13T01:41:26.387507Z — [Kimi ga Yume o Tsuretekita (TV Size) — Kayano Ai, Nakatsu Mariko, Takamori Natsumi](Kimi%20ga%20Yume%20wo%20Tsuretekita%20(TV%20Size)%20-%20Kayano%20Ai%20(🎧️%202380).md)
 
-- 2026-12-13T01:42:56.724818Z — [Danzai no Hana \~Guilty Sky\~ (TV Size) — Kosaka Riyu](Tracks/Danzai%20no%20Hana%20%7EGuilty%20Sky%7E%20%28TV%20Size%29%20-%20Kosaka%20Riyu%20%28%F0%9F%8E%A7%EF%B8%8F%202379%29.md)
-
-- 2026-12-13T01:44:09.437520Z — [Raison d'etre (TV Size) — NIGHTMARE](Tracks/Raison%20d%27etre%20%28TV%20Size%29%20-%20NIGHTMARE%20%28%F0%9F%8E%A7%EF%B8%8F%202378%29.md)
-
 - 2026-12-13T01:45:11.834637Z — [Raison d'etre — Игорь Куликов](Tracks/Raison%20d%27etre%20-%20%D0%98%D0%B3%D0%BE%D1%80%D1%8C%20%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%28%F0%9F%8E%A7%EF%B8%8F%201323%29.md)
-
-- 2026-12-13T01:49:04.378155Z — [Rightfully (TV Size) — Mili](Tracks/Rightfully%20%28TV%20Size%29%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202377%29.md)
-
-- 2026-12-13T01:53:37.734510Z — [Super Driver (TV Size) — Reanimedia, Ирина Попова](Tracks/Super%20Driver%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202374%29.md)
-
-- 2026-12-13T01:55:08.060522Z — [Bouken Desho Desho? (TV Size) — Reanimedia, Ирина Попова](Tracks/Bouken%20Desho%20Desho%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202373%29.md)
-
-- 2026-12-13T02:01:05.092132Z — [GTA San Andreas Intro — Michael Hunter](Tracks/GTA%20San%20Andreas%20Intro%20-%20Michael%20Hunter%20%28%F0%9F%8E%A7%EF%B8%8F%202370%29.md)
-
-- 2026-12-13T02:05:01.129694Z — [Tabi no Tochuu (TV Size) — Reanimedia, Алена Беседа](Tracks/Tabi%20no%20Tochuu%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202368%29.md)
-
-- 2026-12-13T02:06:27.440527Z — [Mitsu no Yoake (TV Size) — Reanimedia](Tracks/Mitsu%20no%20Yoake%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202367%29.md)
-
-- 2026-12-13T02:09:28.204581Z — [Kyouran Hey Kids\!\! (TV Size) — Reanimedia, Jackie-O](Tracks/Kyouran%20Hey%20Kids%21%21%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202365%29.md)
-
-- 2026-12-13T02:10:58.480789Z — [I Want You (TV Size) — Savage Garden](Tracks/I%20Want%20You%20%28TV%20Size%29%20-%20Savage%20Garden%20%28%F0%9F%8E%A7%EF%B8%8F%202408%29.md)
-
-- 2026-12-13T02:12:06.914486Z — [Last Train Home — Pat Metheny Group](Tracks/Last%20Train%20Home%20-%20Pat%20Metheny%20Group%20%28%F0%9F%8E%A7%EF%B8%8F%202407%29.md)
-
-- 2026-12-13T02:12:10.082625Z — [Last Train Home (TV Size) — Pat Metheny Group](Tracks/Last%20Train%20Home%20%28TV%20Size%29%20-%20Pat%20Metheny%20Group%20%28%F0%9F%8E%A7%EF%B8%8F%202406%29.md)
-
-- 2026-12-13T02:15:36.970876Z — [GRAIN (TV Size) — Kuniaki Haishima](Tracks/GRAIN%20%28TV%20Size%29%20-%20Kuniaki%20Haishima%20%28%F0%9F%8E%A7%EF%B8%8F%202405%29.md)
-
-- 2026-12-13T02:20:21.971784Z — [for the love of life — David Sylvian](Tracks/for%20the%20love%20of%20life%20-%20David%20Sylvian%20%28%F0%9F%8E%A7%EF%B8%8F%202404%29.md)
-
-- 2026-12-13T02:24:45.417307Z — [for the love of life (TV Size) — David Sylvian](Tracks/for%20the%20love%20of%20life%20%28TV%20Size%29%20-%20David%20Sylvian%20%28%F0%9F%8E%A7%EF%B8%8F%202403%29.md)
-
-- 2026-12-13T02:25:56.234349Z — [Walk like an Egyptian (TV Size) — The Bangles](Tracks/Walk%20like%20an%20Egyptian%20%28TV%20Size%29%20-%20The%20Bangles%20%28%F0%9F%8E%A7%EF%B8%8F%202402%29.md)
-
-- 2026-12-13T02:27:32.265001Z — [UN-APEX (TV Size) — TK from Ling tosite sigure](Tracks/UN-APEX%20%28TV%20Size%29%20-%20TK%20from%20Ling%20tosite%20sigure%20%28%F0%9F%8E%A7%EF%B8%8F%202399%29.md)
-
-- 2026-12-13T02:29:02.614732Z — [SONO CHI NO SADAME — TOMMY](Tracks/SONO%20CHI%20NO%20SADAME%20-%20TOMMY%20%28%F0%9F%8E%A7%EF%B8%8F%202398%29.md)
-
-- 2026-12-13T02:30:50.566689Z — [My War (TV Size) — Shinsei Kamattechan](Tracks/My%20War%20%28TV%20Size%29%20-%20Shinsei%20Kamattechan%20%28%F0%9F%8E%A7%EF%B8%8F%202427%29.md)
-
-- 2026-12-13T02:32:20.882962Z — [Lilium (TV Size) — Kumiko Noma](Tracks/Lilium%20%28TV%20Size%29%20-%20Kumiko%20Noma%20%28%F0%9F%8E%A7%EF%B8%8F%202426%29.md)
-
-- 2026-12-13T02:32:22.093361Z — [Blue Bird (TV Size) — Ikimonogakari](Tracks/Blue%20Bird%20%28TV%20Size%29%20-%20Ikimonogakari%20%28%F0%9F%8E%A7%EF%B8%8F%202424%29.md)
 
 - 2026-12-13T02:33:52.510653Z — [Kesenai Tsumi — Nana Kitade](Tracks/Kesenai%20Tsumi%20-%20Nana%20Kitade%20%28%F0%9F%8E%A7%EF%B8%8F%202146%29.md)
 
@@ -1154,21 +974,13 @@
 
 - 2026-12-13T02:43:35.696047Z — [Алая стрела — Radiant Records, Radiant, Lilaria, Elli, Felya, Lord\_D, Misato](Tracks/%D0%90%D0%BB%D0%B0%D1%8F%20%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%B0%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201058%29.md)
 
-- 2026-12-13T02:45:51.403540Z — [Hishoku no Sora (TV Size) — Kawada Mami](Tracks/Hishoku%20no%20Sora%20%28TV%20Size%29%20-%20Kawada%20Mami%20%28%F0%9F%8E%A7%EF%B8%8F%202375%29.md)
-
 - 2026-12-13T02:47:30.386531Z — [Connect — ClariS](Tracks/Connect%20-%20ClariS%20%28%F0%9F%8E%A7%EF%B8%8F%201222%29.md)
 
 - 2026-12-13T02:52:38.567330Z — [Бесстрашие — Radiant Records, Camellia](Tracks/%D0%91%D0%B5%D1%81%D1%81%D1%82%D1%80%D0%B0%D1%88%D0%B8%D0%B5%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201716%29.md)
 
 - 2026-12-13T03:03:39.472952Z — [Kyouran Hey Kids\!\! — THE ORAL CIGARETTES](Tracks/Kyouran%20Hey%20Kids%21%21%20-%20THE%20ORAL%20CIGARETTES%20%28%F0%9F%8E%A7%EF%B8%8F%202120%29.md)
 
-- 2026-12-13T03:03:42.781916Z — [Through Patches of Violet — Mili](Tracks/Through%20Patches%20of%20Violet%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202301%29.md)
-
-- 2026-12-13T03:09:58.937053Z — [TIAN TIAN — Mili](Tracks/TIAN%20TIAN%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202302%29.md)
-
 - 2026-12-13T03:22:16.442303Z — [Puzzle — Round Table, Nino](Tracks/Puzzle%20-%20Round%20Table%20%28%F0%9F%8E%A7%EF%B8%8F%201903%29.md)
-
-- 2026-12-13T03:26:21.238596Z — [In Hell We Live, Lament (Let's Lament) — Mili](Tracks/In%20Hell%20We%20Live%2C%20Lament%20%28Let%27s%20Lament%29%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202300%29.md)
 
 - 2026-12-13T03:35:16.742552Z — [HONESTY — GYZE, Ettore Rigotti](Tracks/HONESTY%20-%20GYZE%20%28%F0%9F%8E%A7%EF%B8%8F%20414%29.md)
 
@@ -1193,8 +1005,6 @@
 - 2026-12-13T05:27:55.546444Z — [Tomadoi→Recipe (TV Size) — Mikakuning\!, Junky](Tracks/Tomadoi%E2%86%92Recipe%20%28TV%20Size%29%20-%20Mikakuning%21%20%28%F0%9F%8E%A7%EF%B8%8F%201615%29.md)
 
 - 2026-12-13T05:29:40.768593Z — [Tori no Uta — Lia](Tracks/Tori%20no%20Uta%20-%20Lia%20%28%F0%9F%8E%A7%EF%B8%8F%201736%29.md)
-
-- 2026-12-14T02:11:57.158159Z — [Hero — Mili](Tracks/Hero%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202299%29.md)
 
 - 2026-12-14T02:35:18.063539Z — [Light's Theme — Hideki Taniuchi](Tracks/Light%27s%20Theme%20-%20Hideki%20Taniuchi%20%28%F0%9F%8E%A7%EF%B8%8F%201245%29.md)
 
@@ -1282,13 +1092,9 @@
 
 - 2026-12-14T03:04:22.401311Z — [The Wheel Of Time — Nikhil Koparkar](Tracks/The%20Wheel%20Of%20Time%20-%20Nikhil%20Koparkar%20%28%F0%9F%8E%A7%EF%B8%8F%201665%29.md)
 
-- 2026-12-14T03:04:24.117837Z — [Demons — RADIO TAPOK](Tracks/Demons%20-%20RADIO%20TAPOK%20%28%F0%9F%8E%A7%EF%B8%8F%20914%29.md)
-
 - 2026-12-14T03:04:27.642995Z — [Monsters — All Time Low, blackbear](Tracks/Monsters%20-%20All%20Time%20Low%20%28%F0%9F%8E%A7%EF%B8%8F%20710%29.md)
 
 - 2026-12-14T03:04:29.754472Z — [How Far I'll Go — No Resolve](Tracks/How%20Far%20I%27ll%20Go%20-%20No%20Resolve%20%28%F0%9F%8E%A7%EF%B8%8F%20548%29.md)
-
-- 2026-12-14T03:04:31.468884Z — [Sneaking Nightmare — Toshio Masuda](Tracks/Sneaking%20Nightmare%20-%20Toshio%20Masuda%20%28%F0%9F%8E%A7%EF%B8%8F%20390%29.md)
 
 - 2026-12-14T03:04:33.659503Z — [Там За Дверью Кто-то Есть — Lenich \& Kirya](Tracks/%D0%A2%D0%B0%D0%BC%20%D0%97%D0%B0%20%D0%94%D0%B2%D0%B5%D1%80%D1%8C%D1%8E%20%D0%9A%D1%82%D0%BE-%D1%82%D0%BE%20%D0%95%D1%81%D1%82%D1%8C%20-%20Lenich%20%26%20Kirya%20%28%F0%9F%8E%A7%EF%B8%8F%20286%29.md)
 
@@ -1350,31 +1156,21 @@
 
 - 2026-12-14T03:12:38.907366Z — [Drifting — Adelitas Way](Tracks/Drifting%20-%20Adelitas%20Way%20%28%F0%9F%8E%A7%EF%B8%8F%20649%29.md)
 
-- 2026-12-14T03:12:42.432034Z — [Сопротивление — PanHeads Band](Tracks/%D0%A1%D0%BE%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20-%20PanHeads%20Band%20%28%F0%9F%8E%A7%EF%B8%8F%2098%29.md)
-
 - 2026-12-14T03:12:56.737078Z — [The Kids Aren't Alright — The Offspring](Tracks/The%20Kids%20Aren%27t%20Alright%20-%20The%20Offspring%20%28%F0%9F%8E%A7%EF%B8%8F%2031%29.md)
 
 - 2026-12-14T03:12:58.370285Z — [Серёга — Пневмослон](Tracks/%D0%A1%D0%B5%D1%80%D1%91%D0%B3%D0%B0%20-%20%D0%9F%D0%BD%D0%B5%D0%B2%D0%BC%D0%BE%D1%81%D0%BB%D0%BE%D0%BD%20%28%F0%9F%8E%A7%EF%B8%8F%201110%29.md)
 
 - 2026-12-14T03:13:00.843422Z — [Я смотрю на них — Тараканы\!](Tracks/%D0%AF%20%D1%81%D0%BC%D0%BE%D1%82%D1%80%D1%8E%20%D0%BD%D0%B0%20%D0%BD%D0%B8%D1%85%20-%20%D0%A2%D0%B0%D1%80%D0%B0%D0%BA%D0%B0%D0%BD%D1%8B%21%20%28%F0%9F%8E%A7%EF%B8%8F%20844%29.md)
 
-- 2026-12-14T03:13:07.609009Z — [Обормот — Смешарики, Марина Ланда, Сергей Мардарь](Tracks/%D0%9E%D0%B1%D0%BE%D1%80%D0%BC%D0%BE%D1%82%20-%20%D0%A1%D0%BC%D0%B5%D1%88%D0%B0%D1%80%D0%B8%D0%BA%D0%B8%20%28%F0%9F%8E%A7%EF%B8%8F%20283%29.md)
-
 - 2026-12-14T03:13:17.317266Z — [Astronaut In The Ocean — Our Last Night](Tracks/Astronaut%20In%20The%20Ocean%20-%20Our%20Last%20Night%20%28%F0%9F%8E%A7%EF%B8%8F%2019%29.md)
-
-- 2026-12-14T03:13:19.641778Z — [Graze the Roof — Laura Shigihara](Tracks/Graze%20the%20Roof%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202312%29.md)
 
 - 2026-12-14T03:16:35.355099Z — [Mii Plaza — Nintendo](Tracks/Mii%20Plaza%20-%20Nintendo%20%28%F0%9F%8E%A7%EF%B8%8F%202277%29.md)
 
 - 2026-12-14T03:21:04.920203Z — [MEGALOVANIA — Toby Fox](Tracks/MEGALOVANIA%20-%20Toby%20Fox%20%28%F0%9F%8E%A7%EF%B8%8F%20401%29.md)
 
-- 2026-12-14T03:22:52.877471Z — [Spider Dance — InstrumentManiac](Tracks/Spider%20Dance%20-%20InstrumentManiac%20%28%F0%9F%8E%A7%EF%B8%8F%202307%29.md)
-
 - 2026-12-14T03:23:26.632468Z — [Grasswalk — InstrumentManiac, Moisés Niet](Tracks/Grasswalk%20-%20InstrumentManiac%20%28%F0%9F%8E%A7%EF%B8%8F%202305%29.md)
 
 - 2026-12-14T03:23:44.078467Z — [The 111 Instruments Groove — InstrumentManiac](Tracks/The%20111%20Instruments%20Groove%20-%20InstrumentManiac%20%28%F0%9F%8E%A7%EF%B8%8F%202304%29.md)
-
-- 2026-12-14T03:24:01.879708Z — [BIG SHOT — InstrumentManiac](Tracks/BIG%20SHOT%20-%20InstrumentManiac%20%28%F0%9F%8E%A7%EF%B8%8F%202303%29.md)
 
 - 2026-12-14T03:25:51.894921Z — [Persona 5 - Beneath the Mask — InstrumentManiac](Beneath%20the%20Mask%20-%20InstrumentManiac%20(🎧️%202000).md)
 
@@ -1415,8 +1211,6 @@
 - 2026-12-14T03:41:06.565341Z — [Dance of the Moon Rabbits — String quartet DEQUAR, Mai Tanizaki, Eriko Shimizu, Kana Nanami, Natsumi Machida, Masakazu Kurihara, Naoki Kudo](Tracks/Dance%20of%20the%20Moon%20Rabbits%20-%20String%20quartet%20DEQUAR%20%28%F0%9F%8E%A7%EF%B8%8F%201908%29.md)
 
 - 2026-12-14T03:41:08.251159Z — [Happy Maria\! — String quartet DEQUAR, Mai Tanizaki, Eriko Shimizu, Kana Nanami, Natsumi Machida, Masakazu Kurihara, Naoki Kudo](Tracks/Happy%20Maria%21%20-%20String%20quartet%20DEQUAR%20%28%F0%9F%8E%A7%EF%B8%8F%201909%29.md)
-
-- 2026-12-14T03:41:19.793206Z — [Organ short #600 million in C minor — String quartet DEQUAR, Mai Tanizaki, Eriko Shimizu, Kana Nanami, Natsumi Machida, Masakazu Kurihara, Naoki Kudo](Tracks/Organ%20short%20600%20million%20in%20C%20minor%20-%20String%20quartet%20DEQUAR%20%28%F0%9F%8E%A7%EF%B8%8F%201910%29.md)
 
 - 2026-12-14T03:41:28.318347Z — [Fishy Aroma — String quartet DEQUAR, Mai Tanizaki, Eriko Shimizu, Kana Nanami, Natsumi Machida, Masakazu Kurihara, Naoki Kudo](Tracks/Fishy%20Aroma%20-%20String%20quartet%20DEQUAR%20%28%F0%9F%8E%A7%EF%B8%8F%201911%29.md)
 
@@ -1475,8 +1269,6 @@
 - 2026-12-14T03:53:47.538041Z — [KLKL — Nankidai](Tracks/KLKL%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202223%29.md)
 
 - 2026-12-14T03:53:49.110341Z — [Since I Last Saw You — Nankidai](Tracks/Since%20I%20Last%20Saw%20You%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202243%29.md)
-
-- 2026-12-14T03:53:50.843100Z — [Exploration C — Nankidai](Tracks/Exploration%20C%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202212%29.md)
 
 - 2026-12-14T03:53:52.138077Z — [Negotiation — Nankidai](Tracks/Negotiation%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202231%29.md)
 
@@ -1548,15 +1340,11 @@
 
 - 2026-12-14T04:02:01.210495Z — [Munnin's Armoury — Sam Houghton, Joe Collinson](Tracks/Munnin%27s%20Armoury%20-%20Sam%20Houghton%20%28%F0%9F%8E%A7%EF%B8%8F%201611%29.md)
 
-- 2026-12-14T04:02:32.126469Z — [Main Theme — Rovio](Tracks/Main%20Theme%20-%20Rovio%20%28%F0%9F%8E%A7%EF%B8%8F%202323%29.md)
-
 - 2026-12-14T04:05:09.581412Z — [Main Theme — Ilmari Hakkola](Tracks/Main%20Theme%20-%20Ilmari%20Hakkola%20%28%F0%9F%8E%A7%EF%B8%8F%201542%29.md)
 
 - 2026-12-14T04:06:19.331015Z — [Золото мёртвых — Nagart](Tracks/%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%20%D0%BC%D1%91%D1%80%D1%82%D0%B2%D1%8B%D1%85%20-%20Nagart%20%28%F0%9F%8E%A7%EF%B8%8F%20506%29.md)
 
 - 2026-12-14T04:09:15.010900Z — [Lack of Caution — Gabriel Saban](Tracks/Lack%20of%20Caution%20-%20Gabriel%20Saban%20%28%F0%9F%8E%A7%EF%B8%8F%201344%29.md)
-
-- 2026-12-14T04:10:54.722454Z — [Main Menu — RobTop](Tracks/Main%20Menu%20-%20RobTop%20%28%F0%9F%8E%A7%EF%B8%8F%202325%29.md)
 
 - 2026-12-14T04:12:18.484959Z — [SHI-KI — Yasuharu Takanashi](Tracks/SHI-KI%20-%20Yasuharu%20Takanashi%20%28%F0%9F%8E%A7%EF%B8%8F%201804%29.md)
 
@@ -1567,8 +1355,6 @@
 - 2026-12-14T04:13:04.730266Z — [Walk Like an Egyptian — The Bangles](Tracks/Walk%20Like%20an%20Egyptian%20-%20The%20Bangles%20%28%F0%9F%8E%A7%EF%B8%8F%20234%29.md)
 
 - 2026-12-14T04:14:03.286280Z — [Куда ты тропинка меня привела — Олег Анофриев, Анатолий Горохов](Tracks/%D0%9A%D1%83%D0%B4%D0%B0%20%D1%82%D1%8B%20%D1%82%D1%80%D0%BE%D0%BF%D0%B8%D0%BD%D0%BA%D0%B0%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D0%BB%D0%B0%20-%20%D0%9E%D0%BB%D0%B5%D0%B3%20%D0%90%D0%BD%D0%BE%D1%84%D1%80%D0%B8%D0%B5%D0%B2%20%28%F0%9F%8E%A7%EF%B8%8F%20825%29.md)
-
-- 2026-12-14T04:14:06.604858Z — [Super Driver (TV Size) — Hirano Aya](Tracks/Super%20Driver%20%28TV%20Size%29%20-%20Hirano%20Aya%20%28%F0%9F%8E%A7%EF%B8%8F%202383%29.md)
 
 - 2026-12-14T04:15:44.294663Z — [I Wanna be — STANCE PUNKS](Tracks/I%20Wanna%20be%20-%20STANCE%20PUNKS%20%28%F0%9F%8E%A7%EF%B8%8F%202108%29.md)
 
@@ -1615,8 +1401,6 @@
 - 2026-12-14T04:24:39.724522Z — [I Know — Irma, Youssoupha](Tracks/I%20Know%20-%20Irma%20%28%F0%9F%8E%A7%EF%B8%8F%20349%29.md)
 
 - 2026-12-14T04:27:40.375611Z — [Kids In the Dark — All Time Low](Tracks/Kids%20In%20the%20Dark%20-%20All%20Time%20Low%20%28%F0%9F%8E%A7%EF%B8%8F%20670%29.md)
-
-- 2026-12-14T04:27:47.743612Z — [Higurashi no Naku Koro Ni (TV Size) — Shimamiya Eiko](Tracks/Higurashi%20no%20Naku%20Koro%20Ni%20%28TV%20Size%29%20-%20Shimamiya%20Eiko%20%28%F0%9F%8E%A7%EF%B8%8F%202397%29.md)
 
 - 2026-12-14T04:27:50.098937Z — [Kaisou — Nankidai](Tracks/Kaisou%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202224%29.md)
 
@@ -1691,8 +1475,6 @@
 - 2026-12-14T05:10:47.581514Z — [Shaman King — Jackie-O](Tracks/Shaman%20King%20-%20Jackie-O%20%28%F0%9F%8E%A7%EF%B8%8F%201115%29.md)
 
 - 2026-12-14T05:12:21.830767Z — [katharsis — Jackie-O](Tracks/katharsis%20-%20Jackie-O%20%28%F0%9F%8E%A7%EF%B8%8F%201114%29.md)
-
-- 2026-12-14T05:13:43.007534Z — [My War — Jackie-O](Tracks/My%20War%20-%20Jackie-O%20%28%F0%9F%8E%A7%EF%B8%8F%20912%29.md)
 
 - 2026-12-14T05:16:38.487274Z — [Signal — Jackie-O](Tracks/Signal%20-%20Jackie-O%20%28%F0%9F%8E%A7%EF%B8%8F%20868%29.md)
 
@@ -1785,8 +1567,6 @@
 - 2026-12-14T05:49:07.938061Z — [Roundabout (2008 Remaster) — Yes](Tracks/Roundabout%20%282008%20Remaster%29%20-%20Yes%20%28%F0%9F%8E%A7%EF%B8%8F%202401%29.md)
 
 - 2026-12-14T05:50:09.888889Z — [Roundabout (TV Size) — Yes](Tracks/Roundabout%20%28TV%20Size%29%20-%20Yes%20%28%F0%9F%8E%A7%EF%B8%8F%202400%29.md)
-
-- 2026-12-14T05:50:19.411210Z — [TimeShift OST - 3 Drop Like Flies — Gabriel Mann, Rebecca Kneubuhl](Tracks/TimeShift%20OST%20-%203%20Drop%20Like%20Flies%20-%20Gabriel%20Mann%20%28%F0%9F%8E%A7%EF%B8%8F%201702%29.md)
 
 - 2026-12-14T05:50:21.853393Z — [Victima procipiatoria — SB YUNE](Tracks/Victima%20procipiatoria%20-%20SB%20YUNE%20%28%F0%9F%8E%A7%EF%B8%8F%202181%29.md)
 
@@ -1884,8 +1664,6 @@
 
 - 2026-12-14T06:09:48.760049Z — [mind — dai](Tracks/mind%20-%20dai%20%28%F0%9F%8E%A7%EF%B8%8F%201005%29.md)
 
-- 2026-12-14T06:09:50.133086Z — [Worldend — dai](Tracks/Worldend%20-%20dai%20%28%F0%9F%8E%A7%EF%B8%8F%20987%29.md)
-
 - 2026-12-14T06:09:52.008895Z — [system0 — -45](Tracks/system0%20-%20-45%20%28%F0%9F%8E%A7%EF%B8%8F%202163%29.md)
 
 - 2026-12-14T06:09:53.911294Z — [Voiceless — zts](Tracks/Voiceless%20-%20zts%20%28%F0%9F%8E%A7%EF%B8%8F%202162%29.md)
@@ -1958,8 +1736,6 @@
 
 - 2026-12-14T06:17:28.097063Z — [en-counse — xaki](Tracks/en-counse%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%202191%29.md)
 
-- 2026-12-14T06:20:58.255275Z — [The End Of The World — xaki, sunny, cap, pyon](Tracks/The%20End%20Of%20The%20World%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%202187%29.md)
-
 - 2026-12-14T06:21:23.160735Z — [Kaze ni Naru — Tak Kato](Tracks/Kaze%20ni%20Naru%20-%20Tak%20Kato%20%28%F0%9F%8E%A7%EF%B8%8F%201627%29.md)
 
 - 2026-12-14T06:21:52.586414Z — [Kaze Ni Naru — Ayano Tsuji](Tracks/Kaze%20Ni%20Naru%20-%20Ayano%20Tsuji%20%28%F0%9F%8E%A7%EF%B8%8F%20815%29.md)
@@ -2000,8 +1776,6 @@
 
 - 2026-12-14T06:44:11.771751Z — [side-byside 〜guitar vocal ver〜 \[without vocal\] — xaki](side-byside%20~guitar%20ver.~%20-%20xaki%20(🎧️%201960).md)
 
-- 2026-12-14T06:45:24.142146Z — [Last Note \~Full piano vocal ver.\~ — xaki](Tracks/Last%20Note%20%7EFull%20piano%20vocal%20ver.%7E%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%201961%29.md)
-
 - 2026-12-14T06:46:51.128054Z — [Last Note \~Full piano vocal ver.\~ \[without vocal\] — xaki](Last%20Note%20~Full%20piano%20ver.~%20-%20xaki%20(🎧️%201962).md)
 
 - 2026-12-14T06:48:37.547468Z — [The Moon to Night \~guitar inst ver.\~ — xaki](Tracks/The%20Moon%20to%20Night%20%7Eguitar%20inst%20ver.%7E%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%201963%29.md)
@@ -2026,13 +1800,9 @@
 
 - 2026-12-14T06:58:43.773403Z — [Peace Eases \~piano inst ver.\~ — xaki](Tracks/Peace%20Eases%20%7Epiano%20inst%20ver.%7E%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%201974%29.md)
 
-- 2026-12-14T07:00:07.638190Z — [Between Two Worlds (Let's Lament) — Mili](Tracks/Between%20Two%20Worlds%20%28Let%27s%20Lament%29%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202298%29.md)
-
 - 2026-12-14T07:00:53.705989Z — [Fushigi Gatari \~guitar inst ver.\~ — xaki](Tracks/Fushigi%20Gatari%20%7Eguitar%20inst%20ver.%7E%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%201971%29.md)
 
 - 2026-12-14T07:00:55.300335Z — [Button — PENGUIN RESEARCH](Tracks/Button%20-%20PENGUIN%20RESEARCH%20%28%F0%9F%8E%A7%EF%B8%8F%20610%29.md)
-
-- 2026-12-14T07:00:57.722595Z — [Bread of Life — dai](Tracks/Bread%20of%20Life%20-%20dai%20%28%F0%9F%8E%A7%EF%B8%8F%20930%29.md)
 
 - 2026-12-14T07:01:04.889306Z — [Epitaph — Yasuharu Takanashi](Tracks/Epitaph%20-%20Yasuharu%20Takanashi%20%28%F0%9F%8E%A7%EF%B8%8F%201793%29.md)
 
@@ -2043,10 +1813,6 @@
 - 2026-12-14T07:01:23.936059Z — [Eerie — Kenichiro Suehiro](Tracks/Eerie%20-%20Kenichiro%20Suehiro%20%28%F0%9F%8E%A7%EF%B8%8F%201842%29.md)
 
 - 2026-12-14T07:01:26.992481Z — [World's Smallest Violin — AJR](Tracks/World%27s%20Smallest%20Violin%20-%20AJR%20%28%F0%9F%8E%A7%EF%B8%8F%20781%29.md)
-
-- 2026-12-14T07:02:42.042835Z — [CRAZY NOISY BIZARRE TOWN (TV Size) — THE DU](Tracks/CRAZY%20NOISY%20BIZARRE%20TOWN%20%28TV%20Size%29%20-%20THE%20DU%20%28%F0%9F%8E%A7%EF%B8%8F%202413%29.md)
-
-- 2026-12-14T07:03:59.521682Z — [CRAZY NOISY BIZARRE TOWN — THE DU](Tracks/CRAZY%20NOISY%20BIZARRE%20TOWN%20-%20THE%20DU%20%28%F0%9F%8E%A7%EF%B8%8F%202414%29.md)
 
 - 2026-12-14T07:05:28.548558Z — [Sweet Child O' Mine — Dan Vasc](Tracks/Sweet%20Child%20O%27%20Mine%20-%20Dan%20Vasc%20%28%F0%9F%8E%A7%EF%B8%8F%201513%29.md)
 
@@ -2065,8 +1831,6 @@
 - 2026-12-14T07:11:13.736521Z — [miragecoordinator — String quartet DEQUAR, Mai Tanizaki, Eriko Shimizu, Kana Nanami, Natsumi Machida, Masakazu Kurihara, Naoki Kudo](Tracks/miragecoordinator%20-%20String%20quartet%20DEQUAR%20%28%F0%9F%8E%A7%EF%B8%8F%201915%29.md)
 
 - 2026-12-14T07:11:17.048888Z — [Blinding Lights — The Weeknd](Tracks/Blinding%20Lights%20-%20The%20Weeknd%20%28%F0%9F%8E%A7%EF%B8%8F%201662%29.md)
-
-- 2026-12-14T07:12:11.659103Z — [Équinoxe — C418](Tracks/%C3%89quinoxe%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202338%29.md)
 
 - 2026-12-14T07:12:18.358398Z — [Summertime Sadness — MajorVoice](Tracks/Summertime%20Sadness%20-%20MajorVoice%20%28%F0%9F%8E%A7%EF%B8%8F%20602%29.md)
 
@@ -2102,10 +1866,6 @@
 
 - 2026-12-14T07:16:47.809739Z — [Lilium (TV Size) — Dom1no](Tracks/Lilium%20%28TV%20Size%29%20-%20Dom1no%20%28%F0%9F%8E%A7%EF%B8%8F%201042%29.md)
 
-- 2026-12-14T07:17:01.535110Z — [Guren no Yumiya — Linked Horizon](Tracks/Guren%20no%20Yumiya%20-%20Linked%20Horizon%20%28%F0%9F%8E%A7%EF%B8%8F%202425%29.md)
-
-- 2026-12-14T07:17:38.452704Z — [Entertainment (TV Size) — Mili](Tracks/Entertainment%20%28TV%20Size%29%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202376%29.md)
-
 - 2026-12-14T07:17:41.727241Z — [Skyreach (TV Size) — Sora Amamiya](Tracks/Skyreach%20%28TV%20Size%29%20-%20Sora%20Amamiya%20%28%F0%9F%8E%A7%EF%B8%8F%202138%29.md)
 
 - 2026-12-14T07:18:02.076282Z — [She's Loud — Pigeon John](Tracks/She%27s%20Loud%20-%20Pigeon%20John%20%28%F0%9F%8E%A7%EF%B8%8F%20193%29.md)
@@ -2115,8 +1875,6 @@
 - 2026-12-14T07:18:28.316366Z — [Haruka Kanata — ASIAN KUNG-FU GENERATION](Tracks/Haruka%20Kanata%20-%20ASIAN%20KUNG-FU%20GENERATION%20%28%F0%9F%8E%A7%EF%B8%8F%20640%29.md)
 
 - 2026-12-14T07:18:35.349297Z — [My Demons — RADIO TAPOK](Tracks/My%20Demons%20-%20RADIO%20TAPOK%20%28%F0%9F%8E%A7%EF%B8%8F%20805%29.md)
-
-- 2026-12-14T07:18:42.292629Z — [Platinum Disco (TV Size) — Yuka Iguchi](Tracks/Platinum%20Disco%20%28TV%20Size%29%20-%20Yuka%20Iguchi%20%28%F0%9F%8E%A7%EF%B8%8F%201738%29.md)
 
 - 2026-12-14T07:18:48.393157Z — [Dadadadadadadadadada — Hige Driver join. SELEN](Tracks/Dadadadadadadadadada%20-%20Hige%20Driver%20join.%20SELEN%20%28%F0%9F%8E%A7%EF%B8%8F%20501%29.md)
 
@@ -2216,8 +1974,6 @@
 
 - 2026-12-14T23:49:50.294261Z — [Resonance (TV Size) — T.M. Revolution](Tracks/Resonance%20%28TV%20Size%29%20-%20T.M.%20Revolution%20%28%F0%9F%8E%A7%EF%B8%8F%201421%29.md)
 
-- 2026-12-14T23:51:20.580857Z — [Over Drive 2 — Falcom Sound Team jdk](Tracks/Over%20Drive%202%20-%20Falcom%20Sound%20Team%20jdk%20%28%F0%9F%8E%A7%EF%B8%8F%20469%29.md)
-
 - 2026-12-14T23:54:55.729910Z — [Осколки — Radiant Records, Tooniegirl](Tracks/%D0%9E%D1%81%D0%BA%D0%BE%D0%BB%D0%BA%D0%B8%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201708%29.md)
 
 - 2026-12-14T23:56:37.339132Z — [Ms. Langtree's Lament — The Blasting Company, Janet Klein](Tracks/Ms.%20Langtree%27s%20Lament%20-%20The%20Blasting%20Company%20%28%F0%9F%8E%A7%EF%B8%8F%201388%29.md)
@@ -2236,10 +1992,6 @@
 
 - 2026-12-15T00:17:23.286818Z — [Into The Incident — Nankidai](Tracks/Into%20The%20Incident%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%201884%29.md)
 
-- 2026-12-15T00:17:27.464734Z — [Katana to Saya (TV Size) — ALI PROJECT](Tracks/Katana%20to%20Saya%20%28TV%20Size%29%20-%20ALI%20PROJECT%20%28%F0%9F%8E%A7%EF%B8%8F%202369%29.md)
-
-- 2026-12-15T00:19:00.896164Z — [Soviet Connection (Theme from GTA IV) — Michael Hunter](Tracks/Soviet%20Connection%20%28Theme%20from%20GTA%20IV%29%20-%20Michael%20Hunter%20%28%F0%9F%8E%A7%EF%B8%8F%202371%29.md)
-
 - 2026-12-15T00:20:18.588113Z — [The Wolf Whistling Song (TV Size) — Ringo Biyori](Tracks/The%20Wolf%20Whistling%20Song%20%28TV%20Size%29%20-%20Ringo%20Biyori%20%28%F0%9F%8E%A7%EF%B8%8F%201504%29.md)
 
 - 2026-12-15T00:21:55.292947Z — [Счастье\! Радость\! Дружба\! (TV Size) — Roro Ai, Marie Bibika](Tracks/%D0%A1%D1%87%D0%B0%D1%81%D1%82%D1%8C%D0%B5%21%20%D0%A0%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D1%8C%21%20%D0%94%D1%80%D1%83%D0%B6%D0%B1%D0%B0%21%20%28TV%20Size%29%20-%20Roro%20Ai%20%28%F0%9F%8E%A7%EF%B8%8F%201691%29.md)
@@ -2252,13 +2004,9 @@
 
 - 2026-12-15T00:30:12.368632Z — [rog-limitation — xaki](Tracks/rog-limitation%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%20969%29.md)
 
-- 2026-12-15T00:30:14.274527Z — [AI Theme - Haven — Paul Romero](Tracks/AI%20Theme%20-%20Haven%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202352%29.md)
-
 - 2026-12-15T00:31:20.367742Z — [Kan Saete Kuyashiiwa — ZUTOMAYO, ram seeni, Hyakkai Outo, Jun Murayama, ACANE, Yoshihiro Kawamura, Ryosuke Nikamoto, Takayuki Sasaki](Tracks/Kan%20Saete%20Kuyashiiwa%20-%20ZUTOMAYO%20%28%F0%9F%8E%A7%EF%B8%8F%20457%29.md)
 
 - 2026-12-15T00:33:15.054384Z — [The Haunting — Set It Off](Tracks/The%20Haunting%20-%20Set%20It%20Off%20%28%F0%9F%8E%A7%EF%B8%8F%20222%29.md)
-
-- 2026-12-15T00:33:16.875263Z — [I'm Still Standing — Elton John](Tracks/I%27m%20Still%20Standing%20-%20Elton%20John%20%28%F0%9F%8E%A7%EF%B8%8F%20711%29.md)
 
 - 2026-12-15T00:36:17.915585Z — [Colors of the Heart (TV Size) — UVERworld](Tracks/Colors%20of%20the%20Heart%20%28TV%20Size%29%20-%20UVERworld%20%28%F0%9F%8E%A7%EF%B8%8F%201682%29.md)
 
@@ -2288,8 +2036,6 @@
 
 - 2026-12-15T05:34:50.165384Z — [Fantasy Clap — Kenichiro Suehiro](Tracks/Fantasy%20Clap%20-%20Kenichiro%20Suehiro%20%28%F0%9F%8E%A7%EF%B8%8F%201811%29.md)
 
-- 2026-12-15T05:44:57.298335Z — [Terrain - Grass — Paul Romero](Tracks/Terrain%20-%20Grass%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202356%29.md)
-
 - 2026-12-15T05:48:13.318728Z — [Promenade of Whistles and Creation — Kenichiro Suehiro](Tracks/Promenade%20of%20Whistles%20and%20Creation%20-%20Kenichiro%20Suehiro%20%28%F0%9F%8E%A7%EF%B8%8F%201821%29.md)
 
 - 2026-12-15T05:50:20.029556Z — [Incredibox Sunrise — HellYeahPlay](Tracks/Incredibox%20Sunrise%20-%20HellYeahPlay%20%28%F0%9F%8E%A7%EF%B8%8F%201879%29.md)
@@ -2301,8 +2047,6 @@
 - 2026-12-15T05:58:13.929324Z — [Fur Craftsman — Kenichiro Suehiro](Tracks/Fur%20Craftsman%20-%20Kenichiro%20Suehiro%20%28%F0%9F%8E%A7%EF%B8%8F%201813%29.md)
 
 - 2026-12-15T06:04:07.145976Z — [EMT\!\! — Kenichiro Suehiro](Tracks/EMT%21%21%20-%20Kenichiro%20Suehiro%20%28%F0%9F%8E%A7%EF%B8%8F%201810%29.md)
-
-- 2026-12-15T06:05:50.165888Z — [Minecraft — C418](Tracks/Minecraft%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202271%29.md)
 
 - 2026-12-15T06:10:04.414109Z — [March from Another World — Kenichiro Suehiro](Tracks/March%20from%20Another%20World%20-%20Kenichiro%20Suehiro%20%28%F0%9F%8E%A7%EF%B8%8F%201819%29.md)
 
@@ -2352,8 +2096,6 @@
 
 - 2026-12-15T07:19:22.677332Z — [Beautiful Lie (Ver.B) — Masafumi Takada](Tracks/Beautiful%20Lie%20%28Ver.B%29%20-%20Masafumi%20Takada%20%28%F0%9F%8E%A7%EF%B8%8F%201500%29.md)
 
-- 2026-12-15T07:23:24.209963Z — [Mice on Venus — C418](Tracks/Mice%20on%20Venus%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202339%29.md)
-
 - 2026-12-15T07:28:05.912532Z — [A Mixed-Blood Village — Kenichiro Suehiro](Tracks/A%20Mixed-Blood%20Village%20-%20Kenichiro%20Suehiro%20%28%F0%9F%8E%A7%EF%B8%8F%201833%29.md)
 
 - 2026-12-15T07:30:31.210350Z — [Memories of Time and Sky — Kenichiro Suehiro](Tracks/Memories%20of%20Time%20and%20Sky%20-%20Kenichiro%20Suehiro%20%28%F0%9F%8E%A7%EF%B8%8F%201820%29.md)
@@ -2369,8 +2111,6 @@
 - 2026-12-15T07:41:04.329138Z — [Incredibox Alpha — HellYeahPlay](Tracks/Incredibox%20Alpha%20-%20HellYeahPlay%20%28%F0%9F%8E%A7%EF%B8%8F%201878%29.md)
 
 - 2026-12-15T07:44:05.905480Z — [Monster Seeking Monster: Chat 2 — Andy Poland](Tracks/Monster%20Seeking%20Monster.%20Chat%202%20-%20Andy%20Poland%20%28%F0%9F%8E%A7%EF%B8%8F%202252%29.md)
-
-- 2026-12-15T07:45:36.942157Z — [GTA V - Welcome to Los Santos Soundtrack - Intro/Theme song — Michael Hunter](Tracks/GTA%20V%20-%20Welcome%20to%20Los%20Santos%20Soundtrack%20-%20IntroTheme%20song%20-%20Michael%20Hunter%20%28%F0%9F%8E%A7%EF%B8%8F%202372%29.md)
 
 - 2026-12-15T07:48:06.658896Z — [Brief Moment — Kenichiro Suehiro](Tracks/Brief%20Moment%20-%20Kenichiro%20Suehiro%20%28%F0%9F%8E%A7%EF%B8%8F%201832%29.md)
 
@@ -2434,8 +2174,6 @@
 
 - 2026-12-16T10:25:59.559348Z — [Ruler (TV Size) — Mayu Maeshima](Tracks/Ruler%20%28TV%20Size%29%20-%20Mayu%20Maeshima%20%28%F0%9F%8E%A7%EF%B8%8F%201767%29.md)
 
-- 2026-12-16T10:29:58.689033Z — [You're Gonna Go Far, Kid — The Offspring](Tracks/You%27re%20Gonna%20Go%20Far%2C%20Kid%20-%20The%20Offspring%20%28%F0%9F%8E%A7%EF%B8%8F%20245%29.md)
-
 - 2026-12-16T10:32:56.842462Z — [Fire (TV Size) — Kaen](Tracks/Fire%20%28TV%20Size%29%20-%20Kaen%20%28%F0%9F%8E%A7%EF%B8%8F%201732%29.md)
 
 - 2026-12-16T10:34:27.165408Z — [Воха и Лёха — Сметана Band](Tracks/%D0%92%D0%BE%D1%85%D0%B0%20%D0%B8%20%D0%9B%D1%91%D1%85%D0%B0%20-%20%D0%A1%D0%BC%D0%B5%D1%82%D0%B0%D0%BD%D0%B0%20Band%20%28%F0%9F%8E%A7%EF%B8%8F%20833%29.md)
@@ -2450,11 +2188,7 @@
 
 - 2026-12-16T10:52:56.359870Z — [Senritsu -Sirabe- \~guitar ver.\~ — xaki](Tracks/Senritsu%20-Sirabe-%20%7Eguitar%20vocal%20ver.%7E%20%28without%20vocal%29%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%201949%29.md)
 
-- 2026-12-16T10:58:00.947391Z — [My Hero (TV Size) — MAN WITH A MISSION](Tracks/My%20Hero%20%28TV%20Size%29%20-%20MAN%20WITH%20A%20MISSION%20%28%F0%9F%8E%A7%EF%B8%8F%202421%29.md)
-
 - 2026-12-16T10:59:31.301275Z — [I Climb — Thousand Foot Krutch](Tracks/I%20Climb%20-%20Thousand%20Foot%20Krutch%20%28%F0%9F%8E%A7%EF%B8%8F%2036%29.md)
-
-- 2026-12-16T11:02:56.489979Z — [Fighting Gold — Coda](Tracks/Fighting%20Gold%20-%20Coda%20%28%F0%9F%8E%A7%EF%B8%8F%202417%29.md)
 
 - 2026-12-16T11:04:28.488576Z — [Denpa — Nankidai](Tracks/Denpa%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202200%29.md)
 
@@ -2469,8 +2203,6 @@
 - 2026-12-16T11:18:42.585881Z — [Kawaki wo Ameku — Sati Akura](Tracks/Kawaki%20wo%20Ameku%20-%20Sati%20Akura%20%28%F0%9F%8E%A7%EF%B8%8F%20214%29.md)
 
 - 2026-12-16T11:22:53.393834Z — [Roundtable Rival — Lindsey Stirling](Tracks/Roundtable%20Rival%20-%20Lindsey%20Stirling%20%28%F0%9F%8E%A7%EF%B8%8F%20152%29.md)
-
-- 2026-12-17T10:48:59.386093Z — [Perfect World (TV Size) — Reanimedia](Tracks/Perfect%20World%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202366%29.md)
 
 - 2026-12-17T10:50:29.878294Z — [Friday Night — Vigiland](Tracks/Friday%20Night%20-%20Vigiland%20%28%F0%9F%8E%A7%EF%B8%8F%2029%29.md)
 
@@ -2494,8 +2226,6 @@
 
 - 2026-12-17T12:04:38.912335Z — [The Sound of Silence — Simon \& Garfunkel](Tracks/The%20Sound%20of%20Silence%20-%20Simon%20%26%20Garfunkel%20%28%F0%9F%8E%A7%EF%B8%8F%20336%29.md)
 
-- 2026-12-17T12:20:47.854083Z — [Gravity Falls Theme Song — Brad Breeck](Tracks/Gravity%20Falls%20Theme%20Song%20-%20Brad%20Breeck%20%28%F0%9F%8E%A7%EF%B8%8F%20430%29.md)
-
 - 2026-12-17T12:21:28.169774Z — [Cardiogram Second Peak — Nankidai](Tracks/Cardiogram%20Second%20Peak%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202204%29.md)
 
 - 2026-12-17T12:21:45.874982Z — [Night Witches — Sabaton](Tracks/Night%20Witches%20-%20Sabaton%20%28%F0%9F%8E%A7%EF%B8%8F%20211%29.md)
@@ -2504,21 +2234,13 @@
 
 - 2026-12-17T12:33:54.483612Z — [This Is War — Thirty Seconds to Mars](Tracks/This%20Is%20War%20-%20Thirty%20Seconds%20to%20Mars%20%28%F0%9F%8E%A7%EF%B8%8F%20251%29.md)
 
-- 2026-12-17T12:40:14.647016Z — [Let Me Hear](Tracks/Let%20Me%20Hear%20-%20Fear%2C%20and%20Loathing%20in%20Las%20Vegas%20%28%F0%9F%8E%A7%EF%B8%8F%202428%29.md)
-
 - 2026-12-17T12:43:58.549054Z — [Let Me Hear — Jackie-O](Tracks/Let%20Me%20Hear%20-%20Jackie-O%20%28%F0%9F%8E%A7%EF%B8%8F%20765%29.md)
 
 - 2026-12-17T12:44:33.825821Z — [Let Me Hear — Kari, Blaze](Tracks/Let%20Me%20Hear%20-%20Kari%20%28%F0%9F%8E%A7%EF%B8%8F%20771%29.md)
 
-- 2026-12-17T12:56:53.086841Z — [TOP (TV Size) — Felix](Tracks/TOP%20%28TV%20Size%29%20-%20Stray%20Kids%20%28%F0%9F%8E%A7%EF%B8%8F%202429%29.md)
-
 - 2026-12-17T12:58:23.063014Z — [TOP (TV Size) — Leon Alex](Tracks/TOP%20%28TV%20Size%29%20-%20Leon%20Alex%20%28%F0%9F%8E%A7%EF%B8%8F%20149%29.md)
 
-- 2026-12-17T13:05:31.699387Z — [TOP — Stray Kids](Tracks/TOP%20-%20Stray%20Kids%20%28%F0%9F%8E%A7%EF%B8%8F%202430%29.md)
-
 - 2026-12-17T13:07:03.656122Z — [TOP — Jackie-O](Tracks/TOP%20-%20Jackie-O%20%28%F0%9F%8E%A7%EF%B8%8F%201129%29.md)
-
-- 2026-12-17T13:14:54.831052Z — [Dororo (TV Size) — ASIAN KUNG-FU GENERATION](Tracks/Dororo%20%28TV%20Size%29%20-%20ASIAN%20KUNG-FU%20GENERATION%20%28%F0%9F%8E%A7%EF%B8%8F%202431%29.md)
 
 - 2026-12-17T13:16:29.798554Z — [Dororo (TV Size) — DiWilliam](Tracks/Dororo%20%28TV%20Size%29%20-%20DiWilliam%20%28%F0%9F%8E%A7%EF%B8%8F%201267%29.md)
 
@@ -2527,10 +2249,6 @@
 - 2026-12-17T13:26:56.257487Z — [No Boy, No Cry — STANCE PUNKS](Tracks/No%20Boy%2C%20No%20Cry%20-%20STANCE%20PUNKS%20%28%F0%9F%8E%A7%EF%B8%8F%201047%29.md)
 
 - 2026-12-17T13:39:56.093436Z — [ReRe — ASIAN KUNG-FU GENERATION](Re.Re.%20(TV%20Size)%20-%20ASIAN%20KUNG-FU%20GENERATION%20(🎧️%202434).md)
-
-- 2026-12-17T13:41:26.404522Z — [No Boy, No Cry (TV Size) — STANCE PUNKS](Tracks/No%20Boy%2C%20No%20Cry%20%28TV%20Size%29%20-%20STANCE%20PUNKS%20%28%F0%9F%8E%A7%EF%B8%8F%202433%29.md)
-
-- 2026-12-17T13:42:58.914581Z — [V.I.P (TV Size) — SID](Tracks/V.I.P%20%28TV%20Size%29%20-%20SID%20%28%F0%9F%8E%A7%EF%B8%8F%202432%29.md)
 
 - 2026-12-17T13:43:03.924604Z — [Ano Hi no mama no Bokura — Sora Amamiya, Rie Takahashi, Kayano Ai](Tracks/Ano%20Hi%20no%20mama%20no%20Bokura%20-%20Sora%20Amamiya%20%28%F0%9F%8E%A7%EF%B8%8F%201369%29.md)
 
@@ -2560,8 +2278,6 @@
 
 - 2026-12-17T14:22:09.022667Z — [Настал твой черёд — Арктида](Tracks/%D0%9D%D0%B0%D1%81%D1%82%D0%B0%D0%BB%20%D1%82%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B5%D1%80%D1%91%D0%B4%20-%20%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%B4%D0%B0%20%28%F0%9F%8E%A7%EF%B8%8F%20883%29.md)
 
-- 2026-12-17T14:25:39.472039Z — [Lalalalalalalalalala — Mikolas Josef](Tracks/Lalalalalalalalalala%20-%20Mikolas%20Josef%20%28%F0%9F%8E%A7%EF%B8%8F%20164%29.md)
-
 - 2026-12-17T14:28:21.226075Z — [Monster (DotEXE Dubstep Remix) — Meg \& Dia](Tracks/Monster%20%28DotEXE%20Dubstep%20Remix%29%20-%20Meg%20%26%20Dia%20%28%F0%9F%8E%A7%EF%B8%8F%20461%29.md)
 
 - 2026-12-17T14:28:50.972175Z — [На Заре — ROCK PRIVET](Tracks/%D0%9D%D0%B0%20%D0%97%D0%B0%D1%80%D0%B5%20-%20ROCK%20PRIVET%20%28%F0%9F%8E%A7%EF%B8%8F%2076%29.md)
@@ -2572,13 +2288,9 @@
 
 - 2026-12-17T14:34:32.060251Z — [Я бью женщин и детей — Валентин Стрыкало](Tracks/%D0%AF%20%D0%B1%D1%8C%D1%8E%20%D0%B6%D0%B5%D0%BD%D1%89%D0%B8%D0%BD%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B5%D0%B9%20-%20%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%82%D0%B8%D0%BD%20%D0%A1%D1%82%D1%80%D1%8B%D0%BA%D0%B0%D0%BB%D0%BE%20%28%F0%9F%8E%A7%EF%B8%8F%20279%29.md)
 
-- 2026-12-17T14:37:14.102253Z — [All Eyes — Imagine Dragons](Tracks/All%20Eyes%20-%20Imagine%20Dragons%20%28%F0%9F%8E%A7%EF%B8%8F%20509%29.md)
-
 - 2026-12-17T14:40:13.618963Z — [Deep Blue Jeer — Luck Ganriki](Tracks/Deep%20Blue%20Jeer%20-%20Luck%20Ganriki%20%28%F0%9F%8E%A7%EF%B8%8F%201040%29.md)
 
 - 2026-12-17T14:44:08.102142Z — [Hi no Tsuki — ALI PROJECT](Tracks/Hi%20no%20Tsuki%20-%20ALI%20PROJECT%20%28%F0%9F%8E%A7%EF%B8%8F%201147%29.md)
-
-- 2026-12-17T14:48:03.747532Z — [Terrain - Underground — Paul Romero](Tracks/Terrain%20-%20Underground%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202359%29.md)
 
 - 2026-12-17T14:50:07.547067Z — [Dance of the Moon Rabbit — nekocapo](Tracks/Dance%20of%20the%20Moon%20Rabbit%20-%20nekocapo%20%28%F0%9F%8E%A7%EF%B8%8F%201936%29.md)
 
@@ -2615,3 +2327,431 @@
 - 2026-12-17T15:30:50.501777Z — [Runaway Baby — Bruno Mars](Tracks/Runaway%20Baby%20-%20Bruno%20Mars%20%28%F0%9F%8E%A7%EF%B8%8F%20737%29.md)
 
 - 2026-12-17T15:33:19.241625Z — [Silhouette — PelleK, Raon Lee](Tracks/Silhouette%20-%20PelleK%20%28%F0%9F%8E%A7%EF%B8%8F%201374%29.md)
+
+- 2026-12-18T16:33:30.988135Z — [Minecraft — C418](Tracks/Minecraft%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202271%29.md)
+
+- 2026-12-20T02:26:36.396223Z — [Fighting Gold — Coda](Tracks/Fighting%20Gold%20-%20Coda%20%28%F0%9F%8E%A7%EF%B8%8F%202417%29.md)
+
+- 2026-12-21T12:26:19.169748Z — [My War — Shinsei Kamattechan](Tracks/My%20War%20-%20Shinsei%20Kamattechan%20%28%F0%9F%8E%A7%EF%B8%8F%20913%29.md)
+
+- 2026-12-21T12:30:58.175753Z — [My War — Jackie-O](Tracks/My%20War%20-%20Jackie-O%20%28%F0%9F%8E%A7%EF%B8%8F%20912%29.md)
+
+- 2026-12-21T12:48:51.164386Z — [Netsujou no Spectrum — Ikimonogakari](Tracks/Netsujou%20no%20Spectrum%20-%20Ikimonogakari%20%28%F0%9F%8E%A7%EF%B8%8F%201699%29.md)
+
+- 2026-12-21T12:49:01.060098Z — [Netsujou no Spectrum (TV Size) — Ikimonogakari](Tracks/Netsujou%20no%20Spectrum%20%28TV%20Size%29%20-%20Ikimonogakari%20%28%F0%9F%8E%A7%EF%B8%8F%201698%29.md)
+
+- 2026-12-21T19:33:04.511374Z — [Ano Hi no mama no Bokura (TV Size) — Sora Amamiya, Rie Takahashi, Kayano Ai](Tracks/Ano%20Hi%20no%20mama%20no%20Bokura%20%28TV%20Size%29%20-%20Sora%20Amamiya%20%28%F0%9F%8E%A7%EF%B8%8F%202435%29.md)
+
+- 2026-12-21T19:34:35.717582Z — [Re:Re: (TV Size) — ASIAN KUNG-FU GENERATION](Tracks/Re.Re.%20%28TV%20Size%29%20-%20ASIAN%20KUNG-FU%20GENERATION%20%28%F0%9F%8E%A7%EF%B8%8F%202434%29.md)
+
+- 2026-12-21T19:36:06.030101Z — [No Boy, No Cry (TV Size) — STANCE PUNKS](Tracks/No%20Boy%2C%20No%20Cry%20%28TV%20Size%29%20-%20STANCE%20PUNKS%20%28%F0%9F%8E%A7%EF%B8%8F%202433%29.md)
+
+- 2026-12-21T19:37:35.488897Z — [V.I.P (TV Size) — SID](Tracks/V.I.P%20%28TV%20Size%29%20-%20SID%20%28%F0%9F%8E%A7%EF%B8%8F%202432%29.md)
+
+- 2026-12-21T19:39:04.910434Z — [Dororo (TV Size) — ASIAN KUNG-FU GENERATION](Tracks/Dororo%20%28TV%20Size%29%20-%20ASIAN%20KUNG-FU%20GENERATION%20%28%F0%9F%8E%A7%EF%B8%8F%202431%29.md)
+
+- 2026-12-21T19:39:19.840332Z — [TOP — Stray Kids](Tracks/TOP%20-%20Stray%20Kids%20%28%F0%9F%8E%A7%EF%B8%8F%202430%29.md)
+
+- 2026-12-21T19:42:28.159796Z — [TOP (TV Size) — Stray Kids](Tracks/TOP%20%28TV%20Size%29%20-%20Stray%20Kids%20%28%F0%9F%8E%A7%EF%B8%8F%202429%29.md)
+
+- 2026-12-21T19:43:58.208124Z — [Let Me Hear — Fear, and Loathing in Las Vegas](Tracks/Let%20Me%20Hear%20-%20Fear%2C%20and%20Loathing%20in%20Las%20Vegas%20%28%F0%9F%8E%A7%EF%B8%8F%202428%29.md)
+
+- 2026-12-21T19:47:42.148056Z — [My War (TV Size) — Shinsei Kamattechan](Tracks/My%20War%20%28TV%20Size%29%20-%20Shinsei%20Kamattechan%20%28%F0%9F%8E%A7%EF%B8%8F%202427%29.md)
+
+- 2026-12-21T19:49:12.587312Z — [Lilium (TV Size) — Kumiko Noma](Tracks/Lilium%20%28TV%20Size%29%20-%20Kumiko%20Noma%20%28%F0%9F%8E%A7%EF%B8%8F%202426%29.md)
+
+- 2026-12-21T19:50:42.705352Z — [Guren no Yumiya — Linked Horizon](Tracks/Guren%20no%20Yumiya%20-%20Linked%20Horizon%20%28%F0%9F%8E%A7%EF%B8%8F%202425%29.md)
+
+- 2026-12-21T19:55:59.976085Z — [Blue Bird (TV Size) — Ikimonogakari](Tracks/Blue%20Bird%20%28TV%20Size%29%20-%20Ikimonogakari%20%28%F0%9F%8E%A7%EF%B8%8F%202424%29.md)
+
+- 2026-12-21T19:57:30.453049Z — [Seven Deadly Sins (TV Size) — MAN WITH A MISSION](Tracks/Seven%20Deadly%20Sins%20%28TV%20Size%29%20-%20MAN%20WITH%20A%20MISSION%20%28%F0%9F%8E%A7%EF%B8%8F%202423%29.md)
+
+- 2026-12-21T19:59:00.901412Z — [New Page (TV Size) — INTERSECTION](Tracks/New%20Page%20%28TV%20Size%29%20-%20INTERSECTION%20%28%F0%9F%8E%A7%EF%B8%8F%202422%29.md)
+
+- 2026-12-21T20:00:31.324312Z — [My Hero (TV Size) — MAN WITH A MISSION](Tracks/My%20Hero%20%28TV%20Size%29%20-%20MAN%20WITH%20A%20MISSION%20%28%F0%9F%8E%A7%EF%B8%8F%202421%29.md)
+
+- 2026-12-21T20:02:01.663256Z — [IGNITE — Aoi Eir](Tracks/IGNITE%20-%20Aoi%20Eir%20%28%F0%9F%8E%A7%EF%B8%8F%202420%29.md)
+
+- 2026-12-21T20:06:06.149959Z — [99 (TV Size) — Mob Choir](Tracks/99%20%28TV%20Size%29%20-%20Mob%20Choir%20%28%F0%9F%8E%A7%EF%B8%8F%202419%29.md)
+
+- 2026-12-21T20:07:38.576765Z — [Uragirimono no Requiem (TV Size) — Daisuke Hasegawa](Tracks/Uragirimono%20no%20Requiem%20%28TV%20Size%29%20-%20Daisuke%20Hasegawa%20%28%F0%9F%8E%A7%EF%B8%8F%202418%29.md)
+
+- 2026-12-21T20:09:12.916254Z — [Fighting Gold (TV Size) — Coda](Tracks/Fighting%20Gold%20%28TV%20Size%29%20-%20Coda%20%28%F0%9F%8E%A7%EF%B8%8F%202416%29.md)
+
+- 2026-12-21T20:10:44.446393Z — [Great Days (TV Size) — Karen Aoki](Tracks/Great%20Days%20%28TV%20Size%29%20-%20Karen%20Aoki%20%28%F0%9F%8E%A7%EF%B8%8F%202415%29.md)
+
+- 2026-12-21T20:12:07.045590Z — [CRAZY NOISY BIZARRE TOWN — THE DU](Tracks/CRAZY%20NOISY%20BIZARRE%20TOWN%20-%20THE%20DU%20%28%F0%9F%8E%A7%EF%B8%8F%202414%29.md)
+
+- 2026-12-21T20:12:20.967522Z — [CRAZY NOISY BIZARRE TOWN (TV Size) — THE DU](Tracks/CRAZY%20NOISY%20BIZARRE%20TOWN%20%28TV%20Size%29%20-%20THE%20DU%20%28%F0%9F%8E%A7%EF%B8%8F%202413%29.md)
+
+- 2026-12-21T20:12:22.810453Z — [Sono Chi no Kioku: end of THE WORLD — TOMMY, Coda, JIN](Tracks/Sono%20Chi%20no%20Kioku.%20end%20of%20THE%20WORLD%20-%20TOMMY%20%28%F0%9F%8E%A7%EF%B8%8F%202412%29.md)
+
+- 2026-12-21T20:12:25.317025Z — [STAND PROUD — JIN](Tracks/STAND%20PROUD%20-%20JIN%20%28%F0%9F%8E%A7%EF%B8%8F%202411%29.md)
+
+- 2026-12-21T20:12:27.370100Z — [STAND PROUD (TV Size) — JIN](Tracks/STAND%20PROUD%20%28TV%20Size%29%20-%20JIN%20%28%F0%9F%8E%A7%EF%B8%8F%202410%29.md)
+
+- 2026-12-21T20:12:29.343495Z — [I Want You — Savage Garden](Tracks/I%20Want%20You%20-%20Savage%20Garden%20%28%F0%9F%8E%A7%EF%B8%8F%202409%29.md)
+
+- 2026-12-21T20:16:21.687496Z — [I Want You (TV Size) — Savage Garden](Tracks/I%20Want%20You%20%28TV%20Size%29%20-%20Savage%20Garden%20%28%F0%9F%8E%A7%EF%B8%8F%202408%29.md)
+
+- 2026-12-21T20:17:30.194540Z — [Last Train Home — Pat Metheny Group](Tracks/Last%20Train%20Home%20-%20Pat%20Metheny%20Group%20%28%F0%9F%8E%A7%EF%B8%8F%202407%29.md)
+
+- 2026-12-21T20:23:08.702903Z — [Last Train Home (TV Size) — Pat Metheny Group](Tracks/Last%20Train%20Home%20%28TV%20Size%29%20-%20Pat%20Metheny%20Group%20%28%F0%9F%8E%A7%EF%B8%8F%202406%29.md)
+
+- 2026-12-21T20:24:39.132857Z — [GRAIN (TV Size) — Kuniaki Haishima](Tracks/GRAIN%20%28TV%20Size%29%20-%20Kuniaki%20Haishima%20%28%F0%9F%8E%A7%EF%B8%8F%202405%29.md)
+
+- 2026-12-21T20:26:05.067157Z — [for the love of life — David Sylvian](Tracks/for%20the%20love%20of%20life%20-%20David%20Sylvian%20%28%F0%9F%8E%A7%EF%B8%8F%202404%29.md)
+
+- 2026-12-21T20:30:18.183245Z — [for the love of life (TV Size) — David Sylvian](Tracks/for%20the%20love%20of%20life%20%28TV%20Size%29%20-%20David%20Sylvian%20%28%F0%9F%8E%A7%EF%B8%8F%202403%29.md)
+
+- 2026-12-21T20:31:29.070318Z — [Walk like an Egyptian (TV Size) — The Bangles](Tracks/Walk%20like%20an%20Egyptian%20%28TV%20Size%29%20-%20The%20Bangles%20%28%F0%9F%8E%A7%EF%B8%8F%202402%29.md)
+
+- 2026-12-21T20:32:23.260519Z — [UN-APEX (TV Size) — TK from Ling tosite sigure](Tracks/UN-APEX%20%28TV%20Size%29%20-%20TK%20from%20Ling%20tosite%20sigure%20%28%F0%9F%8E%A7%EF%B8%8F%202399%29.md)
+
+- 2026-12-21T20:33:53.658154Z — [SONO CHI NO SADAME — TOMMY](Tracks/SONO%20CHI%20NO%20SADAME%20-%20TOMMY%20%28%F0%9F%8E%A7%EF%B8%8F%202398%29.md)
+
+- 2026-12-21T20:38:15.734383Z — [Higurashi no Naku Koro Ni (TV Size) — Shimamiya Eiko](Tracks/Higurashi%20no%20Naku%20Koro%20Ni%20%28TV%20Size%29%20-%20Shimamiya%20Eiko%20%28%F0%9F%8E%A7%EF%B8%8F%202397%29.md)
+
+- 2026-12-21T20:39:48.593145Z — [Happy\! Lucky\! Dochy\! (TV Size) — Tamura Yukari, Kanai Mika, Horie Yui](Tracks/Happy%21%20Lucky%21%20Dochy%21%20%28TV%20Size%29%20-%20Tamura%20Yukari%20%28%F0%9F%8E%A7%EF%B8%8F%202396%29.md)
+
+- 2026-12-21T20:41:18.297234Z — [ReawakeR — LiSA, Felix](Tracks/ReawakeR%20-%20LiSA%20%28%F0%9F%8E%A7%EF%B8%8F%202395%29.md)
+
+- 2026-12-21T20:44:31.011603Z — [ReawakeR (TV Size) — LiSA, Felix](Tracks/ReawakeR%20%28TV%20Size%29%20-%20LiSA%20%28%F0%9F%8E%A7%EF%B8%8F%202394%29.md)
+
+- 2026-12-21T20:46:01.416189Z — [Katayoku no Tori (TV Size) — Shikata Akiko](Tracks/Katayoku%20no%20Tori%20%28TV%20Size%29%20-%20Shikata%20Akiko%20%28%F0%9F%8E%A7%EF%B8%8F%202393%29.md)
+
+- 2026-12-21T20:47:32.701655Z — [O2 — ORANGE RANGE](Tracks/O2%20-%20ORANGE%20RANGE%20%28%F0%9F%8E%A7%EF%B8%8F%202392%29.md)
+
+- 2026-12-21T20:51:28.096244Z — [O2 (TV Size) — ORANGE RANGE](Tracks/O2%20%28TV%20Size%29%20-%20ORANGE%20RANGE%20%28%F0%9F%8E%A7%EF%B8%8F%202391%29.md)
+
+- 2026-12-21T20:52:57.327387Z — [COLORS (TV Size) — FLOW](Tracks/COLORS%20%28TV%20Size%29%20-%20FLOW%20%28%F0%9F%8E%A7%EF%B8%8F%202390%29.md)
+
+- 2026-12-21T20:54:27.321646Z — [Goya wa Machiawase (TV Size) — Hello Sleepwalkers](Tracks/Goya%20wa%20Machiawase%20%28TV%20Size%29%20-%20Hello%20Sleepwalkers%20%28%F0%9F%8E%A7%EF%B8%8F%202389%29.md)
+
+- 2026-12-21T20:55:57.689094Z — [Mitsu no Yoake — Arai Akino](Tracks/Mitsu%20no%20Yoake%20-%20Arai%20Akino%20%28%F0%9F%8E%A7%EF%B8%8F%202388%29.md)
+
+- 2026-12-21T21:00:49.191283Z — [Mitsu no Yoake (TV Size) — Arai Akino](Tracks/Mitsu%20no%20Yoake%20%28TV%20Size%29%20-%20Arai%20Akino%20%28%F0%9F%8E%A7%EF%B8%8F%202387%29.md)
+
+- 2026-12-21T21:02:19.651838Z — [Perfect World — ROCKY CHACK](Tracks/Perfect%20World%20-%20ROCKY%20CHACK%20%28%F0%9F%8E%A7%EF%B8%8F%202386%29.md)
+
+- 2026-12-21T21:08:14.754562Z — [Perfect World (TV Size) — ROCKY CHACK](Tracks/Perfect%20World%20%28TV%20Size%29%20-%20ROCKY%20CHACK%20%28%F0%9F%8E%A7%EF%B8%8F%202385%29.md)
+
+- 2026-12-21T21:09:45.086170Z — [Tabi no Tochuu (TV Size) — Natsumi Kiyoura](Tracks/Tabi%20no%20Tochuu%20%28TV%20Size%29%20-%20Natsumi%20Kiyoura%20%28%F0%9F%8E%A7%EF%B8%8F%202384%29.md)
+
+- 2026-12-21T21:11:15.162126Z — [Super Driver (TV Size) — Hirano Aya](Tracks/Super%20Driver%20%28TV%20Size%29%20-%20Hirano%20Aya%20%28%F0%9F%8E%A7%EF%B8%8F%202383%29.md)
+
+- 2026-12-21T21:12:45.556138Z — [Bouken Desho Desho? (TV Size) — Hirano Aya](Tracks/Bouken%20Desho%20Desho%20%28TV%20Size%29%20-%20Hirano%20Aya%20%28%F0%9F%8E%A7%EF%B8%8F%202382%29.md)
+
+- 2026-12-21T21:14:15.920528Z — [Kimi ga Yume wo Tsuretekita — Kayano Ai, Nakatsu Mariko, Takamori Natsumi](Tracks/Kimi%20ga%20Yume%20wo%20Tsuretekita%20-%20Kayano%20Ai%20%28%F0%9F%8E%A7%EF%B8%8F%202381%29.md)
+
+- 2026-12-21T21:18:30.933049Z — [Kimi ga Yume wo Tsuretekita (TV Size) — Kayano Ai, Nakatsu Mariko, Takamori Natsumi](Tracks/Kimi%20ga%20Yume%20wo%20Tsuretekita%20%28TV%20Size%29%20-%20Kayano%20Ai%20%28%F0%9F%8E%A7%EF%B8%8F%202380%29.md)
+
+- 2026-12-21T21:20:01.267400Z — [Danzai no Hana \~Guilty Sky\~ (TV Size) — Kosaka Riyu](Tracks/Danzai%20no%20Hana%20%7EGuilty%20Sky%7E%20%28TV%20Size%29%20-%20Kosaka%20Riyu%20%28%F0%9F%8E%A7%EF%B8%8F%202379%29.md)
+
+- 2026-12-21T21:21:13.954010Z — [Raison d'etre (TV Size) — NIGHTMARE](Tracks/Raison%20d%27etre%20%28TV%20Size%29%20-%20NIGHTMARE%20%28%F0%9F%8E%A7%EF%B8%8F%202378%29.md)
+
+- 2026-12-21T21:22:16.432920Z — [Rightfully (TV Size) — Mili](Tracks/Rightfully%20%28TV%20Size%29%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202377%29.md)
+
+- 2026-12-21T21:23:48.811881Z — [Entertainment (TV Size) — Mili](Tracks/Entertainment%20%28TV%20Size%29%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202376%29.md)
+
+- 2026-12-21T21:25:18.998021Z — [Hishoku no Sora (TV Size) — Kawada Mami](Tracks/Hishoku%20no%20Sora%20%28TV%20Size%29%20-%20Kawada%20Mami%20%28%F0%9F%8E%A7%EF%B8%8F%202375%29.md)
+
+- 2026-12-21T21:26:49.405063Z — [Super Driver (TV Size) — Reanimedia, Ирина Попова](Tracks/Super%20Driver%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202374%29.md)
+
+- 2026-12-21T21:28:19.765197Z — [Bouken Desho Desho? (TV Size) — Reanimedia, Ирина Попова](Tracks/Bouken%20Desho%20Desho%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202373%29.md)
+
+- 2026-12-21T21:30:01.560658Z — [GTA V - Welcome to Los Santos Soundtrack - Intro/Theme song — Michael Hunter](Tracks/GTA%20V%20-%20Welcome%20to%20Los%20Santos%20Soundtrack%20-%20IntroTheme%20song%20-%20Michael%20Hunter%20%28%F0%9F%8E%A7%EF%B8%8F%202372%29.md)
+
+- 2026-12-21T21:32:31.328845Z — [Soviet Connection (Theme from GTA IV) — Michael Hunter](Tracks/Soviet%20Connection%20%28Theme%20from%20GTA%20IV%29%20-%20Michael%20Hunter%20%28%F0%9F%8E%A7%EF%B8%8F%202371%29.md)
+
+- 2026-12-21T21:35:23.277721Z — [GTA San Andreas Intro — Michael Hunter](Tracks/GTA%20San%20Andreas%20Intro%20-%20Michael%20Hunter%20%28%F0%9F%8E%A7%EF%B8%8F%202370%29.md)
+
+- 2026-12-21T21:37:07.860562Z — [Katana to Saya (TV Size) — ALI PROJECT](Tracks/Katana%20to%20Saya%20%28TV%20Size%29%20-%20ALI%20PROJECT%20%28%F0%9F%8E%A7%EF%B8%8F%202369%29.md)
+
+- 2026-12-21T21:38:41.385983Z — [Tabi no Tochuu (TV Size) — Reanimedia, Алена Беседа](Tracks/Tabi%20no%20Tochuu%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202368%29.md)
+
+- 2026-12-21T21:40:07.727343Z — [Mitsu no Yoake (TV Size) — Reanimedia](Tracks/Mitsu%20no%20Yoake%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202367%29.md)
+
+- 2026-12-21T21:41:38.166439Z — [Perfect World (TV Size) — Reanimedia](Tracks/Perfect%20World%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202366%29.md)
+
+- 2026-12-21T21:43:08.659793Z — [Kyouran Hey Kids\!\! (TV Size) — Reanimedia, Jackie-O](Tracks/Kyouran%20Hey%20Kids%21%21%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202365%29.md)
+
+- 2026-12-21T21:44:39.151152Z — [Goya no Machiawase (TV Size) — Reanimedia, Jackie-O](Tracks/Goya%20no%20Machiawase%20%28TV%20Size%29%20-%20Reanimedia%20%28%F0%9F%8E%A7%EF%B8%8F%202364%29.md)
+
+- 2026-12-21T21:46:05.699773Z — [Kyouran Hey Kids\!\! (TV Size) — THE ORAL CIGARETTES](Tracks/Kyouran%20Hey%20Kids%21%21%20%28TV%20Size%29%20-%20THE%20ORAL%20CIGARETTES%20%28%F0%9F%8E%A7%EF%B8%8F%202363%29.md)
+
+- 2026-12-21T21:47:36.001396Z — [Mr. Fixer (TV Size) — Sou](Tracks/Mr.%20Fixer%20%28TV%20Size%29%20-%20Sou%20%28%F0%9F%8E%A7%EF%B8%8F%202362%29.md)
+
+- 2026-12-21T21:49:05.824401Z — [Signal (TV Size) — TK from Ling tosite sigure](Tracks/Signal%20%28TV%20Size%29%20-%20TK%20from%20Ling%20tosite%20sigure%20%28%F0%9F%8E%A7%EF%B8%8F%202361%29.md)
+
+- 2026-12-21T21:50:39.384013Z — [VORTEX (TV Size) — JAWS](Tracks/VORTEX%20%28TV%20Size%29%20-%20JAWS%20%28%F0%9F%8E%A7%EF%B8%8F%202360%29.md)
+
+- 2026-12-21T21:52:20.131623Z — [Terrain - Underground — Paul Romero](Tracks/Terrain%20-%20Underground%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202359%29.md)
+
+- 2026-12-21T21:54:23.901524Z — [Terrain - Sand — Paul Romero](Tracks/Terrain%20-%20Sand%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202358%29.md)
+
+- 2026-12-21T21:56:38.396824Z — [Terrain - Lava — Paul Romero](Tracks/Terrain%20-%20Lava%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202357%29.md)
+
+- 2026-12-21T21:59:47.944664Z — [Terrain - Grass — Paul Romero](Tracks/Terrain%20-%20Grass%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202356%29.md)
+
+- 2026-12-21T22:03:03.977850Z — [Terrain - Dirt — Paul Romero](Tracks/Terrain%20-%20Dirt%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202355%29.md)
+
+- 2026-12-21T22:06:20.290142Z — [Battle - Sylvan — Paul Romero](Tracks/Battle%20-%20Sylvan%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202354%29.md)
+
+- 2026-12-21T22:09:29.290555Z — [AI Theme - Necropolis — Paul Romero](Tracks/AI%20Theme%20-%20Necropolis%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202353%29.md)
+
+- 2026-12-21T22:10:39.377799Z — [AI Theme - Haven — Paul Romero](Tracks/AI%20Theme%20-%20Haven%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202352%29.md)
+
+- 2026-12-21T22:11:45.513403Z — [AI Theme - Academy — Paul Romero](Tracks/AI%20Theme%20-%20Academy%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202351%29.md)
+
+- 2026-12-21T22:12:50.866909Z — [Heroes - Agrael — Paul Romero](Tracks/Heroes%20-%20Agrael%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202350%29.md)
+
+- 2026-12-21T22:13:53.023817Z — [Heroes - Isabel — Paul Romero](Tracks/Heroes%20-%20Isabel%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202349%29.md)
+
+- 2026-12-21T22:15:00.118592Z — [Campaign - Necropolis — Paul Romero](Tracks/Campaign%20-%20Necropolis%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202348%29.md)
+
+- 2026-12-21T22:16:04.343962Z — [Campaign - Haven — Paul Romero](Tracks/Campaign%20-%20Haven%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202347%29.md)
+
+- 2026-12-21T22:17:14.792402Z — [Main Menu Theme — Paul Romero](Tracks/Main%20Menu%20Theme%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%202346%29.md)
+
+- 2026-12-21T22:20:29.245222Z — [Danny — C418](Tracks/Danny%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202345%29.md)
+
+- 2026-12-21T22:24:44.078778Z — [Sweden — C418](Tracks/Sweden%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202344%29.md)
+
+- 2026-12-21T22:28:19.879876Z — [Chris — C418](Tracks/Chris%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202343%29.md)
+
+- 2026-12-21T22:29:47.862658Z — [Clark — C418](Tracks/Clark%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202342%29.md)
+
+- 2026-12-21T22:34:30.126373Z — [Dry Hands — C418](Tracks/Dry%20Hands%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202340%29.md)
+
+- 2026-12-21T22:35:38.934681Z — [Mice on Venus — C418](Tracks/Mice%20on%20Venus%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202339%29.md)
+
+- 2026-12-21T22:40:20.751460Z — [Équinoxe — C418](Tracks/%C3%89quinoxe%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202338%29.md)
+
+- 2026-12-21T22:42:15.916020Z — [Haggstrom — C418](Tracks/Haggstrom%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202337%29.md)
+
+- 2026-12-21T22:45:40.197261Z — [Moog City — C418](Tracks/Moog%20City%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202336%29.md)
+
+- 2026-12-21T22:48:20.476602Z — [Living Mice — C418](Tracks/Living%20Mice%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202335%29.md)
+
+- 2026-12-21T22:51:18.254489Z — [Subwoofer Lullaby — C418](Tracks/Subwoofer%20Lullaby%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202334%29.md)
+
+- 2026-12-21T22:54:47.117481Z — [Door — C418](Tracks/Door%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202333%29.md)
+
+- 2026-12-21T22:56:38.790531Z — [Key — C418](Tracks/Key%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202332%29.md)
+
+- 2026-12-21T22:57:44.080858Z — [Time Machine — RobTop](Tracks/Time%20Machine%20-%20RobTop%20%28%F0%9F%8E%A7%EF%B8%8F%202331%29.md)
+
+- 2026-12-21T23:02:21.274974Z — [Can't Let Go — RobTop](Tracks/Can%27t%20Let%20Go%20-%20RobTop%20%28%F0%9F%8E%A7%EF%B8%8F%202330%29.md)
+
+- 2026-12-21T23:05:26.202345Z — [Base After Base — RobTop](Tracks/Base%20After%20Base%20-%20RobTop%20%28%F0%9F%8E%A7%EF%B8%8F%202329%29.md)
+
+- 2026-12-21T23:08:37.900060Z — [Dry Out — RobTop](Tracks/Dry%20Out%20-%20RobTop%20%28%F0%9F%8E%A7%EF%B8%8F%202328%29.md)
+
+- 2026-12-21T23:09:20.839243Z — [Back On Track — RobTop](Tracks/Back%20On%20Track%20-%20RobTop%20%28%F0%9F%8E%A7%EF%B8%8F%202327%29.md)
+
+- 2026-12-22T06:55:04.341908Z — [Stereo Madness — RobTop](Tracks/Stereo%20Madness%20-%20RobTop%20%28%F0%9F%8E%A7%EF%B8%8F%202326%29.md)
+
+- 2026-12-22T06:55:06.505556Z — [Main Menu — RobTop](Tracks/Main%20Menu%20-%20RobTop%20%28%F0%9F%8E%A7%EF%B8%8F%202325%29.md)
+
+- 2026-12-22T06:55:06.765317Z — [Main Menu — Activision](Tracks/Main%20Menu%20-%20Activision%20%28%F0%9F%8E%A7%EF%B8%8F%202324%29.md)
+
+- 2026-12-22T06:55:08.691891Z — [Main Theme — Rovio](Tracks/Main%20Theme%20-%20Rovio%20%28%F0%9F%8E%A7%EF%B8%8F%202323%29.md)
+
+- 2026-12-22T06:55:09.662885Z — [Graze the Roof (Game Version) — Laura Shigihara](Tracks/Graze%20the%20Roof%20%28Game%20Version%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202322%29.md)
+
+- 2026-12-22T06:59:02.313843Z — [Ultimate Battle (Game Version) — Laura Shigihara](Tracks/Ultimate%20Battle%20%28Game%20Version%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202321%29.md)
+
+- 2026-12-22T07:01:11.875841Z — [Watery Graves (Game Version) — Laura Shigihara](Tracks/Watery%20Graves%20%28Game%20Version%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202320%29.md)
+
+- 2026-12-22T07:04:53.161459Z — [Moongrains (Game Version) — Laura Shigihara](Tracks/Moongrains%20%28Game%20Version%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202318%29.md)
+
+- 2026-12-22T07:08:06.783785Z — [Loonboon (Game Version) — Laura Shigihara](Tracks/Loonboon%20%28Game%20Version%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202317%29.md)
+
+- 2026-12-22T07:10:11.413543Z — [Grasswalk (Game Version) — Laura Shigihara](Tracks/Grasswalk%20%28Game%20Version%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202316%29.md)
+
+- 2026-12-22T07:15:11.938188Z — [Crazy Dave (Game Version) — Laura Shigihara](Tracks/Crazy%20Dave%20%28Game%20Version%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202314%29.md)
+
+- 2026-12-22T07:16:57.784069Z — [Zombies on Your Lawn — Laura Shigihara](Tracks/Zombies%20on%20Your%20Lawn%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202313%29.md)
+
+- 2026-12-22T07:19:37.428704Z — [Graze the Roof — Laura Shigihara](Tracks/Graze%20the%20Roof%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202312%29.md)
+
+- 2026-12-22T07:22:41.620935Z — [Ultimate Battle — Laura Shigihara](Tracks/Ultimate%20Battle%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202311%29.md)
+
+- 2026-12-22T07:24:37.738448Z — [Watery Graves (slow) — Laura Shigihara](Tracks/Watery%20Graves%20%28slow%29%20-%20Laura%20Shigihara%20%28%F0%9F%8E%A7%EF%B8%8F%202310%29.md)
+
+- 2026-12-22T08:29:46.857075Z — [Spider Dance — InstrumentManiac](Tracks/Spider%20Dance%20-%20InstrumentManiac%20%28%F0%9F%8E%A7%EF%B8%8F%202307%29.md)
+
+- 2026-12-22T08:32:19.961616Z — [Трейлер World of Warcraft: Wrath of the Lich King — World of Warcraft](Tracks/%D0%A2%D1%80%D0%B5%D0%B9%D0%BB%D0%B5%D1%80%20World%20of%20Warcraft.%20Wrath%20of%20the%20Lich%20King%20-%20World%20of%20Warcraft%20%28%F0%9F%8E%A7%EF%B8%8F%202306%29.md)
+
+- 2026-12-22T08:32:21.083794Z — [TIAN TIAN — Mili](Tracks/TIAN%20TIAN%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202302%29.md)
+
+- 2026-12-22T08:36:29.941715Z — [Through Patches of Violet — Mili](Tracks/Through%20Patches%20of%20Violet%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202301%29.md)
+
+- 2026-12-22T08:40:23.025307Z — [In Hell We Live, Lament (Let's Lament) — Mili](Tracks/In%20Hell%20We%20Live%2C%20Lament%20%28Let%27s%20Lament%29%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202300%29.md)
+
+- 2026-12-22T08:46:49.434800Z — [BIG SHOT — InstrumentManiac](Tracks/BIG%20SHOT%20-%20InstrumentManiac%20%28%F0%9F%8E%A7%EF%B8%8F%202303%29.md)
+
+- 2026-12-22T08:46:57.434136Z — [Hero — Mili](Tracks/Hero%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202299%29.md)
+
+- 2026-12-22T08:50:26.962717Z — [Between Two Worlds (Let's Lament) — Mili](Tracks/Between%20Two%20Worlds%20%28Let%27s%20Lament%29%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202298%29.md)
+
+- 2026-12-22T08:56:29.860932Z — [Between Two Worlds — Mili](Tracks/Between%20Two%20Worlds%20-%20Mili%20%28%F0%9F%8E%A7%EF%B8%8F%202297%29.md)
+
+- 2026-12-22T09:01:26.728618Z — [I believe — Lyn Inaizumi, Shoji Meguro](Tracks/I%20believe%20-%20Lyn%20Inaizumi%20%28%F0%9F%8E%A7%EF%B8%8F%202296%29.md)
+
+- 2026-12-22T09:05:57.956509Z — [Arthas My Son — World of Warcraft](Tracks/Arthas%20My%20Son%20-%20World%20of%20Warcraft%20%28%F0%9F%8E%A7%EF%B8%8F%202295%29.md)
+
+- 2026-12-22T09:09:10.623551Z — [Will Power — Shoji Meguro](Tracks/Will%20Power%20-%20Shoji%20Meguro%20%28%F0%9F%8E%A7%EF%B8%8F%202294%29.md)
+
+- 2026-12-22T09:11:56.185521Z — [Otayakai / Madman — Chimoruki](Tracks/Otayakai%20-%20Madman%20-%20Chimoruki%20%28%F0%9F%8E%A7%EF%B8%8F%202293%29.md)
+
+- 2026-12-22T09:13:54.650935Z — [LINKIN PARK x ИГОРЬ СКЛЯР — IN THE KOMAROVO — #mashup](Tracks/LINKIN%20PARK%20x%20%D0%98%D0%93%D0%9E%D0%A0%D0%AC%20%D0%A1%D0%9A%D0%9B%D0%AF%D0%A0%20%E2%80%94%20IN%20THE%20KOMAROVO%20-%20mashup%20%28%F0%9F%8E%A7%EF%B8%8F%202292%29.md)
+
+- 2026-12-25T21:15:53.389559Z — [Lagtrain — inabakumori](Tracks/Lagtrain%20-%20inabakumori%20%28%F0%9F%8E%A7%EF%B8%8F%204%29.md)
+
+- 2026-12-25T21:20:05.954271Z — [Lalalalalalalalalala — Mikolas Josef](Tracks/Lalalalalalalalalala%20-%20Mikolas%20Josef%20%28%F0%9F%8E%A7%EF%B8%8F%20164%29.md)
+
+- 2026-12-25T21:20:11.157584Z — [last cross — Masami Mitsuoka](Tracks/last%20cross%20-%20Masami%20Mitsuoka%20%28%F0%9F%8E%A7%EF%B8%8F%201994%29.md)
+
+- 2026-12-25T21:24:46.789626Z — [Last Note \~Full piano ver.\~ — xaki](Tracks/Last%20Note%20%7EFull%20piano%20ver.%7E%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%201962%29.md)
+
+- 2026-12-25T21:26:08.833747Z — [Last Note \~Full piano vocal ver.\~ — xaki](Tracks/Last%20Note%20%7EFull%20piano%20vocal%20ver.%7E%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%201961%29.md)
+
+- 2026-12-25T21:32:39.568483Z — [Exploration C — Nankidai](Tracks/Exploration%20C%20-%20Nankidai%20%28%F0%9F%8E%A7%EF%B8%8F%202212%29.md)
+
+- 2026-12-25T21:33:32.641239Z — [I'm Still Standing — Elton John](Tracks/I%27m%20Still%20Standing%20-%20Elton%20John%20%28%F0%9F%8E%A7%EF%B8%8F%20711%29.md)
+
+- 2026-12-25T21:36:34.034970Z — [Another One Bites The Dust — Queen](Tracks/Another%20One%20Bites%20The%20Dust%20-%20Queen%20%28%F0%9F%8E%A7%EF%B8%8F%201107%29.md)
+
+- 2026-12-25T21:40:09.185645Z — [McLaughlin Bros. Jug Band — The Blasting Company](Tracks/McLaughlin%20Bros.%20Jug%20Band%20-%20The%20Blasting%20Company%20%28%F0%9F%8E%A7%EF%B8%8F%201395%29.md)
+
+- 2026-12-25T21:40:47.764737Z — [Kaikou Trialogue — Ariabl'eyeS](Tracks/Kaikou%20Trialogue%20-%20Ariabl%27eyeS%20%28%F0%9F%8E%A7%EF%B8%8F%20490%29.md)
+
+- 2026-12-25T21:45:15.637360Z — [The End Of The World — xaki, sunny, cap, pyon](Tracks/The%20End%20Of%20The%20World%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%202187%29.md)
+
+- 2026-12-25T21:45:33.418189Z — [Обормот — Смешарики, Марина Ланда, Сергей Мардарь](Tracks/%D0%9E%D0%B1%D0%BE%D1%80%D0%BC%D0%BE%D1%82%20-%20%D0%A1%D0%BC%D0%B5%D1%88%D0%B0%D1%80%D0%B8%D0%BA%D0%B8%20%28%F0%9F%8E%A7%EF%B8%8F%20283%29.md)
+
+- 2026-12-25T21:45:35.948608Z — [Wet Hands — C418](Tracks/Wet%20Hands%20-%20C418%20%28%F0%9F%8E%A7%EF%B8%8F%202341%29.md)
+
+- 2026-12-25T21:47:06.362770Z — [Demons — RADIO TAPOK](Tracks/Demons%20-%20RADIO%20TAPOK%20%28%F0%9F%8E%A7%EF%B8%8F%20914%29.md)
+
+- 2026-12-25T21:50:00.499971Z — [Broken Windows — Sunset Rollercoaster](Tracks/Broken%20Windows%20-%20Sunset%20Rollercoaster%20%28%F0%9F%8E%A7%EF%B8%8F%201868%29.md)
+
+- 2026-12-25T21:51:41.813934Z — [Organ short #600 million in C minor — String quartet DEQUAR, Mai Tanizaki, Eriko Shimizu, Kana Nanami, Natsumi Machida, Masakazu Kurihara, Naoki Kudo](Tracks/Organ%20short%20600%20million%20in%20C%20minor%20-%20String%20quartet%20DEQUAR%20%28%F0%9F%8E%A7%EF%B8%8F%201910%29.md)
+
+- 2026-12-25T21:53:29.272711Z — [KING — Sati Akura](Tracks/KING%20-%20Sati%20Akura%20%28%F0%9F%8E%A7%EF%B8%8F%20215%29.md)
+
+- 2026-12-25T21:55:43.645146Z — [Omoide wa Kirei de — Aimer](Tracks/Omoide%20wa%20Kirei%20de%20-%20Aimer%20%28%F0%9F%8E%A7%EF%B8%8F%20651%29.md)
+
+- 2026-12-25T21:59:13.860610Z — [Happy Maria\! (Instrumental) — Luck Ganriki](Tracks/Happy%20Maria%21%20%28Instrumental%29%20-%20Luck%20Ganriki%20%28%F0%9F%8E%A7%EF%B8%8F%201022%29.md)
+
+- 2026-12-25T22:02:05.617919Z — [Fukashigi no Carte (TV Size) — Nao Touyama](Tracks/Fukashigi%20no%20Carte%20%28TV%20Size%29%20-%20Nao%20Touyama%20%28%F0%9F%8E%A7%EF%B8%8F%201095%29.md)
+
+- 2026-12-25T22:03:05.915714Z — [Сопротивление — PanHeads Band](Tracks/%D0%A1%D0%BE%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20-%20PanHeads%20Band%20%28%F0%9F%8E%A7%EF%B8%8F%2098%29.md)
+
+- 2026-12-25T22:06:20.556804Z — [Battle - Haven 2 — Paul Romero](Tracks/Battle%20-%20Haven%202%20-%20Paul%20Romero%20%28%F0%9F%8E%A7%EF%B8%8F%201529%29.md)
+
+- 2026-12-25T22:09:23.415380Z — [К Элизе — Beethoven](Tracks/%D0%9A%20%D0%AD%D0%BB%D0%B8%D0%B7%D0%B5%20-%20Beethoven%20%28%F0%9F%8E%A7%EF%B8%8F%202012%29.md)
+
+- 2026-12-25T22:09:30.930048Z — [Beautiful Green Wild Beast — Toshio Masuda](Tracks/Beautiful%20Green%20Wild%20Beast%20-%20Toshio%20Masuda%20%28%F0%9F%8E%A7%EF%B8%8F%20381%29.md)
+
+- 2026-12-25T22:09:34.397755Z — [My Soul, Your Beats\! (TV Size) — Lia](Tracks/My%20Soul%2C%20Your%20Beats%21%20%28TV%20Size%29%20-%20Lia%20%28%F0%9F%8E%A7%EF%B8%8F%201745%29.md)
+
+- 2026-12-25T22:11:04.878332Z — [Bamboleo — Gipsy Kings](Tracks/Bamboleo%20-%20Gipsy%20Kings%20%28%F0%9F%8E%A7%EF%B8%8F%201174%29.md)
+
+- 2026-12-25T22:11:16.013162Z — [Чёрное знамя — Элизиум](Tracks/%D0%A7%D1%91%D1%80%D0%BD%D0%BE%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%BC%D1%8F%20-%20%D0%AD%D0%BB%D0%B8%D0%B7%D0%B8%D1%83%D0%BC%20%28%F0%9F%8E%A7%EF%B8%8F%20891%29.md)
+
+- 2026-12-25T22:11:17.877417Z — [Bravely You — Lia](Tracks/Bravely%20You%20-%20Lia%20%28%F0%9F%8E%A7%EF%B8%8F%201739%29.md)
+
+- 2026-12-25T22:16:46.835642Z — [Guren (TV Size) — DOES](Tracks/Guren%20%28TV%20Size%29%20-%20DOES%20%28%F0%9F%8E%A7%EF%B8%8F%201464%29.md)
+
+- 2026-12-25T22:18:17.868882Z — [Sneaking Nightmare — Toshio Masuda](Tracks/Sneaking%20Nightmare%20-%20Toshio%20Masuda%20%28%F0%9F%8E%A7%EF%B8%8F%20390%29.md)
+
+- 2026-12-25T22:18:46.682261Z — [Hell And Back — RADIO TAPOK](Tracks/Hell%20And%20Back%20-%20RADIO%20TAPOK%20%28%F0%9F%8E%A7%EF%B8%8F%20920%29.md)
+
+- 2026-12-25T22:22:09.114960Z — [Crossing Field — Jonathan Young](Tracks/Crossing%20Field%20-%20Jonathan%20Young%20%28%F0%9F%8E%A7%EF%B8%8F%201442%29.md)
+
+- 2026-12-25T22:26:12.709445Z — [Sweet Dreams (Are Made Of This) — Marilyn Manson](Tracks/Sweet%20Dreams%20%28Are%20Made%20Of%20This%29%20-%20Marilyn%20Manson%20%28%F0%9F%8E%A7%EF%B8%8F%20794%29.md)
+
+- 2026-12-25T22:26:21.179513Z — [Evil — Musashi Project](Tracks/Evil%20-%20Musashi%20Project%20%28%F0%9F%8E%A7%EF%B8%8F%20369%29.md)
+
+- 2026-12-25T22:26:24.406385Z — [Когда я лаю при луне — Disney, Мария Иващенко](Tracks/%D0%9A%D0%BE%D0%B3%D0%B4%D0%B0%20%D1%8F%20%D0%BB%D0%B0%D1%8E%20%D0%BF%D1%80%D0%B8%20%D0%BB%D1%83%D0%BD%D0%B5%20-%20Disney%20%28%F0%9F%8E%A7%EF%B8%8F%20786%29.md)
+
+- 2026-12-25T22:29:27.413979Z — [Ripple — Toshio Masuda](Tracks/Ripple%20-%20Toshio%20Masuda%20%28%F0%9F%8E%A7%EF%B8%8F%20388%29.md)
+
+- 2026-12-25T22:31:25.928984Z — [Геймер — Plamenev](Tracks/%D0%93%D0%B5%D0%B9%D0%BC%D0%B5%D1%80%20-%20Plamenev%20%28%F0%9F%8E%A7%EF%B8%8F%20550%29.md)
+
+- 2026-12-25T22:35:18.714715Z — [Insane — Black GryphOn, Baasik](Tracks/Insane%20-%20Black%20GryphOn%20%28%F0%9F%8E%A7%EF%B8%8F%20683%29.md)
+
+- 2026-12-25T22:37:58.788572Z — [Take Over — League of Legends](Tracks/Take%20Over%20-%20League%20of%20Legends%20%28%F0%9F%8E%A7%EF%B8%8F%20420%29.md)
+
+- 2026-12-25T22:41:32.992674Z — [Night Attack — Yasuharu Takanashi](Tracks/Night%20Attack%20-%20Yasuharu%20Takanashi%20%28%F0%9F%8E%A7%EF%B8%8F%202025%29.md)
+
+- 2026-12-25T22:45:32.798561Z — [A New Era — DeadLock](Tracks/A%20New%20Era%20-%20DeadLock%20%28%F0%9F%8E%A7%EF%B8%8F%20704%29.md)
+
+- 2026-12-25T22:50:24.881298Z — [Worldend — dai](Tracks/Worldend%20-%20dai%20%28%F0%9F%8E%A7%EF%B8%8F%20987%29.md)
+
+- 2026-12-25T22:53:22.254839Z — [You're Gonna Go Far, Kid — The Offspring](Tracks/You%27re%20Gonna%20Go%20Far%2C%20Kid%20-%20The%20Offspring%20%28%F0%9F%8E%A7%EF%B8%8F%20245%29.md)
+
+- 2026-12-25T22:56:20.422833Z — [One by One — ONE OK ROCK](Tracks/One%20by%20One%20-%20ONE%20OK%20ROCK%20%28%F0%9F%8E%A7%EF%B8%8F%20298%29.md)
+
+- 2026-12-25T22:59:59.059147Z — [It's Time — Imagine Dragons](Tracks/It%27s%20Time%20-%20Imagine%20Dragons%20%28%F0%9F%8E%A7%EF%B8%8F%20128%29.md)
+
+- 2026-12-25T23:03:59.693164Z — [Hoshikuzu Utopia — otetsu, Megurine Luka](Tracks/Hoshikuzu%20Utopia%20-%20otetsu%20%28%F0%9F%8E%A7%EF%B8%8F%202023%29.md)
+
+- 2026-12-25T23:08:20.142912Z — [Sore wa Chiisana Hikari no Youna (TV Size) — Sayuri](Tracks/Sore%20wa%20Chiisana%20Hikari%20no%20Youna%20%28TV%20Size%29%20-%20Sayuri%20%28%F0%9F%8E%A7%EF%B8%8F%201672%29.md)
+
+- 2026-12-25T23:09:50.527278Z — [Негры все пидорасы — mazyaka](Tracks/%D0%9D%D0%B5%D0%B3%D1%80%D1%8B%20%D0%B2%D1%81%D0%B5%20%D0%BF%D0%B8%D0%B4%D0%BE%D1%80%D0%B0%D1%81%D1%8B%20-%20mazyaka%20%28%F0%9F%8E%A7%EF%B8%8F%201862%29.md)
+
+- 2026-12-25T23:09:59.654780Z — [Bread of Life — dai](Tracks/Bread%20of%20Life%20-%20dai%20%28%F0%9F%8E%A7%EF%B8%8F%20930%29.md)
+
+- 2026-12-25T23:10:04.684565Z — [Kina no Kaori — Luck Ganriki](Tracks/Kina%20no%20Kaori%20-%20Luck%20Ganriki%20%28%F0%9F%8E%A7%EF%B8%8F%20954%29.md)
+
+- 2026-12-25T23:10:07.107819Z — [Uma Thurman — Fall Out Boy](Tracks/Uma%20Thurman%20-%20Fall%20Out%20Boy%20%28%F0%9F%8E%A7%EF%B8%8F%20313%29.md)
+
+- 2026-12-25T23:13:39.033591Z — [TimeShift OST - 3 Drop Like Flies — Gabriel Mann, Rebecca Kneubuhl](Tracks/TimeShift%20OST%20-%203%20Drop%20Like%20Flies%20-%20Gabriel%20Mann%20%28%F0%9F%8E%A7%EF%B8%8F%201702%29.md)
+
+- 2026-12-25T23:15:19.189296Z — [Russian Lullaby — E-Type](Tracks/Russian%20Lullaby%20-%20E-Type%20%28%F0%9F%8E%A7%EF%B8%8F%20596%29.md)
+
+- 2026-12-25T23:18:33.835864Z — [l\&d-circulation — xaki](Tracks/l%26d-circulation%20-%20xaki%20%28%F0%9F%8E%A7%EF%B8%8F%20929%29.md)
+
+- 2026-12-25T23:22:57.585113Z — [Platinum Disco (TV Size) — Yuka Iguchi](Tracks/Platinum%20Disco%20%28TV%20Size%29%20-%20Yuka%20Iguchi%20%28%F0%9F%8E%A7%EF%B8%8F%201738%29.md)
+
+- 2026-12-25T23:24:28.061779Z — [Movies — Alien Ant Farm](Tracks/Movies%20-%20Alien%20Ant%20Farm%20%28%F0%9F%8E%A7%EF%B8%8F%20716%29.md)
+
+- 2026-12-25T23:24:33.761822Z — [Living in a Lazy Parallel World — Masafumi Takada](Tracks/Living%20in%20a%20Lazy%20Parallel%20World%20-%20Masafumi%20Takada%20%28%F0%9F%8E%A7%EF%B8%8F%201497%29.md)
+
+- 2026-12-25T23:28:34.684900Z — [The Attack of the Dead Men — Sabaton](Tracks/The%20Attack%20of%20the%20Dead%20Men%20-%20Sabaton%20%28%F0%9F%8E%A7%EF%B8%8F%20212%29.md)
+
+- 2026-12-25T23:32:30.710542Z — [Nightmare — Set It Off](Tracks/Nightmare%20-%20Set%20It%20Off%20%28%F0%9F%8E%A7%EF%B8%8F%20504%29.md)
+
+- 2026-12-25T23:32:35.248615Z — [Sets Go Up (Game Version) — Juvenile, Wacko](Tracks/Sets%20Go%20Up%20%28Game%20Version%29%20-%20Juvenile%20%28%F0%9F%8E%A7%EF%B8%8F%201752%29.md)
+
+- 2026-12-25T23:36:18.110588Z — [Eye of the Storm — Watt White](Tracks/Eye%20of%20the%20Storm%20-%20Watt%20White%20%28%F0%9F%8E%A7%EF%B8%8F%201307%29.md)
+
+- 2026-12-25T23:37:18.171118Z — [The Wolf Whistling Song — Ringo Biyori](Tracks/The%20Wolf%20Whistling%20Song%20-%20Ringo%20Biyori%20%28%F0%9F%8E%A7%EF%B8%8F%201505%29.md)
+
+- 2026-12-25T23:42:11.314290Z — [LEveL (TV Size) — Hiroyuki Sawano](Tracks/LEveL%20%28TV%20Size%29%20-%20Hiroyuki%20Sawano%20%28%F0%9F%8E%A7%EF%B8%8F%201769%29.md)
+
+- 2026-12-25T23:43:41.726849Z — [Верь только себе — Театр теней](Tracks/%D0%92%D0%B5%D1%80%D1%8C%20%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D0%B5%D0%B1%D0%B5%20-%20%D0%A2%D0%B5%D0%B0%D1%82%D1%80%20%D1%82%D0%B5%D0%BD%D0%B5%D0%B9%20%28%F0%9F%8E%A7%EF%B8%8F%20835%29.md)
+
+- 2026-12-25T23:46:51.013436Z — [Русская мечта — Порнофильмы](Tracks/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BC%D0%B5%D1%87%D1%82%D0%B0%20-%20%D0%9F%D0%BE%D1%80%D0%BD%D0%BE%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D1%8B%20%28%F0%9F%8E%A7%EF%B8%8F%20525%29.md)
+
+- 2026-12-25T23:49:13.279836Z — [Gravity Falls Theme Song — Brad Breeck](Tracks/Gravity%20Falls%20Theme%20Song%20-%20Brad%20Breeck%20%28%F0%9F%8E%A7%EF%B8%8F%20430%29.md)
+
+- 2026-12-25T23:49:53.628903Z — [All Eyes — Imagine Dragons](Tracks/All%20Eyes%20-%20Imagine%20Dragons%20%28%F0%9F%8E%A7%EF%B8%8F%20509%29.md)
+
+- 2026-12-25T23:52:53.107093Z — [Over Drive 2 — Falcom Sound Team jdk](Tracks/Over%20Drive%202%20-%20Falcom%20Sound%20Team%20jdk%20%28%F0%9F%8E%A7%EF%B8%8F%20469%29.md)
+
+- 2026-12-25T23:56:28.356773Z — [Shinsekai — cosMo@BousouP, Hatsune Miku](Tracks/Shinsekai%20-%20cosMo%40BousouP%20%28%F0%9F%8E%A7%EF%B8%8F%20413%29.md)
+
+- 2026-12-25T23:57:06.018929Z — [Hurricane (Yamai Battle Theme) — Go Sakabe](Tracks/Hurricane%20%28Yamai%20Battle%20Theme%29%20-%20Go%20Sakabe%20%28%F0%9F%8E%A7%EF%B8%8F%201235%29.md)
+
+- 2026-12-26T00:00:24.451029Z — [Abazure — Creepy Nuts](Tracks/Abazure%20-%20Creepy%20Nuts%20%28%F0%9F%8E%A7%EF%B8%8F%201118%29.md)
+
+- 2026-12-26T00:03:42.894867Z — [Megumeru — Eufonius](Tracks/Megumeru%20-%20Eufonius%20%28%F0%9F%8E%A7%EF%B8%8F%201744%29.md)
+
+- 2026-12-26T00:08:25.473747Z — [Врата — Radiant Records, Hono](Tracks/%D0%92%D1%80%D0%B0%D1%82%D0%B0%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201328%29.md)
+
+- 2026-12-26T00:12:40.980265Z — [Сердце дракона — ЭРМАРИЛ](Tracks/%D0%A1%D0%B5%D1%80%D0%B4%D1%86%D0%B5%20%D0%B4%D1%80%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0%20-%20%D0%AD%D0%A0%D0%9C%D0%90%D0%A0%D0%98%D0%9B%20%28%F0%9F%8E%A7%EF%B8%8F%20842%29.md)

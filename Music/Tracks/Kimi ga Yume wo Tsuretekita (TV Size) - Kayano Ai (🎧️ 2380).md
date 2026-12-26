@@ -11,7 +11,7 @@ Creators:
   - "[[Nakatsu Mariko (🎙️ 1107)]]"
   - "[[Takamori Natsumi (🎙️ 1108)]]"
 Genres: []
-ListenInSec: 1837
+ListenInSec: 1926
 Marks: []
 NumberInAlbum: 0
 related:

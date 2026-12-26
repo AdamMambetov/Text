@@ -10,7 +10,7 @@ CoverOf: ""
 Creators:
   - "[[ASIAN KUNG-FU GENERATION (🎙️ 192)]]"
 Genres: []
-ListenInSec: 979
+ListenInSec: 1246
 Marks: []
 NumberInAlbum: 0
 related:

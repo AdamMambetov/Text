@@ -1706,6 +1706,9 @@ tracklist:
   - "[[No Boy, No Cry (TV Size) - STANCE PUNKS (🎧️ 2433)]]"
   - "[[Re.Re. (TV Size) - ASIAN KUNG-FU GENERATION (🎧️ 2434)]]"
   - "[[Ano Hi no mama no Bokura (TV Size) - Sora Amamiya (🎧️ 2435)]]"
+  - "[[for the love of life - David Sylvian (🎧️ 2404)]]"
+  - "[[Netsujou no Spectrum (TV Size) - Ikimonogakari (🎧️ 1698)]]"
+  - "[[BIG SHOT - InstrumentManiac (🎧️ 2303)]]"
 ---
 
 # Favorites

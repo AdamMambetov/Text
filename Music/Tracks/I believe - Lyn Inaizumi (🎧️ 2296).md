@@ -11,7 +11,7 @@ Creators:
   - "[[Lyn Inaizumi (🎙️ 1013)]]"
   - "[[Shoji Meguro (🎙️ 1014)]]"
 Genres: []
-ListenInSec: 3817
+ListenInSec: 4087
 Marks:
   - "[[Anime]]"
   - "[[Game]]"

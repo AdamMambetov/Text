@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Fear, and Loathing in Las Vegas (🎙️ 304)]]"
 Genres: []
-ListenInSec: 446
+ListenInSec: 669
 Marks: []
 NumberInAlbum: 0
 related:

@@ -8,7 +8,7 @@ Album: ""
 CoverOf: ""
 Creators:
   - "[[Gipsy Kings (🎙️ 872)]]"
-ListenInSec: 233
+ListenInSec: 243
 NumberInAlbum: 0
 related: []
 source: ""

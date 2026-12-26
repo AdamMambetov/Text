@@ -11,14 +11,16 @@ Creators:
 Genres:
   - "[[Electronic]]"
   - "[[Pop]]"
-ListenInSec: 549
+ListenInSec: 817
 Marks:
   - "[[Game]]"
   - "[[OST]]"
+  - "[[Vocaloid]]"
 NumberInAlbum: 0
 related: []
 source: https://youtu.be/UnIhRpIT7nc?si=Bs4kLOZBXv8XWpS5
 SourceFile: "[[inabakumori - Lagtrain.mp3]]"
+sources: []
 ---
 
 # Lagtrain

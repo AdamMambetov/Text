@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Shinsei Kamattechan (🎙️ 649)]]"
 Genres: []
-ListenInSec: 1234
+ListenInSec: 1512
 Marks: []
 NumberInAlbum: 0
 related:

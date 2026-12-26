@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[C418 (🎙️ 1091)]]"
 Genres: []
-ListenInSec: 325
+ListenInSec: 644
 Marks:
   - "[[Game]]"
   - "[[OST]]"
