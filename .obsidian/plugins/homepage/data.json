@@ -1,8 +1,8 @@
 {
-  "version": 4,
+  "version": 5,
   "homepages": {
     "Main Homepage": {
-      "value": "Note/home/homepage",
+      "value": "Note/home/homepage.md",
       "kind": "File",
       "openOnStartup": false,
       "openMode": "Replace all open notes",

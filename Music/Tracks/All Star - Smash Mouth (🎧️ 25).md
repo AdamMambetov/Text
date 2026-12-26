@@ -4,16 +4,16 @@ aliases:
   - "All Star"
 Cover: "[[Smash Mouth - Astro Lounge.jpg]]"
 Year: 1999
-Album: "[[Shrek 1 OST (📀 77)]]"
+Album: ""
 CoverOf: ""
 Creators:
   - "[[Smash Mouth (🎙️ 439)]]"
-ListenInSec: 345
+ListenInSec: 545
 Marks:
   - "[[Film]]"
   - "[[Meme]]"
   - "[[OST]]"
-NumberInAlbum: 9
+NumberInAlbum: 0
 related: []
 source: ""
 SourceFile: "[[Smash Mouth - All Star.mp3]]"

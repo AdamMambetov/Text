@@ -19,13 +19,13 @@ var __export = (target, all) => {
   for (var name in all)
     __defProp(target, name, { get: all[name], enumerable: true });
 };
-var __copyProps = (to2, from2, except, desc) => {
-  if (from2 && typeof from2 === "object" || typeof from2 === "function") {
-    for (let key of __getOwnPropNames(from2))
-      if (!__hasOwnProp.call(to2, key) && key !== except)
-        __defProp(to2, key, { get: () => from2[key], enumerable: !(desc = __getOwnPropDesc(from2, key)) || desc.enumerable });
+var __copyProps = (to, from, except, desc) => {
+  if (from && typeof from === "object" || typeof from === "function") {
+    for (let key of __getOwnPropNames(from))
+      if (!__hasOwnProp.call(to, key) && key !== except)
+        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });
   }
-  return to2;
+  return to;
 };
 var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__getProtoOf(mod)) : {}, __copyProps(
   // If the importer is in node compatibility mode or this is not an ESM
@@ -42,6 +42,14 @@ var __privateGet = (obj, member, getter) => (__accessCheck(obj, member, "read fr
 var __privateAdd = (obj, member, value) => member.has(obj) ? __typeError("Cannot add the same private member more than once") : member instanceof WeakSet ? member.add(obj) : member.set(obj, value);
 var __privateSet = (obj, member, value, setter) => (__accessCheck(obj, member, "write to private field"), setter ? setter.call(obj, value) : member.set(obj, value), value);
 var __privateMethod = (obj, member, method) => (__accessCheck(obj, member, "access private method"), method);
+var __privateWrapper = (obj, member, setter, getter) => ({
+  set _(value) {
+    __privateSet(obj, member, value, setter);
+  },
+  get _() {
+    return __privateGet(obj, member, getter);
+  }
+});
 
 // node_modules/.pnpm/clozecraft@0.4.0/node_modules/clozecraft/dist/implementation/utils.js
 var require_utils = __commonJS({
@@ -49,10 +57,10 @@ var require_utils = __commonJS({
     "use strict";
     Object.defineProperty(exports, "__esModule", { value: true });
     exports.simpleFormatter = exports.htmlFormatter = exports.escapeRegexString = void 0;
-    function escapeRegexString(str) {
+    function escapeRegexString2(str) {
       return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     }
-    exports.escapeRegexString = escapeRegexString;
+    exports.escapeRegexString = escapeRegexString2;
     var htmlFormatter = class {
       asking(answer, hint) {
         return `<span style='color:#2196f3'>${!hint ? "[...]" : `[${hint}]`}</span>`;
@@ -426,22 +434,22 @@ var require_ClozeTypeEnum = __commonJS({
     var ClozeNoteClassic_1 = require_ClozeNoteClassic();
     var ClozeNoteOL_1 = require_ClozeNoteOL();
     var ClozeNoteSimple_1 = require_ClozeNoteSimple();
-    var ClozeTypeEnum;
-    (function(ClozeTypeEnum2) {
-      ClozeTypeEnum2["CLASSIC"] = "classic";
-      ClozeTypeEnum2["OVERLAPPING"] = "overlapping";
-      ClozeTypeEnum2["SIMPLE"] = "simple";
-    })(ClozeTypeEnum || (exports.ClozeTypeEnum = ClozeTypeEnum = {}));
+    var ClozeTypeEnum2;
+    (function(ClozeTypeEnum3) {
+      ClozeTypeEnum3["CLASSIC"] = "classic";
+      ClozeTypeEnum3["OVERLAPPING"] = "overlapping";
+      ClozeTypeEnum3["SIMPLE"] = "simple";
+    })(ClozeTypeEnum2 || (exports.ClozeTypeEnum = ClozeTypeEnum2 = {}));
     exports.ClozeTypesPriority = [
-      ClozeTypeEnum.CLASSIC,
-      ClozeTypeEnum.OVERLAPPING,
-      ClozeTypeEnum.SIMPLE
+      ClozeTypeEnum2.CLASSIC,
+      ClozeTypeEnum2.OVERLAPPING,
+      ClozeTypeEnum2.SIMPLE
       // Cloze Simple must be the last one because it is a subset of Cloze Classic and Cloze Overlapping
     ];
     exports.NoteClassByClozeType = {
-      [ClozeTypeEnum.CLASSIC]: ClozeNoteClassic_1.ClozeNoteClassic,
-      [ClozeTypeEnum.OVERLAPPING]: ClozeNoteOL_1.ClozeNoteOL,
-      [ClozeTypeEnum.SIMPLE]: ClozeNoteSimple_1.ClozeNoteSimple
+      [ClozeTypeEnum2.CLASSIC]: ClozeNoteClassic_1.ClozeNoteClassic,
+      [ClozeTypeEnum2.OVERLAPPING]: ClozeNoteOL_1.ClozeNoteOL,
+      [ClozeTypeEnum2.SIMPLE]: ClozeNoteSimple_1.ClozeNoteSimple
     };
   }
 });
@@ -459,7 +467,7 @@ var require_ClozePattern = __commonJS({
     var numPatternRegex = new RegExp(`\\[(?:(?:\\\\\\])?[^\\]]?)+?\\d+(?:(?:\\\\\\])?[^\\]]?)+?\\]`);
     var hintPatternRegex = new RegExp(`\\[(?:(?:\\\\\\])?[^\\]]?)+?hint(?:(?:\\\\\\])?[^\\]]?)+?\\]`);
     var answerKeyword = `answer`;
-    var ClozePattern = class _ClozePattern {
+    var ClozePattern2 = class _ClozePattern {
       constructor(raw) {
         this.clozeRegexByType = {
           [ClozeTypeEnum_1.ClozeTypeEnum.CLASSIC]: void 0,
@@ -579,7 +587,7 @@ var require_ClozePattern = __commonJS({
         return null;
       }
     };
-    exports.ClozePattern = ClozePattern;
+    exports.ClozePattern = ClozePattern2;
   }
 });
 
@@ -642,9 +650,9 @@ var require_dist = __commonJS({
   }
 });
 
-// node_modules/.pnpm/moment@2.30.1/node_modules/moment/moment.js
+// node_modules/.pnpm/moment@2.31.0/node_modules/moment/moment.js
 var require_moment = __commonJS({
-  "node_modules/.pnpm/moment@2.30.1/node_modules/moment/moment.js"(exports, module2) {
+  "node_modules/.pnpm/moment@2.31.0/node_modules/moment/moment.js"(exports, module2) {
     (function(global, factory) {
       typeof exports === "object" && typeof module2 !== "undefined" ? module2.exports = factory() : typeof define === "function" && define.amd ? define(factory) : global.moment = factory();
     })(exports, (function() {
@@ -721,6 +729,7 @@ var require_moment = __commonJS({
           nullInput: false,
           invalidEra: null,
           invalidMonth: null,
+          invalidOffset: null,
           invalidFormat: false,
           userInvalidated: false,
           iso: false,
@@ -751,14 +760,14 @@ var require_moment = __commonJS({
           return false;
         };
       }
-      function isValid(m2) {
+      function isValid$2(m2) {
         var flags = null, parsedParts = false, isNowValid = m2._d && !isNaN(m2._d.getTime());
         if (isNowValid) {
           flags = getParsingFlags(m2);
           parsedParts = some.call(flags.parsedDateParts, function(i2) {
             return i2 != null;
           });
-          isNowValid = flags.overflow < 0 && !flags.empty && !flags.invalidEra && !flags.invalidMonth && !flags.invalidWeekday && !flags.weekdayMismatch && !flags.nullInput && !flags.invalidFormat && !flags.userInvalidated && (!flags.meridiem || flags.meridiem && parsedParts);
+          isNowValid = flags.overflow < 0 && !flags.empty && !flags.invalidEra && !flags.invalidMonth && !flags.invalidOffset && !flags.invalidWeekday && !flags.weekdayMismatch && !flags.nullInput && !flags.invalidFormat && !flags.userInvalidated && (!flags.meridiem || flags.meridiem && parsedParts);
           if (m2._strict) {
             isNowValid = isNowValid && flags.charsLeftOver === 0 && flags.unusedTokens.length === 0 && flags.bigHour === void 0;
           }
@@ -770,7 +779,7 @@ var require_moment = __commonJS({
         }
         return m2._isValid;
       }
-      function createInvalid(flags) {
+      function createInvalid$1(flags) {
         var m2 = createUTC(NaN);
         if (flags != null) {
           extend(getParsingFlags(m2), flags);
@@ -780,48 +789,48 @@ var require_moment = __commonJS({
         return m2;
       }
       var momentProperties = hooks.momentProperties = [], updateInProgress = false;
-      function copyConfig(to3, from3) {
+      function copyConfig(to2, from2) {
         var i2, prop, val, momentPropertiesLen = momentProperties.length;
-        if (!isUndefined(from3._isAMomentObject)) {
-          to3._isAMomentObject = from3._isAMomentObject;
+        if (!isUndefined(from2._isAMomentObject)) {
+          to2._isAMomentObject = from2._isAMomentObject;
         }
-        if (!isUndefined(from3._i)) {
-          to3._i = from3._i;
+        if (!isUndefined(from2._i)) {
+          to2._i = from2._i;
         }
-        if (!isUndefined(from3._f)) {
-          to3._f = from3._f;
+        if (!isUndefined(from2._f)) {
+          to2._f = from2._f;
         }
-        if (!isUndefined(from3._l)) {
-          to3._l = from3._l;
+        if (!isUndefined(from2._l)) {
+          to2._l = from2._l;
         }
-        if (!isUndefined(from3._strict)) {
-          to3._strict = from3._strict;
+        if (!isUndefined(from2._strict)) {
+          to2._strict = from2._strict;
         }
-        if (!isUndefined(from3._tzm)) {
-          to3._tzm = from3._tzm;
+        if (!isUndefined(from2._tzm)) {
+          to2._tzm = from2._tzm;
         }
-        if (!isUndefined(from3._isUTC)) {
-          to3._isUTC = from3._isUTC;
+        if (!isUndefined(from2._isUTC)) {
+          to2._isUTC = from2._isUTC;
         }
-        if (!isUndefined(from3._offset)) {
-          to3._offset = from3._offset;
+        if (!isUndefined(from2._offset)) {
+          to2._offset = from2._offset;
         }
-        if (!isUndefined(from3._pf)) {
-          to3._pf = getParsingFlags(from3);
+        if (!isUndefined(from2._pf)) {
+          to2._pf = getParsingFlags(from2);
         }
-        if (!isUndefined(from3._locale)) {
-          to3._locale = from3._locale;
+        if (!isUndefined(from2._locale)) {
+          to2._locale = from2._locale;
         }
         if (momentPropertiesLen > 0) {
           for (i2 = 0; i2 < momentPropertiesLen; i2++) {
             prop = momentProperties[i2];
-            val = from3[prop];
+            val = from2[prop];
             if (!isUndefined(val)) {
-              to3[prop] = val;
+              to2[prop] = val;
             }
           }
         }
-        return to3;
+        return to2;
       }
       function Moment6(config) {
         copyConfig(this, config);
@@ -880,7 +889,7 @@ var require_moment = __commonJS({
           hooks.deprecationHandler(name, msg);
         }
         if (!deprecations[name]) {
-          warn(msg);
+          warn(msg + "\n" + new Error().stack);
           deprecations[name] = true;
         }
       }
@@ -888,207 +897,6 @@ var require_moment = __commonJS({
       hooks.deprecationHandler = null;
       function isFunction2(input) {
         return typeof Function !== "undefined" && input instanceof Function || Object.prototype.toString.call(input) === "[object Function]";
-      }
-      function set2(config) {
-        var prop, i2;
-        for (i2 in config) {
-          if (hasOwnProp(config, i2)) {
-            prop = config[i2];
-            if (isFunction2(prop)) {
-              this[i2] = prop;
-            } else {
-              this["_" + i2] = prop;
-            }
-          }
-        }
-        this._config = config;
-        this._dayOfMonthOrdinalParseLenient = new RegExp(
-          (this._dayOfMonthOrdinalParse.source || this._ordinalParse.source) + "|" + /\d{1,2}/.source
-        );
-      }
-      function mergeConfigs(parentConfig, childConfig) {
-        var res = extend({}, parentConfig), prop;
-        for (prop in childConfig) {
-          if (hasOwnProp(childConfig, prop)) {
-            if (isObject2(parentConfig[prop]) && isObject2(childConfig[prop])) {
-              res[prop] = {};
-              extend(res[prop], parentConfig[prop]);
-              extend(res[prop], childConfig[prop]);
-            } else if (childConfig[prop] != null) {
-              res[prop] = childConfig[prop];
-            } else {
-              delete res[prop];
-            }
-          }
-        }
-        for (prop in parentConfig) {
-          if (hasOwnProp(parentConfig, prop) && !hasOwnProp(childConfig, prop) && isObject2(parentConfig[prop])) {
-            res[prop] = extend({}, res[prop]);
-          }
-        }
-        return res;
-      }
-      function Locale(config) {
-        if (config != null) {
-          this.set(config);
-        }
-      }
-      var keys;
-      if (Object.keys) {
-        keys = Object.keys;
-      } else {
-        keys = function(obj) {
-          var i2, res = [];
-          for (i2 in obj) {
-            if (hasOwnProp(obj, i2)) {
-              res.push(i2);
-            }
-          }
-          return res;
-        };
-      }
-      var defaultCalendar = {
-        sameDay: "[Today at] LT",
-        nextDay: "[Tomorrow at] LT",
-        nextWeek: "dddd [at] LT",
-        lastDay: "[Yesterday at] LT",
-        lastWeek: "[Last] dddd [at] LT",
-        sameElse: "L"
-      };
-      function calendar(key, mom, now3) {
-        var output = this._calendar[key] || this._calendar["sameElse"];
-        return isFunction2(output) ? output.call(mom, now3) : output;
-      }
-      function zeroFill(number, targetLength, forceSign) {
-        var absNumber = "" + Math.abs(number), zerosToFill = targetLength - absNumber.length, sign3 = number >= 0;
-        return (sign3 ? forceSign ? "+" : "" : "-") + Math.pow(10, Math.max(0, zerosToFill)).toString().substr(1) + absNumber;
-      }
-      var formattingTokens = /(\[[^\[]*\])|(\\)?([Hh]mm(ss)?|Mo|MM?M?M?|Do|DDDo|DD?D?D?|ddd?d?|do?|w[o|w]?|W[o|W]?|Qo?|N{1,5}|YYYYYY|YYYYY|YYYY|YY|y{2,4}|yo?|gg(ggg?)?|GG(GGG?)?|e|E|a|A|hh?|HH?|kk?|mm?|ss?|S{1,9}|x|X|zz?|ZZ?|.)/g, localFormattingTokens = /(\[[^\[]*\])|(\\)?(LTS|LT|LL?L?L?|l{1,4})/g, formatFunctions = {}, formatTokenFunctions = {};
-      function addFormatToken(token2, padded, ordinal2, callback2) {
-        var func = callback2;
-        if (typeof callback2 === "string") {
-          func = function() {
-            return this[callback2]();
-          };
-        }
-        if (token2) {
-          formatTokenFunctions[token2] = func;
-        }
-        if (padded) {
-          formatTokenFunctions[padded[0]] = function() {
-            return zeroFill(func.apply(this, arguments), padded[1], padded[2]);
-          };
-        }
-        if (ordinal2) {
-          formatTokenFunctions[ordinal2] = function() {
-            return this.localeData().ordinal(
-              func.apply(this, arguments),
-              token2
-            );
-          };
-        }
-      }
-      function removeFormattingTokens(input) {
-        if (input.match(/\[[\s\S]/)) {
-          return input.replace(/^\[|\]$/g, "");
-        }
-        return input.replace(/\\/g, "");
-      }
-      function makeFormatFunction(format2) {
-        var array = format2.match(formattingTokens), i2, length;
-        for (i2 = 0, length = array.length; i2 < length; i2++) {
-          if (formatTokenFunctions[array[i2]]) {
-            array[i2] = formatTokenFunctions[array[i2]];
-          } else {
-            array[i2] = removeFormattingTokens(array[i2]);
-          }
-        }
-        return function(mom) {
-          var output = "", i3;
-          for (i3 = 0; i3 < length; i3++) {
-            output += isFunction2(array[i3]) ? array[i3].call(mom, format2) : array[i3];
-          }
-          return output;
-        };
-      }
-      function formatMoment(m2, format2) {
-        if (!m2.isValid()) {
-          return m2.localeData().invalidDate();
-        }
-        format2 = expandFormat(format2, m2.localeData());
-        formatFunctions[format2] = formatFunctions[format2] || makeFormatFunction(format2);
-        return formatFunctions[format2](m2);
-      }
-      function expandFormat(format2, locale2) {
-        var i2 = 5;
-        function replaceLongDateFormatTokens(input) {
-          return locale2.longDateFormat(input) || input;
-        }
-        localFormattingTokens.lastIndex = 0;
-        while (i2 >= 0 && localFormattingTokens.test(format2)) {
-          format2 = format2.replace(
-            localFormattingTokens,
-            replaceLongDateFormatTokens
-          );
-          localFormattingTokens.lastIndex = 0;
-          i2 -= 1;
-        }
-        return format2;
-      }
-      var defaultLongDateFormat = {
-        LTS: "h:mm:ss A",
-        LT: "h:mm A",
-        L: "MM/DD/YYYY",
-        LL: "MMMM D, YYYY",
-        LLL: "MMMM D, YYYY h:mm A",
-        LLLL: "dddd, MMMM D, YYYY h:mm A"
-      };
-      function longDateFormat(key) {
-        var format2 = this._longDateFormat[key], formatUpper = this._longDateFormat[key.toUpperCase()];
-        if (format2 || !formatUpper) {
-          return format2;
-        }
-        this._longDateFormat[key] = formatUpper.match(formattingTokens).map(function(tok) {
-          if (tok === "MMMM" || tok === "MM" || tok === "DD" || tok === "dddd") {
-            return tok.slice(1);
-          }
-          return tok;
-        }).join("");
-        return this._longDateFormat[key];
-      }
-      var defaultInvalidDate = "Invalid date";
-      function invalidDate() {
-        return this._invalidDate;
-      }
-      var defaultOrdinal = "%d", defaultDayOfMonthOrdinalParse = /\d{1,2}/;
-      function ordinal(number) {
-        return this._ordinal.replace("%d", number);
-      }
-      var defaultRelativeTime = {
-        future: "in %s",
-        past: "%s ago",
-        s: "a few seconds",
-        ss: "%d seconds",
-        m: "a minute",
-        mm: "%d minutes",
-        h: "an hour",
-        hh: "%d hours",
-        d: "a day",
-        dd: "%d days",
-        w: "a week",
-        ww: "%d weeks",
-        M: "a month",
-        MM: "%d months",
-        y: "a year",
-        yy: "%d years"
-      };
-      function relativeTime(number, withoutSuffix, string, isFuture) {
-        var output = this._relativeTime[string];
-        return isFunction2(output) ? output(number, withoutSuffix, string, isFuture) : output.replace(/%d/i, number);
-      }
-      function pastFuture(diff2, output) {
-        var format2 = this._relativeTime[diff2 > 0 ? "future" : "past"];
-        return isFunction2(format2) ? format2(output) : format2.replace(/%s/i, output);
       }
       var aliases = {
         D: "date",
@@ -1184,6 +992,85 @@ var require_moment = __commonJS({
           return a2.priority - b2.priority;
         });
         return units;
+      }
+      function zeroFill(number, targetLength, forceSign) {
+        var absNumber = "" + Math.abs(number), zerosToFill = targetLength - absNumber.length, sign3 = number >= 0;
+        return (sign3 ? forceSign ? "+" : "" : "-") + Math.pow(10, Math.max(0, zerosToFill)).toString().substr(1) + absNumber;
+      }
+      var formattingTokens = /(\[[^\[]*\])|(\\e)|(\\)?(eHHmm|[Hh]mm(ss)?|Mo|MM?M?M?|Do|DDDo|DD?D?D?|ddd?d?|do?|w[o|w]?|W[o|W]?|Qo?|N{1,5}|YYYYYY|YYYYY|YYYY|YY|y{2,4}|yo?|gg(ggg?)?|GG(GGG?)?|e|E|a|A|hh?|HH?|kk?|mm?|ss?|S{1,9}|x|X|zz?|ZZ?|.)/g, localFormattingTokens = /(\[[^\[]*\])|(\\)?(LTS|LT|LL?L?L?|l{1,4})/g, formatFunctions = {}, formatTokenFunctions = {};
+      function addFormatToken(token2, padded, ordinal2, callback2) {
+        var func = callback2;
+        if (typeof callback2 === "string") {
+          func = function() {
+            return this[callback2]();
+          };
+        }
+        if (token2) {
+          formatTokenFunctions[token2] = func;
+        }
+        if (padded) {
+          formatTokenFunctions[padded[0]] = function() {
+            return zeroFill(func.apply(this, arguments), padded[1], padded[2]);
+          };
+        }
+        if (ordinal2) {
+          formatTokenFunctions[ordinal2] = function() {
+            return this.localeData().ordinal(
+              func.apply(this, arguments),
+              token2
+            );
+          };
+        }
+      }
+      function removeFormattingTokens(input) {
+        if (input.match(/\[[\s\S]/)) {
+          return input.replace(/^\[|\]$/g, "");
+        }
+        return input.replace(/\\/g, "");
+      }
+      function makeFormatFunction(format2) {
+        var array = format2.match(formattingTokens), i2, length;
+        for (i2 = 0, length = array.length; i2 < length; i2++) {
+          if (formatTokenFunctions[array[i2]]) {
+            array[i2] = formatTokenFunctions[array[i2]];
+          } else {
+            array[i2] = removeFormattingTokens(array[i2]);
+          }
+        }
+        return function(mom) {
+          var output = "", i3;
+          for (i3 = 0; i3 < length; i3++) {
+            output += isFunction2(array[i3]) ? array[i3].call(mom, format2) : array[i3];
+          }
+          return output;
+        };
+      }
+      function formatMoment(m2, format2) {
+        if (!m2.isValid()) {
+          return m2.localeData().invalidDate();
+        }
+        format2 = expandFormat(format2, m2.localeData());
+        var cacheKey = "$" + format2;
+        if (!hasOwnProp(formatFunctions, cacheKey)) {
+          formatFunctions[cacheKey] = makeFormatFunction(format2);
+        }
+        return formatFunctions[cacheKey](m2);
+      }
+      function expandFormat(format2, locale2) {
+        var i2 = 5;
+        function replaceLongDateFormatTokens(input) {
+          return locale2.longDateFormat(input) || input;
+        }
+        localFormattingTokens.lastIndex = 0;
+        while (i2 >= 0 && localFormattingTokens.test(format2)) {
+          format2 = format2.replace(
+            localFormattingTokens,
+            replaceLongDateFormatTokens
+          );
+          localFormattingTokens.lastIndex = 0;
+          i2 -= 1;
+        }
+        return format2;
       }
       var match1 = /\d/, match2 = /\d\d/, match3 = /\d{3}/, match4 = /\d{4}/, match6 = /[+-]?\d{6}/, match1to2 = /\d\d?/, match3to4 = /\d\d\d\d?/, match5to6 = /\d\d\d\d\d\d?/, match1to3 = /\d{1,3}/, match1to4 = /\d{1,4}/, match1to6 = /[+-]?\d{1,6}/, matchUnsigned = /\d+/, matchSigned = /[+-]?\d+/, matchOffset = /Z|[+-]\d\d:?\d\d/gi, matchShortOffset = /Z|[+-]\d\d(?::?\d\d)?/gi, matchTimestamp = /[+-]?\d+(\.\d{1,3})?/, matchWord = /[0-9]{0,256}['a-z\u00A0-\u05FF\u0700-\uD7FF\uF900-\uFDCF\uFDF0-\uFF07\uFF10-\uFFEF]{1,256}|[\u0600-\u06FF\/]{1,256}(\s*?[\u0600-\u06FF]{1,256}){1,2}/i, match1to2NoLeadingZero = /^[1-9]\d?/, match1to2HasZero = /^([1-9]\d|\d)/, regexes;
       regexes = {};
@@ -1298,11 +1185,11 @@ var require_moment = __commonJS({
             hooks.updateOffset(this, keepTime);
             return this;
           } else {
-            return get(this, unit);
+            return get$2(this, unit);
           }
         };
       }
-      function get(mom, unit) {
+      function get$2(mom, unit) {
         if (!mom.isValid()) {
           return NaN;
         }
@@ -1384,7 +1271,7 @@ var require_moment = __commonJS({
         }
         return this;
       }
-      function mod(n2, x2) {
+      function mod$1(n2, x2) {
         return (n2 % x2 + x2) % x2;
       }
       var indexOf;
@@ -1405,7 +1292,7 @@ var require_moment = __commonJS({
         if (isNaN(year) || isNaN(month)) {
           return NaN;
         }
-        var modMonth = mod(month, 12);
+        var modMonth = mod$1(month, 12);
         year += (month - modMonth) / 12;
         return modMonth === 1 ? isLeapYear(year) ? 29 : 28 : 31 - modMonth % 7 % 2;
       }
@@ -1439,7 +1326,24 @@ var require_moment = __commonJS({
       });
       var defaultLocaleMonths = "January_February_March_April_May_June_July_August_September_October_November_December".split(
         "_"
-      ), defaultLocaleMonthsShort = "Jan_Feb_Mar_Apr_May_Jun_Jul_Aug_Sep_Oct_Nov_Dec".split("_"), MONTHS_IN_FORMAT = /D[oD]?(\[[^\[\]]*\]|\s)+MMMM?/, defaultMonthsShortRegex = matchWord, defaultMonthsRegex = matchWord;
+      ), defaultLocaleMonthsShort = "Jan_Feb_Mar_Apr_May_Jun_Jul_Aug_Sep_Oct_Nov_Dec".split("_"), MONTHS_IN_FORMAT = /D[oD]?(\[[^\[\]]*\]|\s)+MMMM?/, defaultMonthsShortRegex = matchWord, defaultMonthsRegex = matchWord, monthsParseProperties = [
+        "monthsParse",
+        "longMonthsParse",
+        "shortMonthsParse",
+        "monthsRegex",
+        "monthsShortRegex",
+        "monthsStrictRegex",
+        "monthsShortStrictRegex"
+      ];
+      function clearMonthsParseCache(locale2, config) {
+        var i2, prop;
+        for (i2 = 0; i2 < monthsParseProperties.length; i2++) {
+          prop = monthsParseProperties[i2];
+          if (!hasOwnProp(config, prop)) {
+            delete locale2["_" + prop];
+          }
+        }
+      }
       function localeMonths(m2, format2) {
         if (!m2) {
           return isArray2(this._months) ? this._months : this._months["standalone"];
@@ -1452,7 +1356,7 @@ var require_moment = __commonJS({
         }
         return isArray2(this._monthsShort) ? this._monthsShort[m2.month()] : this._monthsShort[MONTHS_IN_FORMAT.test(format2) ? "format" : "standalone"][m2.month()];
       }
-      function handleStrictParse(monthName, format2, strict) {
+      function handleStrictParse$1(monthName, format2, strict) {
         var i2, ii, mom, llc = monthName.toLocaleLowerCase();
         if (!this._monthsParse) {
           this._monthsParse = [];
@@ -1496,7 +1400,7 @@ var require_moment = __commonJS({
       function localeMonthsParse(monthName, format2, strict) {
         var i2, mom, regex;
         if (this._monthsParseExact) {
-          return handleStrictParse.call(this, monthName, format2, strict);
+          return handleStrictParse$1.call(this, monthName, format2, strict);
         }
         if (!this._monthsParse) {
           this._monthsParse = [];
@@ -1553,7 +1457,7 @@ var require_moment = __commonJS({
           hooks.updateOffset(this, true);
           return this;
         } else {
-          return get(this, "Month");
+          return get$2(this, "Month");
         }
       }
       function getDaysInMonth() {
@@ -1621,109 +1525,6 @@ var require_moment = __commonJS({
           "i"
         );
       }
-      function createDate(y2, m2, d2, h3, M2, s2, ms) {
-        var date;
-        if (y2 < 100 && y2 >= 0) {
-          date = new Date(y2 + 400, m2, d2, h3, M2, s2, ms);
-          if (isFinite(date.getFullYear())) {
-            date.setFullYear(y2);
-          }
-        } else {
-          date = new Date(y2, m2, d2, h3, M2, s2, ms);
-        }
-        return date;
-      }
-      function createUTCDate(y2) {
-        var date, args;
-        if (y2 < 100 && y2 >= 0) {
-          args = Array.prototype.slice.call(arguments);
-          args[0] = y2 + 400;
-          date = new Date(Date.UTC.apply(null, args));
-          if (isFinite(date.getUTCFullYear())) {
-            date.setUTCFullYear(y2);
-          }
-        } else {
-          date = new Date(Date.UTC.apply(null, arguments));
-        }
-        return date;
-      }
-      function firstWeekOffset(year, dow, doy) {
-        var fwd = 7 + dow - doy, fwdlw = (7 + createUTCDate(year, 0, fwd).getUTCDay() - dow) % 7;
-        return -fwdlw + fwd - 1;
-      }
-      function dayOfYearFromWeeks(year, week, weekday, dow, doy) {
-        var localWeekday = (7 + weekday - dow) % 7, weekOffset = firstWeekOffset(year, dow, doy), dayOfYear = 1 + 7 * (week - 1) + localWeekday + weekOffset, resYear, resDayOfYear;
-        if (dayOfYear <= 0) {
-          resYear = year - 1;
-          resDayOfYear = daysInYear(resYear) + dayOfYear;
-        } else if (dayOfYear > daysInYear(year)) {
-          resYear = year + 1;
-          resDayOfYear = dayOfYear - daysInYear(year);
-        } else {
-          resYear = year;
-          resDayOfYear = dayOfYear;
-        }
-        return {
-          year: resYear,
-          dayOfYear: resDayOfYear
-        };
-      }
-      function weekOfYear(mom, dow, doy) {
-        var weekOffset = firstWeekOffset(mom.year(), dow, doy), week = Math.floor((mom.dayOfYear() - weekOffset - 1) / 7) + 1, resWeek, resYear;
-        if (week < 1) {
-          resYear = mom.year() - 1;
-          resWeek = week + weeksInYear(resYear, dow, doy);
-        } else if (week > weeksInYear(mom.year(), dow, doy)) {
-          resWeek = week - weeksInYear(mom.year(), dow, doy);
-          resYear = mom.year() + 1;
-        } else {
-          resYear = mom.year();
-          resWeek = week;
-        }
-        return {
-          week: resWeek,
-          year: resYear
-        };
-      }
-      function weeksInYear(year, dow, doy) {
-        var weekOffset = firstWeekOffset(year, dow, doy), weekOffsetNext = firstWeekOffset(year + 1, dow, doy);
-        return (daysInYear(year) - weekOffset + weekOffsetNext) / 7;
-      }
-      addFormatToken("w", ["ww", 2], "wo", "week");
-      addFormatToken("W", ["WW", 2], "Wo", "isoWeek");
-      addRegexToken("w", match1to2, match1to2NoLeadingZero);
-      addRegexToken("ww", match1to2, match2);
-      addRegexToken("W", match1to2, match1to2NoLeadingZero);
-      addRegexToken("WW", match1to2, match2);
-      addWeekParseToken(
-        ["w", "ww", "W", "WW"],
-        function(input, week, config, token2) {
-          week[token2.substr(0, 1)] = toInt(input);
-        }
-      );
-      function localeWeek(mom) {
-        return weekOfYear(mom, this._week.dow, this._week.doy).week;
-      }
-      var defaultLocaleWeek = {
-        dow: 0,
-        // Sunday is the first day of the week.
-        doy: 6
-        // The week that contains Jan 6th is the first week of the year.
-      };
-      function localeFirstDayOfWeek() {
-        return this._week.dow;
-      }
-      function localeFirstDayOfYear() {
-        return this._week.doy;
-      }
-      function getSetWeek(input) {
-        var week = this.localeData().week(this);
-        return input == null ? week : this.add((input - week) * 7, "d");
-      }
-      function getSetISOWeek(input) {
-        var week = weekOfYear(this, 1, 4).week;
-        return input == null ? week : this.add((input - week) * 7, "d");
-      }
       addFormatToken("d", 0, "do", "day");
       addFormatToken("dd", 0, 0, function(format2) {
         return this.localeData().weekdaysMin(this, format2);
@@ -1736,9 +1537,13 @@ var require_moment = __commonJS({
       });
       addFormatToken("e", 0, 0, "weekday");
       addFormatToken("E", 0, 0, "isoWeekday");
+      addFormatToken("eHHmm", 0, 0, function() {
+        return "" + this.weekday() + zeroFill(this.hours(), 2) + zeroFill(this.minutes(), 2);
+      });
       addRegexToken("d", match1to2);
       addRegexToken("e", match1to2);
       addRegexToken("E", match1to2);
+      addRegexToken("eHHmm", match5to6);
       addRegexToken("dd", function(isStrict, locale2) {
         return locale2.weekdaysMinRegex(isStrict);
       });
@@ -1758,6 +1563,12 @@ var require_moment = __commonJS({
       });
       addWeekParseToken(["d", "e", "E"], function(input, week, config, token2) {
         week[token2] = toInt(input);
+      });
+      addWeekParseToken("eHHmm", function(input, week, config) {
+        var weekdayEnd = input.length - 4;
+        week.e = toInt(input.substr(0, weekdayEnd));
+        config._a[HOUR] = toInt(input.substr(weekdayEnd, 2));
+        config._a[MINUTE] = toInt(input.substr(weekdayEnd + 2));
       });
       function parseWeekday(input, locale2) {
         if (typeof input !== "string") {
@@ -1781,7 +1592,27 @@ var require_moment = __commonJS({
       function shiftWeekdays(ws, n2) {
         return ws.slice(n2, 7).concat(ws.slice(0, n2));
       }
-      var defaultLocaleWeekdays = "Sunday_Monday_Tuesday_Wednesday_Thursday_Friday_Saturday".split("_"), defaultLocaleWeekdaysShort = "Sun_Mon_Tue_Wed_Thu_Fri_Sat".split("_"), defaultLocaleWeekdaysMin = "Su_Mo_Tu_We_Th_Fr_Sa".split("_"), defaultWeekdaysRegex = matchWord, defaultWeekdaysShortRegex = matchWord, defaultWeekdaysMinRegex = matchWord;
+      var defaultLocaleWeekdays = "Sunday_Monday_Tuesday_Wednesday_Thursday_Friday_Saturday".split("_"), defaultLocaleWeekdaysShort = "Sun_Mon_Tue_Wed_Thu_Fri_Sat".split("_"), defaultLocaleWeekdaysMin = "Su_Mo_Tu_We_Th_Fr_Sa".split("_"), defaultWeekdaysRegex = matchWord, defaultWeekdaysShortRegex = matchWord, defaultWeekdaysMinRegex = matchWord, weekdaysParseProperties = [
+        "weekdaysParse",
+        "fullWeekdaysParse",
+        "shortWeekdaysParse",
+        "minWeekdaysParse",
+        "weekdaysRegex",
+        "weekdaysShortRegex",
+        "weekdaysMinRegex",
+        "weekdaysStrictRegex",
+        "weekdaysShortStrictRegex",
+        "weekdaysMinStrictRegex"
+      ];
+      function clearWeekdaysParseCache(locale2, config) {
+        var i2, prop;
+        for (i2 = 0; i2 < weekdaysParseProperties.length; i2++) {
+          prop = weekdaysParseProperties[i2];
+          if (!hasOwnProp(config, prop)) {
+            delete locale2["_" + prop];
+          }
+        }
+      }
       function localeWeekdays(m2, format2) {
         var weekdays = isArray2(this._weekdays) ? this._weekdays : this._weekdays[m2 && m2 !== true && this._weekdays.isFormat.test(format2) ? "format" : "standalone"];
         return m2 === true ? shiftWeekdays(weekdays, this._week.dow) : m2 ? weekdays[m2.day()] : weekdays;
@@ -1792,7 +1623,7 @@ var require_moment = __commonJS({
       function localeWeekdaysMin(m2) {
         return m2 === true ? shiftWeekdays(this._weekdaysMin, this._week.dow) : m2 ? this._weekdaysMin[m2.day()] : this._weekdaysMin;
       }
-      function handleStrictParse$1(weekdayName, format2, strict) {
+      function handleStrictParse(weekdayName, format2, strict) {
         var i2, ii, mom, llc = weekdayName.toLocaleLowerCase();
         if (!this._weekdaysParse) {
           this._weekdaysParse = [];
@@ -1862,7 +1693,7 @@ var require_moment = __commonJS({
       function localeWeekdaysParse(weekdayName, format2, strict) {
         var i2, mom, regex;
         if (this._weekdaysParseExact) {
-          return handleStrictParse$1.call(this, weekdayName, format2, strict);
+          return handleStrictParse.call(this, weekdayName, format2, strict);
         }
         if (!this._weekdaysParse) {
           this._weekdaysParse = [];
@@ -1905,7 +1736,7 @@ var require_moment = __commonJS({
         if (!this.isValid()) {
           return input != null ? this : NaN;
         }
-        var day = get(this, "Day");
+        var day = get$2(this, "Day");
         if (input != null) {
           input = parseWeekday(input, this.localeData());
           return this.add(input - day, "d");
@@ -2018,6 +1849,271 @@ var require_moment = __commonJS({
           "^(" + minPieces.join("|") + ")",
           "i"
         );
+      }
+      function set2(config) {
+        var prop, i2;
+        clearMonthsParseCache(this, config);
+        clearWeekdaysParseCache(this, config);
+        for (i2 in config) {
+          if (hasOwnProp(config, i2)) {
+            prop = config[i2];
+            if (isFunction2(prop)) {
+              this[i2] = prop;
+            } else {
+              this["_" + i2] = prop;
+            }
+          }
+        }
+        this._config = config;
+        this._dayOfMonthOrdinalParseLenient = new RegExp(
+          (this._dayOfMonthOrdinalParse.source || this._ordinalParse.source) + "|" + /\d{1,2}/.source
+        );
+      }
+      function mergeConfigs(parentConfig, childConfig) {
+        var res = extend({}, parentConfig), prop;
+        for (prop in childConfig) {
+          if (hasOwnProp(childConfig, prop)) {
+            if (isObject2(parentConfig[prop]) && isObject2(childConfig[prop])) {
+              res[prop] = {};
+              extend(res[prop], parentConfig[prop]);
+              extend(res[prop], childConfig[prop]);
+            } else if (childConfig[prop] != null) {
+              res[prop] = childConfig[prop];
+            } else {
+              delete res[prop];
+            }
+          }
+        }
+        for (prop in parentConfig) {
+          if (hasOwnProp(parentConfig, prop) && !hasOwnProp(childConfig, prop) && isObject2(parentConfig[prop])) {
+            res[prop] = extend({}, res[prop]);
+          }
+        }
+        return res;
+      }
+      function Locale(config) {
+        if (config != null) {
+          this.set(config);
+        }
+      }
+      var keys;
+      if (Object.keys) {
+        keys = Object.keys;
+      } else {
+        keys = function(obj) {
+          var i2, res = [];
+          for (i2 in obj) {
+            if (hasOwnProp(obj, i2)) {
+              res.push(i2);
+            }
+          }
+          return res;
+        };
+      }
+      var defaultCalendar = {
+        sameDay: "[Today at] LT",
+        nextDay: "[Tomorrow at] LT",
+        nextWeek: "dddd [at] LT",
+        lastDay: "[Yesterday at] LT",
+        lastWeek: "[Last] dddd [at] LT",
+        sameElse: "L"
+      };
+      function calendar$1(key, mom, now3) {
+        var output = this._calendar[key] || this._calendar["sameElse"];
+        return isFunction2(output) ? output.call(mom, now3) : output;
+      }
+      var defaultLongDateFormat = {
+        LTS: "h:mm:ss A",
+        LT: "h:mm A",
+        L: "MM/DD/YYYY",
+        LL: "MMMM D, YYYY",
+        LLL: "MMMM D, YYYY h:mm A",
+        LLLL: "dddd, MMMM D, YYYY h:mm A"
+      };
+      function longDateFormat(key) {
+        var format2 = this._longDateFormat[key], formatUpper = this._longDateFormat[key.toUpperCase()], formatCache = this._longDateFormatCache;
+        if (format2 || !formatUpper) {
+          return format2;
+        }
+        if (formatCache && formatCache[key] && formatCache[key].formatUpper === formatUpper) {
+          return formatCache[key].format;
+        }
+        format2 = formatUpper.match(formattingTokens).map(function(tok) {
+          if (tok === "MMMM" || tok === "MM" || tok === "DD" || tok === "dddd") {
+            return tok.slice(1);
+          }
+          return tok;
+        }).join("");
+        if (!formatCache) {
+          formatCache = this._longDateFormatCache = {};
+        }
+        formatCache[key] = {
+          formatUpper,
+          format: format2
+        };
+        return format2;
+      }
+      var defaultInvalidDate = "Invalid date";
+      function invalidDate() {
+        return this._invalidDate;
+      }
+      var defaultOrdinal = "%d", defaultDayOfMonthOrdinalParse = /\d{1,2}/;
+      function ordinal(number) {
+        return this._ordinal.replace("%d", number);
+      }
+      var defaultRelativeTime = {
+        future: "in %s",
+        past: "%s ago",
+        s: "a few seconds",
+        ss: "%d seconds",
+        m: "a minute",
+        mm: "%d minutes",
+        h: "an hour",
+        hh: "%d hours",
+        d: "a day",
+        dd: "%d days",
+        w: "a week",
+        ww: "%d weeks",
+        M: "a month",
+        MM: "%d months",
+        y: "a year",
+        yy: "%d years"
+      };
+      function relativeTimeWithoutPostformat(number, withoutSuffix, string, isFuture) {
+        var output = this._relativeTime[string];
+        return isFunction2(output) ? output(number, withoutSuffix, string, isFuture) : output.replace(/%d/i, number);
+      }
+      function relativeTime$1(number, withoutSuffix, string, isFuture) {
+        return this.postformat(
+          relativeTimeWithoutPostformat.call(
+            this,
+            number,
+            withoutSuffix,
+            string,
+            isFuture
+          )
+        );
+      }
+      function pastFutureWithoutPostformat(diff2, output) {
+        var format2 = this._relativeTime[diff2 > 0 ? "future" : "past"];
+        return isFunction2(format2) ? format2(output) : format2.replace(/%s/i, output);
+      }
+      function pastFuture(diff2, output) {
+        return this.postformat(
+          pastFutureWithoutPostformat.call(this, diff2, output)
+        );
+      }
+      function createDate(y2, m2, d2, h3, M2, s2, ms) {
+        var date;
+        if (y2 < 100 && y2 >= 0) {
+          date = new Date(y2 + 400, m2, d2, h3, M2, s2, ms);
+          if (isFinite(date.getFullYear())) {
+            date.setFullYear(y2);
+          }
+        } else {
+          date = new Date(y2, m2, d2, h3, M2, s2, ms);
+        }
+        return date;
+      }
+      function createUTCDate(y2) {
+        var date, args;
+        if (y2 < 100 && y2 >= 0) {
+          args = Array.prototype.slice.call(arguments);
+          args[0] = y2 + 400;
+          date = new Date(Date.UTC.apply(null, args));
+          if (isFinite(date.getUTCFullYear())) {
+            date.setUTCFullYear(y2);
+          }
+        } else {
+          date = new Date(Date.UTC.apply(null, arguments));
+        }
+        return date;
+      }
+      function firstWeekOffset(year, dow, doy) {
+        var fwd = 7 + dow - doy, fwdlw = (7 + createUTCDate(year, 0, fwd).getUTCDay() - dow) % 7;
+        return -fwdlw + fwd - 1;
+      }
+      function dayOfYearFromWeeks(year, week, weekday, dow, doy) {
+        var localWeekday = (7 + weekday - dow) % 7, weekOffset = firstWeekOffset(year, dow, doy), dayOfYear = 1 + 7 * (week - 1) + localWeekday + weekOffset, resYear, resDayOfYear;
+        if (dayOfYear <= 0) {
+          resYear = year - 1;
+          resDayOfYear = daysInYear(resYear) + dayOfYear;
+        } else if (dayOfYear > daysInYear(year)) {
+          resYear = year + 1;
+          resDayOfYear = dayOfYear - daysInYear(year);
+        } else {
+          resYear = year;
+          resDayOfYear = dayOfYear;
+        }
+        return {
+          year: resYear,
+          dayOfYear: resDayOfYear
+        };
+      }
+      function weekOfYearFromDayOfYear(year, dayOfYear, dow, doy) {
+        var weekOffset = firstWeekOffset(year, dow, doy), week = Math.floor((dayOfYear - weekOffset - 1) / 7) + 1, resWeek, resYear;
+        if (week < 1) {
+          resYear = year - 1;
+          resWeek = week + weeksInYear(resYear, dow, doy);
+        } else if (week > weeksInYear(year, dow, doy)) {
+          resWeek = week - weeksInYear(year, dow, doy);
+          resYear = year + 1;
+        } else {
+          resYear = year;
+          resWeek = week;
+        }
+        return {
+          week: resWeek,
+          year: resYear
+        };
+      }
+      function weekOfYear(mom, dow, doy) {
+        return weekOfYearFromDayOfYear(mom.year(), mom.dayOfYear(), dow, doy);
+      }
+      function weekOfYearFromDate(year, month, date, dow, doy) {
+        var dayOfYear = Math.round(
+          (createUTCDate(year, month, date) - createUTCDate(year, 0, 1)) / 864e5
+        ) + 1;
+        return weekOfYearFromDayOfYear(year, dayOfYear, dow, doy);
+      }
+      function weeksInYear(year, dow, doy) {
+        var weekOffset = firstWeekOffset(year, dow, doy), weekOffsetNext = firstWeekOffset(year + 1, dow, doy);
+        return (daysInYear(year) - weekOffset + weekOffsetNext) / 7;
+      }
+      addFormatToken("w", ["ww", 2], "wo", "week");
+      addFormatToken("W", ["WW", 2], "Wo", "isoWeek");
+      addRegexToken("w", match1to2, match1to2NoLeadingZero);
+      addRegexToken("ww", match1to2, match2);
+      addRegexToken("W", match1to2, match1to2NoLeadingZero);
+      addRegexToken("WW", match1to2, match2);
+      addWeekParseToken(
+        ["w", "ww", "W", "WW"],
+        function(input, week, config, token2) {
+          week[token2.substr(0, 1)] = toInt(input);
+        }
+      );
+      function localeWeek(mom) {
+        return weekOfYear(mom, this._week.dow, this._week.doy).week;
+      }
+      var defaultLocaleWeek = {
+        dow: 0,
+        // Sunday is the first day of the week.
+        doy: 6
+        // The week that contains Jan 6th is the first week of the year.
+      };
+      function localeFirstDayOfWeek() {
+        return this._week.dow;
+      }
+      function localeFirstDayOfYear() {
+        return this._week.doy;
+      }
+      function getSetWeek(input) {
+        var week = this.localeData().week(this);
+        return input == null ? week : this.add((input - week) * 7, "d");
+      }
+      function getSetISOWeek(input) {
+        var week = weekOfYear(this, 1, 4).week;
+        return input == null ? week : this.add((input - week) * 7, "d");
       }
       function hFormat() {
         return this.hours() % 12 || 12;
@@ -2142,12 +2238,12 @@ var require_moment = __commonJS({
       function normalizeLocale(key) {
         return key ? key.toLowerCase().replace("_", "-") : key;
       }
-      function chooseLocale(names2) {
+      function chooseLocale(names3) {
         var i2 = 0, j2, next, locale2, split;
-        while (i2 < names2.length) {
-          split = normalizeLocale(names2[i2]).split("-");
+        while (i2 < names3.length) {
+          split = normalizeLocale(names3[i2]).split("-");
           j2 = split.length;
-          next = normalizeLocale(names2[i2 + 1]);
+          next = normalizeLocale(names3[i2 + 1]);
           next = next ? next.split("-") : null;
           while (j2 > 0) {
             locale2 = loadLocale(split.slice(0, j2).join("-"));
@@ -2164,21 +2260,30 @@ var require_moment = __commonJS({
         return globalLocale;
       }
       function isLocaleNameSane(name) {
-        return !!(name && name.match("^[^/\\\\]*$"));
+        return typeof name === "string" && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(name);
       }
       function loadLocale(name) {
-        var oldLocale = null, aliasedRequire;
-        if (locales[name] === void 0 && typeof module2 !== "undefined" && module2 && module2.exports && isLocaleNameSane(name)) {
+        var oldLocale = null, aliasedRequire, normalizedName;
+        if (hasOwnProp(locales, name)) {
+          return locales[name];
+        }
+        normalizedName = normalizeLocale(name);
+        if (hasOwnProp(locales, normalizedName)) {
+          return locales[normalizedName];
+        }
+        if (typeof module2 !== "undefined" && module2 && module2.exports && isLocaleNameSane(normalizedName)) {
           try {
             oldLocale = globalLocale._abbr;
             aliasedRequire = require;
-            aliasedRequire("./locale/" + name);
+            aliasedRequire("./locale/" + normalizedName);
             getSetGlobalLocale(oldLocale);
           } catch (e2) {
-            locales[name] = null;
+            locales[normalizedName] = null;
           }
         }
-        return locales[name];
+        if (hasOwnProp(locales, normalizedName)) {
+          return locales[normalizedName];
+        }
       }
       function getSetGlobalLocale(key, values) {
         var data;
@@ -2243,12 +2348,14 @@ var require_moment = __commonJS({
         }
       }
       function updateLocale(name, config) {
+        var locale2, tmpLocale = loadLocale(name), parentConfig = baseConfig;
+        if (tmpLocale != null) {
+          name = tmpLocale._abbr;
+        }
         if (config != null) {
-          var locale2, tmpLocale, parentConfig = baseConfig;
           if (locales[name] != null && locales[name].parentLocale != null) {
             locales[name].set(mergeConfigs(locales[name]._config, config));
           } else {
-            tmpLocale = loadLocale(name);
             if (tmpLocale != null) {
               parentConfig = tmpLocale._config;
             }
@@ -2505,8 +2612,38 @@ var require_moment = __commonJS({
         }
         return c2;
       }
-      function currentDateArray(config) {
-        var nowValue = new Date(hooks.now());
+      function currentDateArray(config, now3, forWeek) {
+        var hadWeekContext = Object.prototype.hasOwnProperty.call(
+          config,
+          "_isDefaultDatePartsForWeek"
+        ), weekContext = config._isDefaultDatePartsForWeek;
+        config._isDefaultDatePartsForWeek = !!forWeek;
+        try {
+          return hooks._getDefaultDateParts(config, now3, forWeek);
+        } finally {
+          if (hadWeekContext) {
+            config._isDefaultDatePartsForWeek = weekContext;
+          } else {
+            delete config._isDefaultDatePartsForWeek;
+          }
+        }
+      }
+      function currentDateNow(config) {
+        var now3 = config._defaultDatePartsNow;
+        if (!now3) {
+          return hooks.now();
+        }
+        if (!now3.hasValue) {
+          now3.value = hooks.now();
+          now3.hasValue = true;
+        }
+        return now3.value;
+      }
+      function getDefaultDateParts(config, now3, forWeek) {
+        var useWeekDefaults = forWeek || config._isDefaultDatePartsForWeek, nowValue = useWeekDefaults ? createLocal(now3) : new Date(now3);
+        if (useWeekDefaults) {
+          return [nowValue.year(), nowValue.month(), nowValue.date()];
+        }
         if (config._useUTC) {
           return [
             nowValue.getUTCFullYear(),
@@ -2516,17 +2653,21 @@ var require_moment = __commonJS({
         }
         return [nowValue.getFullYear(), nowValue.getMonth(), nowValue.getDate()];
       }
+      hooks._getDefaultDateParts = getDefaultDateParts;
       function configFromArray(config) {
-        var i2, date, input = [], currentDate, expectedWeekday, yearToUse;
+        var i2, date, input = [], now3, currentDate, expectedWeekday, yearToUse, dateIsDefaulted;
         if (config._d) {
           return;
         }
-        currentDate = currentDateArray(config);
+        if (config._a[YEAR] == null || config._a[MONTH] == null || config._a[DATE] == null) {
+          now3 = currentDateNow(config);
+          currentDate = currentDateArray(config, now3);
+        }
         if (config._w && config._a[DATE] == null && config._a[MONTH] == null) {
-          dayOfYearFromWeekInfo(config);
+          dayOfYearFromWeekInfo(config, currentDateArray(config, now3, true));
         }
         if (config._dayOfYear != null) {
-          yearToUse = defaults3(config._a[YEAR], currentDate[YEAR]);
+          yearToUse = config._a[YEAR] != null ? config._a[YEAR] : currentDate[YEAR];
           if (config._dayOfYear > daysInYear(yearToUse) || config._dayOfYear === 0) {
             getParsingFlags(config)._overflowDayOfYear = true;
           }
@@ -2534,6 +2675,7 @@ var require_moment = __commonJS({
           config._a[MONTH] = date.getUTCMonth();
           config._a[DATE] = date.getUTCDate();
         }
+        dateIsDefaulted = config._a[YEAR] == null || config._a[MONTH] == null || config._a[DATE] == null;
         for (i2 = 0; i2 < 3 && config._a[i2] == null; ++i2) {
           config._a[i2] = input[i2] = currentDate[i2];
         }
@@ -2555,11 +2697,11 @@ var require_moment = __commonJS({
         if (config._nextDay) {
           config._a[HOUR] = 24;
         }
-        if (config._w && typeof config._w.d !== "undefined" && config._w.d !== expectedWeekday) {
+        if (config._w && typeof config._w.d !== "undefined" && !dateIsDefaulted && config._w.d !== expectedWeekday) {
           getParsingFlags(config).weekdayMismatch = true;
         }
       }
-      function dayOfYearFromWeekInfo(config) {
+      function dayOfYearFromWeekInfo(config, currentDate) {
         var w2, weekYear, week, weekday, dow, doy, temp, weekdayOverflow, curWeek;
         w2 = config._w;
         if (w2.GG != null || w2.W != null || w2.E != null) {
@@ -2568,7 +2710,13 @@ var require_moment = __commonJS({
           weekYear = defaults3(
             w2.GG,
             config._a[YEAR],
-            weekOfYear(createLocal(), 1, 4).year
+            weekOfYearFromDate(
+              currentDate[YEAR],
+              currentDate[MONTH],
+              currentDate[DATE],
+              1,
+              4
+            ).year
           );
           week = defaults3(w2.W, 1);
           weekday = defaults3(w2.E, 1);
@@ -2578,7 +2726,13 @@ var require_moment = __commonJS({
         } else {
           dow = config._locale._week.dow;
           doy = config._locale._week.doy;
-          curWeek = weekOfYear(createLocal(), dow, doy);
+          curWeek = weekOfYearFromDate(
+            currentDate[YEAR],
+            currentDate[MONTH],
+            currentDate[DATE],
+            dow,
+            doy
+          );
           weekYear = defaults3(w2.gg, config._a[YEAR], curWeek.year);
           week = defaults3(w2.w, curWeek.week);
           if (w2.d != null) {
@@ -2689,7 +2843,7 @@ var require_moment = __commonJS({
         }
       }
       function configFromStringAndArray(config) {
-        var tempConfig, bestMoment, scoreToBeat, i2, currentScore, validFormatFound, bestFormatIsValid = false, configfLen = config._f.length;
+        var tempConfig, bestMoment, scoreToBeat, i2, currentScore, validFormatFound, bestFormatIsValid = false, defaultDatePartsNow = {}, configfLen = config._f.length;
         if (configfLen === 0) {
           getParsingFlags(config).invalidFormat = true;
           config._d = /* @__PURE__ */ new Date(NaN);
@@ -2702,9 +2856,10 @@ var require_moment = __commonJS({
           if (config._useUTC != null) {
             tempConfig._useUTC = config._useUTC;
           }
+          tempConfig._defaultDatePartsNow = defaultDatePartsNow;
           tempConfig._f = config._f[i2];
           configFromStringAndFormat(tempConfig);
-          if (isValid(tempConfig)) {
+          if (isValid$2(tempConfig)) {
             validFormatFound = true;
           }
           currentScore += getParsingFlags(tempConfig).charsLeftOver;
@@ -2752,7 +2907,7 @@ var require_moment = __commonJS({
         var input = config._i, format2 = config._f;
         config._locale = config._locale || getLocale(config._l);
         if (input === null || format2 === void 0 && input === "") {
-          return createInvalid({ nullInput: true });
+          return createInvalid$1({ nullInput: true });
         }
         if (typeof input === "string") {
           config._i = input = config._locale.preparse(input);
@@ -2768,7 +2923,7 @@ var require_moment = __commonJS({
         } else {
           configFromInput(config);
         }
-        if (!isValid(config)) {
+        if (!isValid$2(config)) {
           config._d = null;
         }
         return config;
@@ -2825,7 +2980,7 @@ var require_moment = __commonJS({
           if (this.isValid() && other.isValid()) {
             return other < this ? this : other;
           } else {
-            return createInvalid();
+            return createInvalid$1();
           }
         }
       ), prototypeMax = deprecate(
@@ -2835,7 +2990,7 @@ var require_moment = __commonJS({
           if (this.isValid() && other.isValid()) {
             return other > this ? this : other;
           } else {
-            return createInvalid();
+            return createInvalid$1();
           }
         }
       );
@@ -2847,9 +3002,17 @@ var require_moment = __commonJS({
         if (!moments.length) {
           return createLocal();
         }
-        res = moments[0];
-        for (i2 = 1; i2 < moments.length; ++i2) {
-          if (!moments[i2].isValid() || moments[i2][fn2](res)) {
+        for (i2 = 0; i2 < moments.length; ++i2) {
+          if (isMoment(moments[i2])) {
+            res = moments[i2];
+            break;
+          }
+        }
+        if (!res) {
+          return createInvalid$1();
+        }
+        for (++i2; i2 < moments.length; ++i2) {
+          if (isMoment(moments[i2]) && (!moments[i2].isValid() || moments[i2][fn2](res))) {
             res = moments[i2];
           }
         }
@@ -2899,7 +3062,7 @@ var require_moment = __commonJS({
       function isValid$1() {
         return this._isValid;
       }
-      function createInvalid$1() {
+      function createInvalid() {
         return createDuration(NaN);
       }
       function Duration(duration) {
@@ -2927,7 +3090,7 @@ var require_moment = __commonJS({
       function compareArrays(array1, array2, dontConvert) {
         var len = Math.min(array1.length, array2.length), lengthDiff = Math.abs(array1.length - array2.length), diffs = 0, i2;
         for (i2 = 0; i2 < len; i2++) {
-          if (dontConvert && array1[i2] !== array2[i2] || !dontConvert && toInt(array1[i2]) !== toInt(array2[i2])) {
+          if (toInt(array1[i2]) !== toInt(array2[i2])) {
             diffs++;
           }
         }
@@ -2948,8 +3111,12 @@ var require_moment = __commonJS({
       addRegexToken("Z", matchShortOffset);
       addRegexToken("ZZ", matchShortOffset);
       addParseToken(["Z", "ZZ"], function(input, array, config) {
+        var offset2 = offsetFromString(matchShortOffset, input);
         config._useUTC = true;
-        config._tzm = offsetFromString(matchShortOffset, input);
+        config._tzm = offset2;
+        if (offset2 === null) {
+          getParsingFlags(config).invalidOffset = input;
+        }
       });
       var chunkOffset = /([\+\-]|\d\d)/gi;
       function offsetFromString(matcher, string) {
@@ -2960,6 +3127,9 @@ var require_moment = __commonJS({
         chunk = matches[matches.length - 1] || [];
         parts = (chunk + "").match(chunkOffset) || ["-", 0, 0];
         minutes2 = +(parts[1] * 60) + toInt(parts[2]);
+        if (toInt(parts[2]) > 59 || (parts[0] === "+" ? minutes2 > 14 * 60 : minutes2 > 12 * 60)) {
+          return null;
+        }
         return minutes2 === 0 ? 0 : parts[0] === "+" ? minutes2 : -minutes2;
       }
       function cloneWithOffset(input, model) {
@@ -3003,7 +3173,7 @@ var require_moment = __commonJS({
           }
           if (offset2 !== input) {
             if (!keepLocalTime || this._changeInProgress) {
-              addSubtract(
+              addSubtract$1(
                 this,
                 createDuration(input - offset2, "m"),
                 1,
@@ -3150,7 +3320,7 @@ var require_moment = __commonJS({
         return ret;
       }
       createDuration.fn = Duration.prototype;
-      createDuration.invalid = createInvalid$1;
+      createDuration.invalid = createInvalid;
       function parseIso(inp, sign3) {
         var res = inp && parseFloat(inp.replace(",", "."));
         return (isNaN(res) ? 0 : res) * sign3;
@@ -3192,21 +3362,21 @@ var require_moment = __commonJS({
             period = tmp;
           }
           dur = createDuration(val, period);
-          addSubtract(this, dur, direction);
+          addSubtract$1(this, dur, direction);
           return this;
         };
       }
-      function addSubtract(mom, duration, isAdding, updateOffset) {
+      function addSubtract$1(mom, duration, isAdding, updateOffset) {
         var milliseconds2 = duration._milliseconds, days2 = absRound(duration._days), months2 = absRound(duration._months);
         if (!mom.isValid()) {
           return;
         }
         updateOffset = updateOffset == null ? true : updateOffset;
         if (months2) {
-          setMonth(mom, get(mom, "Month") + months2 * isAdding);
+          setMonth(mom, get$2(mom, "Month") + months2 * isAdding);
         }
         if (days2) {
-          set$1(mom, "Date", get(mom, "Date") + days2 * isAdding);
+          set$1(mom, "Date", get$2(mom, "Date") + days2 * isAdding);
         }
         if (milliseconds2) {
           mom._d.setTime(mom._d.valueOf() + milliseconds2 * isAdding);
@@ -3215,7 +3385,7 @@ var require_moment = __commonJS({
           hooks.updateOffset(mom, days2 || months2);
         }
       }
-      var add = createAdder(1, "add"), subtract = createAdder(-1, "subtract");
+      var add$1 = createAdder(1, "add"), subtract$1 = createAdder(-1, "subtract");
       function isString(input) {
         return typeof input === "string" || input instanceof String;
       }
@@ -3283,7 +3453,7 @@ var require_moment = __commonJS({
         var diff2 = myMoment.diff(now3, "days", true);
         return diff2 < -6 ? "sameElse" : diff2 < -1 ? "lastWeek" : diff2 < 0 ? "lastDay" : diff2 < 1 ? "sameDay" : diff2 < 2 ? "nextDay" : diff2 < 7 ? "nextWeek" : "sameElse";
       }
-      function calendar$1(time, formats) {
+      function calendar(time, formats) {
         if (arguments.length === 1) {
           if (!arguments[0]) {
             time = void 0;
@@ -3301,7 +3471,7 @@ var require_moment = __commonJS({
           output || this.localeData().calendar(format2, this, createLocal(now3))
         );
       }
-      function clone3() {
+      function clone$1() {
         return new Moment6(this);
       }
       function isAfter(input, units) {
@@ -3328,8 +3498,8 @@ var require_moment = __commonJS({
           return this.clone().endOf(units).valueOf() < localInput.valueOf();
         }
       }
-      function isBetween(from3, to3, units, inclusivity) {
-        var localFrom = isMoment(from3) ? from3 : createLocal(from3), localTo = isMoment(to3) ? to3 : createLocal(to3);
+      function isBetween(from2, to2, units, inclusivity) {
+        var localFrom = isMoment(from2) ? from2 : createLocal(from2), localTo = isMoment(to2) ? to2 : createLocal(to2);
         if (!(this.isValid() && localFrom.isValid() && localTo.isValid())) {
           return false;
         }
@@ -3420,7 +3590,7 @@ var require_moment = __commonJS({
       function toString() {
         return this.clone().locale("en").format("ddd MMM DD YYYY HH:mm:ss [GMT]ZZ");
       }
-      function toISOString(keepOffset) {
+      function toISOString$1(keepOffset) {
         if (!this.isValid()) {
           return null;
         }
@@ -3447,16 +3617,16 @@ var require_moment = __commonJS({
         if (!this.isValid()) {
           return "moment.invalid(/* " + this._i + " */)";
         }
-        var func = "moment", zone = "", prefix, year, datetime, suffix;
+        var func = "moment", zone = "", prefix2, year, datetime, suffix;
         if (!this.isLocal()) {
           func = this.utcOffset() === 0 ? "moment.utc" : "moment.parseZone";
           zone = "Z";
         }
-        prefix = "[" + func + '("]';
+        prefix2 = "[" + func + '("]';
         year = 0 <= this.year() && this.year() <= 9999 ? "YYYY" : "YYYYYY";
         datetime = "-MM-DD[T]HH:mm:ss.SSS";
         suffix = zone + '[")]';
-        return this.format(prefix + year + datetime + suffix);
+        return this.format(prefix2 + year + datetime + suffix);
       }
       function format(inputString) {
         if (!inputString) {
@@ -3465,7 +3635,7 @@ var require_moment = __commonJS({
         var output = formatMoment(this, inputString);
         return this.localeData().postformat(output);
       }
-      function from2(time, withoutSuffix) {
+      function from(time, withoutSuffix) {
         if (this.isValid() && (isMoment(time) && time.isValid() || createLocal(time).isValid())) {
           return createDuration({ to: this, from: time }).locale(this.locale()).humanize(!withoutSuffix);
         } else {
@@ -3475,7 +3645,7 @@ var require_moment = __commonJS({
       function fromNow(withoutSuffix) {
         return this.from(createLocal(), withoutSuffix);
       }
-      function to2(time, withoutSuffix) {
+      function to(time, withoutSuffix) {
         if (this.isValid() && (isMoment(time) && time.isValid() || createLocal(time).isValid())) {
           return createDuration({ from: this, to: time }).locale(this.locale()).humanize(!withoutSuffix);
         } else {
@@ -3511,7 +3681,7 @@ var require_moment = __commonJS({
         return this._locale;
       }
       var MS_PER_SECOND = 1e3, MS_PER_MINUTE = 60 * MS_PER_SECOND, MS_PER_HOUR = 60 * MS_PER_MINUTE, MS_PER_400_YEARS = (365 * 400 + 97) * 24 * MS_PER_HOUR;
-      function mod$1(dividend, divisor) {
+      function mod(dividend, divisor) {
         return (dividend % divisor + divisor) % divisor;
       }
       function localStartOfDate(y2, m2, d2) {
@@ -3569,18 +3739,18 @@ var require_moment = __commonJS({
             break;
           case "hour":
             time = this._d.valueOf();
-            time -= mod$1(
+            time -= mod(
               time + (this._isUTC ? 0 : this.utcOffset() * MS_PER_MINUTE),
               MS_PER_HOUR
             );
             break;
           case "minute":
             time = this._d.valueOf();
-            time -= mod$1(time, MS_PER_MINUTE);
+            time -= mod(time, MS_PER_MINUTE);
             break;
           case "second":
             time = this._d.valueOf();
-            time -= mod$1(time, MS_PER_SECOND);
+            time -= mod(time, MS_PER_SECOND);
             break;
         }
         this._d.setTime(time);
@@ -3628,25 +3798,25 @@ var require_moment = __commonJS({
             break;
           case "hour":
             time = this._d.valueOf();
-            time += MS_PER_HOUR - mod$1(
+            time += MS_PER_HOUR - mod(
               time + (this._isUTC ? 0 : this.utcOffset() * MS_PER_MINUTE),
               MS_PER_HOUR
             ) - 1;
             break;
           case "minute":
             time = this._d.valueOf();
-            time += MS_PER_MINUTE - mod$1(time, MS_PER_MINUTE) - 1;
+            time += MS_PER_MINUTE - mod(time, MS_PER_MINUTE) - 1;
             break;
           case "second":
             time = this._d.valueOf();
-            time += MS_PER_SECOND - mod$1(time, MS_PER_SECOND) - 1;
+            time += MS_PER_SECOND - mod(time, MS_PER_SECOND) - 1;
             break;
         }
         this._d.setTime(time);
         hooks.updateOffset(this, true);
         return this;
       }
-      function valueOf() {
+      function valueOf$1() {
         return this._d.valueOf() - (this._offset || 0) * 6e4;
       }
       function unix() {
@@ -3682,8 +3852,8 @@ var require_moment = __commonJS({
       function toJSON() {
         return this.isValid() ? this.toISOString() : null;
       }
-      function isValid$2() {
-        return isValid(this);
+      function isValid() {
+        return isValid$2(this);
       }
       function parsingFlags() {
         return extend({}, getParsingFlags(this));
@@ -4075,105 +4245,105 @@ var require_moment = __commonJS({
       function getZoneName() {
         return this._isUTC ? "Coordinated Universal Time" : "";
       }
-      var proto = Moment6.prototype;
-      proto.add = add;
-      proto.calendar = calendar$1;
-      proto.clone = clone3;
-      proto.diff = diff;
-      proto.endOf = endOf;
-      proto.format = format;
-      proto.from = from2;
-      proto.fromNow = fromNow;
-      proto.to = to2;
-      proto.toNow = toNow;
-      proto.get = stringGet;
-      proto.invalidAt = invalidAt;
-      proto.isAfter = isAfter;
-      proto.isBefore = isBefore;
-      proto.isBetween = isBetween;
-      proto.isSame = isSame;
-      proto.isSameOrAfter = isSameOrAfter;
-      proto.isSameOrBefore = isSameOrBefore;
-      proto.isValid = isValid$2;
-      proto.lang = lang;
-      proto.locale = locale;
-      proto.localeData = localeData;
-      proto.max = prototypeMax;
-      proto.min = prototypeMin;
-      proto.parsingFlags = parsingFlags;
-      proto.set = stringSet;
-      proto.startOf = startOf;
-      proto.subtract = subtract;
-      proto.toArray = toArray;
-      proto.toObject = toObject;
-      proto.toDate = toDate;
-      proto.toISOString = toISOString;
-      proto.inspect = inspect;
+      var proto$2 = Moment6.prototype;
+      proto$2.add = add$1;
+      proto$2.calendar = calendar;
+      proto$2.clone = clone$1;
+      proto$2.diff = diff;
+      proto$2.endOf = endOf;
+      proto$2.format = format;
+      proto$2.from = from;
+      proto$2.fromNow = fromNow;
+      proto$2.to = to;
+      proto$2.toNow = toNow;
+      proto$2.get = stringGet;
+      proto$2.invalidAt = invalidAt;
+      proto$2.isAfter = isAfter;
+      proto$2.isBefore = isBefore;
+      proto$2.isBetween = isBetween;
+      proto$2.isSame = isSame;
+      proto$2.isSameOrAfter = isSameOrAfter;
+      proto$2.isSameOrBefore = isSameOrBefore;
+      proto$2.isValid = isValid;
+      proto$2.lang = lang;
+      proto$2.locale = locale;
+      proto$2.localeData = localeData;
+      proto$2.max = prototypeMax;
+      proto$2.min = prototypeMin;
+      proto$2.parsingFlags = parsingFlags;
+      proto$2.set = stringSet;
+      proto$2.startOf = startOf;
+      proto$2.subtract = subtract$1;
+      proto$2.toArray = toArray;
+      proto$2.toObject = toObject;
+      proto$2.toDate = toDate;
+      proto$2.toISOString = toISOString$1;
+      proto$2.inspect = inspect;
       if (typeof Symbol !== "undefined" && Symbol.for != null) {
-        proto[/* @__PURE__ */ Symbol.for("nodejs.util.inspect.custom")] = function() {
+        proto$2[/* @__PURE__ */ Symbol.for("nodejs.util.inspect.custom")] = function() {
           return "Moment<" + this.format() + ">";
         };
       }
-      proto.toJSON = toJSON;
-      proto.toString = toString;
-      proto.unix = unix;
-      proto.valueOf = valueOf;
-      proto.creationData = creationData;
-      proto.eraName = getEraName;
-      proto.eraNarrow = getEraNarrow;
-      proto.eraAbbr = getEraAbbr;
-      proto.eraYear = getEraYear;
-      proto.year = getSetYear;
-      proto.isLeapYear = getIsLeapYear;
-      proto.weekYear = getSetWeekYear;
-      proto.isoWeekYear = getSetISOWeekYear;
-      proto.quarter = proto.quarters = getSetQuarter;
-      proto.month = getSetMonth;
-      proto.daysInMonth = getDaysInMonth;
-      proto.week = proto.weeks = getSetWeek;
-      proto.isoWeek = proto.isoWeeks = getSetISOWeek;
-      proto.weeksInYear = getWeeksInYear;
-      proto.weeksInWeekYear = getWeeksInWeekYear;
-      proto.isoWeeksInYear = getISOWeeksInYear;
-      proto.isoWeeksInISOWeekYear = getISOWeeksInISOWeekYear;
-      proto.date = getSetDayOfMonth;
-      proto.day = proto.days = getSetDayOfWeek;
-      proto.weekday = getSetLocaleDayOfWeek;
-      proto.isoWeekday = getSetISODayOfWeek;
-      proto.dayOfYear = getSetDayOfYear;
-      proto.hour = proto.hours = getSetHour;
-      proto.minute = proto.minutes = getSetMinute;
-      proto.second = proto.seconds = getSetSecond;
-      proto.millisecond = proto.milliseconds = getSetMillisecond;
-      proto.utcOffset = getSetOffset;
-      proto.utc = setOffsetToUTC;
-      proto.local = setOffsetToLocal;
-      proto.parseZone = setOffsetToParsedOffset;
-      proto.hasAlignedHourOffset = hasAlignedHourOffset;
-      proto.isDST = isDaylightSavingTime;
-      proto.isLocal = isLocal;
-      proto.isUtcOffset = isUtcOffset;
-      proto.isUtc = isUtc;
-      proto.isUTC = isUtc;
-      proto.zoneAbbr = getZoneAbbr;
-      proto.zoneName = getZoneName;
-      proto.dates = deprecate(
+      proto$2.toJSON = toJSON;
+      proto$2.toString = toString;
+      proto$2.unix = unix;
+      proto$2.valueOf = valueOf$1;
+      proto$2.creationData = creationData;
+      proto$2.eraName = getEraName;
+      proto$2.eraNarrow = getEraNarrow;
+      proto$2.eraAbbr = getEraAbbr;
+      proto$2.eraYear = getEraYear;
+      proto$2.year = getSetYear;
+      proto$2.isLeapYear = getIsLeapYear;
+      proto$2.weekYear = getSetWeekYear;
+      proto$2.isoWeekYear = getSetISOWeekYear;
+      proto$2.quarter = proto$2.quarters = getSetQuarter;
+      proto$2.month = getSetMonth;
+      proto$2.daysInMonth = getDaysInMonth;
+      proto$2.week = proto$2.weeks = getSetWeek;
+      proto$2.isoWeek = proto$2.isoWeeks = getSetISOWeek;
+      proto$2.weeksInYear = getWeeksInYear;
+      proto$2.weeksInWeekYear = getWeeksInWeekYear;
+      proto$2.isoWeeksInYear = getISOWeeksInYear;
+      proto$2.isoWeeksInISOWeekYear = getISOWeeksInISOWeekYear;
+      proto$2.date = getSetDayOfMonth;
+      proto$2.day = proto$2.days = getSetDayOfWeek;
+      proto$2.weekday = getSetLocaleDayOfWeek;
+      proto$2.isoWeekday = getSetISODayOfWeek;
+      proto$2.dayOfYear = getSetDayOfYear;
+      proto$2.hour = proto$2.hours = getSetHour;
+      proto$2.minute = proto$2.minutes = getSetMinute;
+      proto$2.second = proto$2.seconds = getSetSecond;
+      proto$2.millisecond = proto$2.milliseconds = getSetMillisecond;
+      proto$2.utcOffset = getSetOffset;
+      proto$2.utc = setOffsetToUTC;
+      proto$2.local = setOffsetToLocal;
+      proto$2.parseZone = setOffsetToParsedOffset;
+      proto$2.hasAlignedHourOffset = hasAlignedHourOffset;
+      proto$2.isDST = isDaylightSavingTime;
+      proto$2.isLocal = isLocal;
+      proto$2.isUtcOffset = isUtcOffset;
+      proto$2.isUtc = isUtc;
+      proto$2.isUTC = isUtc;
+      proto$2.zoneAbbr = getZoneAbbr;
+      proto$2.zoneName = getZoneName;
+      proto$2.dates = deprecate(
         "dates accessor is deprecated. Use date instead.",
         getSetDayOfMonth
       );
-      proto.months = deprecate(
+      proto$2.months = deprecate(
         "months accessor is deprecated. Use month instead",
         getSetMonth
       );
-      proto.years = deprecate(
+      proto$2.years = deprecate(
         "years accessor is deprecated. Use year instead",
         getSetYear
       );
-      proto.zone = deprecate(
+      proto$2.zone = deprecate(
         "moment().zone is deprecated, use moment().utcOffset instead. http://momentjs.com/guides/#/warnings/zone/",
         getSetZone
       );
-      proto.isDSTShifted = deprecate(
+      proto$2.isDSTShifted = deprecate(
         "isDSTShifted is deprecated. See http://momentjs.com/guides/#/warnings/dst-shifted/ for more information",
         isDaylightSavingTimeShifted
       );
@@ -4187,13 +4357,13 @@ var require_moment = __commonJS({
         return string;
       }
       var proto$1 = Locale.prototype;
-      proto$1.calendar = calendar;
+      proto$1.calendar = calendar$1;
       proto$1.longDateFormat = longDateFormat;
       proto$1.invalidDate = invalidDate;
       proto$1.ordinal = ordinal;
       proto$1.preparse = preParsePostFormat;
       proto$1.postformat = preParsePostFormat;
-      proto$1.relativeTime = relativeTime;
+      proto$1.relativeTime = relativeTime$1;
       proto$1.pastFuture = pastFuture;
       proto$1.set = set2;
       proto$1.eras = localeEras;
@@ -4313,7 +4483,7 @@ var require_moment = __commonJS({
         getLocale
       );
       var mathAbs = Math.abs;
-      function abs() {
+      function abs$1() {
         var data = this._data;
         this._milliseconds = mathAbs(this._milliseconds);
         this._days = mathAbs(this._days);
@@ -4326,18 +4496,18 @@ var require_moment = __commonJS({
         data.years = mathAbs(data.years);
         return this;
       }
-      function addSubtract$1(duration, input, value, direction) {
+      function addSubtract(duration, input, value, direction) {
         var other = createDuration(input, value);
         duration._milliseconds += direction * other._milliseconds;
         duration._days += direction * other._days;
         duration._months += direction * other._months;
         return duration._bubble();
       }
-      function add$1(input, value) {
-        return addSubtract$1(this, input, value, 1);
+      function add(input, value) {
+        return addSubtract(this, input, value, 1);
       }
-      function subtract$1(input, value) {
-        return addSubtract$1(this, input, value, -1);
+      function subtract(input, value) {
+        return addSubtract(this, input, value, -1);
       }
       function absCeil(number) {
         if (number < 0) {
@@ -4420,11 +4590,11 @@ var require_moment = __commonJS({
           return this.as(alias);
         };
       }
-      var asMilliseconds = makeAs("ms"), asSeconds = makeAs("s"), asMinutes = makeAs("m"), asHours = makeAs("h"), asDays = makeAs("d"), asWeeks = makeAs("w"), asMonths = makeAs("M"), asQuarters = makeAs("Q"), asYears = makeAs("y"), valueOf$1 = asMilliseconds;
-      function clone$1() {
+      var asMilliseconds = makeAs("ms"), asSeconds = makeAs("s"), asMinutes = makeAs("m"), asHours = makeAs("h"), asDays = makeAs("d"), asWeeks = makeAs("w"), asMonths = makeAs("M"), asQuarters = makeAs("Q"), asYears = makeAs("y"), valueOf = asMilliseconds;
+      function clone3() {
         return createDuration(this);
       }
-      function get$2(units) {
+      function get(units) {
         units = normalizeUnits(units);
         return this.isValid() ? this[units + "s"]() : NaN;
       }
@@ -4454,9 +4624,15 @@ var require_moment = __commonJS({
         // months to year
       };
       function substituteTimeAgo(string, number, withoutSuffix, isFuture, locale2) {
-        return locale2.relativeTime(number || 1, !!withoutSuffix, string, isFuture);
+        return relativeTimeWithoutPostformat.call(
+          locale2,
+          number || 1,
+          !!withoutSuffix,
+          string,
+          isFuture
+        );
       }
-      function relativeTime$1(posNegDuration, withoutSuffix, thresholds2, locale2) {
+      function relativeTime(posNegDuration, withoutSuffix, thresholds2, locale2) {
         var duration = createDuration(posNegDuration).abs(), seconds2 = round2(duration.as("s")), minutes2 = round2(duration.as("m")), hours2 = round2(duration.as("h")), days2 = round2(duration.as("d")), months2 = round2(duration.as("M")), weeks2 = round2(duration.as("w")), years2 = round2(duration.as("y")), a2 = seconds2 <= thresholds2.ss && ["s", seconds2] || seconds2 < thresholds2.s && ["ss", seconds2] || minutes2 <= 1 && ["m"] || minutes2 < thresholds2.m && ["mm", minutes2] || hours2 <= 1 && ["h"] || hours2 < thresholds2.h && ["hh", hours2] || days2 <= 1 && ["d"] || days2 < thresholds2.d && ["dd", days2];
         if (thresholds2.w != null) {
           a2 = a2 || weeks2 <= 1 && ["w"] || weeks2 < thresholds2.w && ["ww", weeks2];
@@ -4503,27 +4679,27 @@ var require_moment = __commonJS({
           withSuffix = argWithSuffix;
         }
         if (typeof argThresholds === "object") {
-          th2 = Object.assign({}, thresholds, argThresholds);
+          th2 = extend(extend({}, thresholds), argThresholds || {});
           if (argThresholds.s != null && argThresholds.ss == null) {
             th2.ss = argThresholds.s - 1;
           }
         }
         locale2 = this.localeData();
-        output = relativeTime$1(this, !withSuffix, th2, locale2);
+        output = relativeTime(this, !withSuffix, th2, locale2);
         if (withSuffix) {
-          output = locale2.pastFuture(+this, output);
+          output = pastFutureWithoutPostformat.call(locale2, +this, output);
         }
         return locale2.postformat(output);
       }
-      var abs$1 = Math.abs;
+      var abs = Math.abs;
       function sign2(x2) {
         return (x2 > 0) - (x2 < 0) || +x2;
       }
-      function toISOString$1() {
+      function toISOString() {
         if (!this.isValid()) {
           return this.localeData().invalidDate();
         }
-        var seconds2 = abs$1(this._milliseconds) / 1e3, days2 = abs$1(this._days), months2 = abs$1(this._months), minutes2, hours2, years2, s2, total = this.asSeconds(), totalSign, ymSign, daysSign, hmsSign;
+        var seconds2 = abs(this._milliseconds) / 1e3, days2 = abs(this._days), months2 = abs(this._months), minutes2, hours2, years2, s2, total = this.asSeconds(), totalSign, ymSign, daysSign, hmsSign;
         if (!total) {
           return "P0D";
         }
@@ -4540,44 +4716,44 @@ var require_moment = __commonJS({
         hmsSign = sign2(this._milliseconds) !== sign2(total) ? "-" : "";
         return totalSign + "P" + (years2 ? ymSign + years2 + "Y" : "") + (months2 ? ymSign + months2 + "M" : "") + (days2 ? daysSign + days2 + "D" : "") + (hours2 || minutes2 || seconds2 ? "T" : "") + (hours2 ? hmsSign + hours2 + "H" : "") + (minutes2 ? hmsSign + minutes2 + "M" : "") + (seconds2 ? hmsSign + s2 + "S" : "");
       }
-      var proto$2 = Duration.prototype;
-      proto$2.isValid = isValid$1;
-      proto$2.abs = abs;
-      proto$2.add = add$1;
-      proto$2.subtract = subtract$1;
-      proto$2.as = as;
-      proto$2.asMilliseconds = asMilliseconds;
-      proto$2.asSeconds = asSeconds;
-      proto$2.asMinutes = asMinutes;
-      proto$2.asHours = asHours;
-      proto$2.asDays = asDays;
-      proto$2.asWeeks = asWeeks;
-      proto$2.asMonths = asMonths;
-      proto$2.asQuarters = asQuarters;
-      proto$2.asYears = asYears;
-      proto$2.valueOf = valueOf$1;
-      proto$2._bubble = bubble;
-      proto$2.clone = clone$1;
-      proto$2.get = get$2;
-      proto$2.milliseconds = milliseconds;
-      proto$2.seconds = seconds;
-      proto$2.minutes = minutes;
-      proto$2.hours = hours;
-      proto$2.days = days;
-      proto$2.weeks = weeks;
-      proto$2.months = months;
-      proto$2.years = years;
-      proto$2.humanize = humanize;
-      proto$2.toISOString = toISOString$1;
-      proto$2.toString = toISOString$1;
-      proto$2.toJSON = toISOString$1;
-      proto$2.locale = locale;
-      proto$2.localeData = localeData;
-      proto$2.toIsoString = deprecate(
+      var proto = Duration.prototype;
+      proto.isValid = isValid$1;
+      proto.abs = abs$1;
+      proto.add = add;
+      proto.subtract = subtract;
+      proto.as = as;
+      proto.asMilliseconds = asMilliseconds;
+      proto.asSeconds = asSeconds;
+      proto.asMinutes = asMinutes;
+      proto.asHours = asHours;
+      proto.asDays = asDays;
+      proto.asWeeks = asWeeks;
+      proto.asMonths = asMonths;
+      proto.asQuarters = asQuarters;
+      proto.asYears = asYears;
+      proto.valueOf = valueOf;
+      proto._bubble = bubble;
+      proto.clone = clone3;
+      proto.get = get;
+      proto.milliseconds = milliseconds;
+      proto.seconds = seconds;
+      proto.minutes = minutes;
+      proto.hours = hours;
+      proto.days = days;
+      proto.weeks = weeks;
+      proto.months = months;
+      proto.years = years;
+      proto.humanize = humanize;
+      proto.toISOString = toISOString;
+      proto.toString = toISOString;
+      proto.toJSON = toISOString;
+      proto.locale = locale;
+      proto.localeData = localeData;
+      proto.toIsoString = deprecate(
         "toIsoString() is deprecated. Please use toISOString() instead (notice the capitals)",
-        toISOString$1
+        toISOString
       );
-      proto$2.lang = lang;
+      proto.lang = lang;
       addFormatToken("X", 0, 0, "unix");
       addFormatToken("x", 0, 0, "valueOf");
       addRegexToken("x", matchSigned);
@@ -4588,9 +4764,9 @@ var require_moment = __commonJS({
       addParseToken("x", function(input, array, config) {
         config._d = new Date(toInt(input));
       });
-      hooks.version = "2.30.1";
+      hooks.version = "2.31.0";
       setHookCallback(createLocal);
-      hooks.fn = proto;
+      hooks.fn = proto$2;
       hooks.min = min;
       hooks.max = max;
       hooks.now = now2;
@@ -4599,7 +4775,7 @@ var require_moment = __commonJS({
       hooks.months = listMonths;
       hooks.isDate = isDate;
       hooks.locale = getSetGlobalLocale;
-      hooks.invalid = createInvalid;
+      hooks.invalid = createInvalid$1;
       hooks.duration = createDuration;
       hooks.isMoment = isMoment;
       hooks.weekdays = listWeekdays;
@@ -4616,7 +4792,7 @@ var require_moment = __commonJS({
       hooks.relativeTimeRounding = getSetRelativeTimeRounding;
       hooks.relativeTimeThreshold = getSetRelativeTimeThreshold;
       hooks.calendarFormat = getCalendarFormat;
-      hooks.prototype = proto;
+      hooks.prototype = proto$2;
       hooks.HTML5_FMT = {
         DATETIME_LOCAL: "YYYY-MM-DDTHH:mm",
         // <input type="datetime-local" />
@@ -4744,7 +4920,7 @@ __export(main_exports, {
   default: () => SRPlugin
 });
 module.exports = __toCommonJS(main_exports);
-var import_obsidian40 = require("obsidian");
+var import_obsidian41 = require("obsidian");
 
 // src/command-manager.ts
 var import_obsidian34 = require("obsidian");
@@ -4785,6 +4961,10 @@ var en = {
   VIEW_CARD_INFO: "View Card Info",
   DELETE_CARD: "Delete Card",
   DELETE_CARD_CONFIRMATION: "This action cannot be undone and might alter your notes in unwanted ways. Are you sure you want to delete this card?",
+  SUSPEND_CARD: "Suspend card",
+  CARD_SUSPENDED: `Card suspended. It won't be shown again until you run "Unsuspend flashcards in this note" on its note.`,
+  UNSUSPEND_CARDS_IN_NOTE: "Unsuspend flashcards in this note",
+  CARDS_UNSUSPENDED: "Unsuspended ${count} card(s).",
   // main.ts
   OPEN_NOTE_FOR_REVIEW: "Review a note",
   REVIEW_CARDS: "Review flashcards",
@@ -4835,7 +5015,7 @@ var en = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Here\'s</a> how to contribute code to the plugin.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Here\'s</a> how to translate the plugin to another language.',
   FOLDERS_TO_IGNORE: "Folders to ignore",
-  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md. This setting is common to both flashcards and notes.",
+  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "Flashcards",
   FLASHCARD_EASY_LABEL: "Easy Button Text",
@@ -4875,6 +5055,7 @@ var en = {
   REVIEW_CARD_ORDER_NEW_FIRST_RANDOM: "Randomly within a deck (All new cards first)",
   REVIEW_CARD_ORDER_DUE_FIRST_RANDOM: "Randomly within a deck (All due cards first)",
   REVIEW_CARD_ORDER_RANDOM_DECK_AND_CARD: "Random card from random deck",
+  REVIEW_CARD_ORDER_DUE_FIRST_RANDOM_DECK_AND_CARD: "Random card from random deck (All due cards first)",
   REVIEW_DECK_ORDER: "Order decks are displayed during review",
   REVIEW_DECK_ORDER_PREV_DECK_COMPLETE_SEQUENTIAL: "Sequentially (once all cards in previous deck reviewed)",
   REVIEW_DECK_ORDER_PREV_DECK_COMPLETE_RANDOM: "Randomly (once all cards in previous deck reviewed)",
@@ -5347,7 +5528,7 @@ var cz = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Here\'s</a> how to contribute code to the plugin.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Here\'s</a> how to translate the plugin to another language.',
   FOLDERS_TO_IGNORE: "Ignorovan\xE9 slo\u017Eky",
-  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md. This setting is common to both flashcards and notes.",
+  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "Karti\u010Dky",
   FLASHCARD_EASY_LABEL: "Easy Button Text",
@@ -5597,7 +5778,7 @@ var de = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Here\'s</a> how to contribute code to the plugin.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Here\'s</a> how to translate the plugin to another language.',
   FOLDERS_TO_IGNORE: "Ausgeschlossene Ordner",
-  FOLDERS_TO_IGNORE_DESC: "Geben Sie Pfad- oder Globalemuster in separaten Zeilen an, z.B. Templates/Scripts oder **/*.excalidraw.md. Diese Einstellung gilt f\xFCr Flashcards und Notizen.",
+  FOLDERS_TO_IGNORE_DESC: "Geben Sie Pfad- oder Globalemuster in separaten Zeilen an, z.B. Templates/Scripts oder **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "Lernkarten",
   FLASHCARD_EASY_LABEL: "Einfach Knopf Text",
@@ -5847,7 +6028,7 @@ var es = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Here\'s</a> how to contribute code to the plugin.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Here\'s</a> how to translate the plugin to another language.',
   FOLDERS_TO_IGNORE: "Directorios a ignorar",
-  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md. This setting is common to both flashcards and notes.",
+  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "Tarjetas de Memorizaci\xF3n",
   FLASHCARD_EASY_LABEL: "Texto del bot\xF3n: F\xE1cil",
@@ -6019,7 +6200,115 @@ var es = {
   AGAIN: "Again",
   // Settings > info
   CHECK_ROADMAP: 'Check out the <a href="${roadMapUrl}">roadmap</a> for upcoming features.',
-  CHECK_DEV_NEWS: 'Check out the <a href="${devNewsUrl}">dev news</a> for the latest development news.'
+  CHECK_DEV_NEWS: 'Check out the <a href="${devNewsUrl}">dev news</a> for the latest development news.',
+  // --- Claves que faltaban y recurrían al inglés (#282) ---
+  // flashcard-modal.tsx
+  CRAM_MODE: "Modo de memorizaci\xF3n intensiva",
+  REVIEW_MODE: "Modo de revisi\xF3n",
+  DUE: "Vencida",
+  SEEN_CARDS: "Tarjetas Vistas",
+  SEEN: "Vistas",
+  TOTAL: "Total",
+  JUMP_TO: "Ir a la tarjeta",
+  JUMP_TO_AND_CLOSE: "Cerrar e ir a la tarjeta",
+  OPEN_IN_BACKGROUND: "Abrir tarjeta en segundo plano",
+  DELETE_CARD: "Eliminar tarjeta",
+  DELETE_CARD_CONFIRMATION: "Esta acci\xF3n no se puede deshacer y podr\xEDa alterar tus notas de forma no deseada. \xBFSeguro que quieres eliminar esta tarjeta?",
+  // main.ts
+  REVIEW_CARD_DIFFICULTY_CMD: "Revisar tarjeta como ${difficulty}",
+  REVIEW_REMINDER_NOTICE: "Tus tarjetas est\xE1n listas para revisar. Vuelve a Obsidian para seguir aprendiendo.",
+  // settings.ts
+  PLUGIN_DATA_STORE_INFO: "Los datos de programaci\xF3n se guardan en archivos markdown dentro de tu b\xF3veda (en el directorio configurado bajo Datos de programaci\xF3n). Las programaciones de las notas se identifican mediante un ID \xFAnico (sr-id) a\xF1adido al frontmatter de cada nota, de modo que sobreviven a renombrados y movimientos dentro o fuera de Obsidian. Las programaciones de las tarjetas se identifican mediante un hash del texto de la tarjeta: editar el anverso de una tarjeta reiniciar\xE1 su programaci\xF3n.",
+  MIGRATE_TO_PLUGIN_DATA: "\xBFMigrar los datos de programaci\xF3n a los datos del plugin?",
+  CONFIRM_MIGRATE_TO_PLUGIN_DATA: "Todos los comentarios <!--SR:...--> y los campos de frontmatter sr-* se mover\xE1n a archivos markdown de programaci\xF3n en la b\xF3veda, y se a\xF1adir\xE1 un campo sr-id al frontmatter de cada nota como identificador estable. Esto puede tardar un momento en b\xF3vedas grandes. No edites las notas hasta que la migraci\xF3n termine.",
+  MIGRATING_TO_PLUGIN_DATA: "Migrando los datos de programaci\xF3n a los datos del plugin...",
+  MIGRATE_TO_NOTES: "\xBFMigrar los datos de programaci\xF3n de vuelta a las notas?",
+  CONFIRM_MIGRATE_TO_NOTES: "Todos los datos de programaci\xF3n se volver\xE1n a escribir como comentarios <!--SR:...--> y campos de frontmatter sr-*. Esto puede tardar un momento en b\xF3vedas grandes. No edites las notas hasta que la migraci\xF3n termine.",
+  MIGRATING_TO_NOTES: "Migrando los datos de programaci\xF3n a las notas...",
+  FLASHCARD_AGAIN_LABEL: "Texto del bot\xF3n: Otra vez",
+  FLASHCARD_AGAIN_DESC: 'Personalice la etiqueta para el bot\xF3n "Otra vez"',
+  FLASHCARD_TAGS_TO_IGNORE: "Etiquetas a ignorar",
+  FLASHCARD_TAGS_TO_IGNORE_DESC: "Escriba las etiquetas separadas por espacios o saltos de l\xEDnea. Las notas que contengan cualquiera de estas etiquetas se excluir\xE1n de la revisi\xF3n de tarjetas.",
+  SHOW_DELETE_BUTTON: "Mostrar el bot\xF3n Eliminar",
+  SHOW_DELETE_BUTTON_DESC: "A\xF1ade un bot\xF3n de eliminar a la interfaz de revisi\xF3n de tarjetas.",
+  REVIEW_REMINDERS: "Recordatorios de revisi\xF3n",
+  REVIEW_REMINDERS_DESC: "Comprueba peri\xF3dicamente si hay tarjetas nuevas o vencidas y te avisa cuando hay tarjetas listas para revisar.",
+  REVIEW_REMINDER_CHECK_ON_STARTUP: "Comprobar inmediatamente al iniciar",
+  REVIEW_REMINDER_CHECK_ON_STARTUP_DESC: "Ejecuta una comprobaci\xF3n cuando el dise\xF1o inicial de Obsidian est\xE1 listo, sin esperar al primer intervalo.",
+  REVIEW_REMINDER_INTERVAL: "Intervalo de recordatorio (minutos)",
+  REVIEW_REMINDER_INTERVAL_DESC: "Comprueba cada N minutos. M\xEDnimo 1 minuto, m\xE1ximo 1440 minutos.",
+  REVIEW_REMINDER_INTERVAL_MIN_WARNING: "El intervalo de recordatorio debe ser un n\xFAmero entre 1 y 1440.",
+  REVIEW_REMINDER_MESSAGE: "Mensaje del recordatorio",
+  REVIEW_REMINDER_MESSAGE_DESC: "Mensaje personalizado opcional que se muestra en el aviso del recordatorio. D\xE9jalo vac\xEDo para usar el mensaje predeterminado.",
+  REVIEW_REMINDER_AUTO_OPEN: "Abrir la revisi\xF3n autom\xE1ticamente",
+  REVIEW_REMINDER_AUTO_OPEN_DESC: "Cuando est\xE1 activado, los recordatorios abren directamente la sesi\xF3n de revisi\xF3n de tarjetas existente.",
+  REVIEW_REMINDER_SHOW_NOTICE: "Mostrar aviso al recordar",
+  REVIEW_REMINDER_SHOW_NOTICE_DESC: "Muestra un aviso temporal cuando se activa un recordatorio de revisi\xF3n.",
+  REVIEW_REMINDER_PLAY_SOUND: "Reproducir sonido al recordar",
+  REVIEW_REMINDER_PLAY_SOUND_DESC: "Reproduce un breve sonido de alerta cuando se activa un recordatorio de revisi\xF3n.",
+  REVIEW_REMINDER_BOUNCE_DOCK: "Hacer rebotar el icono del dock al recordar",
+  REVIEW_REMINDER_BOUNCE_DOCK_DESC: "En escritorio, hace rebotar el icono del dock cuando se activa un recordatorio de revisi\xF3n.",
+  NOTE_TAGS_TO_IGNORE: "Etiquetas a ignorar",
+  NOTE_TAGS_TO_IGNORE_DESC: "Escriba las etiquetas separadas por espacios o saltos de l\xEDnea. Las notas que contengan cualquiera de estas etiquetas se excluir\xE1n de la revisi\xF3n de notas.",
+  STATUS_BAR_SETTINGS: "Barra de estado",
+  SHOW_CARD_STATUS_BAR_ITEM: "Mostrar el elemento de la tarjeta en la barra de estado",
+  SHOW_CARD_STATUS_BAR_ITEM_DESC: "Desactiva esto para ocultar el estado de revisi\xF3n de la tarjeta en la barra de estado de Obsidian",
+  SHOW_NOTE_STATUS_BAR_ITEM: "Mostrar el elemento de la nota en la barra de estado",
+  SHOW_NOTE_STATUS_BAR_ITEM_DESC: "Desactiva esto para ocultar el estado de revisi\xF3n de la nota en la barra de estado de Obsidian",
+  SHOW_UPDATE_AVAILABLE_STATUS_BAR_ITEM: "Mostrar el elemento de actualizaci\xF3n disponible en la barra de estado",
+  SHOW_UPDATE_AVAILABLE_STATUS_BAR_ITEM_DESC: "Desactiva esto para ocultar el elemento de actualizaci\xF3n disponible en la barra de estado y para detener la comprobaci\xF3n del n\xFAmero de la versi\xF3n m\xE1s reciente",
+  SWITCH_TO_FSRS_ALGORITHM: "\xBFCambiar el algoritmo de las tarjetas a FSRS?",
+  CONFIRM_FSRS_ALGORITHM_SWITCH: "\xA1Cambiar a FSRS puede provocar una p\xE9rdida de datos imprevista, ya que a\xFAn no est\xE1 suficientemente probado! El cambio modifica c\xF3mo se formatean los datos de programaci\xF3n de las tarjetas a medida que se revisan. Esto significa que las tarjetas reescritas en el formato FSRS requerir\xE1n muchos m\xE1s par\xE1metros y, por tanto, un comentario de programaci\xF3n m\xE1s largo e intrusivo. Se hace el mayor esfuerzo por mantener la compatibilidad hacia atr\xE1s con los comentarios de programaci\xF3n, por si quisieras volver a OSR. Esto significa que tus datos de programaci\xF3n se reescribir\xE1n al formato OSR en cuanto revises una tarjeta con OSR activado.",
+  USE_CUSTOM_HOTKEYS: "Usar teclas r\xE1pidas personalizadas",
+  USE_CUSTOM_HOTKEYS_DESC: "Habilita teclas r\xE1pidas personalizadas para los comandos de revisi\xF3n de tarjetas. Las teclas r\xE1pidas predeterminadas no estar\xE1n activas tras habilitar esto. Las teclas r\xE1pidas personalizadas solo se pueden usar con la opci\xF3n 'Abrir en una pesta\xF1a nueva'.",
+  // Settings > Scheduling > Delete
+  DELETE_SCHEDULING_DATA_IN_NOTES: "Eliminar los datos de programaci\xF3n de las notas",
+  DELETE_SCHEDULING_DATA_IN_NOTES_DESC: "Elimina los datos de programaci\xF3n de todas las notas.",
+  DELETE_SCHEDULING_DATA_IN_CARDS: "Eliminar los datos de programaci\xF3n de las tarjetas",
+  DELETE_SCHEDULING_DATA_IN_CARDS_DESC: "Elimina los datos de programaci\xF3n de todas las tarjetas.",
+  CONFIRM_SCHEDULING_DATA_IN_NOTES_DELETION: "\xBFSeguro que quieres eliminar todos los datos de programaci\xF3n de tus notas? Esta acci\xF3n no se puede deshacer.",
+  CONFIRM_SCHEDULING_DATA_IN_CARDS_DELETION: "\xBFSeguro que quieres eliminar todos los datos de programaci\xF3n de tus tarjetas? Esta acci\xF3n no se puede deshacer.",
+  SCHEDULING_DATA_IN_NOTES_DELETION_IN_PROGRESS: "Eliminaci\xF3n de datos de programaci\xF3n en curso...",
+  SCHEDULING_DATA_IN_CARDS_DELETION_IN_PROGRESS: "Eliminaci\xF3n de datos de programaci\xF3n en curso...",
+  // NoteReviewQueue.ts
+  NOTE_REVIEW_QUEUE_EMPTY_HINT: "No hay notas para revisar. Para a\xF1adir algunas, agrega la etiqueta 'review' en una de tus notas.",
+  // Card controls / note menu
+  OPEN_MENU: "Abrir men\xFA",
+  DELETE_NOTE_SCHEDULING_DATA_IN_NOTE: "Eliminar los datos de programaci\xF3n de la nota en la nota",
+  CONFIRM_NOTE_SCHEDULING_DATA_IN_NOTE_DELETION: "\xBFSeguro que quieres eliminar los datos de programaci\xF3n de la nota en esta nota?",
+  NOTE_SCHEDULING_DATA_IN_NOTE_DELETION_IN_PROGRESS: "Eliminando los datos de programaci\xF3n de la nota en la nota...",
+  DELETE_SCHEDULING_DATA_OF_CARDS_IN_NOTE: "Eliminar los datos de programaci\xF3n de las tarjetas en la nota",
+  CONFIRM_SCHEDULING_DATA_OF_CARDS_IN_NOTE_DELETION: "\xBFSeguro que quieres eliminar los datos de programaci\xF3n de las tarjetas en la nota?",
+  SCHEDULING_DATA_OF_CARDS_IN_NOTE_DELETION_IN_PROGRESS: "Eliminando los datos de programaci\xF3n de las tarjetas en la nota...",
+  DELETE_TAGS_WHEN_DELETING_SCHEDULING_DATA: "Eliminar las etiquetas al eliminar los datos de programaci\xF3n",
+  DELETE_TAGS_WHEN_DELETING_SCHEDULING_DATA_DESC: "Eliminar las etiquetas al eliminar los datos de programaci\xF3n",
+  ENABLE_FILE_MENU_DELETE_BUTTON: "Habilitar el bot\xF3n de eliminar del men\xFA de archivo",
+  ENABLE_FILE_MENU_DELETE_BUTTON_DESC: "Habilita el bot\xF3n de eliminar en el men\xFA de archivo para los datos de programaci\xF3n",
+  // Settings > data / reset / storage
+  DATA_PAGE_NAME: "Datos",
+  GROUP_RESET_SETTINGS: "Restablecer ajustes",
+  GROUP_RESET_SETTINGS_DESC: "Restablece todos los ajustes a sus valores predeterminados",
+  RESET_SETTINGS: "Restablecer ajustes",
+  CONFIRM_RESET_SETTINGS: "\xBFSeguro que quieres restablecer todos los ajustes a sus valores predeterminados?",
+  RESET_SETTINGS_CONFIRMATION: "Restableciendo todos los ajustes a sus valores predeterminados...",
+  DATE_FORMAT_FOR_NOTE_REVIEW_QUEUE: "Formato de fecha para la cola de revisi\xF3n de notas",
+  DATE_FORMAT_FOR_NOTE_REVIEW_QUEUE_DESC: 'Formato de fecha para la cola de revisi\xF3n de notas (consulta <a href="${docsUrl}">moment.js</a> para m\xE1s detalles). Solo se actualiza al reabrir la cola de revisi\xF3n de notas.',
+  MIGRATE_TO_FOLDER: "Migrar a directorio",
+  CONFIRM_MIGRATE_TO_FOLDER: "\xBFSeguro que quieres migrar al almacenamiento en directorio?",
+  MIGRATING_TO_FOLDER: "Migrando al almacenamiento en directorio...",
+  USE_CALLOUTS_FOR_SCHEDULING_COMMENTS: "Usar callouts para los comentarios de programaci\xF3n",
+  USE_CALLOUTS_FOR_SCHEDULING_COMMENTS_DESC: "Usa por defecto el callout de metadatos sr para los comentarios de programaci\xF3n en lugar de comentarios normales. Esto ocultar\xE1 los comentarios de programaci\xF3n en un callout que parece una l\xEDnea vac\xEDa en el editor.",
+  MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT_BUTTON: "Migrar",
+  MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT_DESC: "La migraci\xF3n pondr\xE1 los comentarios de programaci\xF3n en un callout de metadatos sr. Este callout est\xE1 dise\xF1ado para ocultar los comentarios de programaci\xF3n.",
+  CONFIRM_MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT: "La migraci\xF3n modificar\xE1 todas tus tarjetas. Por favor, haz una copia de seguridad primero por si quieres revertir la migraci\xF3n m\xE1s tarde o por si rompe tus tarjetas debido a un error. \xBFSeguro que quieres migrar los comentarios de programaci\xF3n a callouts de metadatos sr?",
+  MIGRATING_SCHEDULING_COMMENTS_TO_CALLOUT: "Migrando los comentarios de programaci\xF3n a callouts de metadatos sr...",
+  MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT: "Migrar los comentarios de programaci\xF3n a callout de metadatos sr",
+  DEFAULT_LOCALE_NAME: "- Predeterminado de Obsidian -",
+  LANGUAGE_SETTINGS: "Ajustes de idioma",
+  LANGUAGE_SETTINGS_DESC: "Selecciona el idioma que quieres usar para la interfaz del plugin. Esto solo tendr\xE1 pleno efecto tras reiniciar Obsidian.",
+  DEBUG_LOG: "Registro de depuraci\xF3n",
+  COPY: "Copiar",
+  NO_DECKS_TO_REVIEW: "No hay mazos con tarjetas para revisar. Aseg\xFArate de haber creado algunas tarjetas a\xF1adiendo la etiqueta 'flashcards' a una nota y luego agregando tarjetas a ella (consulta la p\xE1gina del plugin para m\xE1s detalles). Si hiciste todo eso y a\xFAn no ves ning\xFAn mazo aqu\xED, probablemente se deba a un error del plugin. Hay un error conocido que ocurre cuando se revisan las tarjetas muy r\xE1pido: el sistema falla y los mazos no se muestran. Por favor, intenta abrir la lista de mazos de nuevo tras unos segundos."
 };
 var es_default = es;
 
@@ -6090,7 +6379,7 @@ var fr = {
   CODE_CONTRIBUTION_INFO: 'Information sur les <a href="${codeContributionUrl}">contributions au code</a>',
   TRANSLATION_CONTRIBUTION_INFO: 'Informations sur la <a href="${translationContributionUrl}">traduction du plugin</a> dans votre langue',
   FOLDERS_TO_IGNORE: "Dossiers \xE0 ignorer",
-  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md. This setting is common to both flashcards and notes.",
+  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "Flashcards",
   FLASHCARD_EASY_LABEL: "Bouton Facile",
@@ -6265,6 +6554,349 @@ var fr = {
 };
 var fr_default = fr;
 
+// src/lang/locale/he.ts
+var he = {
+  ...en_default,
+  language: "he",
+  languageName: "\u05E2\u05D1\u05E8\u05D9\u05EA",
+  // flashcard-modal.tsx
+  CRAM_MODE: "\u05DE\u05E6\u05D1 \u05E9\u05D9\u05E0\u05D5\u05DF",
+  REVIEW_MODE: "\u05DE\u05E6\u05D1 \u05D7\u05D6\u05E8\u05D4",
+  DECKS: "\u05D7\u05E4\u05D9\u05E1\u05D5\u05EA",
+  DUE_CARDS: "\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DC\u05D7\u05D6\u05E8\u05D4",
+  DUE: "\u05DC\u05D7\u05D6\u05E8\u05D4",
+  NEW_CARDS: "\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D7\u05D3\u05E9\u05D9\u05DD",
+  SEEN_CARDS: "\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05E9\u05E0\u05E6\u05E4\u05D5",
+  SEEN: "\u05E0\u05E6\u05E4\u05D5",
+  TOTAL_CARDS: "\u05E1\u05DA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD",
+  TOTAL: "\u05E1\u05DA \u05D4\u05DB\u05DC",
+  BACK: "\u05D7\u05D6\u05E8\u05D4",
+  SKIP: "\u05D3\u05D9\u05DC\u05D5\u05D2",
+  EDIT_CARD: "\u05E2\u05E8\u05D9\u05DB\u05EA \u05DB\u05E8\u05D8\u05D9\u05E1",
+  RESET_CARD_PROGRESS: "\u05D0\u05D9\u05E4\u05D5\u05E1 \u05D4\u05EA\u05E7\u05D3\u05DE\u05D5\u05EA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1",
+  HARD: "\u05E7\u05E9\u05D4",
+  GOOD: "\u05D8\u05D5\u05D1",
+  EASY: "\u05E7\u05DC",
+  SHOW_ANSWER: "\u05D4\u05E6\u05D2 \u05EA\u05E9\u05D5\u05D1\u05D4",
+  CARD_PROGRESS_RESET: "\u05D4\u05EA\u05E7\u05D3\u05DE\u05D5\u05EA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1 \u05D0\u05D5\u05E4\u05E1\u05D4.",
+  SAVE: "\u05E9\u05DE\u05D9\u05E8\u05D4",
+  CANCEL: "\u05D1\u05D9\u05D8\u05D5\u05DC",
+  NO_INPUT: "\u05DC\u05D0 \u05D4\u05D5\u05D6\u05DF \u05E7\u05DC\u05D8.",
+  CURRENT_EASE_HELP_TEXT: "\u05E7\u05DC\u05D5\u05BC\u05EA \u05E0\u05D5\u05DB\u05D7\u05D9\u05EA: ",
+  CURRENT_INTERVAL_HELP_TEXT: "\u05DE\u05E8\u05D5\u05D5\u05D7 \u05E0\u05D5\u05DB\u05D7\u05D9: ",
+  CARD_GENERATED_FROM: "\u05E0\u05D5\u05E6\u05E8 \u05DE\u05EA\u05D5\u05DA: ${notePath}",
+  JUMP_TO: "\u05DE\u05E2\u05D1\u05E8 \u05DC\u05DB\u05E8\u05D8\u05D9\u05E1",
+  JUMP_TO_AND_CLOSE: "\u05E1\u05D2\u05D9\u05E8\u05D4 \u05D5\u05DE\u05E2\u05D1\u05E8 \u05DC\u05DB\u05E8\u05D8\u05D9\u05E1",
+  OPEN_IN_BACKGROUND: "\u05E4\u05EA\u05D9\u05D7\u05EA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1 \u05D1\u05E8\u05E7\u05E2",
+  VIEW_CARD_INFO: "\u05D4\u05E6\u05D2\u05EA \u05E4\u05E8\u05D8\u05D9 \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1",
+  DELETE_CARD: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05DB\u05E8\u05D8\u05D9\u05E1",
+  DELETE_CARD_CONFIRMATION: "\u05DC\u05D0 \u05E0\u05D9\u05EA\u05DF \u05DC\u05D1\u05D8\u05DC \u05E4\u05E2\u05D5\u05DC\u05D4 \u05D6\u05D5 \u05D5\u05D4\u05D9\u05D0 \u05E2\u05DC\u05D5\u05DC\u05D4 \u05DC\u05E9\u05E0\u05D5\u05EA \u05D0\u05EA \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD \u05E9\u05DC\u05DA \u05D1\u05D0\u05D5\u05E4\u05DF \u05DC\u05D0 \u05E8\u05E6\u05D5\u05D9. \u05D4\u05D0\u05DD \u05D0\u05EA\u05D4 \u05D1\u05D8\u05D5\u05D7 \u05E9\u05D1\u05E8\u05E6\u05D5\u05E0\u05DA \u05DC\u05DE\u05D7\u05D5\u05E7 \u05DB\u05E8\u05D8\u05D9\u05E1 \u05D6\u05D4?",
+  // main.ts
+  OPEN_NOTE_FOR_REVIEW: "\u05E4\u05EA\u05D9\u05D7\u05EA \u05E4\u05EA\u05E7 \u05DC\u05D7\u05D6\u05E8\u05D4",
+  REVIEW_CARDS: "\u05D7\u05D6\u05E8\u05D4 \u05E2\u05DC \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD",
+  REVIEW_DIFFICULTY_FILE_MENU: "\u05D7\u05D6\u05E8\u05D4: ${difficulty}",
+  REVIEW_NOTE_DIFFICULTY_CMD: "\u05D7\u05D6\u05E8\u05D4 \u05E2\u05DC \u05D4\u05E4\u05EA\u05E7 \u05DB${difficulty}",
+  REVIEW_CARD_DIFFICULTY_CMD: "\u05D7\u05D6\u05E8\u05D4 \u05E2\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1 \u05DB${difficulty}",
+  CRAM_ALL_CARDS: "\u05D1\u05D7\u05E8 \u05D7\u05E4\u05D9\u05E1\u05D4 \u05DC\u05E9\u05D9\u05E0\u05D5\u05DF",
+  REVIEW_ALL_CARDS: "\u05D7\u05D6\u05E8\u05D4 \u05E2\u05DC \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DE\u05DB\u05DC \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD",
+  REVIEW_CARDS_IN_NOTE: "\u05D7\u05D6\u05E8\u05D4 \u05E2\u05DC \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D1\u05E4\u05EA\u05E7 \u05D6\u05D4",
+  CRAM_CARDS_IN_NOTE: "\u05E9\u05D9\u05E0\u05D5\u05DF \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D1\u05E4\u05EA\u05E7 \u05D6\u05D4",
+  VIEW_STATS: "\u05D4\u05E6\u05D2\u05EA \u05E1\u05D8\u05D8\u05D9\u05E1\u05D8\u05D9\u05E7\u05D5\u05EA",
+  OPEN_REVIEW_QUEUE_VIEW: "\u05E4\u05EA\u05D9\u05D7\u05EA \u05EA\u05D5\u05E8 \u05D7\u05D6\u05E8\u05EA \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD \u05D1\u05E1\u05E8\u05D2\u05DC \u05D4\u05E6\u05D3",
+  STATUS_BAR: "\u05D7\u05D6\u05E8\u05D4: ${dueNotesCount} \u05E4\u05EA\u05E7(\u05D9\u05DD), ${dueFlashcardsCount} \u05DB\u05E8\u05D8\u05D9\u05E1(\u05D9\u05DD) \u05DC\u05D7\u05D6\u05E8\u05D4",
+  SYNC_TIME_TAKEN: "\u05D4\u05E1\u05E0\u05DB\u05E8\u05D5\u05DF \u05D0\u05E8\u05DA ${t} \u05DE\u05D9\u05DC\u05D9\u05E9\u05E0\u05D9\u05D5\u05EA",
+  NOTE_IN_IGNORED_FOLDER: "\u05D4\u05E4\u05EA\u05E7 \u05E9\u05DE\u05D5\u05E8 \u05D1\u05EA\u05D9\u05E7\u05D9\u05D9\u05D4 \u05E9\u05D0\u05D9\u05E0\u05D4 \u05E0\u05DB\u05DC\u05DC\u05EA (\u05D1\u05D3\u05D5\u05E7 \u05D1\u05D4\u05D2\u05D3\u05E8\u05D5\u05EA).",
+  PLEASE_TAG_NOTE: "\u05D9\u05E9 \u05DC\u05EA\u05D9\u05D9\u05D2 \u05D0\u05EA \u05D4\u05E4\u05EA\u05E7 \u05DB\u05E8\u05D0\u05D5\u05D9 \u05DC\u05E6\u05D5\u05E8\u05DA \u05D7\u05D6\u05E8\u05D4 (\u05D1\u05D4\u05D2\u05D3\u05E8\u05D5\u05EA).",
+  RESPONSE_RECEIVED: "\u05D4\u05EA\u05E7\u05D1\u05DC\u05D4 \u05EA\u05D2\u05D5\u05D1\u05D4.",
+  NO_DECK_EXISTS: "\u05DC\u05D0 \u05E7\u05D9\u05D9\u05DE\u05EA \u05D7\u05E4\u05D9\u05E1\u05D4 \u05E2\u05D1\u05D5\u05E8 ${deckName}",
+  ALL_CAUGHT_UP: "\u05E1\u05D9\u05D9\u05DE\u05EA \u05D4\u05DB\u05D5\u05DC! \u{1F603}",
+  REVIEW_REMINDER_NOTICE: "\u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DE\u05D5\u05DB\u05E0\u05D9\u05DD \u05DC\u05D7\u05D6\u05E8\u05D4. \u05D7\u05D6\u05D5\u05E8 \u05DC-Obsidian \u05DB\u05D3\u05D9 \u05DC\u05D4\u05DE\u05E9\u05D9\u05DA \u05DC\u05DC\u05DE\u05D5\u05D3.",
+  // scheduling.ts
+  DAYS_STR_IVL: "${interval} \u05D9\u05DE\u05D9\u05DD",
+  MONTHS_STR_IVL: "${interval} \u05D7\u05D5\u05D3\u05E9\u05D9\u05DD",
+  YEARS_STR_IVL: "${interval} \u05E9\u05E0\u05D9\u05DD",
+  DAYS_STR_IVL_MOBILE: "${interval}\u05D9",
+  MONTHS_STR_IVL_MOBILE: "${interval}\u05D7",
+  YEARS_STR_IVL_MOBILE: "${interval}\u05E9",
+  // settings.ts
+  SETTINGS_HEADER: "\u05D7\u05D6\u05E8\u05D4 \u05DE\u05E8\u05D5\u05D5\u05D7\u05EA",
+  GROUP_TAGS_FOLDERS: "\u05EA\u05D2\u05D9\u05D5\u05EA \u05D5\u05EA\u05D9\u05E7\u05D9\u05D5\u05EA",
+  GROUP_FLASHCARD_REVIEW: "\u05D7\u05D6\u05E8\u05D4 \u05E2\u05DC \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD",
+  GROUP_FLASHCARD_SEPARATORS: "\u05DE\u05E4\u05E8\u05D9\u05D3\u05D9 \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD",
+  GROUP_DATA_STORAGE: "\u05D0\u05D7\u05E1\u05D5\u05DF \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF",
+  GROUP_DATA_STORAGE_DESC: "\u05D1\u05D7\u05E8 \u05D4\u05D9\u05DB\u05DF \u05DC\u05D0\u05D7\u05E1\u05DF \u05D0\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF",
+  PLUGIN_DATA_STORE_INFO: "\u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05E0\u05E9\u05DE\u05E8\u05D9\u05DD \u05D1\u05E7\u05D5\u05D1\u05E6\u05D9 markdown \u05D1\u05EA\u05D5\u05DA \u05D4\u05DB\u05E1\u05E4\u05EA \u05E9\u05DC\u05DA (\u05D1\u05EA\u05D9\u05E7\u05D9\u05D9\u05D4 \u05E9\u05D4\u05D5\u05D2\u05D3\u05E8\u05D4 \u05EA\u05D7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05EA\u05D6\u05DE\u05D5\u05DF). \u05EA\u05D6\u05DE\u05D5\u05E0\u05D9 \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD \u05DE\u05D6\u05D5\u05D4\u05D9\u05DD \u05D1\u05D0\u05DE\u05E6\u05E2\u05D5\u05EA \u05DE\u05D6\u05D4\u05D4 \u05D9\u05D9\u05D7\u05D5\u05D3\u05D9 (sr-id) \u05E9\u05E0\u05D5\u05E1\u05E3 \u05DC-frontmatter \u05E9\u05DC \u05DB\u05DC \u05E4\u05EA\u05E7, \u05DB\u05DA \u05E9\u05D4\u05DD \u05E9\u05D5\u05E8\u05D3\u05D9\u05DD \u05E9\u05D9\u05E0\u05D5\u05D9\u05D9 \u05E9\u05DD \u05D5\u05D4\u05E2\u05D1\u05E8\u05D5\u05EA \u05D1\u05EA\u05D5\u05DA Obsidian \u05D5\u05DE\u05D7\u05D5\u05E6\u05D4 \u05DC\u05D5. \u05EA\u05D6\u05DE\u05D5\u05E0\u05D9 \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DE\u05D6\u05D5\u05D4\u05D9\u05DD \u05D1\u05D0\u05DE\u05E6\u05E2\u05D5\u05EA hash \u05E9\u05DC \u05D8\u05E7\u05E1\u05D8 \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1 \u2014 \u05E2\u05E8\u05D9\u05DB\u05EA \u05E6\u05D3 \u05D4\u05E4\u05E0\u05D9\u05DD \u05E9\u05DC \u05DB\u05E8\u05D8\u05D9\u05E1 \u05EA\u05D0\u05E4\u05E1 \u05D0\u05EA \u05EA\u05D6\u05DE\u05D5\u05E0\u05D5.",
+  MIGRATE_TO_PLUGIN_DATA: "\u05DC\u05D4\u05E2\u05D1\u05D9\u05E8 \u05D0\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DC\u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D5\u05E1\u05E3?",
+  CONFIRM_MIGRATE_TO_PLUGIN_DATA: "\u05DB\u05DC \u05D4\u05E2\u05E8\u05D5\u05EA <!--SR:...--> \u05D5\u05E9\u05D3\u05D5\u05EA \u05D4-frontmatter \u05DE\u05E1\u05D5\u05D2 sr-* \u05D9\u05D5\u05E2\u05D1\u05E8\u05D5 \u05DC\u05E7\u05D5\u05D1\u05E6\u05D9 \u05EA\u05D6\u05DE\u05D5\u05DF markdown \u05D1\u05DB\u05E1\u05E4\u05EA, \u05D5\u05E9\u05D3\u05D4 sr-id \u05D9\u05EA\u05D5\u05D5\u05E1\u05E3 \u05DC-frontmatter \u05E9\u05DC \u05DB\u05DC \u05E4\u05EA\u05E7 \u05DB\u05DE\u05D6\u05D4\u05D4 \u05D9\u05E6\u05D9\u05D1. \u05E4\u05E2\u05D5\u05DC\u05D4 \u05D6\u05D5 \u05E2\u05E9\u05D5\u05D9\u05D4 \u05DC\u05D4\u05D9\u05DE\u05E9\u05DA \u05E8\u05D2\u05E2 \u05D1\u05DB\u05E1\u05E4\u05D5\u05EA \u05D2\u05D3\u05D5\u05DC\u05D5\u05EA. \u05D0\u05D9\u05DF \u05DC\u05E2\u05E8\u05D5\u05DA \u05E4\u05EA\u05E7\u05D9\u05DD \u05E2\u05D3 \u05DC\u05E1\u05D9\u05D5\u05DD \u05D4\u05D4\u05E2\u05D1\u05E8\u05D4.",
+  MIGRATING_TO_PLUGIN_DATA: "\u05DE\u05E2\u05D1\u05D9\u05E8 \u05D0\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DC\u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D5\u05E1\u05E3...",
+  MIGRATE_TO_NOTES: "\u05DC\u05D4\u05E2\u05D1\u05D9\u05E8 \u05D0\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05D1\u05D7\u05D6\u05E8\u05D4 \u05DC\u05E4\u05EA\u05E7\u05D9\u05DD?",
+  CONFIRM_MIGRATE_TO_NOTES: "\u05DB\u05DC \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05D9\u05D9\u05DB\u05EA\u05D1\u05D5 \u05DE\u05D7\u05D3\u05E9 \u05DB\u05D4\u05E2\u05E8\u05D5\u05EA <!--SR:...--> \u05D5\u05E9\u05D3\u05D5\u05EA frontmatter \u05DE\u05E1\u05D5\u05D2 sr-*. \u05E4\u05E2\u05D5\u05DC\u05D4 \u05D6\u05D5 \u05E2\u05E9\u05D5\u05D9\u05D4 \u05DC\u05D4\u05D9\u05DE\u05E9\u05DA \u05E8\u05D2\u05E2 \u05D1\u05DB\u05E1\u05E4\u05D5\u05EA \u05D2\u05D3\u05D5\u05DC\u05D5\u05EA. \u05D0\u05D9\u05DF \u05DC\u05E2\u05E8\u05D5\u05DA \u05E4\u05EA\u05E7\u05D9\u05DD \u05E2\u05D3 \u05DC\u05E1\u05D9\u05D5\u05DD \u05D4\u05D4\u05E2\u05D1\u05E8\u05D4.",
+  MIGRATING_TO_NOTES: "\u05DE\u05E2\u05D1\u05D9\u05E8 \u05D0\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DC\u05E4\u05EA\u05E7\u05D9\u05DD...",
+  GROUP_FLASHCARDS_NOTES: "\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D5\u05E4\u05EA\u05E7\u05D9\u05DD",
+  GROUP_CONTRIBUTING: "\u05EA\u05E8\u05D5\u05DE\u05D4 \u05DC\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8",
+  CHECK_WIKI: '\u05DC\u05DE\u05D9\u05D3\u05E2 \u05E0\u05D5\u05E1\u05E3, \u05E2\u05D9\u05D9\u05DF \u05D1<a href="${wikiUrl}">\u05D5\u05D9\u05E7\u05D9</a>.',
+  GITHUB_DISCUSSIONS: '\u05D1\u05E7\u05E8 \u05D1\u05E7\u05D8\u05E2 \u05D4<a href="${discussionsUrl}">\u05D3\u05D9\u05D5\u05E0\u05D9\u05DD</a> \u05DC\u05E2\u05D6\u05E8\u05D4, \u05DE\u05E9\u05D5\u05D1 \u05D5\u05E9\u05D0\u05DC\u05D5\u05EA \u05D5\u05EA\u05E9\u05D5\u05D1\u05D5\u05EA.',
+  GITHUB_ISSUES: '\u05E4\u05EA\u05D7 <a href="${issuesUrl}">\u05DB\u05D0\u05DF</a> issue \u05D0\u05DD \u05D9\u05E9 \u05DC\u05DA \u05D1\u05E7\u05E9\u05EA \u05EA\u05DB\u05D5\u05E0\u05D4 \u05D0\u05D5 \u05D3\u05D9\u05D5\u05D5\u05D7 \u05E2\u05DC \u05D1\u05D0\u05D2.',
+  GITHUB_SOURCE_CODE: '\u05E7\u05D5\u05D3 \u05D4\u05DE\u05E7\u05D5\u05E8 \u05E9\u05DC \u05D4\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D6\u05DE\u05D9\u05DF \u05D1<a href="${githubProjectUrl}">GitHub</a>.',
+  CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">\u05DB\u05DA</a> \u05E0\u05D9\u05EA\u05DF \u05DC\u05EA\u05E8\u05D5\u05DD \u05E7\u05D5\u05D3 \u05DC\u05EA\u05D5\u05E1\u05E3.',
+  TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">\u05DB\u05DA</a> \u05E0\u05D9\u05EA\u05DF \u05DC\u05EA\u05E8\u05D2\u05DD \u05D0\u05EA \u05D4\u05EA\u05D5\u05E1\u05E3 \u05DC\u05E9\u05E4\u05D4 \u05E0\u05D5\u05E1\u05E4\u05EA.',
+  FOLDERS_TO_IGNORE: "\u05EA\u05D9\u05E7\u05D9\u05D5\u05EA \u05E9\u05D9\u05E9 \u05DC\u05D4\u05EA\u05E2\u05DC\u05DD \u05DE\u05D4\u05DF",
+  FOLDERS_TO_IGNORE_DESC: "\u05D4\u05D6\u05DF \u05E0\u05EA\u05D9\u05D1\u05D9 \u05EA\u05D9\u05E7\u05D9\u05D5\u05EA \u05D0\u05D5 \u05EA\u05D1\u05E0\u05D9\u05D5\u05EA glob \u05D1\u05E9\u05D5\u05E8\u05D5\u05EA \u05E0\u05E4\u05E8\u05D3\u05D5\u05EA, \u05DC\u05DE\u05E9\u05DC Templates/Scripts \u05D0\u05D5 \u200E**/*.excalidraw.md.",
+  OBSIDIAN_INTEGRATION: "\u05E9\u05D9\u05DC\u05D5\u05D1 \u05D1\u05EA\u05D5\u05DA Obsidian",
+  FLASHCARDS: "\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05D5\u05EA",
+  FLASHCARD_EASY_LABEL: '\u05D8\u05E7\u05E1\u05D8 \u05DC\u05D7\u05E6\u05DF "\u05E7\u05DC"',
+  FLASHCARD_GOOD_LABEL: '\u05D8\u05E7\u05E1\u05D8 \u05DC\u05D7\u05E6\u05DF "\u05D8\u05D5\u05D1"',
+  FLASHCARD_HARD_LABEL: '\u05D8\u05E7\u05E1\u05D8 \u05DC\u05D7\u05E6\u05DF "\u05E7\u05E9\u05D4"',
+  FLASHCARD_AGAIN_LABEL: '\u05D8\u05E7\u05E1\u05D8 \u05DC\u05D7\u05E6\u05DF "\u05E9\u05D5\u05D1"',
+  FLASHCARD_EASY_DESC: '\u05D4\u05EA\u05D0\u05DE\u05D4 \u05D0\u05D9\u05E9\u05D9\u05EA \u05E9\u05DC \u05D4\u05EA\u05D5\u05D5\u05D9\u05EA \u05DC\u05DC\u05D7\u05E6\u05DF "\u05E7\u05DC"',
+  FLASHCARD_GOOD_DESC: '\u05D4\u05EA\u05D0\u05DE\u05D4 \u05D0\u05D9\u05E9\u05D9\u05EA \u05E9\u05DC \u05D4\u05EA\u05D5\u05D5\u05D9\u05EA \u05DC\u05DC\u05D7\u05E6\u05DF "\u05D8\u05D5\u05D1"',
+  FLASHCARD_HARD_DESC: '\u05D4\u05EA\u05D0\u05DE\u05D4 \u05D0\u05D9\u05E9\u05D9\u05EA \u05E9\u05DC \u05D4\u05EA\u05D5\u05D5\u05D9\u05EA \u05DC\u05DC\u05D7\u05E6\u05DF "\u05E7\u05E9\u05D4"',
+  FLASHCARD_AGAIN_DESC: '\u05D4\u05EA\u05D0\u05DE\u05D4 \u05D0\u05D9\u05E9\u05D9\u05EA \u05E9\u05DC \u05D4\u05EA\u05D5\u05D5\u05D9\u05EA \u05DC\u05DC\u05D7\u05E6\u05DF "\u05E9\u05D5\u05D1"',
+  REVIEW_BUTTON_DELAY: "\u05D4\u05E9\u05D4\u05D9\u05D9\u05EA \u05DC\u05D7\u05D9\u05E6\u05D4 \u05E2\u05DC \u05D4\u05DC\u05D7\u05E6\u05E0\u05D9\u05DD (\u05DE\u05D9\u05DC\u05D9\u05E9\u05E0\u05D9\u05D5\u05EA)",
+  REVIEW_BUTTON_DELAY_DESC: "\u05D4\u05D5\u05E1\u05E3 \u05D4\u05E9\u05D4\u05D9\u05D4 \u05DC\u05DC\u05D7\u05E6\u05E0\u05D9 \u05D4\u05D7\u05D6\u05E8\u05D4 \u05DC\u05E4\u05E0\u05D9 \u05E9\u05E0\u05D9\u05EA\u05DF \u05DC\u05DC\u05D7\u05D5\u05E5 \u05E2\u05DC\u05D9\u05D4\u05DD \u05E9\u05D5\u05D1.",
+  FLASHCARD_TAGS: "\u05EA\u05D2\u05D9\u05D5\u05EA \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD",
+  FLASHCARD_TAGS_DESC: "\u05D4\u05D6\u05DF \u05EA\u05D2\u05D9\u05D5\u05EA \u05DE\u05D5\u05E4\u05E8\u05D3\u05D5\u05EA \u05D1\u05E8\u05D5\u05D5\u05D7\u05D9\u05DD \u05D0\u05D5 \u05D1\u05E9\u05D5\u05E8\u05D5\u05EA \u05D7\u05D3\u05E9\u05D5\u05EA, \u05DC\u05DE\u05E9\u05DC \u200E#flashcards #deck2 #deck3.",
+  FLASHCARD_TAGS_TO_IGNORE: "\u05EA\u05D2\u05D9\u05D5\u05EA \u05E9\u05D9\u05E9 \u05DC\u05D4\u05EA\u05E2\u05DC\u05DD \u05DE\u05D4\u05DF",
+  FLASHCARD_TAGS_TO_IGNORE_DESC: "\u05D4\u05D6\u05DF \u05EA\u05D2\u05D9\u05D5\u05EA \u05DE\u05D5\u05E4\u05E8\u05D3\u05D5\u05EA \u05D1\u05E8\u05D5\u05D5\u05D7\u05D9\u05DD \u05D0\u05D5 \u05D1\u05E9\u05D5\u05E8\u05D5\u05EA \u05D7\u05D3\u05E9\u05D5\u05EA. \u05E4\u05EA\u05E7\u05D9\u05DD \u05D4\u05DB\u05D5\u05DC\u05DC\u05D9\u05DD \u05D0\u05D7\u05EA \u05DE\u05EA\u05D2\u05D9\u05D5\u05EA \u05D0\u05DC\u05D5 \u05D9\u05D5\u05D7\u05E8\u05D2\u05D5 \u05DE\u05D7\u05D6\u05E8\u05EA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD.",
+  CONVERT_FOLDERS_TO_DECKS: "\u05D4\u05DE\u05E8\u05EA \u05EA\u05D9\u05E7\u05D9\u05D5\u05EA \u05DC\u05D7\u05E4\u05D9\u05E1\u05D5\u05EA \u05D5\u05EA\u05EA-\u05D7\u05E4\u05D9\u05E1\u05D5\u05EA",
+  CONVERT_FOLDERS_TO_DECKS_DESC: "\u05D6\u05D5\u05D4\u05D9 \u05D7\u05DC\u05D5\u05E4\u05D4 \u05DC\u05D0\u05E4\u05E9\u05E8\u05D5\u05EA \u05EA\u05D2\u05D9\u05D5\u05EA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05E9\u05DC\u05DE\u05E2\u05DC\u05D4.",
+  INLINE_SCHEDULING_COMMENTS: "\u05DC\u05E9\u05DE\u05D5\u05E8 \u05D0\u05EA \u05D4\u05E2\u05E8\u05EA \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05D1\u05D0\u05D5\u05EA\u05D4 \u05E9\u05D5\u05E8\u05D4 \u05DB\u05DE\u05D5 \u05D4\u05E9\u05D5\u05E8\u05D4 \u05D4\u05D0\u05D7\u05E8\u05D5\u05E0\u05D4 \u05E9\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1?",
+  INLINE_SCHEDULING_COMMENTS_DESC: "\u05D4\u05E4\u05E2\u05DC\u05EA \u05D0\u05E4\u05E9\u05E8\u05D5\u05EA \u05D6\u05D5 \u05EA\u05DE\u05E0\u05E2 \u05DE\u05D4\u05E2\u05E8\u05D5\u05EA \u05D4-HTML \u05DC\u05E9\u05D1\u05D5\u05E8 \u05D0\u05EA \u05E2\u05D9\u05E6\u05D5\u05D1 \u05D4\u05E8\u05E9\u05D9\u05DE\u05D5\u05EA.",
+  BURY_SIBLINGS_TILL_NEXT_DAY: "\u05E7\u05D1\u05D9\u05E8\u05EA \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D0\u05D7\u05D9\u05DD \u05E2\u05D3 \u05D4\u05D9\u05D5\u05DD \u05D4\u05D1\u05D0",
+  BURY_SIBLINGS_TILL_NEXT_DAY_DESC: "\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D0\u05D7\u05D9\u05DD \u05D4\u05DD \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05E9\u05E0\u05D5\u05E6\u05E8\u05D5 \u05DE\u05D0\u05D5\u05EA\u05D5 \u05D8\u05E7\u05E1\u05D8 \u05DB\u05E8\u05D8\u05D9\u05E1, \u05DC\u05DE\u05E9\u05DC \u05D4\u05E9\u05DE\u05D8\u05D5\u05EA (cloze deletions)",
+  SHOW_CARD_CONTEXT: "\u05D4\u05E6\u05D2\u05EA \u05D4\u05E7\u05E9\u05E8 \u05D1\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD",
+  SHOW_CARD_CONTEXT_DESC: "\u05DC\u05DE\u05E9\u05DC: \u05DB\u05D5\u05EA\u05E8\u05EA > \u05DB\u05D5\u05EA\u05E8\u05EA 1 > \u05EA\u05EA-\u05DB\u05D5\u05EA\u05E8\u05EA > ... > \u05EA\u05EA-\u05DB\u05D5\u05EA\u05E8\u05EA",
+  SHOW_INTERVAL_IN_REVIEW_BUTTONS: "\u05D4\u05E6\u05D2\u05EA \u05DE\u05D5\u05E2\u05D3 \u05D4\u05D7\u05D6\u05E8\u05D4 \u05D4\u05D1\u05D0 \u05D1\u05DC\u05D7\u05E6\u05E0\u05D9 \u05D4\u05D7\u05D6\u05E8\u05D4",
+  SHOW_INTERVAL_IN_REVIEW_BUTTONS_DESC: "\u05E9\u05D9\u05DE\u05D5\u05E9\u05D9 \u05DB\u05D3\u05D9 \u05DC\u05D3\u05E2\u05EA \u05E2\u05D3 \u05DB\u05DE\u05D4 \u05E8\u05D7\u05D5\u05E7 \u05D1\u05E2\u05EA\u05D9\u05D3 \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05E9\u05DC\u05DA \u05E0\u05D3\u05D7\u05D9\u05DD.",
+  SHOW_DELETE_BUTTON: "\u05D4\u05E6\u05D2\u05EA \u05DC\u05D7\u05E6\u05DF \u05D4\u05DE\u05D7\u05D9\u05E7\u05D4",
+  SHOW_DELETE_BUTTON_DESC: "\u05DE\u05D5\u05E1\u05D9\u05E3 \u05DC\u05D7\u05E6\u05DF \u05DE\u05D7\u05D9\u05E7\u05D4 \u05DC\u05DE\u05DE\u05E9\u05E7 \u05D7\u05D6\u05E8\u05EA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD.",
+  CARD_MODAL_HEIGHT_PERCENT: "\u05D0\u05D7\u05D5\u05D6 \u05D2\u05D5\u05D1\u05D4 \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1",
+  CARD_MODAL_SIZE_PERCENT_DESC: "\u05E8\u05E6\u05D5\u05D9 \u05DC\u05D4\u05D2\u05D3\u05D9\u05E8 \u05DC-100% \u05D1\u05DE\u05DB\u05E9\u05D9\u05E8\u05D9\u05DD \u05E0\u05D9\u05D9\u05D3\u05D9\u05DD \u05D0\u05D5 \u05D0\u05DD \u05D9\u05E9 \u05DC\u05DA \u05EA\u05DE\u05D5\u05E0\u05D5\u05EA \u05D2\u05D3\u05D5\u05DC\u05D5\u05EA \u05DE\u05D0\u05D5\u05D3",
+  RESET_DEFAULT: "\u05D0\u05D9\u05E4\u05D5\u05E1 \u05DC\u05D1\u05E8\u05D9\u05E8\u05EA \u05D4\u05DE\u05D7\u05D3\u05DC",
+  CARD_MODAL_WIDTH_PERCENT: "\u05D0\u05D7\u05D5\u05D6 \u05E8\u05D5\u05D7\u05D1 \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1",
+  RANDOMIZE_CARD_ORDER: "\u05DC\u05E1\u05D3\u05E8 \u05D0\u05EA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D1\u05D0\u05E7\u05E8\u05D0\u05D9 \u05D1\u05DE\u05D4\u05DC\u05DA \u05D4\u05D7\u05D6\u05E8\u05D4?",
+  REVIEW_CARD_ORDER_WITHIN_DECK: "\u05E1\u05D3\u05E8 \u05D4\u05E6\u05D2\u05EA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D1\u05D7\u05E4\u05D9\u05E1\u05D4 \u05D1\u05DE\u05D4\u05DC\u05DA \u05D4\u05D7\u05D6\u05E8\u05D4",
+  REVIEW_CARD_ORDER_NEW_FIRST_SEQUENTIAL: "\u05DC\u05E4\u05D9 \u05D4\u05E1\u05D3\u05E8 \u05D1\u05EA\u05D5\u05DA \u05D4\u05D7\u05E4\u05D9\u05E1\u05D4 (\u05DB\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D4\u05D7\u05D3\u05E9\u05D9\u05DD \u05EA\u05D7\u05D9\u05DC\u05D4)",
+  REVIEW_CARD_ORDER_DUE_FIRST_SEQUENTIAL: "\u05DC\u05E4\u05D9 \u05D4\u05E1\u05D3\u05E8 \u05D1\u05EA\u05D5\u05DA \u05D4\u05D7\u05E4\u05D9\u05E1\u05D4 (\u05DB\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DC\u05D7\u05D6\u05E8\u05D4 \u05EA\u05D7\u05D9\u05DC\u05D4)",
+  REVIEW_CARD_ORDER_NEW_FIRST_RANDOM: "\u05D1\u05D0\u05E7\u05E8\u05D0\u05D9 \u05D1\u05EA\u05D5\u05DA \u05D4\u05D7\u05E4\u05D9\u05E1\u05D4 (\u05DB\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D4\u05D7\u05D3\u05E9\u05D9\u05DD \u05EA\u05D7\u05D9\u05DC\u05D4)",
+  REVIEW_CARD_ORDER_DUE_FIRST_RANDOM: "\u05D1\u05D0\u05E7\u05E8\u05D0\u05D9 \u05D1\u05EA\u05D5\u05DA \u05D4\u05D7\u05E4\u05D9\u05E1\u05D4 (\u05DB\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DC\u05D7\u05D6\u05E8\u05D4 \u05EA\u05D7\u05D9\u05DC\u05D4)",
+  REVIEW_CARD_ORDER_RANDOM_DECK_AND_CARD: "\u05DB\u05E8\u05D8\u05D9\u05E1 \u05D0\u05E7\u05E8\u05D0\u05D9 \u05DE\u05D7\u05E4\u05D9\u05E1\u05D4 \u05D0\u05E7\u05E8\u05D0\u05D9\u05EA",
+  REVIEW_DECK_ORDER: "\u05E1\u05D3\u05E8 \u05D4\u05E6\u05D2\u05EA \u05D4\u05D7\u05E4\u05D9\u05E1\u05D5\u05EA \u05D1\u05DE\u05D4\u05DC\u05DA \u05D4\u05D7\u05D6\u05E8\u05D4",
+  REVIEW_DECK_ORDER_PREV_DECK_COMPLETE_SEQUENTIAL: "\u05DC\u05E4\u05D9 \u05D4\u05E1\u05D3\u05E8 (\u05DC\u05D0\u05D7\u05E8 \u05E9\u05DB\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D1\u05D7\u05E4\u05D9\u05E1\u05D4 \u05D4\u05E7\u05D5\u05D3\u05DE\u05EA \u05E0\u05D1\u05D3\u05E7\u05D5)",
+  REVIEW_DECK_ORDER_PREV_DECK_COMPLETE_RANDOM: "\u05D1\u05D0\u05E7\u05E8\u05D0\u05D9 (\u05DC\u05D0\u05D7\u05E8 \u05E9\u05DB\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D1\u05D7\u05E4\u05D9\u05E1\u05D4 \u05D4\u05E7\u05D5\u05D3\u05DE\u05EA \u05E0\u05D1\u05D3\u05E7\u05D5)",
+  REVIEW_DECK_ORDER_RANDOM_DECK_AND_CARD: "\u05DB\u05E8\u05D8\u05D9\u05E1 \u05D0\u05E7\u05E8\u05D0\u05D9 \u05DE\u05D7\u05E4\u05D9\u05E1\u05D4 \u05D0\u05E7\u05E8\u05D0\u05D9\u05EA",
+  REVIEW_REMINDERS: "\u05EA\u05D6\u05DB\u05D5\u05E8\u05D5\u05EA \u05D7\u05D6\u05E8\u05D4",
+  REVIEW_REMINDERS_DESC: "\u05D1\u05D5\u05D3\u05E7 \u05DE\u05E2\u05EA \u05DC\u05E2\u05EA \u05D0\u05DD \u05D9\u05E9 \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D7\u05D3\u05E9\u05D9\u05DD \u05D0\u05D5 \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DC\u05D7\u05D6\u05E8\u05D4 \u05D5\u05DE\u05D6\u05DB\u05D9\u05E8 \u05DC\u05DA \u05DB\u05D0\u05E9\u05E8 \u05D9\u05E9 \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DE\u05D5\u05DB\u05E0\u05D9\u05DD \u05DC\u05D7\u05D6\u05E8\u05D4.",
+  REVIEW_REMINDER_CHECK_ON_STARTUP: "\u05D1\u05D3\u05D9\u05E7\u05D4 \u05DE\u05D9\u05D9\u05D3\u05D9\u05EA \u05E2\u05DD \u05D4\u05D4\u05E4\u05E2\u05DC\u05D4",
+  REVIEW_REMINDER_CHECK_ON_STARTUP_DESC: "\u05DE\u05E8\u05D9\u05E5 \u05D1\u05D3\u05D9\u05E7\u05D4 \u05D0\u05D7\u05EA \u05DB\u05D0\u05E9\u05E8 \u05E4\u05E8\u05D9\u05E1\u05EA \u05D4\u05D4\u05E4\u05E2\u05DC\u05D4 \u05E9\u05DC Obsidian \u05DE\u05D5\u05DB\u05E0\u05D4, \u05DC\u05DC\u05D0 \u05D4\u05DE\u05EA\u05E0\u05D4 \u05DC\u05DE\u05E8\u05D5\u05D5\u05D7 \u05D4\u05E8\u05D0\u05E9\u05D5\u05DF.",
+  REVIEW_REMINDER_INTERVAL: "\u05DE\u05E8\u05D5\u05D5\u05D7 \u05D4\u05EA\u05D6\u05DB\u05D5\u05E8\u05EA (\u05D3\u05E7\u05D5\u05EA)",
+  REVIEW_REMINDER_INTERVAL_DESC: "\u05D1\u05D5\u05D3\u05E7 \u05DB\u05DC N \u05D3\u05E7\u05D5\u05EA. \u05DE\u05D9\u05E0\u05D9\u05DE\u05D5\u05DD \u05D3\u05E7\u05D4 \u05D0\u05D7\u05EA, \u05DE\u05E7\u05E1\u05D9\u05DE\u05D5\u05DD 1440 \u05D3\u05E7\u05D5\u05EA.",
+  REVIEW_REMINDER_INTERVAL_MIN_WARNING: "\u05DE\u05E8\u05D5\u05D5\u05D7 \u05D4\u05EA\u05D6\u05DB\u05D5\u05E8\u05EA \u05D7\u05D9\u05D9\u05D1 \u05DC\u05D4\u05D9\u05D5\u05EA \u05DE\u05E1\u05E4\u05E8 \u05D1\u05D9\u05DF 1 \u05DC-1440.",
+  REVIEW_REMINDER_MESSAGE: "\u05D4\u05D5\u05D3\u05E2\u05EA \u05D4\u05EA\u05D6\u05DB\u05D5\u05E8\u05EA",
+  REVIEW_REMINDER_MESSAGE_DESC: "\u05D4\u05D5\u05D3\u05E2\u05D4 \u05DE\u05D5\u05EA\u05D0\u05DE\u05EA \u05D0\u05D9\u05E9\u05D9\u05EA \u05D0\u05D5\u05E4\u05E6\u05D9\u05D5\u05E0\u05DC\u05D9\u05EA \u05D4\u05DE\u05D5\u05E6\u05D2\u05EA \u05D1\u05D4\u05EA\u05E8\u05D0\u05EA \u05D4\u05EA\u05D6\u05DB\u05D5\u05E8\u05EA. \u05D4\u05E9\u05D0\u05E8 \u05E8\u05D9\u05E7 \u05DB\u05D3\u05D9 \u05DC\u05D4\u05E9\u05EA\u05DE\u05E9 \u05D1\u05D4\u05D5\u05D3\u05E2\u05EA \u05D1\u05E8\u05D9\u05E8\u05EA \u05D4\u05DE\u05D7\u05D3\u05DC.",
+  REVIEW_REMINDER_AUTO_OPEN: "\u05E4\u05EA\u05D9\u05D7\u05EA \u05D4\u05D7\u05D6\u05E8\u05D4 \u05D0\u05D5\u05D8\u05D5\u05DE\u05D8\u05D9\u05EA",
+  REVIEW_REMINDER_AUTO_OPEN_DESC: "\u05DB\u05D0\u05E9\u05E8 \u05DE\u05D5\u05E4\u05E2\u05DC, \u05D4\u05EA\u05D6\u05DB\u05D5\u05E8\u05D5\u05EA \u05E4\u05D5\u05EA\u05D7\u05D5\u05EA \u05D9\u05E9\u05D9\u05E8\u05D5\u05EA \u05D0\u05EA \u05DE\u05E4\u05D2\u05E9 \u05D7\u05D6\u05E8\u05EA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D4\u05E7\u05D9\u05D9\u05DD.",
+  REVIEW_REMINDER_SHOW_NOTICE: "\u05D4\u05E6\u05D2\u05EA \u05D4\u05EA\u05E8\u05D0\u05D4 \u05D1\u05E2\u05EA \u05D4\u05EA\u05D6\u05DB\u05D5\u05E8\u05EA",
+  REVIEW_REMINDER_SHOW_NOTICE_DESC: "\u05DE\u05E6\u05D9\u05D2 \u05D4\u05EA\u05E8\u05D0\u05D4 \u05D6\u05DE\u05E0\u05D9\u05EA \u05DB\u05D0\u05E9\u05E8 \u05DE\u05D5\u05E4\u05E2\u05DC\u05EA \u05EA\u05D6\u05DB\u05D5\u05E8\u05EA \u05D7\u05D6\u05E8\u05D4.",
+  REVIEW_REMINDER_PLAY_SOUND: "\u05D4\u05E9\u05DE\u05E2\u05EA \u05E6\u05DC\u05D9\u05DC \u05D1\u05E2\u05EA \u05D4\u05EA\u05D6\u05DB\u05D5\u05E8\u05EA",
+  REVIEW_REMINDER_PLAY_SOUND_DESC: "\u05DE\u05E9\u05DE\u05D9\u05E2 \u05E6\u05DC\u05D9\u05DC \u05D4\u05EA\u05E8\u05D0\u05D4 \u05E7\u05E6\u05E8 \u05DB\u05D0\u05E9\u05E8 \u05DE\u05D5\u05E4\u05E2\u05DC\u05EA \u05EA\u05D6\u05DB\u05D5\u05E8\u05EA \u05D7\u05D6\u05E8\u05D4.",
+  REVIEW_REMINDER_BOUNCE_DOCK: "\u05D4\u05E7\u05E4\u05E6\u05EA \u05E1\u05DE\u05DC \u05D4-Dock \u05D1\u05E2\u05EA \u05D4\u05EA\u05D6\u05DB\u05D5\u05E8\u05EA",
+  REVIEW_REMINDER_BOUNCE_DOCK_DESC: "\u05D1\u05DE\u05D7\u05E9\u05D1 \u05E9\u05D5\u05DC\u05D7\u05E0\u05D9, \u05DE\u05E7\u05E4\u05D9\u05E5 \u05D0\u05EA \u05E1\u05DE\u05DC \u05D4-Dock \u05DB\u05D0\u05E9\u05E8 \u05DE\u05D5\u05E4\u05E2\u05DC\u05EA \u05EA\u05D6\u05DB\u05D5\u05E8\u05EA \u05D7\u05D6\u05E8\u05D4.",
+  DISABLE_CLOZE_CARDS: "\u05DC\u05D4\u05E9\u05D1\u05D9\u05EA \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9 \u05D4\u05E9\u05DE\u05D8\u05D4?",
+  CONVERT_CLOZE_PATTERNS_TO_INPUTS: "\u05D4\u05DE\u05E8\u05EA \u05EA\u05D1\u05E0\u05D9\u05D5\u05EA \u05D4\u05E9\u05DE\u05D8\u05D4 \u05DC\u05E9\u05D3\u05D5\u05EA \u05E7\u05DC\u05D8",
+  CONVERT_CLOZE_PATTERNS_TO_INPUTS_DESC: "\u05D4\u05D7\u05DC\u05E3 \u05EA\u05D1\u05E0\u05D9\u05D5\u05EA \u05D4\u05E9\u05DE\u05D8\u05D4 \u05D1\u05E9\u05D3\u05D5\u05EA \u05E7\u05DC\u05D8 \u05D1\u05E2\u05EA \u05D7\u05D6\u05E8\u05D4 \u05E2\u05DC \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9 \u05D4\u05E9\u05DE\u05D8\u05D4.",
+  CONVERT_HIGHLIGHTS_TO_CLOZES: "\u05DC\u05D4\u05DE\u05D9\u05E8 ==\u05D4\u05D3\u05D2\u05E9\u05D5\u05EA== \u05DC\u05D4\u05E9\u05DE\u05D8\u05D5\u05EA",
+  CONVERT_HIGHLIGHTS_TO_CLOZES_DESC: '\u05D4\u05D5\u05E1\u05E3/\u05D4\u05E1\u05E8 \u05D0\u05EA <code>${defaultPattern}</code> \u05DE"\u05EA\u05D1\u05E0\u05D9\u05D5\u05EA \u05D4\u05D4\u05E9\u05DE\u05D8\u05D4" \u05E9\u05DC\u05DA',
+  CONVERT_BOLD_TEXT_TO_CLOZES: "\u05DC\u05D4\u05DE\u05D9\u05E8 **\u05D8\u05E7\u05E1\u05D8 \u05DE\u05D5\u05D3\u05D2\u05E9** \u05DC\u05D4\u05E9\u05DE\u05D8\u05D5\u05EA",
+  CONVERT_BOLD_TEXT_TO_CLOZES_DESC: '\u05D4\u05D5\u05E1\u05E3/\u05D4\u05E1\u05E8 \u05D0\u05EA <code>${defaultPattern}</code> \u05DE"\u05EA\u05D1\u05E0\u05D9\u05D5\u05EA \u05D4\u05D4\u05E9\u05DE\u05D8\u05D4" \u05E9\u05DC\u05DA',
+  CONVERT_CURLY_BRACKETS_TO_CLOZES: "\u05DC\u05D4\u05DE\u05D9\u05E8 {{\u05E1\u05D5\u05D2\u05E8\u05D9\u05D9\u05DD \u05DE\u05E1\u05D5\u05DC\u05E1\u05DC\u05D9\u05DD}} \u05DC\u05D4\u05E9\u05DE\u05D8\u05D5\u05EA",
+  CONVERT_CURLY_BRACKETS_TO_CLOZES_DESC: '\u05D4\u05D5\u05E1\u05E3/\u05D4\u05E1\u05E8 \u05D0\u05EA <code>${defaultPattern}</code> \u05DE"\u05EA\u05D1\u05E0\u05D9\u05D5\u05EA \u05D4\u05D4\u05E9\u05DE\u05D8\u05D4" \u05E9\u05DC\u05DA',
+  CLOZE_PATTERNS: "\u05EA\u05D1\u05E0\u05D9\u05D5\u05EA \u05D4\u05E9\u05DE\u05D8\u05D4",
+  CLOZE_PATTERNS_DESC: '\u05D4\u05D6\u05DF \u05EA\u05D1\u05E0\u05D9\u05D5\u05EA \u05D4\u05E9\u05DE\u05D8\u05D4 \u05DE\u05D5\u05E4\u05E8\u05D3\u05D5\u05EA \u05D1\u05E9\u05D5\u05E8\u05D5\u05EA \u05D7\u05D3\u05E9\u05D5\u05EA. \u05E2\u05D9\u05D9\u05DF \u05D1<a href="${docsUrl}">\u05D5\u05D9\u05E7\u05D9</a> \u05DC\u05D4\u05E0\u05D7\u05D9\u05D5\u05EA.',
+  INLINE_CARDS_SEPARATOR: "\u05DE\u05E4\u05E8\u05D9\u05D3 \u05DC\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D1\u05E9\u05D5\u05E8\u05D4 \u05D0\u05D7\u05EA",
+  FIX_SEPARATORS_MANUALLY_WARNING: "\u05E9\u05D9\u05DD \u05DC\u05D1 \u05E9\u05DC\u05D0\u05D7\u05E8 \u05E9\u05D9\u05E0\u05D5\u05D9 \u05D6\u05D4 \u05E2\u05DC\u05D9\u05DA \u05DC\u05E2\u05E8\u05D5\u05DA \u05D9\u05D3\u05E0\u05D9\u05EA \u05DB\u05DC \u05DB\u05E8\u05D8\u05D9\u05E1 \u05E7\u05D9\u05D9\u05DD.",
+  INLINE_REVERSED_CARDS_SEPARATOR: "\u05DE\u05E4\u05E8\u05D9\u05D3 \u05DC\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D4\u05E4\u05D5\u05DB\u05D9\u05DD \u05D1\u05E9\u05D5\u05E8\u05D4 \u05D0\u05D7\u05EA",
+  MULTILINE_CARDS_SEPARATOR: "\u05DE\u05E4\u05E8\u05D9\u05D3 \u05DC\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DE\u05E8\u05D5\u05D1\u05D9-\u05E9\u05D5\u05E8\u05D5\u05EA",
+  MULTILINE_REVERSED_CARDS_SEPARATOR: "\u05DE\u05E4\u05E8\u05D9\u05D3 \u05DC\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D4\u05E4\u05D5\u05DB\u05D9\u05DD \u05DE\u05E8\u05D5\u05D1\u05D9-\u05E9\u05D5\u05E8\u05D5\u05EA",
+  MULTILINE_CARDS_END_MARKER: "\u05EA\u05D5\u05D5\u05D9\u05DD \u05D4\u05DE\u05E1\u05DE\u05E0\u05D9\u05DD \u05D0\u05EA \u05E1\u05D5\u05E3 \u05D4\u05D4\u05E9\u05DE\u05D8\u05D5\u05EA \u05D5\u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DE\u05E8\u05D5\u05D1\u05D9-\u05D4\u05E9\u05D5\u05E8\u05D5\u05EA",
+  NOTES: "\u05E4\u05EA\u05E7\u05D9\u05DD",
+  NOTE: "\u05E4\u05EA\u05E7",
+  REVIEW_PANE_ON_STARTUP: "\u05D4\u05E4\u05E2\u05DC\u05EA \u05D7\u05DC\u05D5\u05E0\u05D9\u05EA \u05D7\u05D6\u05E8\u05EA \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD \u05D1\u05E2\u05EA \u05D4\u05D4\u05E4\u05E2\u05DC\u05D4",
+  TAGS_TO_REVIEW: "\u05EA\u05D2\u05D9\u05D5\u05EA \u05DC\u05D7\u05D6\u05E8\u05D4",
+  TAGS_TO_REVIEW_DESC: "\u05D4\u05D6\u05DF \u05EA\u05D2\u05D9\u05D5\u05EA \u05DE\u05D5\u05E4\u05E8\u05D3\u05D5\u05EA \u05D1\u05E8\u05D5\u05D5\u05D7\u05D9\u05DD \u05D0\u05D5 \u05D1\u05E9\u05D5\u05E8\u05D5\u05EA \u05D7\u05D3\u05E9\u05D5\u05EA, \u05DC\u05DE\u05E9\u05DC \u200E#review #tag2 #tag3.",
+  NOTE_TAGS_TO_IGNORE: "\u05EA\u05D2\u05D9\u05D5\u05EA \u05E9\u05D9\u05E9 \u05DC\u05D4\u05EA\u05E2\u05DC\u05DD \u05DE\u05D4\u05DF",
+  NOTE_TAGS_TO_IGNORE_DESC: "\u05D4\u05D6\u05DF \u05EA\u05D2\u05D9\u05D5\u05EA \u05DE\u05D5\u05E4\u05E8\u05D3\u05D5\u05EA \u05D1\u05E8\u05D5\u05D5\u05D7\u05D9\u05DD \u05D0\u05D5 \u05D1\u05E9\u05D5\u05E8\u05D5\u05EA \u05D7\u05D3\u05E9\u05D5\u05EA. \u05E4\u05EA\u05E7\u05D9\u05DD \u05D4\u05DB\u05D5\u05DC\u05DC\u05D9\u05DD \u05D0\u05D7\u05EA \u05DE\u05EA\u05D2\u05D9\u05D5\u05EA \u05D0\u05DC\u05D5 \u05D9\u05D5\u05D7\u05E8\u05D2\u05D5 \u05DE\u05D7\u05D6\u05E8\u05EA \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD.",
+  OPEN_RANDOM_NOTE: "\u05E4\u05EA\u05D9\u05D7\u05EA \u05E4\u05EA\u05E7 \u05D0\u05E7\u05E8\u05D0\u05D9 \u05DC\u05D7\u05D6\u05E8\u05D4",
+  OPEN_RANDOM_NOTE_DESC: "\u05DB\u05D0\u05E9\u05E8 \u05D0\u05E4\u05E9\u05E8\u05D5\u05EA \u05D6\u05D5 \u05DB\u05D1\u05D5\u05D9\u05D4, \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD \u05DE\u05E1\u05D5\u05D3\u05E8\u05D9\u05DD \u05DC\u05E4\u05D9 \u05D7\u05E9\u05D9\u05D1\u05D5\u05EA (PageRank).",
+  AUTO_NEXT_NOTE: "\u05E4\u05EA\u05D9\u05D7\u05EA \u05D4\u05E4\u05EA\u05E7 \u05D4\u05D1\u05D0 \u05D0\u05D5\u05D8\u05D5\u05DE\u05D8\u05D9\u05EA \u05DC\u05D0\u05D7\u05E8 \u05D7\u05D6\u05E8\u05D4",
+  MAX_N_DAYS_REVIEW_QUEUE: "\u05DE\u05E1\u05E4\u05E8 \u05D4\u05D9\u05DE\u05D9\u05DD \u05D4\u05DE\u05E8\u05D1\u05D9 \u05DC\u05D4\u05E6\u05D2\u05D4 \u05D1\u05D7\u05DC\u05D5\u05E0\u05D9\u05EA \u05D7\u05D6\u05E8\u05EA \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD",
+  MIN_ONE_DAY: "\u05DE\u05E1\u05E4\u05E8 \u05D4\u05D9\u05DE\u05D9\u05DD \u05D7\u05D9\u05D9\u05D1 \u05DC\u05D4\u05D9\u05D5\u05EA \u05DC\u05E4\u05D7\u05D5\u05EA 1.",
+  VALID_NUMBER_WARNING: "\u05D0\u05E0\u05D0 \u05D4\u05D6\u05DF \u05DE\u05E1\u05E4\u05E8 \u05EA\u05E7\u05D9\u05DF.",
+  UI: "\u05DE\u05DE\u05E9\u05E7 \u05DE\u05E9\u05EA\u05DE\u05E9",
+  OPEN_IN_TAB: "\u05E4\u05EA\u05D9\u05D7\u05D4 \u05D1\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05D9\u05D4 \u05D7\u05D3\u05E9\u05D4",
+  OPEN_IN_TAB_DESC: "\u05DB\u05D1\u05D4 \u05D0\u05E4\u05E9\u05E8\u05D5\u05EA \u05D6\u05D5 \u05DB\u05D3\u05D9 \u05DC\u05E4\u05EA\u05D5\u05D7 \u05D0\u05EA \u05D4\u05EA\u05D5\u05E1\u05E3 \u05D1\u05D7\u05DC\u05D5\u05DF \u05E7\u05D5\u05E4\u05E5",
+  STATUS_BAR_SETTINGS: "\u05E9\u05D5\u05E8\u05EA \u05D4\u05DE\u05E6\u05D1",
+  SHOW_STATUS_BAR: "\u05D4\u05E6\u05D2\u05EA \u05E9\u05D5\u05E8\u05EA \u05D4\u05DE\u05E6\u05D1",
+  SHOW_STATUS_BAR_DESC: "\u05DB\u05D1\u05D4 \u05D0\u05E4\u05E9\u05E8\u05D5\u05EA \u05D6\u05D5 \u05DB\u05D3\u05D9 \u05DC\u05D4\u05E1\u05EA\u05D9\u05E8 \u05D0\u05EA \u05DB\u05DC \u05D4\u05D5\u05D3\u05E2\u05D5\u05EA \u05D4\u05DE\u05E6\u05D1 \u05D1\u05E9\u05D5\u05E8\u05EA \u05D4\u05DE\u05E6\u05D1 \u05E9\u05DC Obsidian",
+  SHOW_CARD_STATUS_BAR_ITEM: "\u05D4\u05E6\u05D2\u05EA \u05E4\u05E8\u05D9\u05D8 \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1 \u05D1\u05E9\u05D5\u05E8\u05EA \u05D4\u05DE\u05E6\u05D1",
+  SHOW_CARD_STATUS_BAR_ITEM_DESC: "\u05DB\u05D1\u05D4 \u05D0\u05E4\u05E9\u05E8\u05D5\u05EA \u05D6\u05D5 \u05DB\u05D3\u05D9 \u05DC\u05D4\u05E1\u05EA\u05D9\u05E8 \u05D0\u05EA \u05DE\u05E6\u05D1 \u05D7\u05D6\u05E8\u05EA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D1\u05E9\u05D5\u05E8\u05EA \u05D4\u05DE\u05E6\u05D1 \u05E9\u05DC Obsidian",
+  SHOW_NOTE_STATUS_BAR_ITEM: "\u05D4\u05E6\u05D2\u05EA \u05E4\u05E8\u05D9\u05D8 \u05D4\u05E4\u05EA\u05E7 \u05D1\u05E9\u05D5\u05E8\u05EA \u05D4\u05DE\u05E6\u05D1",
+  SHOW_NOTE_STATUS_BAR_ITEM_DESC: "\u05DB\u05D1\u05D4 \u05D0\u05E4\u05E9\u05E8\u05D5\u05EA \u05D6\u05D5 \u05DB\u05D3\u05D9 \u05DC\u05D4\u05E1\u05EA\u05D9\u05E8 \u05D0\u05EA \u05DE\u05E6\u05D1 \u05D7\u05D6\u05E8\u05EA \u05D4\u05E4\u05EA\u05E7 \u05D1\u05E9\u05D5\u05E8\u05EA \u05D4\u05DE\u05E6\u05D1 \u05E9\u05DC Obsidian",
+  SHOW_UPDATE_AVAILABLE_STATUS_BAR_ITEM: '\u05D4\u05E6\u05D2\u05EA \u05E4\u05E8\u05D9\u05D8 "\u05E2\u05D3\u05DB\u05D5\u05DF \u05D6\u05DE\u05D9\u05DF" \u05D1\u05E9\u05D5\u05E8\u05EA \u05D4\u05DE\u05E6\u05D1',
+  SHOW_UPDATE_AVAILABLE_STATUS_BAR_ITEM_DESC: '\u05DB\u05D1\u05D4 \u05D0\u05E4\u05E9\u05E8\u05D5\u05EA \u05D6\u05D5 \u05DB\u05D3\u05D9 \u05DC\u05D4\u05E1\u05EA\u05D9\u05E8 \u05D0\u05EA \u05E4\u05E8\u05D9\u05D8 "\u05E2\u05D3\u05DB\u05D5\u05DF \u05D6\u05DE\u05D9\u05DF" \u05D5\u05DC\u05D4\u05E4\u05E1\u05D9\u05E7 \u05D0\u05EA \u05E9\u05DC\u05D9\u05E4\u05EA \u05DE\u05E1\u05E4\u05E8 \u05D4\u05D2\u05E8\u05E1\u05D4 \u05D4\u05D7\u05D3\u05E9 \u05D1\u05D9\u05D5\u05EA\u05E8',
+  SHOW_RIBBON_ICON: "\u05D4\u05E6\u05D2\u05EA \u05E1\u05DE\u05DC \u05D1\u05E1\u05E8\u05D2\u05DC \u05D4\u05E6\u05D3",
+  SHOW_RIBBON_ICON_DESC: "\u05DB\u05D1\u05D4 \u05D0\u05E4\u05E9\u05E8\u05D5\u05EA \u05D6\u05D5 \u05DB\u05D3\u05D9 \u05DC\u05D4\u05E1\u05EA\u05D9\u05E8 \u05D0\u05EA \u05E1\u05DE\u05DC \u05D4\u05EA\u05D5\u05E1\u05E3 \u05DE\u05E1\u05E8\u05D2\u05DC \u05D4\u05E6\u05D3 \u05E9\u05DC Obsidian",
+  ENABLE_FILE_MENU_REVIEW_OPTIONS: "\u05D4\u05E4\u05E2\u05DC\u05EA \u05D0\u05E4\u05E9\u05E8\u05D5\u05D9\u05D5\u05EA \u05D4\u05D7\u05D6\u05E8\u05D4 \u05D1\u05EA\u05E4\u05E8\u05D9\u05D8 \u05D4\u05E7\u05D5\u05D1\u05E5 (\u05DC\u05DE\u05E9\u05DC \u05D7\u05D6\u05E8\u05D4: \u05E7\u05DC, \u05D8\u05D5\u05D1, \u05E7\u05E9\u05D4)",
+  ENABLE_FILE_MENU_REVIEW_OPTIONS_DESC: "\u05D0\u05DD \u05EA\u05E9\u05D1\u05D9\u05EA \u05D0\u05EA \u05D0\u05E4\u05E9\u05E8\u05D5\u05D9\u05D5\u05EA \u05D4\u05D7\u05D6\u05E8\u05D4 \u05D1\u05EA\u05E4\u05E8\u05D9\u05D8 \u05D4\u05E7\u05D5\u05D1\u05E5, \u05EA\u05D5\u05DB\u05DC \u05DC\u05D7\u05D6\u05D5\u05E8 \u05E2\u05DC \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD \u05D1\u05D0\u05DE\u05E6\u05E2\u05D5\u05EA \u05E4\u05E7\u05D5\u05D3\u05D5\u05EA \u05D4\u05EA\u05D5\u05E1\u05E3, \u05D5\u05D0\u05DD \u05D4\u05D2\u05D3\u05E8\u05EA \u05D0\u05D5\u05EA\u05DD, \u05E7\u05D9\u05E6\u05D5\u05E8\u05D9 \u05D4\u05DE\u05E7\u05DC\u05D3\u05EA \u05D4\u05DE\u05E9\u05D5\u05D9\u05DB\u05D9\u05DD.",
+  INITIALLY_EXPAND_SUBDECKS_IN_TREE: "\u05E2\u05E6\u05D9 \u05D4\u05D7\u05E4\u05D9\u05E1\u05D5\u05EA \u05D9\u05D5\u05E6\u05D2\u05D5 \u05D1\u05EA\u05D7\u05D9\u05DC\u05D4 \u05D1\u05DE\u05E6\u05D1 \u05DE\u05D5\u05E8\u05D7\u05D1",
+  INITIALLY_EXPAND_SUBDECKS_IN_TREE_DESC: "\u05DB\u05D1\u05D4 \u05D0\u05E4\u05E9\u05E8\u05D5\u05EA \u05D6\u05D5 \u05DB\u05D3\u05D9 \u05DC\u05DB\u05D5\u05D5\u05E5 \u05D7\u05E4\u05D9\u05E1\u05D5\u05EA \u05DE\u05E7\u05D5\u05E0\u05E0\u05D5\u05EA \u05D1\u05D0\u05D5\u05EA\u05D5 \u05DB\u05E8\u05D8\u05D9\u05E1. \u05E9\u05D9\u05DE\u05D5\u05E9\u05D9 \u05D0\u05DD \u05D9\u05E9 \u05DC\u05DA \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D4\u05E9\u05D9\u05D9\u05DB\u05D9\u05DD \u05DC\u05D7\u05E4\u05D9\u05E1\u05D5\u05EA \u05E8\u05D1\u05D5\u05EA \u05D1\u05D0\u05D5\u05EA\u05D5 \u05E7\u05D5\u05D1\u05E5.",
+  ALGORITHM: "\u05D0\u05DC\u05D2\u05D5\u05E8\u05D9\u05EA\u05DD",
+  CHECK_ALGORITHM_WIKI: '\u05DC\u05DE\u05D9\u05D3\u05E2 \u05E0\u05D5\u05E1\u05E3, \u05E2\u05D9\u05D9\u05DF \u05D1<a href="${algoUrl}">\u05E4\u05E8\u05D8\u05D9 \u05D4\u05D0\u05DC\u05D2\u05D5\u05E8\u05D9\u05EA\u05DD</a>.',
+  SM2_OSR_VARIANT: "\u05D5\u05E8\u05D9\u05D0\u05E0\u05D8 SM-2 \u05E9\u05DC OSR",
+  SWITCH_TO_FSRS_ALGORITHM: "\u05DC\u05D4\u05D7\u05DC\u05D9\u05E3 \u05D0\u05EA \u05D0\u05DC\u05D2\u05D5\u05E8\u05D9\u05EA\u05DD \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DC-FSRS?",
+  CONFIRM_FSRS_ALGORITHM_SWITCH: "\u05DE\u05E2\u05D1\u05E8 \u05DC-FSRS \u05E2\u05DC\u05D5\u05DC \u05DC\u05D2\u05E8\u05D5\u05DD \u05DC\u05D0\u05D5\u05D1\u05D3\u05DF \u05E0\u05EA\u05D5\u05E0\u05D9\u05DD \u05D1\u05DC\u05EA\u05D9 \u05E6\u05E4\u05D5\u05D9, \u05DE\u05DB\u05D9\u05D5\u05D5\u05DF \u05E9\u05D4\u05D5\u05D0 \u05E2\u05D3\u05D9\u05D9\u05DF \u05D0\u05D9\u05E0\u05D5 \u05E0\u05D1\u05D3\u05E7 \u05DE\u05E1\u05E4\u05D9\u05E7! \u05D4\u05DE\u05E2\u05D1\u05E8 \u05DE\u05E9\u05E0\u05D4 \u05D0\u05EA \u05D0\u05D5\u05E4\u05DF \u05E2\u05D9\u05E6\u05D5\u05D1 \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05E9\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DB\u05DB\u05DC \u05E9\u05D7\u05D5\u05D6\u05E8\u05D9\u05DD \u05E2\u05DC\u05D9\u05D4\u05DD. \u05DE\u05E9\u05DE\u05E2\u05D5\u05EA \u05D4\u05D3\u05D1\u05E8 \u05D4\u05D9\u05D0 \u05E9\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05E9\u05E0\u05DB\u05EA\u05D1\u05D5 \u05DE\u05D7\u05D3\u05E9 \u05D1\u05E4\u05D5\u05E8\u05DE\u05D8 FSRS \u05D9\u05D3\u05E8\u05E9\u05D5 \u05D4\u05E8\u05D1\u05D4 \u05D9\u05D5\u05EA\u05E8 \u05E4\u05E8\u05DE\u05D8\u05E8\u05D9\u05DD, \u05D5\u05DC\u05DB\u05DF \u05D4\u05E2\u05E8\u05EA \u05EA\u05D6\u05DE\u05D5\u05DF \u05D0\u05E8\u05D5\u05DB\u05D4 \u05D5\u05D7\u05D5\u05D3\u05E8\u05E0\u05D9\u05EA \u05D9\u05D5\u05EA\u05E8. \u05E0\u05E2\u05E9\u05D4 \u05DE\u05D0\u05DE\u05E5 \u05DE\u05E8\u05D1\u05D9 \u05DC\u05E9\u05DE\u05D5\u05E8 \u05E2\u05DC \u05EA\u05D0\u05D9\u05DE\u05D5\u05EA \u05DC\u05D0\u05D7\u05D5\u05E8 \u05E2\u05D1\u05D5\u05E8 \u05D4\u05E2\u05E8\u05D5\u05EA \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF, \u05DC\u05DE\u05E7\u05E8\u05D4 \u05E9\u05EA\u05E8\u05E6\u05D4 \u05DC\u05D7\u05D6\u05D5\u05E8 \u05DC-OSR. \u05DE\u05E9\u05DE\u05E2\u05D5\u05EA \u05D4\u05D3\u05D1\u05E8 \u05D4\u05D9\u05D0 \u05E9\u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05E9\u05DC\u05DA \u05D9\u05D9\u05DB\u05EA\u05D1\u05D5 \u05DE\u05D7\u05D3\u05E9 \u05DC\u05E4\u05D5\u05E8\u05DE\u05D8 OSR \u05D1\u05E8\u05D2\u05E2 \u05E9\u05EA\u05D7\u05D6\u05D5\u05E8 \u05E2\u05DC \u05DB\u05E8\u05D8\u05D9\u05E1 \u05DB\u05D0\u05E9\u05E8 OSR \u05DE\u05D5\u05E4\u05E2\u05DC.",
+  BASE_EASE: "\u05E7\u05DC\u05D5\u05BC\u05EA \u05D1\u05E1\u05D9\u05E1",
+  BASE_EASE_DESC: "\u05D4\u05DE\u05D9\u05E0\u05D9\u05DE\u05D5\u05DD \u05D4\u05D5\u05D0 130, \u05E8\u05E6\u05D5\u05D9 \u05D1\u05E1\u05D1\u05D9\u05D1\u05D5\u05EA 250.",
+  BASE_EASE_MIN_WARNING: "\u05E7\u05DC\u05D5\u05BC\u05EA \u05D4\u05D1\u05E1\u05D9\u05E1 \u05D7\u05D9\u05D9\u05D1\u05EA \u05DC\u05D4\u05D9\u05D5\u05EA \u05DC\u05E4\u05D7\u05D5\u05EA 130.",
+  LAPSE_INTERVAL_CHANGE: '\u05E9\u05D9\u05E0\u05D5\u05D9 \u05D4\u05DE\u05E8\u05D5\u05D5\u05D7 \u05DB\u05D0\u05E9\u05E8 \u05D7\u05D5\u05D6\u05E8\u05D9\u05DD \u05E2\u05DC \u05DB\u05E8\u05D8\u05D9\u05E1/\u05E4\u05EA\u05E7 \u05DB"\u05E7\u05E9\u05D4"',
+  LAPSE_INTERVAL_CHANGE_DESC: "\u05DE\u05E8\u05D5\u05D5\u05D7\u05D7\u05D3\u05E9 = \u05DE\u05E8\u05D5\u05D5\u05D7\u05D9\u05E9\u05DF * \u05E9\u05D9\u05E0\u05D5\u05D9\u05D4\u05DE\u05E8\u05D5\u05D5\u05D7 / 100.",
+  EASY_BONUS: "\u05D1\u05D5\u05E0\u05D5\u05E1 \u05E7\u05DC\u05D5\u05BC\u05EA",
+  EASY_BONUS_DESC: '\u05D1\u05D5\u05E0\u05D5\u05E1 \u05D4\u05E7\u05DC\u05D5\u05BC\u05EA \u05DE\u05D0\u05E4\u05E9\u05E8 \u05DC\u05DA \u05DC\u05E7\u05D1\u05D5\u05E2 \u05D0\u05EA \u05D4\u05D4\u05D1\u05D3\u05DC \u05D1\u05DE\u05E8\u05D5\u05D5\u05D7\u05D9\u05DD \u05D1\u05D9\u05DF \u05DE\u05E2\u05E0\u05D4 "\u05D8\u05D5\u05D1" \u05DC"\u05E7\u05DC" \u05E2\u05DC \u05DB\u05E8\u05D8\u05D9\u05E1/\u05E4\u05EA\u05E7 (\u05DE\u05D9\u05E0\u05D9\u05DE\u05D5\u05DD = 100%).',
+  EASY_BONUS_MIN_WARNING: "\u05D1\u05D5\u05E0\u05D5\u05E1 \u05D4\u05E7\u05DC\u05D5\u05BC\u05EA \u05D7\u05D9\u05D9\u05D1 \u05DC\u05D4\u05D9\u05D5\u05EA \u05DC\u05E4\u05D7\u05D5\u05EA 100.",
+  LOAD_BALANCE: "\u05D4\u05E4\u05E2\u05DC\u05EA \u05DE\u05D0\u05D6\u05DF \u05D4\u05E2\u05D5\u05DE\u05E1\u05D9\u05DD",
+  LOAD_BALANCE_DESC: `\u05DE\u05DB\u05D5\u05D5\u05E0\u05DF \u05DE\u05E2\u05D8 \u05D0\u05EA \u05D4\u05DE\u05E8\u05D5\u05D5\u05D7 \u05DB\u05DA \u05E9\u05DE\u05E1\u05E4\u05E8 \u05D4\u05D7\u05D6\u05E8\u05D5\u05EA \u05D1\u05D9\u05D5\u05DD \u05D9\u05D4\u05D9\u05D4 \u05E2\u05E7\u05D1\u05D9 \u05D9\u05D5\u05EA\u05E8.
+        \u05D6\u05D4 \u05DB\u05DE\u05D5 \u05D4-fuzz \u05E9\u05DC Anki, \u05D0\u05DA \u05D1\u05DE\u05E7\u05D5\u05DD \u05DC\u05D4\u05D9\u05D5\u05EA \u05D0\u05E7\u05E8\u05D0\u05D9, \u05D4\u05D5\u05D0 \u05D1\u05D5\u05D7\u05E8 \u05D0\u05EA \u05D4\u05D9\u05D5\u05DD \u05E2\u05DD \u05DE\u05E1\u05E4\u05E8 \u05D4\u05D7\u05D6\u05E8\u05D5\u05EA \u05D4\u05E0\u05DE\u05D5\u05DA \u05D1\u05D9\u05D5\u05EA\u05E8.
+        \u05D4\u05D5\u05D0 \u05DB\u05D1\u05D5\u05D9 \u05E2\u05D1\u05D5\u05E8 \u05DE\u05E8\u05D5\u05D5\u05D7\u05D9\u05DD \u05E7\u05E6\u05E8\u05D9\u05DD.`,
+  MAX_INTERVAL: "\u05DE\u05E8\u05D5\u05D5\u05D7 \u05DE\u05E8\u05D1\u05D9 \u05D1\u05D9\u05DE\u05D9\u05DD",
+  MAX_INTERVAL_DESC: "\u05DE\u05D0\u05E4\u05E9\u05E8 \u05DC\u05DA \u05DC\u05E7\u05D1\u05D5\u05E2 \u05D2\u05D1\u05D5\u05DC \u05E2\u05DC\u05D9\u05D5\u05DF \u05DC\u05DE\u05E8\u05D5\u05D5\u05D7 (\u05D1\u05E8\u05D9\u05E8\u05EA \u05DE\u05D7\u05D3\u05DC = 100 \u05E9\u05E0\u05D9\u05DD).",
+  MAX_INTERVAL_MIN_WARNING: "\u05D4\u05DE\u05E8\u05D5\u05D5\u05D7 \u05D4\u05DE\u05E8\u05D1\u05D9 \u05D7\u05D9\u05D9\u05D1 \u05DC\u05D4\u05D9\u05D5\u05EA \u05DC\u05E4\u05D7\u05D5\u05EA \u05D9\u05D5\u05DD \u05D0\u05D7\u05D3.",
+  MAX_LINK_CONTRIB: "\u05EA\u05E8\u05D5\u05DE\u05EA \u05E7\u05D9\u05E9\u05D5\u05E8\u05D9\u05DD \u05DE\u05E8\u05D1\u05D9\u05EA",
+  MAX_LINK_CONTRIB_DESC: "\u05D4\u05EA\u05E8\u05D5\u05DE\u05D4 \u05D4\u05DE\u05E8\u05D1\u05D9\u05EA \u05E9\u05DC \u05D4\u05E7\u05DC\u05D5\u05BC\u05EA \u05D4\u05DE\u05E9\u05D5\u05E7\u05DC\u05DC\u05EA \u05E9\u05DC \u05E4\u05EA\u05E7\u05D9\u05DD \u05DE\u05E7\u05D5\u05E9\u05E8\u05D9\u05DD \u05DC\u05E7\u05DC\u05D5\u05BC\u05EA \u05D4\u05D4\u05EA\u05D7\u05DC\u05EA\u05D9\u05EA.",
+  LOGGING: "\u05E8\u05D9\u05E9\u05D5\u05DD \u05D1\u05D9\u05D5\u05DE\u05DF",
+  DISPLAY_SCHEDULING_DEBUG_INFO: "\u05D4\u05E6\u05D2\u05EA \u05DE\u05D9\u05D3\u05E2 \u05E0\u05D9\u05E4\u05D5\u05D9 \u05D4\u05D1\u05D0\u05D2\u05D9\u05DD \u05E9\u05DC \u05D4\u05DE\u05EA\u05D6\u05DE\u05DF \u05D1\u05DE\u05E1\u05D5\u05E3 \u05D4\u05DE\u05E4\u05EA\u05D7\u05D9\u05DD",
+  DISPLAY_PARSER_DEBUG_INFO: "\u05D4\u05E6\u05D2\u05EA \u05DE\u05D9\u05D3\u05E2 \u05E0\u05D9\u05E4\u05D5\u05D9 \u05D4\u05D1\u05D0\u05D2\u05D9\u05DD \u05E9\u05DC \u05D4\u05DE\u05E0\u05EA\u05D7 \u05D1\u05DE\u05E1\u05D5\u05E3 \u05D4\u05DE\u05E4\u05EA\u05D7\u05D9\u05DD",
+  SCHEDULING: "\u05EA\u05D6\u05DE\u05D5\u05DF",
+  EXPERIMENTAL: "\u05E0\u05D9\u05E1\u05D9\u05D5\u05E0\u05D9",
+  HELP: "\u05E2\u05D6\u05E8\u05D4",
+  STORE_IN_NOTES: "\u05D1\u05EA\u05D5\u05DA \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD",
+  DELETE_SCHEDULING_DATA_ALL: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05EA\u05D6\u05DE\u05D5\u05DF",
+  DELETE_SCHEDULING_DATA_ALL_DESC: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DE\u05DB\u05DC \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD \u05D5\u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD.",
+  DELETE: "\u05DE\u05D7\u05D9\u05E7\u05D4",
+  CONFIRM_SCHEDULING_DATA_ALL_DELETION: "\u05D4\u05D0\u05DD \u05D0\u05EA\u05D4 \u05D1\u05D8\u05D5\u05D7 \u05E9\u05D1\u05E8\u05E6\u05D5\u05E0\u05DA \u05DC\u05DE\u05D7\u05D5\u05E7 \u05D0\u05EA \u05DB\u05DC \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DE\u05D4\u05E4\u05EA\u05E7\u05D9\u05DD \u05D5\u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05E9\u05DC\u05DA? \u05DC\u05D0 \u05E0\u05D9\u05EA\u05DF \u05DC\u05D1\u05D8\u05DC \u05E4\u05E2\u05D5\u05DC\u05D4 \u05D6\u05D5.",
+  CONFIRM: "\u05D0\u05D9\u05E9\u05D5\u05E8",
+  SCHEDULING_DATA_ALL_DELETION_IN_PROGRESS: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05D1\u05E2\u05D9\u05E6\u05D5\u05DE\u05D4...",
+  SCHEDULING_DATA_HAS_BEEN_DELETED: "\u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05E0\u05DE\u05D7\u05E7\u05D5 \u05DE\u05DB\u05DC \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD \u05D5\u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD.",
+  USE_CUSTOM_HOTKEYS: "\u05E9\u05D9\u05DE\u05D5\u05E9 \u05D1\u05E7\u05D9\u05E6\u05D5\u05E8\u05D9 \u05DE\u05E7\u05DC\u05D3\u05EA \u05DE\u05D5\u05EA\u05D0\u05DE\u05D9\u05DD \u05D0\u05D9\u05E9\u05D9\u05EA",
+  USE_CUSTOM_HOTKEYS_DESC: "\u05D4\u05E4\u05E2\u05DC\u05EA \u05E7\u05D9\u05E6\u05D5\u05E8\u05D9 \u05DE\u05E7\u05DC\u05D3\u05EA \u05DE\u05D5\u05EA\u05D0\u05DE\u05D9\u05DD \u05D0\u05D9\u05E9\u05D9\u05EA \u05DC\u05E4\u05E7\u05D5\u05D3\u05D5\u05EA \u05D7\u05D6\u05E8\u05EA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD. \u05E7\u05D9\u05E6\u05D5\u05E8\u05D9 \u05D1\u05E8\u05D9\u05E8\u05EA \u05D4\u05DE\u05D7\u05D3\u05DC \u05DC\u05D0 \u05D9\u05D4\u05D9\u05D5 \u05E4\u05E2\u05D9\u05DC\u05D9\u05DD \u05DC\u05D0\u05D7\u05E8 \u05D4\u05E4\u05E2\u05DC\u05EA \u05D0\u05E4\u05E9\u05E8\u05D5\u05EA \u05D6\u05D5. \u05E0\u05D9\u05EA\u05DF \u05DC\u05D4\u05E9\u05EA\u05DE\u05E9 \u05D1\u05E7\u05D9\u05E6\u05D5\u05E8\u05D9\u05DD \u05D4\u05DE\u05D5\u05EA\u05D0\u05DE\u05D9\u05DD \u05E8\u05E7 \u05D1\u05E2\u05EA \u05E9\u05D9\u05DE\u05D5\u05E9 \u05D1\u05D0\u05E4\u05E9\u05E8\u05D5\u05EA '\u05E4\u05EA\u05D9\u05D7\u05D4 \u05D1\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05D9\u05D4 \u05D7\u05D3\u05E9\u05D4'.",
+  // sidebar.ts
+  NOTES_REVIEW_QUEUE: "\u05EA\u05D5\u05E8 \u05D7\u05D6\u05E8\u05EA \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD",
+  CLOSE: "\u05E1\u05D2\u05D9\u05E8\u05D4",
+  NEW: "\u05D7\u05D3\u05E9",
+  YESTERDAY: "\u05D0\u05EA\u05DE\u05D5\u05DC",
+  TODAY: "\u05D4\u05D9\u05D5\u05DD",
+  TOMORROW: "\u05DE\u05D7\u05E8",
+  // stats-modal.tsx
+  STATS_TITLE: "\u05E1\u05D8\u05D8\u05D9\u05E1\u05D8\u05D9\u05E7\u05D5\u05EA",
+  MONTH: "\u05D7\u05D5\u05D3\u05E9",
+  QUARTER: "\u05E8\u05D1\u05E2\u05D5\u05DF",
+  YEAR: "\u05E9\u05E0\u05D4",
+  LIFETIME: "\u05DB\u05DC \u05D4\u05D6\u05DE\u05DF",
+  FORECAST: "\u05EA\u05D7\u05D6\u05D9\u05EA",
+  FORECAST_DESC: "\u05DE\u05E1\u05E4\u05E8 \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05E9\u05D9\u05D4\u05D9\u05D5 \u05DC\u05D7\u05D6\u05E8\u05D4 \u05D1\u05E2\u05EA\u05D9\u05D3",
+  SCHEDULED: "\u05DE\u05EA\u05D5\u05D6\u05DE\u05DF",
+  DAYS: "\u05D9\u05DE\u05D9\u05DD",
+  NUMBER_OF_CARDS: "\u05DE\u05E1\u05E4\u05E8 \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD",
+  REVIEWS_PER_DAY: "\u05DE\u05DE\u05D5\u05E6\u05E2: ${avg} \u05D7\u05D6\u05E8\u05D5\u05EA \u05DC\u05D9\u05D5\u05DD",
+  INTERVALS: "\u05DE\u05E8\u05D5\u05D5\u05D7\u05D9\u05DD",
+  INTERVALS_DESC: "\u05D4\u05E9\u05D4\u05D9\u05D5\u05EA \u05E2\u05D3 \u05E9\u05D4\u05D7\u05D6\u05E8\u05D5\u05EA \u05DE\u05D5\u05E6\u05D2\u05D5\u05EA \u05E9\u05D5\u05D1",
+  COUNT: "\u05DB\u05DE\u05D5\u05EA",
+  INTERVALS_SUMMARY: "\u05DE\u05E8\u05D5\u05D5\u05D7 \u05DE\u05DE\u05D5\u05E6\u05E2: ${avg}, \u05DE\u05E8\u05D5\u05D5\u05D7 \u05D0\u05E8\u05D5\u05DA \u05D1\u05D9\u05D5\u05EA\u05E8: ${longest}",
+  EASES: "\u05E8\u05DE\u05D5\u05EA \u05E7\u05DC\u05D5\u05BC\u05EA",
+  EASES_SUMMARY: "\u05E7\u05DC\u05D5\u05BC\u05EA \u05DE\u05DE\u05D5\u05E6\u05E2\u05EA: ${avgEase}",
+  EASE: "\u05E7\u05DC\u05D5\u05BC\u05EA",
+  CARD_TYPES: "\u05E1\u05D5\u05D2\u05D9 \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD",
+  CARD_TYPES_DESC: "\u05DB\u05D5\u05DC\u05DC \u05D2\u05DD \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05E7\u05D1\u05D5\u05E8\u05D9\u05DD, \u05D0\u05DD \u05D9\u05E9\u05E0\u05DD",
+  CARD_TYPE_NEW: "\u05D7\u05D3\u05E9",
+  CARD_TYPE_YOUNG: "\u05E6\u05E2\u05D9\u05E8",
+  CARD_TYPE_MATURE: "\u05D1\u05E9\u05DC",
+  CARD_TYPES_SUMMARY: "\u05E1\u05DA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD: ${totalCardsCount}",
+  SEARCH: "\u05D7\u05D9\u05E4\u05D5\u05E9",
+  PREVIOUS: "\u05D4\u05E7\u05D5\u05D3\u05DD",
+  NEXT: "\u05D4\u05D1\u05D0",
+  // settings.ts
+  SETTINGS_TAB_HEADING: "\u05D4\u05D2\u05D3\u05E8\u05D5\u05EA",
+  MAIN_SETTINGS_PAGE: "\u05D4\u05D2\u05D3\u05E8\u05D5\u05EA \u05E8\u05D0\u05E9\u05D9\u05D5\u05EA",
+  // NoteReviewQueue.ts
+  NOTE_REVIEW_QUEUE_HINT: "\u05DC\u05D7\u05E5 \u05E2\u05DC \u05E4\u05EA\u05E7 \u05DB\u05DC\u05E9\u05D4\u05D5 \u05DB\u05D3\u05D9 \u05DC\u05E4\u05EA\u05D5\u05D7 \u05D0\u05D5\u05EA\u05D5 \u05DC\u05D7\u05D6\u05E8\u05D4. \u05DB\u05D3\u05D9 \u05DC\u05D3\u05E8\u05D2 \u05D7\u05D6\u05E8\u05D4 \u05DC\u05D7\u05E5 \u05E2\u05DC \u05E9\u05DC\u05D5\u05E9 \u05D4\u05E0\u05E7\u05D5\u05D3\u05D5\u05EA \u05E9\u05DC\u05D9\u05D3 \u05D4\u05E4\u05EA\u05E7.",
+  NOTE_REVIEW_QUEUE_EMPTY_HINT: "\u05D0\u05D9\u05DF \u05E4\u05EA\u05E7\u05D9\u05DD \u05DC\u05D7\u05D6\u05E8\u05D4. \u05DB\u05D3\u05D9 \u05DC\u05D4\u05D5\u05E1\u05D9\u05E3 \u05E4\u05EA\u05E7\u05D9\u05DD, \u05D4\u05D5\u05E1\u05E3 \u05D0\u05EA \u05D4\u05EA\u05D2\u05D9\u05EA 'review' \u05DC\u05D0\u05D7\u05D3 \u05DE\u05D4\u05E4\u05EA\u05E7\u05D9\u05DD \u05E9\u05DC\u05DA.",
+  // StatusBarManager.ts
+  OPEN_DECK_FOR_REVIEW: "\u05E4\u05EA\u05D9\u05D7\u05EA \u05D7\u05E4\u05D9\u05E1\u05D4 \u05DC\u05D7\u05D6\u05E8\u05D4",
+  UPDATE_AVAILABLE: "\u05E2\u05D3\u05DB\u05D5\u05DF \u05D6\u05DE\u05D9\u05DF",
+  // Statistics
+  PERIOD_TITLE: "\u05EA\u05E7\u05D5\u05E4\u05D4",
+  PERIOD_DESC: "\u05E4\u05E8\u05E7 \u05D4\u05D6\u05DE\u05DF \u05E9\u05D9\u05D5\u05E6\u05D2 \u05D1\u05EA\u05E8\u05E9\u05D9\u05DE\u05D9\u05DD",
+  // Card controls reset button
+  DELETE_SCHEDULING_DATA_OF_CURRENT_CARD: "\u05DC\u05DE\u05D7\u05D5\u05E7 \u05D0\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05E9\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1?",
+  CONFIRM_SCHEDULING_DATA_DELETION_OF_CURRENT_CARD: "\u05D4\u05D0\u05DD \u05D0\u05EA\u05D4 \u05D1\u05D8\u05D5\u05D7 \u05E9\u05D1\u05E8\u05E6\u05D5\u05E0\u05DA \u05DC\u05DE\u05D7\u05D5\u05E7 \u05D0\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DE\u05D4\u05DB\u05E8\u05D8\u05D9\u05E1 \u05D4\u05E0\u05D5\u05DB\u05D7\u05D9 \u05E9\u05DC\u05DA? \u05DC\u05D0 \u05E0\u05D9\u05EA\u05DF \u05DC\u05D1\u05D8\u05DC \u05E4\u05E2\u05D5\u05DC\u05D4 \u05D6\u05D5.",
+  SCHEDULING_DATA_DELETION_IN_PROGRESS_OF_CURRENT_CARD: "\u05DE\u05D5\u05D7\u05E7 \u05D0\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05E9\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1...",
+  // Settings > Scheduling
+  START_OF_DAY: "\u05EA\u05D7\u05D9\u05DC\u05EA \u05D4\u05D9\u05D5\u05DD",
+  START_OF_DAY_DESC: "\u05D4\u05E9\u05E2\u05D4 \u05E9\u05D1\u05D4 \u05D4\u05D9\u05D5\u05DD \u05DE\u05EA\u05D7\u05D9\u05DC (\u05E4\u05D5\u05E8\u05DE\u05D8: HH:MM:SS, \u05D1\u05E8\u05D9\u05E8\u05EA \u05DE\u05D7\u05D3\u05DC: 00:00:00)",
+  INVALID_START_OF_DAY_WARNING: "\u05E4\u05D5\u05E8\u05DE\u05D8 \u05DC\u05D0 \u05EA\u05E7\u05D9\u05DF \u05DC\u05EA\u05D7\u05D9\u05DC\u05EA \u05D4\u05D9\u05D5\u05DD",
+  // Settings > Scheduling > Delete
+  DELETE_SCHEDULING_DATA_IN_NOTES: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05D1\u05E4\u05EA\u05E7\u05D9\u05DD",
+  DELETE_SCHEDULING_DATA_IN_NOTES_DESC: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DE\u05DB\u05DC \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD.",
+  DELETE_SCHEDULING_DATA_IN_CARDS: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05D1\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD",
+  DELETE_SCHEDULING_DATA_IN_CARDS_DESC: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DE\u05DB\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD.",
+  CONFIRM_SCHEDULING_DATA_IN_NOTES_DELETION: "\u05D4\u05D0\u05DD \u05D0\u05EA\u05D4 \u05D1\u05D8\u05D5\u05D7 \u05E9\u05D1\u05E8\u05E6\u05D5\u05E0\u05DA \u05DC\u05DE\u05D7\u05D5\u05E7 \u05D0\u05EA \u05DB\u05DC \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DE\u05D4\u05E4\u05EA\u05E7\u05D9\u05DD \u05E9\u05DC\u05DA? \u05DC\u05D0 \u05E0\u05D9\u05EA\u05DF \u05DC\u05D1\u05D8\u05DC \u05E4\u05E2\u05D5\u05DC\u05D4 \u05D6\u05D5.",
+  CONFIRM_SCHEDULING_DATA_IN_CARDS_DELETION: "\u05D4\u05D0\u05DD \u05D0\u05EA\u05D4 \u05D1\u05D8\u05D5\u05D7 \u05E9\u05D1\u05E8\u05E6\u05D5\u05E0\u05DA \u05DC\u05DE\u05D7\u05D5\u05E7 \u05D0\u05EA \u05DB\u05DC \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DE\u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05E9\u05DC\u05DA? \u05DC\u05D0 \u05E0\u05D9\u05EA\u05DF \u05DC\u05D1\u05D8\u05DC \u05E4\u05E2\u05D5\u05DC\u05D4 \u05D6\u05D5.",
+  SCHEDULING_DATA_IN_NOTES_DELETION_IN_PROGRESS: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05D1\u05E2\u05D9\u05E6\u05D5\u05DE\u05D4...",
+  SCHEDULING_DATA_IN_CARDS_DELETION_IN_PROGRESS: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05D1\u05E2\u05D9\u05E6\u05D5\u05DE\u05D4...",
+  // Settings > main-page
+  INFO: "\u05DE\u05D9\u05D3\u05E2",
+  // Card responses
+  AGAIN: "\u05E9\u05D5\u05D1",
+  // Settings > info
+  CHECK_ROADMAP: '\u05E2\u05D9\u05D9\u05DF \u05D1<a href="${roadMapUrl}">\u05DE\u05E4\u05EA \u05D4\u05D3\u05E8\u05DB\u05D9\u05DD</a> \u05DC\u05EA\u05DB\u05D5\u05E0\u05D5\u05EA \u05E2\u05EA\u05D9\u05D3\u05D9\u05D5\u05EA.',
+  CHECK_DEV_NEWS: '\u05E2\u05D9\u05D9\u05DF \u05D1<a href="${devNewsUrl}">\u05D7\u05D3\u05E9\u05D5\u05EA \u05D4\u05E4\u05D9\u05EA\u05D5\u05D7</a> \u05DC\u05E2\u05D3\u05DB\u05D5\u05E0\u05D9 \u05D4\u05E4\u05D9\u05EA\u05D5\u05D7 \u05D4\u05D0\u05D7\u05E8\u05D5\u05E0\u05D9\u05DD.',
+  OPEN_MENU: "\u05E4\u05EA\u05D9\u05D7\u05EA \u05EA\u05E4\u05E8\u05D9\u05D8",
+  DELETE_NOTE_SCHEDULING_DATA_IN_NOTE: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05EA\u05D6\u05DE\u05D5\u05DF \u05D4\u05E4\u05EA\u05E7 \u05D1\u05EA\u05D5\u05DA \u05D4\u05E4\u05EA\u05E7",
+  CONFIRM_NOTE_SCHEDULING_DATA_IN_NOTE_DELETION: "\u05D4\u05D0\u05DD \u05D0\u05EA\u05D4 \u05D1\u05D8\u05D5\u05D7 \u05E9\u05D1\u05E8\u05E6\u05D5\u05E0\u05DA \u05DC\u05DE\u05D7\u05D5\u05E7 \u05D0\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05EA\u05D6\u05DE\u05D5\u05DF \u05D4\u05E4\u05EA\u05E7 \u05D1\u05E4\u05EA\u05E7 \u05D6\u05D4?",
+  NOTE_SCHEDULING_DATA_IN_NOTE_DELETION_IN_PROGRESS: "\u05DE\u05D5\u05D7\u05E7 \u05D0\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05EA\u05D6\u05DE\u05D5\u05DF \u05D4\u05E4\u05EA\u05E7 \u05D1\u05E4\u05EA\u05E7...",
+  DELETE_SCHEDULING_DATA_OF_CARDS_IN_NOTE: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05E9\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D1\u05E4\u05EA\u05E7",
+  CONFIRM_SCHEDULING_DATA_OF_CARDS_IN_NOTE_DELETION: "\u05D4\u05D0\u05DD \u05D0\u05EA\u05D4 \u05D1\u05D8\u05D5\u05D7 \u05E9\u05D1\u05E8\u05E6\u05D5\u05E0\u05DA \u05DC\u05DE\u05D7\u05D5\u05E7 \u05D0\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05E9\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D1\u05E4\u05EA\u05E7?",
+  SCHEDULING_DATA_OF_CARDS_IN_NOTE_DELETION_IN_PROGRESS: "\u05DE\u05D5\u05D7\u05E7 \u05D0\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05E9\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D1\u05E4\u05EA\u05E7...",
+  DELETE_TAGS_WHEN_DELETING_SCHEDULING_DATA: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05EA\u05D2\u05D9\u05D5\u05EA \u05D1\u05E2\u05EA \u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05EA\u05D6\u05DE\u05D5\u05DF",
+  DELETE_TAGS_WHEN_DELETING_SCHEDULING_DATA_DESC: "\u05DE\u05D7\u05D9\u05E7\u05EA \u05EA\u05D2\u05D9\u05D5\u05EA \u05D1\u05E2\u05EA \u05DE\u05D7\u05D9\u05E7\u05EA \u05E0\u05EA\u05D5\u05E0\u05D9 \u05EA\u05D6\u05DE\u05D5\u05DF",
+  ENABLE_FILE_MENU_DELETE_BUTTON: "\u05D4\u05E4\u05E2\u05DC\u05EA \u05DC\u05D7\u05E6\u05DF \u05D4\u05DE\u05D7\u05D9\u05E7\u05D4 \u05D1\u05EA\u05E4\u05E8\u05D9\u05D8 \u05D4\u05E7\u05D5\u05D1\u05E5",
+  ENABLE_FILE_MENU_DELETE_BUTTON_DESC: "\u05DE\u05E4\u05E2\u05D9\u05DC \u05D0\u05EA \u05DC\u05D7\u05E6\u05DF \u05D4\u05DE\u05D7\u05D9\u05E7\u05D4 \u05D1\u05EA\u05E4\u05E8\u05D9\u05D8 \u05D4\u05E7\u05D5\u05D1\u05E5 \u05E2\u05D1\u05D5\u05E8 \u05E0\u05EA\u05D5\u05E0\u05D9 \u05EA\u05D6\u05DE\u05D5\u05DF",
+  DATA_PAGE_NAME: "\u05E0\u05EA\u05D5\u05E0\u05D9\u05DD",
+  GROUP_RESET_SETTINGS: "\u05D0\u05D9\u05E4\u05D5\u05E1 \u05D4\u05D2\u05D3\u05E8\u05D5\u05EA",
+  GROUP_RESET_SETTINGS_DESC: "\u05D0\u05D9\u05E4\u05D5\u05E1 \u05DB\u05DC \u05D4\u05D4\u05D2\u05D3\u05E8\u05D5\u05EA \u05DC\u05E2\u05E8\u05DB\u05D9 \u05D1\u05E8\u05D9\u05E8\u05EA \u05D4\u05DE\u05D7\u05D3\u05DC \u05E9\u05DC\u05D4\u05DF",
+  RESET_SETTINGS: "\u05D0\u05D9\u05E4\u05D5\u05E1 \u05D4\u05D2\u05D3\u05E8\u05D5\u05EA",
+  CONFIRM_RESET_SETTINGS: "\u05D4\u05D0\u05DD \u05D0\u05EA\u05D4 \u05D1\u05D8\u05D5\u05D7 \u05E9\u05D1\u05E8\u05E6\u05D5\u05E0\u05DA \u05DC\u05D0\u05E4\u05E1 \u05D0\u05EA \u05DB\u05DC \u05D4\u05D4\u05D2\u05D3\u05E8\u05D5\u05EA \u05DC\u05E2\u05E8\u05DB\u05D9 \u05D1\u05E8\u05D9\u05E8\u05EA \u05D4\u05DE\u05D7\u05D3\u05DC \u05E9\u05DC\u05D4\u05DF?",
+  RESET_SETTINGS_CONFIRMATION: "\u05DE\u05D0\u05E4\u05E1 \u05D0\u05EA \u05DB\u05DC \u05D4\u05D4\u05D2\u05D3\u05E8\u05D5\u05EA \u05DC\u05E2\u05E8\u05DB\u05D9 \u05D1\u05E8\u05D9\u05E8\u05EA \u05D4\u05DE\u05D7\u05D3\u05DC \u05E9\u05DC\u05D4\u05DF...",
+  DATE_FORMAT_FOR_NOTE_REVIEW_QUEUE: "\u05E4\u05D5\u05E8\u05DE\u05D8 \u05D4\u05EA\u05D0\u05E8\u05D9\u05DA \u05D1\u05EA\u05D5\u05E8 \u05D7\u05D6\u05E8\u05EA \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD",
+  DATE_FORMAT_FOR_NOTE_REVIEW_QUEUE_DESC: '\u05E4\u05D5\u05E8\u05DE\u05D8 \u05D4\u05EA\u05D0\u05E8\u05D9\u05DA \u05D1\u05EA\u05D5\u05E8 \u05D7\u05D6\u05E8\u05EA \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD (\u05E8\u05D0\u05D4 <a href="${docsUrl}">moment.js</a> \u05DC\u05E4\u05E8\u05D8\u05D9\u05DD). \u05DE\u05EA\u05E2\u05D3\u05DB\u05DF \u05E8\u05E7 \u05DB\u05D0\u05E9\u05E8 \u05EA\u05D5\u05E8 \u05D7\u05D6\u05E8\u05EA \u05D4\u05E4\u05EA\u05E7\u05D9\u05DD \u05E0\u05E4\u05EA\u05D7 \u05DE\u05D7\u05D3\u05E9.',
+  MIGRATE_TO_FOLDER: "\u05D4\u05E2\u05D1\u05E8\u05D4 \u05DC\u05EA\u05D9\u05E7\u05D9\u05D9\u05D4",
+  CONFIRM_MIGRATE_TO_FOLDER: "\u05D4\u05D0\u05DD \u05D0\u05EA\u05D4 \u05D1\u05D8\u05D5\u05D7 \u05E9\u05D1\u05E8\u05E6\u05D5\u05E0\u05DA \u05DC\u05E2\u05D1\u05D5\u05E8 \u05DC\u05D0\u05D7\u05E1\u05D5\u05DF \u05D1\u05EA\u05D9\u05E7\u05D9\u05D9\u05D4?",
+  MIGRATING_TO_FOLDER: "\u05DE\u05E2\u05D1\u05D9\u05E8 \u05DC\u05D0\u05D7\u05E1\u05D5\u05DF \u05D1\u05EA\u05D9\u05E7\u05D9\u05D9\u05D4...",
+  USE_CALLOUTS_FOR_SCHEDULING_COMMENTS: "\u05E9\u05D9\u05DE\u05D5\u05E9 \u05D1-callouts \u05E2\u05D1\u05D5\u05E8 \u05D4\u05E2\u05E8\u05D5\u05EA \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF",
+  USE_CALLOUTS_FOR_SCHEDULING_COMMENTS_DESC: "\u05D4\u05E9\u05EA\u05DE\u05E9 \u05DB\u05D1\u05E8\u05D9\u05E8\u05EA \u05DE\u05D7\u05D3\u05DC \u05D1-callout \u05E9\u05DC \u05DE\u05D8\u05D0-\u05E0\u05EA\u05D5\u05E0\u05D9 sr \u05E2\u05D1\u05D5\u05E8 \u05D4\u05E2\u05E8\u05D5\u05EA \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05D1\u05DE\u05E7\u05D5\u05DD \u05D1\u05D4\u05E2\u05E8\u05D5\u05EA \u05E8\u05D2\u05D9\u05DC\u05D5\u05EA. \u05E4\u05E2\u05D5\u05DC\u05D4 \u05D6\u05D5 \u05EA\u05E1\u05EA\u05D9\u05E8 \u05D0\u05EA \u05D4\u05E2\u05E8\u05D5\u05EA \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05D1\u05EA\u05D5\u05DA callout \u05E9\u05E0\u05E8\u05D0\u05D4 \u05DB\u05DE\u05D5 \u05E9\u05D5\u05E8\u05D4 \u05E8\u05D9\u05E7\u05D4 \u05D1\u05E2\u05D5\u05E8\u05DA.",
+  MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT_BUTTON: "\u05D4\u05E2\u05D1\u05E8\u05D4",
+  MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT_DESC: "\u05D4\u05D4\u05E2\u05D1\u05E8\u05D4 \u05EA\u05DB\u05E0\u05D9\u05E1 \u05D0\u05EA \u05D4\u05E2\u05E8\u05D5\u05EA \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DC\u05EA\u05D5\u05DA callout \u05E9\u05DC \u05DE\u05D8\u05D0-\u05E0\u05EA\u05D5\u05E0\u05D9 sr. callout \u05D6\u05D4 \u05E0\u05D5\u05E2\u05D3 \u05DC\u05D4\u05E1\u05EA\u05D9\u05E8 \u05D0\u05EA \u05D4\u05E2\u05E8\u05D5\u05EA \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF.",
+  CONFIRM_MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT: "\u05D4\u05D4\u05E2\u05D1\u05E8\u05D4 \u05EA\u05E9\u05E0\u05D4 \u05D0\u05EA \u05DB\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05E9\u05DC\u05DA. \u05D0\u05E0\u05D0 \u05D2\u05D1\u05D4 \u05D0\u05D5\u05EA\u05DD \u05EA\u05D7\u05D9\u05DC\u05D4 \u05DC\u05DE\u05E7\u05E8\u05D4 \u05E9\u05EA\u05E8\u05E6\u05D4 \u05DC\u05D1\u05D8\u05DC \u05D0\u05EA \u05D4\u05D4\u05E2\u05D1\u05E8\u05D4 \u05DE\u05D0\u05D5\u05D7\u05E8 \u05D9\u05D5\u05EA\u05E8 \u05D0\u05D5 \u05DC\u05DE\u05E7\u05E8\u05D4 \u05E9\u05D4\u05D9\u05D0 \u05EA\u05E9\u05D1\u05D5\u05E8 \u05D0\u05EA \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05E9\u05DC\u05DA \u05E2\u05E7\u05D1 \u05D1\u05D0\u05D2. \u05D4\u05D0\u05DD \u05D0\u05EA\u05D4 \u05D1\u05D8\u05D5\u05D7 \u05E9\u05D1\u05E8\u05E6\u05D5\u05E0\u05DA \u05DC\u05D4\u05E2\u05D1\u05D9\u05E8 \u05D0\u05EA \u05D4\u05E2\u05E8\u05D5\u05EA \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DC-callouts \u05E9\u05DC \u05DE\u05D8\u05D0-\u05E0\u05EA\u05D5\u05E0\u05D9 sr?",
+  MIGRATING_SCHEDULING_COMMENTS_TO_CALLOUT: "\u05DE\u05E2\u05D1\u05D9\u05E8 \u05D0\u05EA \u05D4\u05E2\u05E8\u05D5\u05EA \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DC-callouts \u05E9\u05DC \u05DE\u05D8\u05D0-\u05E0\u05EA\u05D5\u05E0\u05D9 sr...",
+  MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT: "\u05D4\u05E2\u05D1\u05E8\u05EA \u05D4\u05E2\u05E8\u05D5\u05EA \u05D4\u05EA\u05D6\u05DE\u05D5\u05DF \u05DC-callout \u05E9\u05DC \u05DE\u05D8\u05D0-\u05E0\u05EA\u05D5\u05E0\u05D9 sr",
+  DEFAULT_LOCALE_NAME: "- \u05D1\u05E8\u05D9\u05E8\u05EA \u05D4\u05DE\u05D7\u05D3\u05DC \u05E9\u05DC Obsidian -",
+  LANGUAGE_SETTINGS: "\u05D4\u05D2\u05D3\u05E8\u05D5\u05EA \u05E9\u05E4\u05D4",
+  LANGUAGE_SETTINGS_DESC: "\u05D1\u05D7\u05E8 \u05D0\u05EA \u05D4\u05E9\u05E4\u05D4 \u05E9\u05D1\u05D4 \u05EA\u05E8\u05E6\u05D4 \u05DC\u05D4\u05E9\u05EA\u05DE\u05E9 \u05D1\u05DE\u05DE\u05E9\u05E7 \u05D4\u05EA\u05D5\u05E1\u05E3. \u05E9\u05D9\u05E0\u05D5\u05D9 \u05D6\u05D4 \u05D9\u05D9\u05DB\u05E0\u05E1 \u05DC\u05EA\u05D5\u05E7\u05E3 \u05DE\u05DC\u05D0 \u05E8\u05E7 \u05DC\u05D0\u05D7\u05E8 \u05D4\u05E4\u05E2\u05DC\u05D4 \u05DE\u05D7\u05D3\u05E9 \u05E9\u05DC Obsidian.",
+  DEBUG_LOG: "\u05D9\u05D5\u05DE\u05DF \u05E0\u05D9\u05E4\u05D5\u05D9 \u05D1\u05D0\u05D2\u05D9\u05DD",
+  COPY: "\u05D4\u05E2\u05EA\u05E7\u05D4",
+  NO_DECKS_TO_REVIEW: "\u05D0\u05D9\u05DF \u05D7\u05E4\u05D9\u05E1\u05D5\u05EA \u05E2\u05DD \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DC\u05D7\u05D6\u05E8\u05D4. \u05D5\u05D3\u05D0 \u05E9\u05D9\u05E6\u05E8\u05EA \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DB\u05DC\u05E9\u05D4\u05DD \u05E2\u05DC \u05D9\u05D3\u05D9 \u05D4\u05D5\u05E1\u05E4\u05EA \u05D4\u05EA\u05D2\u05D9\u05EA 'flashcards' \u05DC\u05E4\u05EA\u05E7 \u05D5\u05DC\u05D0\u05D7\u05E8 \u05DE\u05DB\u05DF \u05D4\u05D5\u05E1\u05E4\u05EA \u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05D0\u05DC\u05D9\u05D5 (\u05E8\u05D0\u05D4 \u05D1\u05E2\u05DE\u05D5\u05D3 \u05D4\u05EA\u05D5\u05E1\u05E3 \u05DC\u05E4\u05E8\u05D8\u05D9\u05DD \u05E2\u05DC \u05DB\u05DA). \u05D0\u05DD \u05E2\u05E9\u05D9\u05EA \u05D0\u05EA \u05DB\u05DC \u05D6\u05D4 \u05D5\u05E2\u05D3\u05D9\u05D9\u05DF \u05D0\u05D9\u05E0\u05DA \u05E8\u05D5\u05D0\u05D4 \u05DB\u05D0\u05DF \u05D7\u05E4\u05D9\u05E1\u05D5\u05EA, \u05DB\u05DB\u05DC \u05D4\u05E0\u05E8\u05D0\u05D4 \u05DE\u05D3\u05D5\u05D1\u05E8 \u05D1\u05D1\u05D0\u05D2 \u05D1\u05EA\u05D5\u05E1\u05E3. \u05D9\u05E9\u05E0\u05D5 \u05D1\u05D0\u05D2 \u05D9\u05D3\u05D5\u05E2 \u05D4\u05DE\u05EA\u05E8\u05D7\u05E9 \u05DB\u05D0\u05E9\u05E8 \u05D7\u05D5\u05D6\u05E8\u05D9\u05DD \u05E2\u05DC \u05D4\u05DB\u05E8\u05D8\u05D9\u05E1\u05D9\u05DD \u05DE\u05D4\u05E8 \u05DE\u05D0\u05D5\u05D3, \u05D0\u05D6 \u05D4\u05DE\u05E2\u05E8\u05DB\u05EA \u05E0\u05EA\u05E7\u05E2\u05EA \u05D5\u05D4\u05D7\u05E4\u05D9\u05E1\u05D5\u05EA \u05D0\u05D9\u05E0\u05DF \u05DE\u05D5\u05E6\u05D2\u05D5\u05EA. \u05D0\u05E0\u05D0 \u05E0\u05E1\u05D4 \u05DC\u05E4\u05EA\u05D5\u05D7 \u05E9\u05D5\u05D1 \u05D0\u05EA \u05E8\u05E9\u05D9\u05DE\u05EA \u05D4\u05D7\u05E4\u05D9\u05E1\u05D5\u05EA \u05DC\u05D0\u05D7\u05E8 \u05DE\u05E1\u05E4\u05E8 \u05E9\u05E0\u05D9\u05D5\u05EA."
+};
+var he_default = he;
+
 // src/lang/locale/hi.ts
 var hi = {
   ...en_default,
@@ -6348,7 +6980,7 @@ var it = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Here\'s</a> how to contribute code to the plugin.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Here\'s</a> how to translate the plugin to another language.',
   FOLDERS_TO_IGNORE: "Cartelle da ignorare",
-  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md. This setting is common to both flashcards and notes.",
+  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "Schede",
   FLASHCARD_EASY_LABEL: "Testo del bottone facile",
@@ -6590,7 +7222,7 @@ var ja = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Here\'s</a> how to contribute code to the plugin.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Here\'s</a> how to translate the plugin to another language.',
   FOLDERS_TO_IGNORE: "\u7121\u8996\u3059\u308B\u30D5\u30A9\u30EB\u30C0",
-  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md. This setting is common to both flashcards and notes.",
+  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "\u30D5\u30E9\u30C3\u30B7\u30E5\u30AB\u30FC\u30C9",
   FLASHCARD_EASY_LABEL: "Easy Button Text",
@@ -6832,7 +7464,7 @@ var ko = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Here\'s</a> how to contribute code to the plugin.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Here\'s</a> how to translate the plugin to another language.',
   FOLDERS_TO_IGNORE: "\uBB34\uC2DC\uD560 \uD3F4\uB354\uB4E4",
-  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md. This setting is common to both flashcards and notes.",
+  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "\uD50C\uB798\uC2DC\uCE74\uB4DC",
   FLASHCARD_EASY_LABEL: "Easy Button Text",
@@ -7082,7 +7714,7 @@ var nl = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Hier</a> lees je hoe je code kunt bijdragen aan de plugin.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Hier</a> lees je hoe je de plugin in een andere taal kunt vertalen.',
   FOLDERS_TO_IGNORE: "Mappen om te negeren",
-  FOLDERS_TO_IGNORE_DESC: "Voer mappaden of globpatronen in op aparte regels, bijvoorbeeld Templates/Scripts of **/*.excalidraw.md. Deze instelling is gemeenschappelijk voor zowel flitskaarten als notities.",
+  FOLDERS_TO_IGNORE_DESC: "Voer mappaden of globpatronen in op aparte regels, bijvoorbeeld Templates/Scripts of **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integratie in Obsidian",
   FLASHCARDS: "Flitskaarten",
   FLASHCARD_EASY_LABEL: "Gemakkelijk-knoptekst",
@@ -7332,7 +7964,7 @@ var pl = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Here\'s</a> how to contribute code to the plugin.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Here\'s</a> how to translate the plugin to another language.',
   FOLDERS_TO_IGNORE: "Foldery do zignorowania",
-  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md. This setting is common to both flashcards and notes.",
+  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "Fiszki",
   FLASHCARD_EASY_LABEL: "Tekst przycisku \u0141atwe",
@@ -7521,13 +8153,19 @@ var ptBR = {
   language: "pt-br",
   languageName: "Portugu\xEAs do Brasil",
   // flashcard-modal.tsx
+  CRAM_MODE: "Modo Intensivo",
+  REVIEW_MODE: "Modo de Revis\xE3o",
   DECKS: "Baralhos",
   DUE_CARDS: "Cartas para Colocar em Dia",
+  DUE: "Para Colocar em Dia",
   NEW_CARDS: "Novas Cartas",
+  SEEN_CARDS: "Cartas Vistas",
+  SEEN: "Vistas",
   TOTAL_CARDS: "Total de Cartas",
+  TOTAL: "Total",
   BACK: "Voltar",
   SKIP: "Pular",
-  EDIT_CARD: "Editar Cart\xE3o",
+  EDIT_CARD: "Editar Carta",
   RESET_CARD_PROGRESS: "Reiniciar o Progresso da Carta",
   HARD: "Dif\xEDcil",
   GOOD: "OK",
@@ -7540,25 +8178,32 @@ var ptBR = {
   CURRENT_EASE_HELP_TEXT: "Facilidade atual: ",
   CURRENT_INTERVAL_HELP_TEXT: "Intervalo atual: ",
   CARD_GENERATED_FROM: "Gerada a partir de: ${notePath}",
-  VIEW_CARD_INFO: "View Card Info",
+  JUMP_TO: "Ir para a carta",
+  JUMP_TO_AND_CLOSE: "Fechar e ir para a carta",
+  OPEN_IN_BACKGROUND: "Abrir carta em segundo plano",
+  VIEW_CARD_INFO: "Ver Informa\xE7\xF5es da Carta",
+  DELETE_CARD: "Excluir Carta",
+  DELETE_CARD_CONFIRMATION: "Esta a\xE7\xE3o n\xE3o pode ser desfeita e pode alterar suas notas de forma indesejada. Tem certeza de que deseja excluir esta carta?",
   // main.ts
   OPEN_NOTE_FOR_REVIEW: "Abrir uma nota para revisar",
   REVIEW_CARDS: "Revisar flashcards",
   REVIEW_DIFFICULTY_FILE_MENU: "Revis\xE3o: ${difficulty}",
   REVIEW_NOTE_DIFFICULTY_CMD: "Revisar nota como ${difficulty}",
+  REVIEW_CARD_DIFFICULTY_CMD: "Revisar carta como ${difficulty}",
+  CRAM_ALL_CARDS: "Selecione um baralho para revis\xE3o intensiva",
   REVIEW_ALL_CARDS: "Revisar flashcards de todas as notas",
-  CRAM_ALL_CARDS: "Selecione um baralho para revisar",
   REVIEW_CARDS_IN_NOTE: "Revisar flashcards nessa nota",
-  CRAM_CARDS_IN_NOTE: "Revisar todas as flashcards nessa nota",
+  CRAM_CARDS_IN_NOTE: "Revis\xE3o intensiva dos flashcards nessa nota",
   VIEW_STATS: "Ver estat\xEDsticas",
-  OPEN_REVIEW_QUEUE_VIEW: "Open Notes Review Queue in sidebar",
+  OPEN_REVIEW_QUEUE_VIEW: "Abrir a Fila de Notas para Revisar na barra lateral",
   STATUS_BAR: "Revis\xE3o: ${dueNotesCount} nota(s), ${dueFlashcardsCount} Carta(s) para colocar em dia",
   SYNC_TIME_TAKEN: "Sincroniza\xE7\xE3o levou ${t}ms",
-  NOTE_IN_IGNORED_FOLDER: "Nota \xE9 salva na pasta ignorada (cheque as configura\xE7\xF5es).",
+  NOTE_IN_IGNORED_FOLDER: "A nota est\xE1 salva em uma pasta ignorada (cheque as configura\xE7\xF5es).",
   PLEASE_TAG_NOTE: "Por favor etiquete a nota apropriadamente para revisar (nas configura\xE7\xF5es).",
   RESPONSE_RECEIVED: "Resposta recebida.",
   NO_DECK_EXISTS: "Nenhum baralho existe para ${deckName}",
   ALL_CAUGHT_UP: "Voc\xEA colocou tudo em dia agora :D.",
+  REVIEW_REMINDER_NOTICE: "H\xE1 flashcards prontos para revisar. Volte ao Obsidian para continuar aprendendo.",
   // scheduling.ts
   DAYS_STR_IVL: "${interval} dia(s)",
   MONTHS_STR_IVL: "${interval} m\xEAs(es)",
@@ -7568,33 +8213,44 @@ var ptBR = {
   YEARS_STR_IVL_MOBILE: "${interval}a",
   // settings.ts
   SETTINGS_HEADER: "Spaced Repetition",
-  GROUP_TAGS_FOLDERS: "Tags & Folders",
-  GROUP_FLASHCARD_REVIEW: "Flashcard Review",
-  GROUP_FLASHCARD_SEPARATORS: "Flashcard Separators",
-  GROUP_DATA_STORAGE: "Storage of Scheduling Data",
-  GROUP_DATA_STORAGE_DESC: "Choose where to store the scheduling data",
-  GROUP_FLASHCARDS_NOTES: "Flashcards & Notes",
-  GROUP_CONTRIBUTING: "Contributing",
+  GROUP_TAGS_FOLDERS: "Etiquetas e Pastas",
+  GROUP_FLASHCARD_REVIEW: "Revis\xE3o de Flashcards",
+  GROUP_FLASHCARD_SEPARATORS: "Separadores de Flashcards",
+  GROUP_DATA_STORAGE: "Armazenamento dos Dados de Agendamento",
+  GROUP_DATA_STORAGE_DESC: "Escolha onde armazenar os dados de agendamento",
+  PLUGIN_DATA_STORE_INFO: "Os dados de agendamento s\xE3o armazenados em arquivos Markdown dentro do seu cofre (na pasta configurada em Dados de Agendamento). Os agendamentos das notas s\xE3o identificados por um ID \xFAnico (sr-id) adicionado ao frontmatter de cada nota, por isso s\xE3o mantidos ao renomear ou mover notas dentro ou fora do Obsidian. Os agendamentos das cartas s\xE3o identificados por um hash do texto da carta: editar a frente de uma carta reinicia o agendamento dela.",
+  MIGRATE_TO_PLUGIN_DATA: "Migrar os dados de agendamento para os dados do plugin?",
+  CONFIRM_MIGRATE_TO_PLUGIN_DATA: "Todos os coment\xE1rios <!--SR:...--> e campos sr-* do frontmatter ser\xE3o movidos para arquivos Markdown de agendamento no cofre, e um campo sr-id ser\xE1 adicionado ao frontmatter de cada nota como identificador est\xE1vel. Isso pode demorar um pouco em cofres grandes. N\xE3o edite as notas at\xE9 a migra\xE7\xE3o terminar.",
+  MIGRATING_TO_PLUGIN_DATA: "Migrando os dados de agendamento para os dados do plugin...",
+  MIGRATE_TO_NOTES: "Migrar os dados de agendamento de volta para as notas?",
+  CONFIRM_MIGRATE_TO_NOTES: "Todos os dados de agendamento ser\xE3o gravados de volta como coment\xE1rios <!--SR:...--> e campos sr-* do frontmatter. Isso pode demorar um pouco em cofres grandes. N\xE3o edite as notas at\xE9 a migra\xE7\xE3o terminar.",
+  MIGRATING_TO_NOTES: "Migrando os dados de agendamento para as notas...",
+  GROUP_FLASHCARDS_NOTES: "Flashcards e Notas",
+  GROUP_CONTRIBUTING: "Contribuir",
   CHECK_WIKI: 'Para mais informa\xE7\xF5es, cheque a <a href="${wikiUrl}">wiki</a>.',
-  GITHUB_DISCUSSIONS: 'Visit the <a href="${discussionsUrl}">discussions</a> section for Q&A help, feedback, and general discussion.',
-  GITHUB_ISSUES: 'Raise an issue <a href="${issuesUrl}">here</a> if you have a feature request or a bug report.',
-  GITHUB_SOURCE_CODE: 'The project\'s source code is available on <a href="${githubProjectUrl}">GitHub</a>.',
-  CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Here\'s</a> how to contribute code to the plugin.',
-  TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Here\'s</a> how to translate the plugin to another language.',
+  GITHUB_DISCUSSIONS: 'Visite a se\xE7\xE3o de <a href="${discussionsUrl}">discuss\xF5es</a> para perguntas e respostas, coment\xE1rios e conversas em geral.',
+  GITHUB_ISSUES: 'Abra uma issue <a href="${issuesUrl}">aqui</a> se quiser sugerir um recurso ou relatar um bug.',
+  GITHUB_SOURCE_CODE: 'O c\xF3digo-fonte do projeto est\xE1 dispon\xEDvel no <a href="${githubProjectUrl}">GitHub</a>.',
+  CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Veja aqui</a> como contribuir com c\xF3digo para o plugin.',
+  TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Veja aqui</a> como traduzir o plugin para outro idioma.',
   FOLDERS_TO_IGNORE: "Pastas para ignorar",
-  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md. This setting is common to both flashcards and notes.",
-  OBSIDIAN_INTEGRATION: "Integration into Obsidian",
+  FOLDERS_TO_IGNORE_DESC: "Insira caminhos de pastas ou padr\xF5es glob em linhas separadas, ex: Templates/Scripts ou **/*.excalidraw.md.",
+  OBSIDIAN_INTEGRATION: "Integra\xE7\xE3o com o Obsidian",
   FLASHCARDS: "Flashcards",
   FLASHCARD_EASY_LABEL: "Texto do Bot\xE3o de F\xE1cil",
   FLASHCARD_GOOD_LABEL: "Texto do Bot\xE3o de OK",
   FLASHCARD_HARD_LABEL: "Texto do Bot\xE3o de Dif\xEDcil",
+  FLASHCARD_AGAIN_LABEL: "Texto do Bot\xE3o de Novamente",
   FLASHCARD_EASY_DESC: 'Customize o r\xF3tulo para o bot\xE3o de "F\xE1cil"',
   FLASHCARD_GOOD_DESC: 'Customize o r\xF3tulo para o bot\xE3o de "OK"',
   FLASHCARD_HARD_DESC: 'Customize o r\xF3tulo para o bot\xE3o de "Dif\xEDcil"',
-  REVIEW_BUTTON_DELAY: "Button Press Delay (ms)",
-  REVIEW_BUTTON_DELAY_DESC: "Add a delay to the review buttons before they can be pressed again.",
+  FLASHCARD_AGAIN_DESC: 'Customize o r\xF3tulo para o bot\xE3o de "Novamente"',
+  REVIEW_BUTTON_DELAY: "Atraso entre Cliques nos Bot\xF5es (ms)",
+  REVIEW_BUTTON_DELAY_DESC: "Adiciona um atraso antes que os bot\xF5es de revis\xE3o possam ser pressionados novamente.",
   FLASHCARD_TAGS: "Etiquetas dos Flashcards",
   FLASHCARD_TAGS_DESC: "Insira etiquetas separadas por espa\xE7os ou quebras de linha ex: #flashcards #baralho2 #baralho3.",
+  FLASHCARD_TAGS_TO_IGNORE: "Etiquetas para ignorar",
+  FLASHCARD_TAGS_TO_IGNORE_DESC: "Insira etiquetas separadas por espa\xE7os ou quebras de linha. Notas que contenham qualquer uma dessas etiquetas ser\xE3o exclu\xEDdas da revis\xE3o de flashcards.",
   CONVERT_FOLDERS_TO_DECKS: "Converter pastas para baralhos e sub-baralhos?",
   CONVERT_FOLDERS_TO_DECKS_DESC: "Isso \xE9 uma alternativa para a op\xE7\xE3o de etiqueta dos Flashcards em cima.",
   INLINE_SCHEDULING_COMMENTS: "Salvar coment\xE1rios de agendamento na mesma linha que a \xFAltima linha do flashcard?",
@@ -7603,26 +8259,45 @@ var ptBR = {
   BURY_SIBLINGS_TILL_NEXT_DAY_DESC: "Cartas irm\xE3s s\xE3o geradas pelo texto da mesma carta ex: omiss\xE3o de palavras",
   SHOW_CARD_CONTEXT: "Mostrar contexto nas cartas?",
   SHOW_CARD_CONTEXT_DESC: "ex: T\xEDtulo > Cabe\xE7alho 1 > Subcabe\xE7alho > ... > Subcabe\xE7alho",
-  SHOW_INTERVAL_IN_REVIEW_BUTTONS: "Show next review time in the review buttons",
-  SHOW_INTERVAL_IN_REVIEW_BUTTONS_DESC: "Useful to know how far in the future your cards are being pushed.",
+  SHOW_INTERVAL_IN_REVIEW_BUTTONS: "Mostrar a data da pr\xF3xima revis\xE3o nos bot\xF5es de revis\xE3o",
+  SHOW_INTERVAL_IN_REVIEW_BUTTONS_DESC: "\xDAtil para saber para quando suas cartas est\xE3o sendo adiadas.",
+  SHOW_DELETE_BUTTON: "Mostrar bot\xE3o Excluir",
+  SHOW_DELETE_BUTTON_DESC: "Adiciona um bot\xE3o de excluir \xE0 interface de revis\xE3o de cartas.",
   CARD_MODAL_HEIGHT_PERCENT: "Porcentagem da Altura do Flashcard",
   CARD_MODAL_SIZE_PERCENT_DESC: "Deveria estar configurado em 100% em dispositivos m\xF3veis ou se voc\xEA tem imagens muito grandes",
   RESET_DEFAULT: "Reiniciar para a pr\xE9-defini\xE7\xE3o",
   CARD_MODAL_WIDTH_PERCENT: "Porcentagem de Largura do Flashcard",
   RANDOMIZE_CARD_ORDER: "Aleatorizar a ordem das cartas durante a revis\xE3o?",
-  REVIEW_CARD_ORDER_WITHIN_DECK: "Order cards in a deck are displayed during review",
-  REVIEW_CARD_ORDER_NEW_FIRST_SEQUENTIAL: "Sequentially within a deck (All new cards first)",
-  REVIEW_CARD_ORDER_DUE_FIRST_SEQUENTIAL: "Sequentially within a deck (All due cards first)",
-  REVIEW_CARD_ORDER_NEW_FIRST_RANDOM: "Randomly within a deck (All new cards first)",
-  REVIEW_CARD_ORDER_DUE_FIRST_RANDOM: "Randomly within a deck (All due cards first)",
-  REVIEW_CARD_ORDER_RANDOM_DECK_AND_CARD: "Random card from random deck",
-  REVIEW_DECK_ORDER: "Order decks are displayed during review",
-  REVIEW_DECK_ORDER_PREV_DECK_COMPLETE_SEQUENTIAL: "Sequentially (once all cards in previous deck reviewed)",
-  REVIEW_DECK_ORDER_PREV_DECK_COMPLETE_RANDOM: "Randomly (once all cards in previous deck reviewed)",
-  REVIEW_DECK_ORDER_RANDOM_DECK_AND_CARD: "Random card from random deck",
+  REVIEW_CARD_ORDER_WITHIN_DECK: "Ordem em que as cartas de um baralho s\xE3o exibidas durante a revis\xE3o",
+  REVIEW_CARD_ORDER_NEW_FIRST_SEQUENTIAL: "Sequencialmente dentro de um baralho (todas as cartas novas primeiro)",
+  REVIEW_CARD_ORDER_DUE_FIRST_SEQUENTIAL: "Sequencialmente dentro de um baralho (todas as cartas para colocar em dia primeiro)",
+  REVIEW_CARD_ORDER_NEW_FIRST_RANDOM: "Aleatoriamente dentro de um baralho (todas as cartas novas primeiro)",
+  REVIEW_CARD_ORDER_DUE_FIRST_RANDOM: "Aleatoriamente dentro de um baralho (todas as cartas para colocar em dia primeiro)",
+  REVIEW_CARD_ORDER_RANDOM_DECK_AND_CARD: "Carta aleat\xF3ria de um baralho aleat\xF3rio",
+  REVIEW_DECK_ORDER: "Ordem em que os baralhos s\xE3o exibidos durante a revis\xE3o",
+  REVIEW_DECK_ORDER_PREV_DECK_COMPLETE_SEQUENTIAL: "Sequencialmente (ap\xF3s revisar todas as cartas do baralho anterior)",
+  REVIEW_DECK_ORDER_PREV_DECK_COMPLETE_RANDOM: "Aleatoriamente (ap\xF3s revisar todas as cartas do baralho anterior)",
+  REVIEW_DECK_ORDER_RANDOM_DECK_AND_CARD: "Carta aleat\xF3ria de um baralho aleat\xF3rio",
+  REVIEW_REMINDERS: "Lembretes de revis\xE3o",
+  REVIEW_REMINDERS_DESC: "Verifica periodicamente se h\xE1 flashcards novos ou para colocar em dia e avisa quando h\xE1 cartas prontas para revisar.",
+  REVIEW_REMINDER_CHECK_ON_STARTUP: "Verificar imediatamente na inicializa\xE7\xE3o",
+  REVIEW_REMINDER_CHECK_ON_STARTUP_DESC: "Faz uma verifica\xE7\xE3o assim que o Obsidian termina de carregar, sem esperar pelo primeiro intervalo.",
+  REVIEW_REMINDER_INTERVAL: "Intervalo dos lembretes (minutos)",
+  REVIEW_REMINDER_INTERVAL_DESC: "Verifica a cada N minutos. M\xEDnimo de 1 minuto, m\xE1ximo de 1440 minutos.",
+  REVIEW_REMINDER_INTERVAL_MIN_WARNING: "O intervalo dos lembretes deve ser um n\xFAmero entre 1 e 1440.",
+  REVIEW_REMINDER_MESSAGE: "Mensagem do lembrete",
+  REVIEW_REMINDER_MESSAGE_DESC: "Mensagem personalizada opcional exibida no aviso do lembrete. Deixe em branco para usar a mensagem padr\xE3o.",
+  REVIEW_REMINDER_AUTO_OPEN: "Abrir a revis\xE3o automaticamente",
+  REVIEW_REMINDER_AUTO_OPEN_DESC: "Quando ativado, os lembretes abrem diretamente a sess\xE3o de revis\xE3o de flashcards existente.",
+  REVIEW_REMINDER_SHOW_NOTICE: "Mostrar aviso ao lembrar",
+  REVIEW_REMINDER_SHOW_NOTICE_DESC: "Exibe um aviso tempor\xE1rio quando um lembrete de revis\xE3o \xE9 disparado.",
+  REVIEW_REMINDER_PLAY_SOUND: "Tocar som ao lembrar",
+  REVIEW_REMINDER_PLAY_SOUND_DESC: "Toca um som de alerta curto quando um lembrete de revis\xE3o \xE9 disparado.",
+  REVIEW_REMINDER_BOUNCE_DOCK: "Animar o \xEDcone do dock ao lembrar",
+  REVIEW_REMINDER_BOUNCE_DOCK_DESC: "No computador, faz o \xEDcone do dock pular quando um lembrete de revis\xE3o \xE9 disparado.",
   DISABLE_CLOZE_CARDS: "Desabilitar cartas que usam omiss\xE3o de palavras?",
-  CONVERT_CLOZE_PATTERNS_TO_INPUTS: "Convert cloze patterns to input fields",
-  CONVERT_CLOZE_PATTERNS_TO_INPUTS_DESC: "Replace cloze patterns with input fields when reviewing cloze cards.",
+  CONVERT_CLOZE_PATTERNS_TO_INPUTS: "Converter padr\xF5es de omiss\xE3o em campos de texto",
+  CONVERT_CLOZE_PATTERNS_TO_INPUTS_DESC: "Substitui os padr\xF5es de omiss\xE3o por campos de texto ao revisar cartas com omiss\xE3o de palavras.",
   CONVERT_HIGHLIGHTS_TO_CLOZES: "Converter ==marca-texto== em omiss\xF5es?",
   CONVERT_HIGHLIGHTS_TO_CLOZES_DESC: 'Adiciona/remove o <code>${defaultPattern}</code> dos seus "Padr\xF5es de Omiss\xE3o"',
   CONVERT_BOLD_TEXT_TO_CLOZES: "Converter **texto em negrito** em omiss\xF5es?",
@@ -7630,38 +8305,49 @@ var ptBR = {
   CONVERT_CURLY_BRACKETS_TO_CLOZES: "Converter {{chaves}} em omiss\xF5es?",
   CONVERT_CURLY_BRACKETS_TO_CLOZES_DESC: 'Adiciona/remove o <code>${defaultPattern}</code> dos seus "Padr\xF5es de Omiss\xE3o"',
   CLOZE_PATTERNS: "Padr\xF5es de Omiss\xE3o",
-  CLOZE_PATTERNS_DESC: 'Entre os padr\xF5es de omiss\xE3o separados por quebras de linha. Check the <a href="${docsUrl}">wiki</a> for guidance.',
+  CLOZE_PATTERNS_DESC: 'Insira os padr\xF5es de omiss\xE3o separados por quebras de linha. Consulte a <a href="${docsUrl}">wiki</a> para obter orienta\xE7\xF5es.',
   INLINE_CARDS_SEPARATOR: "Separador para flashcards inline",
   FIX_SEPARATORS_MANUALLY_WARNING: "Note que depois de mudar isso voc\xEA vai ter que manualmente mudar quaisquer flashcards que voc\xEA tenha.",
   INLINE_REVERSED_CARDS_SEPARATOR: "Separador para flashcards inline reversos",
   MULTILINE_CARDS_SEPARATOR: "Separador para flashcards de m\xFAltiplas linhas",
   MULTILINE_REVERSED_CARDS_SEPARATOR: "Separador para flashcards de m\xFAltiplas linhas reversos",
-  MULTILINE_CARDS_END_MARKER: "Caracteres que denotam o fim de clozes e flashcards multilinha",
+  MULTILINE_CARDS_END_MARKER: "Caracteres que denotam o fim de omiss\xF5es e flashcards de m\xFAltiplas linhas",
   NOTES: "Notas",
-  NOTE: "Note",
+  NOTE: "Nota",
   REVIEW_PANE_ON_STARTUP: "Habilitar painel de revis\xE3o de notas na inicializa\xE7\xE3o",
   TAGS_TO_REVIEW: "Etiquetas para revisar",
   TAGS_TO_REVIEW_DESC: "Insira etiquetas separadas por espa\xE7os ou quebra de linhas ex: #revisar #etiqueta2 #etiqueta3.",
+  NOTE_TAGS_TO_IGNORE: "Etiquetas para ignorar",
+  NOTE_TAGS_TO_IGNORE_DESC: "Insira etiquetas separadas por espa\xE7os ou quebras de linha. Notas que contenham qualquer uma dessas etiquetas ser\xE3o exclu\xEDdas da revis\xE3o de notas.",
   OPEN_RANDOM_NOTE: "Abrir uma nota aleat\xF3ria para revisar",
   OPEN_RANDOM_NOTE_DESC: "Quando voc\xEA desabilitar isso, as notas v\xE3o ser ordenadas por import\xE2ncia (PageRank).",
   AUTO_NEXT_NOTE: "Abrir a pr\xF3xima nota automaticamente depois de uma revis\xE3o",
-  ENABLE_FILE_MENU_REVIEW_OPTIONS: "Ative as op\xE7\xF5es de revis\xE3o no menu Arquivo (ex.: Revis\xE3o: F\xE1cil, OK, Dif\xEDcil)",
-  ENABLE_FILE_MENU_REVIEW_OPTIONS_DESC: "Se voc\xEA desativar as op\xE7\xF5es de revis\xE3o no menu Arquivo, poder\xE1 revisar suas anota\xE7\xF5es usando os comandos do plugin e, se os tiver definido, as teclas de atalho associadas.",
-  MAX_N_DAYS_REVIEW_QUEUE: "N\xFAmero m\xE1ximo de dias para exibir no painel direito",
+  MAX_N_DAYS_REVIEW_QUEUE: "N\xFAmero m\xE1ximo de dias para exibir no painel de revis\xE3o de notas",
   MIN_ONE_DAY: "O n\xFAmero de dias deve ser pelo menos 1.",
-  VALID_NUMBER_WARNING: "Por favor Insira um n\xFAmero v\xE1lido.",
-  UI: "User Interface",
-  OPEN_IN_TAB: "Open in new tab",
-  OPEN_IN_TAB_DESC: "Turn this off to open the plugin in a modal window",
-  SHOW_STATUS_BAR: "Show status bar",
-  SHOW_STATUS_BAR_DESC: "Turn this off to hide the flashcard's review status in Obsidian's status bar",
-  SHOW_RIBBON_ICON: "Show icon in the ribbon bar",
-  SHOW_RIBBON_ICON_DESC: "Turn this off to hide the plugin icon from Obsidian's ribbon bar",
+  VALID_NUMBER_WARNING: "Por favor insira um n\xFAmero v\xE1lido.",
+  UI: "Interface do Usu\xE1rio",
+  OPEN_IN_TAB: "Abrir em nova aba",
+  OPEN_IN_TAB_DESC: "Desative para abrir o plugin em uma janela modal",
+  STATUS_BAR_SETTINGS: "Barra de Status",
+  SHOW_STATUS_BAR: "Mostrar barra de status",
+  SHOW_STATUS_BAR_DESC: "Desative para ocultar todas as mensagens de status na barra de status do Obsidian",
+  SHOW_CARD_STATUS_BAR_ITEM: "Mostrar item das cartas na barra de status",
+  SHOW_CARD_STATUS_BAR_ITEM_DESC: "Desative para ocultar o status de revis\xE3o dos flashcards na barra de status do Obsidian",
+  SHOW_NOTE_STATUS_BAR_ITEM: "Mostrar item das notas na barra de status",
+  SHOW_NOTE_STATUS_BAR_ITEM_DESC: "Desative para ocultar o status de revis\xE3o das notas na barra de status do Obsidian",
+  SHOW_UPDATE_AVAILABLE_STATUS_BAR_ITEM: "Mostrar item de atualiza\xE7\xE3o dispon\xEDvel na barra de status",
+  SHOW_UPDATE_AVAILABLE_STATUS_BAR_ITEM_DESC: "Desative para ocultar o item de atualiza\xE7\xE3o dispon\xEDvel na barra de status e parar de buscar o n\xFAmero da vers\xE3o mais recente",
+  SHOW_RIBBON_ICON: "Mostrar \xEDcone na faixa de op\xE7\xF5es",
+  SHOW_RIBBON_ICON_DESC: "Desative para ocultar o \xEDcone do plugin na faixa de op\xE7\xF5es do Obsidian",
+  ENABLE_FILE_MENU_REVIEW_OPTIONS: "Ative as op\xE7\xF5es de revis\xE3o no menu do arquivo (ex.: Revis\xE3o: F\xE1cil, OK, Dif\xEDcil)",
+  ENABLE_FILE_MENU_REVIEW_OPTIONS_DESC: "Se voc\xEA desativar as op\xE7\xF5es de revis\xE3o no menu do arquivo, poder\xE1 revisar suas anota\xE7\xF5es usando os comandos do plugin e, se os tiver definido, as teclas de atalho associadas.",
   INITIALLY_EXPAND_SUBDECKS_IN_TREE: "\xC1rvores de baralhos devem inicialmente ser exibidas como expandidas",
   INITIALLY_EXPAND_SUBDECKS_IN_TREE_DESC: "Desabilite isso para colapsar baralhos que est\xE3o um dentro do outro na mesma carta. \xDAtil se voc\xEA tem cartas que pertencem a muitos baralhos em um mesmo arquivo.",
-  ALGORITHM: "Algor\xEDtmo",
-  CHECK_ALGORITHM_WIKI: 'Para mais informa\xE7\xF5es, cheque a <a href="${algoUrl}">implementa\xE7\xE3o do algor\xEDtmo</a>.',
-  SM2_OSR_VARIANT: "OSR's variant of SM-2",
+  ALGORITHM: "Algoritmo",
+  CHECK_ALGORITHM_WIKI: 'Para mais informa\xE7\xF5es, cheque os <a href="${algoUrl}">detalhes do algoritmo</a>.',
+  SM2_OSR_VARIANT: "Variante do SM-2 do OSR",
+  SWITCH_TO_FSRS_ALGORITHM: "Mudar o algoritmo dos flashcards para FSRS?",
+  CONFIRM_FSRS_ALGORITHM_SWITCH: "Mudar para o FSRS pode causar perda imprevista de dados, pois ele ainda n\xE3o foi testado o suficiente! A mudan\xE7a altera o formato dos dados de agendamento dos flashcards \xE0 medida que as cartas s\xE3o revisadas. Isso significa que as cartas regravadas no formato FSRS exigir\xE3o muito mais par\xE2metros e, portanto, um coment\xE1rio de agendamento mais longo e intrusivo. Procuramos manter a compatibilidade dos coment\xE1rios de agendamento com o formato anterior, na medida do poss\xEDvel, caso voc\xEA queira voltar para o OSR. Nesse caso, seus dados de agendamento ser\xE3o regravados no formato OSR quando voc\xEA revisar uma carta com o OSR ativado.",
   BASE_EASE: "Facilidade base",
   BASE_EASE_DESC: "m\xEDnimo = 130, preferivelmente por volta de 250.",
   BASE_EASE_MIN_WARNING: "A facilidade base deve ser pelo menos 130.",
@@ -7670,29 +8356,31 @@ var ptBR = {
   EASY_BONUS: "B\xF4nus de F\xE1cil",
   EASY_BONUS_DESC: "O b\xF4nus de f\xE1cil te permite mudar a difer\xEAncia entre intervalos de responder OK e F\xE1cil em um(a) flashcard/nota (m\xEDnimo = 100%).",
   EASY_BONUS_MIN_WARNING: "O b\xF4nus de f\xE1cil deve ser pelo menos 100.",
-  LOAD_BALANCE: "Enable load balancer",
-  LOAD_BALANCE_DESC: `Slightly tweaks the interval so that the number of reviews per day is more consistent.
-        It's like Anki's fuzz but instead of being random, it picks the day with the least amount of reviews.
-        It's turned off for small intervals.`,
+  LOAD_BALANCE: "Ativar balanceador de carga",
+  LOAD_BALANCE_DESC: `Ajusta levemente o intervalo para que o n\xFAmero de revis\xF5es por dia seja mais constante.
+        \xC9 como o fuzz do Anki, mas, em vez de ser aleat\xF3rio, escolhe o dia com a menor quantidade de revis\xF5es.
+        Fica desativado para intervalos pequenos.`,
   MAX_INTERVAL: "Intervalo m\xE1ximo em dias",
   MAX_INTERVAL_DESC: "Te permite colocar um limite m\xE1ximo no intervalo (pr\xE9-defini\xE7\xE3o = 100 anos).",
   MAX_INTERVAL_MIN_WARNING: "O intervalo m\xE1ximo deve ser pelo menos 1 dia.",
   MAX_LINK_CONTRIB: "Contribui\xE7\xE3o M\xE1xima de Links",
   MAX_LINK_CONTRIB_DESC: "Contribui\xE7\xE3o m\xE1xima da facilidade ponderada das notas linkadas \xE0 facilidade inicial.",
-  LOGGING: "Logging",
+  LOGGING: "Registro de Log",
   DISPLAY_SCHEDULING_DEBUG_INFO: "Mostrar informa\xE7\xE3o de debugging no console de desenvolvimento",
-  DISPLAY_PARSER_DEBUG_INFO: "Show the parser's debugging information on the developer console",
-  SCHEDULING: "Scheduling",
+  DISPLAY_PARSER_DEBUG_INFO: "Mostrar informa\xE7\xE3o de debugging do parser no console de desenvolvimento",
+  SCHEDULING: "Agendamento",
   EXPERIMENTAL: "Experimental",
-  HELP: "Help",
-  STORE_IN_NOTES: "In the notes",
-  DELETE_SCHEDULING_DATA_ALL: "Delete Scheduling Data",
-  DELETE_SCHEDULING_DATA_ALL_DESC: "Delete scheduling data from all notes and flashcards.",
-  DELETE: "Delete",
-  CONFIRM_SCHEDULING_DATA_ALL_DELETION: "Are you sure you want to delete all scheduling data from your notes and flashcards? This action cannot be undone.",
-  CONFIRM: "Confirm",
-  SCHEDULING_DATA_ALL_DELETION_IN_PROGRESS: "Scheduling data deletion in progress...",
-  SCHEDULING_DATA_HAS_BEEN_DELETED: "Scheduling data has been deleted from all notes and flashcards.",
+  HELP: "Ajuda",
+  STORE_IN_NOTES: "Nas notas",
+  DELETE_SCHEDULING_DATA_ALL: "Excluir Dados de Agendamento",
+  DELETE_SCHEDULING_DATA_ALL_DESC: "Exclui os dados de agendamento de todas as notas e flashcards.",
+  DELETE: "Excluir",
+  CONFIRM_SCHEDULING_DATA_ALL_DELETION: "Tem certeza de que deseja excluir todos os dados de agendamento das suas notas e flashcards? Esta a\xE7\xE3o n\xE3o pode ser desfeita.",
+  CONFIRM: "Confirmar",
+  SCHEDULING_DATA_ALL_DELETION_IN_PROGRESS: "Excluindo os dados de agendamento...",
+  SCHEDULING_DATA_HAS_BEEN_DELETED: "Os dados de agendamento foram exclu\xEDdos de todas as notas e flashcards.",
+  USE_CUSTOM_HOTKEYS: "Usar atalhos personalizados",
+  USE_CUSTOM_HOTKEYS_DESC: "Ativa atalhos personalizados para os comandos de revis\xE3o de cartas. Os atalhos padr\xE3o deixam de funcionar depois de ativar esta op\xE7\xE3o. Os atalhos personalizados s\xF3 podem ser usados com a op\xE7\xE3o 'Abrir em nova aba'.",
   // sidebar.ts
   NOTES_REVIEW_QUEUE: "Fila de Notas para Revisar",
   CLOSE: "Fechar",
@@ -7718,42 +8406,87 @@ var ptBR = {
   INTERVALS_SUMMARY: "Intervalo em m\xE9dia: ${avg}, Maior intervalo: ${longest}",
   EASES: "Facilidades",
   EASES_SUMMARY: "Facilidade em m\xE9dia: ${avgEase}",
-  EASE: "Ease",
+  EASE: "Facilidade",
   CARD_TYPES: "Tipos de Cartas",
   CARD_TYPES_DESC: "Isso tamb\xE9m inclui cartas enterradas, caso existam",
   CARD_TYPE_NEW: "Novo",
   CARD_TYPE_YOUNG: "Jovem",
   CARD_TYPE_MATURE: "Amadurecido",
   CARD_TYPES_SUMMARY: "Total de cartas: ${totalCardsCount}",
-  SEARCH: "Search",
-  PREVIOUS: "Previous",
-  NEXT: "Next",
+  SEARCH: "Buscar",
+  PREVIOUS: "Anterior",
+  NEXT: "Pr\xF3ximo",
   // settings.ts
-  SETTINGS_TAB_HEADING: "Settings",
+  SETTINGS_TAB_HEADING: "Configura\xE7\xF5es",
   MAIN_SETTINGS_PAGE: "MAIN_SETTINGS",
   // NoteReviewQueue.ts
-  NOTE_REVIEW_QUEUE_HINT: "Click on the 3 dots next to the note to open the review menu.",
+  NOTE_REVIEW_QUEUE_HINT: "Clique em qualquer nota para abri-la para revis\xE3o. Para avaliar uma revis\xE3o, clique nos 3 pontos ao lado da nota.",
+  NOTE_REVIEW_QUEUE_EMPTY_HINT: "N\xE3o h\xE1 notas para revisar. Para adicionar notas, inclua a etiqueta 'review' em uma delas.",
   // StatusBarManager.ts
-  OPEN_DECK_FOR_REVIEW: "Open deck for review",
-  UPDATE_AVAILABLE: "Update available",
+  OPEN_DECK_FOR_REVIEW: "Abrir baralho para revis\xE3o",
+  UPDATE_AVAILABLE: "Atualiza\xE7\xE3o dispon\xEDvel",
   // Statistics
-  PERIOD_TITLE: "Period",
-  PERIOD_DESC: "Period of time to display in the charts",
+  PERIOD_TITLE: "Per\xEDodo",
+  PERIOD_DESC: "Per\xEDodo de tempo exibido nos gr\xE1ficos",
   // Card controls reset button
-  DELETE_SCHEDULING_DATA_OF_CURRENT_CARD: "Delete card scheduling data?",
-  CONFIRM_SCHEDULING_DATA_DELETION_OF_CURRENT_CARD: "Are you sure you want to delete the scheduling data from your current card? This action cannot be undone.",
-  SCHEDULING_DATA_DELETION_IN_PROGRESS_OF_CURRENT_CARD: "Deleting the cards scheduling data...",
+  DELETE_SCHEDULING_DATA_OF_CURRENT_CARD: "Excluir os dados de agendamento da carta?",
+  CONFIRM_SCHEDULING_DATA_DELETION_OF_CURRENT_CARD: "Tem certeza de que deseja excluir os dados de agendamento da carta atual? Esta a\xE7\xE3o n\xE3o pode ser desfeita.",
+  SCHEDULING_DATA_DELETION_IN_PROGRESS_OF_CURRENT_CARD: "Excluindo os dados de agendamento da carta...",
   // Settings > Scheduling
-  START_OF_DAY: "Start of day",
-  START_OF_DAY_DESC: "The time at which the day begins (Format: HH:MM:SS, Default: 00:00:00)",
-  INVALID_START_OF_DAY_WARNING: "Invalid format for start of day",
+  START_OF_DAY: "In\xEDcio do dia",
+  START_OF_DAY_DESC: "O hor\xE1rio em que o dia come\xE7a (Formato: HH:MM:SS, Padr\xE3o: 00:00:00)",
+  INVALID_START_OF_DAY_WARNING: "Formato inv\xE1lido para o in\xEDcio do dia",
+  // Settings > Scheduling > Delete
+  DELETE_SCHEDULING_DATA_IN_NOTES: "Excluir Dados de Agendamento das Notas",
+  DELETE_SCHEDULING_DATA_IN_NOTES_DESC: "Exclui os dados de agendamento de todas as notas.",
+  DELETE_SCHEDULING_DATA_IN_CARDS: "Excluir Dados de Agendamento das Cartas",
+  DELETE_SCHEDULING_DATA_IN_CARDS_DESC: "Exclui os dados de agendamento de todas as cartas.",
+  CONFIRM_SCHEDULING_DATA_IN_NOTES_DELETION: "Tem certeza de que deseja excluir todos os dados de agendamento das suas notas? Esta a\xE7\xE3o n\xE3o pode ser desfeita.",
+  CONFIRM_SCHEDULING_DATA_IN_CARDS_DELETION: "Tem certeza de que deseja excluir todos os dados de agendamento das suas cartas? Esta a\xE7\xE3o n\xE3o pode ser desfeita.",
+  SCHEDULING_DATA_IN_NOTES_DELETION_IN_PROGRESS: "Excluindo os dados de agendamento...",
+  SCHEDULING_DATA_IN_CARDS_DELETION_IN_PROGRESS: "Excluindo os dados de agendamento...",
   // Settings > main-page
-  INFO: "Info",
+  INFO: "Informa\xE7\xF5es",
   // Card responses
-  AGAIN: "Again",
+  AGAIN: "Novamente",
   // Settings > info
-  CHECK_ROADMAP: 'Check out the <a href="${roadMapUrl}">roadmap</a> for upcoming features.',
-  CHECK_DEV_NEWS: 'Check out the <a href="${devNewsUrl}">dev news</a> for the latest development news.'
+  CHECK_ROADMAP: 'Confira o <a href="${roadMapUrl}">roadmap</a> para conhecer os pr\xF3ximos recursos.',
+  CHECK_DEV_NEWS: 'Confira as <a href="${devNewsUrl}">not\xEDcias do desenvolvimento</a> para saber das novidades mais recentes.',
+  OPEN_MENU: "Abrir menu",
+  DELETE_NOTE_SCHEDULING_DATA_IN_NOTE: "Excluir os dados de agendamento da nota",
+  CONFIRM_NOTE_SCHEDULING_DATA_IN_NOTE_DELETION: "Tem certeza de que deseja excluir os dados de agendamento desta nota?",
+  NOTE_SCHEDULING_DATA_IN_NOTE_DELETION_IN_PROGRESS: "Excluindo os dados de agendamento da nota...",
+  DELETE_SCHEDULING_DATA_OF_CARDS_IN_NOTE: "Excluir os dados de agendamento das cartas da nota",
+  CONFIRM_SCHEDULING_DATA_OF_CARDS_IN_NOTE_DELETION: "Tem certeza de que deseja excluir os dados de agendamento das cartas da nota?",
+  SCHEDULING_DATA_OF_CARDS_IN_NOTE_DELETION_IN_PROGRESS: "Excluindo os dados de agendamento das cartas da nota...",
+  DELETE_TAGS_WHEN_DELETING_SCHEDULING_DATA: "Excluir etiquetas ao excluir dados de agendamento",
+  DELETE_TAGS_WHEN_DELETING_SCHEDULING_DATA_DESC: "Exclui as etiquetas ao excluir os dados de agendamento",
+  ENABLE_FILE_MENU_DELETE_BUTTON: "Ativar bot\xE3o de excluir no menu do arquivo",
+  ENABLE_FILE_MENU_DELETE_BUTTON_DESC: "Ativa, no menu do arquivo, o bot\xE3o de excluir os dados de agendamento",
+  DATA_PAGE_NAME: "Dados",
+  GROUP_RESET_SETTINGS: "Redefinir configura\xE7\xF5es",
+  GROUP_RESET_SETTINGS_DESC: "Redefine todas as configura\xE7\xF5es para os valores padr\xE3o",
+  RESET_SETTINGS: "Redefinir configura\xE7\xF5es",
+  CONFIRM_RESET_SETTINGS: "Tem certeza de que deseja redefinir todas as configura\xE7\xF5es para os valores padr\xE3o?",
+  RESET_SETTINGS_CONFIRMATION: "Redefinindo todas as configura\xE7\xF5es para os valores padr\xE3o...",
+  DATE_FORMAT_FOR_NOTE_REVIEW_QUEUE: "Formato de data da fila de notas para revisar",
+  DATE_FORMAT_FOR_NOTE_REVIEW_QUEUE_DESC: 'Formato de data da fila de notas para revisar (veja <a href="${docsUrl}">moment.js</a> para mais detalhes). S\xF3 \xE9 atualizado quando a fila de notas para revisar \xE9 reaberta.',
+  MIGRATE_TO_FOLDER: "Migrar para pasta",
+  CONFIRM_MIGRATE_TO_FOLDER: "Tem certeza de que deseja migrar para o armazenamento em pasta?",
+  MIGRATING_TO_FOLDER: "Migrando para o armazenamento em pasta...",
+  USE_CALLOUTS_FOR_SCHEDULING_COMMENTS: "Usar frases de destaque (callouts) para coment\xE1rios de agendamento",
+  USE_CALLOUTS_FOR_SCHEDULING_COMMENTS_DESC: "Usa por padr\xE3o a frase de destaque de metadados sr para os coment\xE1rios de agendamento, em vez de coment\xE1rios comuns. Isso oculta os coment\xE1rios de agendamento em uma frase de destaque que parece uma linha vazia no editor.",
+  MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT_BUTTON: "Migrar",
+  MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT_DESC: "A migra\xE7\xE3o coloca os coment\xE1rios de agendamento em uma frase de destaque de metadados sr, criada para ocultar esses coment\xE1rios.",
+  CONFIRM_MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT: "A migra\xE7\xE3o modificar\xE1 todas as suas cartas. Fa\xE7a um backup antes, caso queira reverter a migra\xE7\xE3o depois ou caso um bug danifique suas cartas. Tem certeza de que deseja migrar os coment\xE1rios de agendamento para frases de destaque de metadados sr?",
+  MIGRATING_SCHEDULING_COMMENTS_TO_CALLOUT: "Migrando os coment\xE1rios de agendamento para frases de destaque de metadados sr...",
+  MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT: "Migrar coment\xE1rios de agendamento para frase de destaque de metadados sr",
+  DEFAULT_LOCALE_NAME: "- Padr\xE3o do Obsidian -",
+  LANGUAGE_SETTINGS: "Configura\xE7\xF5es de Idioma",
+  LANGUAGE_SETTINGS_DESC: "Selecione o idioma da interface do plugin. A mudan\xE7a s\xF3 ter\xE1 efeito completo depois de reiniciar o Obsidian.",
+  DEBUG_LOG: "Log de Depura\xE7\xE3o",
+  COPY: "Copiar",
+  NO_DECKS_TO_REVIEW: "N\xE3o h\xE1 baralhos com cartas para revisar. Verifique se voc\xEA criou flashcards: adicione a etiqueta 'flashcards' a uma nota e depois inclua cartas nela (veja os detalhes na p\xE1gina do plugin). Se voc\xEA j\xE1 fez tudo isso e ainda n\xE3o v\xEA nenhum baralho aqui, provavelmente a causa \xE9 um bug do plugin. H\xE1 um bug conhecido que ocorre quando as cartas s\xE3o revisadas muito rapidamente: o sistema falha e os baralhos n\xE3o s\xE3o exibidos. Tente abrir a lista de baralhos novamente ap\xF3s alguns segundos."
 };
 var pt_br_default = ptBR;
 
@@ -7771,10 +8504,16 @@ var ru = {
   language: "ru",
   languageName: "\u0420\u0443\u0441\u0441\u043A\u0438\u0439",
   // flashcard-modal.tsx
+  CRAM_MODE: "\u0420\u0435\u0436\u0438\u043C \u0437\u0443\u0431\u0440\u0451\u0436\u043A\u0438",
+  REVIEW_MODE: "\u0420\u0435\u0436\u0438\u043C \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F",
   DECKS: "\u041A\u043E\u043B\u043E\u0434\u044B",
   DUE_CARDS: "\u041F\u043E\u0432\u0442\u043E\u0440\u044F\u0435\u043C\u044B\u0435 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438",
+  DUE: "\u041A \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u044E",
   NEW_CARDS: "\u041D\u043E\u0432\u044B\u0435 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438",
+  SEEN_CARDS: "\u041F\u0440\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u043D\u043D\u044B\u0435 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438",
+  SEEN: "\u041F\u0440\u043E\u0441\u043C\u043E\u0442\u0440\u0435\u043D\u043E",
   TOTAL_CARDS: "\u0412\u0441\u0435\u0433\u043E \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A",
+  TOTAL: "\u0412\u0441\u0435\u0433\u043E",
   BACK: "\u041D\u0430\u0437\u0430\u0434",
   SKIP: "\u041F\u0440\u043E\u043F\u0443\u0441\u0442\u0438\u0442\u044C",
   EDIT_CARD: "\u0420\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0443",
@@ -7790,12 +8529,18 @@ var ru = {
   CURRENT_EASE_HELP_TEXT: "\u0422\u0435\u043A\u0443\u0449\u0438\u0439 \u043F\u0440\u043E\u0433\u0440\u0435\u0441\u0441: ",
   CURRENT_INTERVAL_HELP_TEXT: "\u0422\u0435\u043A\u0443\u0449\u0438\u0439 \u0438\u043D\u0442\u0435\u0440\u0432\u0430\u043B: ",
   CARD_GENERATED_FROM: "\u0421\u0433\u0435\u043D\u0435\u0440\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E \u0438\u0437: ${notePath}",
+  JUMP_TO: "\u041F\u0435\u0440\u0435\u0439\u0442\u0438 \u043A \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0435",
+  JUMP_TO_AND_CLOSE: "\u0417\u0430\u043A\u0440\u044B\u0442\u044C \u0438 \u043F\u0435\u0440\u0435\u0439\u0442\u0438 \u043A \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0435",
+  OPEN_IN_BACKGROUND: "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0443 \u0432 \u0444\u043E\u043D\u0435",
   VIEW_CARD_INFO: "View Card Info",
+  DELETE_CARD: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0443",
+  DELETE_CARD_CONFIRMATION: "\u042D\u0442\u043E \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u043D\u0435\u043B\u044C\u0437\u044F \u043E\u0442\u043C\u0435\u043D\u0438\u0442\u044C, \u0438 \u043E\u043D\u043E \u043C\u043E\u0436\u0435\u0442 \u043D\u0435\u0436\u0435\u043B\u0430\u0442\u0435\u043B\u044C\u043D\u043E \u0438\u0437\u043C\u0435\u043D\u0438\u0442\u044C \u0432\u0430\u0448\u0438 \u0437\u0430\u043C\u0435\u0442\u043A\u0438. \u0412\u044B \u0443\u0432\u0435\u0440\u0435\u043D\u044B, \u0447\u0442\u043E \u0445\u043E\u0442\u0438\u0442\u0435 \u0443\u0434\u0430\u043B\u0438\u0442\u044C \u044D\u0442\u0443 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0443?",
   // main.ts
   OPEN_NOTE_FOR_REVIEW: "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u0437\u0430\u043C\u0435\u0442\u043A\u0443 \u0434\u043B\u044F \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F",
   REVIEW_CARDS: "\u0418\u0437\u0443\u0447\u0430\u0442\u044C \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438",
   REVIEW_DIFFICULTY_FILE_MENU: "\u0418\u0437\u0443\u0447\u0435\u043D\u0438\u0435: ${difficulty}",
   REVIEW_NOTE_DIFFICULTY_CMD: "\u0418\u0437\u0443\u0447\u0430\u0442\u044C \u0437\u0430\u043C\u0435\u0442\u043A\u0443 \u043A\u0430\u043A ${difficulty}",
+  REVIEW_CARD_DIFFICULTY_CMD: "\u0418\u0437\u0443\u0447\u0430\u0442\u044C \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0443 \u043A\u0430\u043A ${difficulty}",
   CRAM_ALL_CARDS: "\u0417\u0443\u0431\u0440\u0438\u0442\u044C \u0432\u0441\u0435 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 \u0432 \u044D\u0442\u043E\u0439 \u043A\u043E\u043B\u043E\u0434\u0435",
   REVIEW_ALL_CARDS: "\u0418\u0437\u0443\u0447\u0430\u0442\u044C \u0432\u0441\u0435 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 \u0432\u043E \u0432\u0441\u0435\u0445 \u0437\u0430\u043C\u0435\u0442\u043A\u0430\u0445",
   REVIEW_CARDS_IN_NOTE: "\u0418\u0437\u0443\u0447\u0430\u0442\u044C \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 \u0432 \u044D\u0442\u043E\u0439 \u0437\u0430\u043C\u0435\u0442\u043A\u0435",
@@ -7809,6 +8554,7 @@ var ru = {
   RESPONSE_RECEIVED: "\u041E\u0442\u0432\u0435\u0442 \u043F\u043E\u043B\u0443\u0447\u0435\u043D.",
   NO_DECK_EXISTS: "\u041D\u0435 \u0441\u0443\u0449\u0435\u0441\u0442\u0432\u0443\u0435\u0442 \u0443\u0440\u043E\u0432\u043D\u044F ${deckName}",
   ALL_CAUGHT_UP: "\u041C\u043E\u043B\u043E\u0434\u0435\u0446! \u0422\u044B \u0441\u043F\u0440\u0430\u0432\u0438\u043B\u0441\u044F \u0438 \u0434\u043E\u0448\u0435\u043B \u0434\u043E \u043A\u043E\u043D\u0446\u0430! :D",
+  REVIEW_REMINDER_NOTICE: "\u041A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 \u0433\u043E\u0442\u043E\u0432\u044B \u043A \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u044E. \u0412\u0435\u0440\u043D\u0438\u0442\u0435\u0441\u044C \u0432 Obsidian, \u0447\u0442\u043E\u0431\u044B \u043F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C \u043E\u0431\u0443\u0447\u0435\u043D\u0438\u0435.",
   // scheduling.ts
   DAYS_STR_IVL: "${interval} \u0434\u043D\u0435\u0439",
   MONTHS_STR_IVL: "${interval} \u043C\u0435\u0441\u044F\u0446\u0435\u0432",
@@ -7823,6 +8569,13 @@ var ru = {
   GROUP_FLASHCARD_SEPARATORS: "Flashcard Separators",
   GROUP_DATA_STORAGE: "Storage of Scheduling Data",
   GROUP_DATA_STORAGE_DESC: "Choose where to store the scheduling data",
+  PLUGIN_DATA_STORE_INFO: "\u0414\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0445\u0440\u0430\u043D\u044F\u0442\u0441\u044F \u0432 markdown-\u0444\u0430\u0439\u043B\u0430\u0445 \u0432\u043D\u0443\u0442\u0440\u0438 \u0432\u0430\u0448\u0435\u0433\u043E \u0445\u0440\u0430\u043D\u0438\u043B\u0438\u0449\u0430 (\u0432 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043D\u043D\u043E\u0439 \u043F\u0430\u043F\u043A\u0435 \u0440\u0430\u0437\u0434\u0435\u043B\u0430 \xAB\u0414\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F\xBB). \u0420\u0430\u0441\u043F\u0438\u0441\u0430\u043D\u0438\u044F \u0437\u0430\u043C\u0435\u0442\u043E\u043A \u043E\u043F\u0440\u0435\u0434\u0435\u043B\u044F\u044E\u0442\u0441\u044F \u043F\u043E \u0443\u043D\u0438\u043A\u0430\u043B\u044C\u043D\u043E\u043C\u0443 \u0438\u0434\u0435\u043D\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u043E\u0440\u0443 (sr-id), \u0434\u043E\u0431\u0430\u0432\u043B\u0435\u043D\u043D\u043E\u043C\u0443 \u0432 \u0441\u0432\u043E\u0439\u0441\u0442\u0432\u0430 \u043A\u0430\u0436\u0434\u043E\u0439 \u0437\u0430\u043C\u0435\u0442\u043A\u0438, \u043F\u043E\u044D\u0442\u043E\u043C\u0443 \u043E\u043D\u0438 \u0441\u043E\u0445\u0440\u0430\u043D\u044F\u044E\u0442\u0441\u044F \u043F\u0440\u0438 \u043F\u0435\u0440\u0435\u0438\u043C\u0435\u043D\u043E\u0432\u0430\u043D\u0438\u044F\u0445 \u0438 \u043F\u0435\u0440\u0435\u043C\u0435\u0449\u0435\u043D\u0438\u044F\u0445 \u043A\u0430\u043A \u0432\u043D\u0443\u0442\u0440\u0438 Obsidian, \u0442\u0430\u043A \u0438 \u0437\u0430 \u0435\u0433\u043E \u043F\u0440\u0435\u0434\u0435\u043B\u0430\u043C\u0438. \u0420\u0430\u0441\u043F\u0438\u0441\u0430\u043D\u0438\u044F \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A \u043F\u0440\u0438\u0432\u044F\u0437\u0430\u043D\u044B \u043A \u0445\u0435\u0448\u0443 \u0442\u0435\u043A\u0441\u0442\u0430 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438: \u0438\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u0435 \u043B\u0438\u0446\u0435\u0432\u043E\u0439 \u0441\u0442\u043E\u0440\u043E\u043D\u044B \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 \u0441\u0431\u0440\u0430\u0441\u044B\u0432\u0430\u0435\u0442 \u0435\u0451 \u0440\u0430\u0441\u043F\u0438\u0441\u0430\u043D\u0438\u0435.",
+  MIGRATE_TO_PLUGIN_DATA: "\u041F\u0435\u0440\u0435\u043D\u0435\u0441\u0442\u0438 \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0432 \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u0433\u0438\u043D\u0430?",
+  CONFIRM_MIGRATE_TO_PLUGIN_DATA: "\u0412\u0441\u0435 \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0438 <!--SR:...--> \u0438 \u043F\u043E\u043B\u044F \u0441\u0432\u043E\u0439\u0441\u0442\u0432 sr-* \u0431\u0443\u0434\u0443\u0442 \u043F\u0435\u0440\u0435\u043C\u0435\u0449\u0435\u043D\u044B \u0432 markdown-\u0444\u0430\u0439\u043B\u044B \u0440\u0430\u0441\u043F\u0438\u0441\u0430\u043D\u0438\u0439 \u0432 \u0445\u0440\u0430\u043D\u0438\u043B\u0438\u0449\u0435, \u0430 \u0432 \u0441\u0432\u043E\u0439\u0441\u0442\u0432\u0430 \u043A\u0430\u0436\u0434\u043E\u0439 \u0437\u0430\u043C\u0435\u0442\u043A\u0438 \u0431\u0443\u0434\u0435\u0442 \u0434\u043E\u0431\u0430\u0432\u043B\u0435\u043D\u043E \u043F\u043E\u043B\u0435 sr-id \u043A\u0430\u043A \u0441\u0442\u0430\u0431\u0438\u043B\u044C\u043D\u044B\u0439 \u0438\u0434\u0435\u043D\u0442\u0438\u0444\u0438\u043A\u0430\u0442\u043E\u0440. \u0412 \u0431\u043E\u043B\u044C\u0448\u0438\u0445 \u0445\u0440\u0430\u043D\u0438\u043B\u0438\u0449\u0430\u0445 \u044D\u0442\u043E \u043C\u043E\u0436\u0435\u0442 \u0437\u0430\u043D\u044F\u0442\u044C \u043D\u0435\u043A\u043E\u0442\u043E\u0440\u043E\u0435 \u0432\u0440\u0435\u043C\u044F. \u041D\u0435 \u0440\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u0443\u0439\u0442\u0435 \u0437\u0430\u043C\u0435\u0442\u043A\u0438, \u043F\u043E\u043A\u0430 \u043F\u0435\u0440\u0435\u043D\u043E\u0441 \u043D\u0435 \u0437\u0430\u0432\u0435\u0440\u0448\u0438\u0442\u0441\u044F.",
+  MIGRATING_TO_PLUGIN_DATA: "\u041F\u0435\u0440\u0435\u043D\u043E\u0441 \u0434\u0430\u043D\u043D\u044B\u0445 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0432 \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u0433\u0438\u043D\u0430...",
+  MIGRATE_TO_NOTES: "\u041F\u0435\u0440\u0435\u043D\u0435\u0441\u0442\u0438 \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u043E\u0431\u0440\u0430\u0442\u043D\u043E \u0432 \u0437\u0430\u043C\u0435\u0442\u043A\u0438?",
+  CONFIRM_MIGRATE_TO_NOTES: "\u0412\u0441\u0435 \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0431\u0443\u0434\u0443\u0442 \u0437\u0430\u043F\u0438\u0441\u0430\u043D\u044B \u043E\u0431\u0440\u0430\u0442\u043D\u043E \u0432 \u0432\u0438\u0434\u0435 \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0435\u0432 <!--SR:...--> \u0438 \u043F\u043E\u043B\u0435\u0439 \u0441\u0432\u043E\u0439\u0441\u0442\u0432 sr-*. \u0412 \u0431\u043E\u043B\u044C\u0448\u0438\u0445 \u0445\u0440\u0430\u043D\u0438\u043B\u0438\u0449\u0430\u0445 \u044D\u0442\u043E \u043C\u043E\u0436\u0435\u0442 \u0437\u0430\u043D\u044F\u0442\u044C \u043D\u0435\u043A\u043E\u0442\u043E\u0440\u043E\u0435 \u0432\u0440\u0435\u043C\u044F. \u041D\u0435 \u0440\u0435\u0434\u0430\u043A\u0442\u0438\u0440\u0443\u0439\u0442\u0435 \u0437\u0430\u043C\u0435\u0442\u043A\u0438, \u043F\u043E\u043A\u0430 \u043F\u0435\u0440\u0435\u043D\u043E\u0441 \u043D\u0435 \u0437\u0430\u0432\u0435\u0440\u0448\u0438\u0442\u0441\u044F.",
+  MIGRATING_TO_NOTES: "\u041F\u0435\u0440\u0435\u043D\u043E\u0441 \u0434\u0430\u043D\u043D\u044B\u0445 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0432 \u0437\u0430\u043C\u0435\u0442\u043A\u0438...",
   GROUP_FLASHCARDS_NOTES: "Flashcards & Notes",
   GROUP_CONTRIBUTING: "Contributing",
   CHECK_WIKI: '\u0414\u043B\u044F \u0434\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0439 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u0438 \u043F\u043E\u0441\u0435\u0442\u0438\u0442\u0435: <a href="${wikiUrl}">wiki</a>.',
@@ -7832,19 +8585,23 @@ var ru = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Here\'s</a> how to contribute code to the plugin.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Here\'s</a> how to translate the plugin to another language.',
   FOLDERS_TO_IGNORE: "\u0418\u0433\u043D\u043E\u0440\u0438\u0440\u0443\u0435\u043C\u044B\u0435 \u043F\u0430\u043F\u043A\u0438",
-  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md. This setting is common to both flashcards and notes.",
+  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "\u041A\u0430\u0440\u0442\u043E\u0447\u043A\u0438",
   FLASHCARD_EASY_LABEL: '\u0422\u0435\u043A\u0441\u0442 \u043A\u043D\u043E\u043F\u043A\u0438 "\u041B\u0435\u0433\u043A\u043E"',
   FLASHCARD_GOOD_LABEL: '\u0422\u0435\u043A\u0441\u0442 \u043A\u043D\u043E\u043F\u043A\u0438 "\u041D\u043E\u0440\u043C\u0430\u043B\u044C\u043D\u043E"',
   FLASHCARD_HARD_LABEL: '\u0422\u0435\u043A\u0441\u0442 \u043A\u043D\u043E\u043F\u043A\u0438 "\u0421\u043B\u043E\u0436\u043D\u043E"',
+  FLASHCARD_AGAIN_LABEL: '\u0422\u0435\u043A\u0441\u0442 \u043A\u043D\u043E\u043F\u043A\u0438 "\u0421\u043D\u043E\u0432\u0430"',
   FLASHCARD_EASY_DESC: '\u041D\u0430\u0441\u0442\u0440\u043E\u0438\u0442\u044C \u044F\u0440\u043B\u044B\u043A \u0434\u043B\u044F \u043A\u043D\u043E\u043F\u043A\u0438 "\u041B\u0435\u0433\u043A\u043E"',
   FLASHCARD_GOOD_DESC: '\u041D\u0430\u0441\u0442\u0440\u043E\u0438\u0442\u044C \u044F\u0440\u043B\u044B\u043A \u0434\u043B\u044F \u043A\u043D\u043E\u043F\u043A\u0438 "\u041D\u043E\u0440\u043C\u0430\u043B\u044C\u043D\u043E"',
   FLASHCARD_HARD_DESC: '\u041D\u0430\u0441\u0442\u0440\u043E\u0438\u0442\u044C \u044F\u0440\u043B\u044B\u043A \u0434\u043B\u044F \u043A\u043D\u043E\u043F\u043A\u0438 "\u0421\u043B\u043E\u0436\u043D\u043E"',
+  FLASHCARD_AGAIN_DESC: '\u041D\u0430\u0441\u0442\u0440\u043E\u0438\u0442\u044C \u044F\u0440\u043B\u044B\u043A \u0434\u043B\u044F \u043A\u043D\u043E\u043F\u043A\u0438 "\u0421\u043D\u043E\u0432\u0430"',
   REVIEW_BUTTON_DELAY: "Button Press Delay (ms)",
   REVIEW_BUTTON_DELAY_DESC: "Add a delay to the review buttons before they can be pressed again.",
   FLASHCARD_TAGS: "\u0422\u0435\u0433\u0438 \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A",
   FLASHCARD_TAGS_DESC: "\u0423\u043A\u0430\u0436\u0438\u0442\u0435 \u0442\u0435\u0433\u0438 \u0440\u0430\u0437\u0434\u0435\u043B\u0435\u043D\u043D\u044B\u0435 Enter-\u043E\u043C \u0438\u043B\u0438 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u043C, \u043D\u0430\u043F\u0440\u0438\u043C\u0435\u0440: #flashcards #deck2 #deck3.",
+  FLASHCARD_TAGS_TO_IGNORE: "\u0418\u0433\u043D\u043E\u0440\u0438\u0440\u0443\u0435\u043C\u044B\u0435 \u0442\u0435\u0433\u0438",
+  FLASHCARD_TAGS_TO_IGNORE_DESC: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u0442\u0435\u0433\u0438, \u0440\u0430\u0437\u0434\u0435\u043B\u0451\u043D\u043D\u044B\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u0430\u043C\u0438 \u0438\u043B\u0438 \u043F\u0435\u0440\u0435\u0432\u043E\u0434\u0430\u043C\u0438 \u0441\u0442\u0440\u043E\u043A. \u0417\u0430\u043C\u0435\u0442\u043A\u0438, \u0441\u043E\u0434\u0435\u0440\u0436\u0430\u0449\u0438\u0435 \u043B\u044E\u0431\u043E\u0439 \u0438\u0437 \u044D\u0442\u0438\u0445 \u0442\u0435\u0433\u043E\u0432, \u0431\u0443\u0434\u0443\u0442 \u0438\u0441\u043A\u043B\u044E\u0447\u0435\u043D\u044B \u0438\u0437 \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A.",
   CONVERT_FOLDERS_TO_DECKS: "\u041A\u043E\u043D\u0432\u0435\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u0442\u044C \u043F\u0430\u043F\u043A\u0438 \u0432 \u0443\u0440\u043E\u0432\u043D\u0438 \u0438 \u043F\u043E\u0434\u0443\u0440\u043E\u0432\u043D\u0438?",
   CONVERT_FOLDERS_TO_DECKS_DESC: "\u042D\u0442\u043E \u0430\u043B\u044C\u0442\u0435\u0440\u043D\u0430\u0442\u0438\u0432\u0430 \u043E\u043F\u0438\u0441\u0430\u043D\u043D\u043E\u043C\u0443 \u0432\u044B\u0448\u0435 \u0432\u0430\u0440\u0438\u0430\u043D\u0442\u0443 \u0442\u0435\u0433\u043E\u0432 \u0444\u043B\u044D\u0448-\u043A\u0430\u0440\u0442",
   INLINE_SCHEDULING_COMMENTS: "\u0421\u043E\u0445\u0440\u0430\u043D\u044F\u0442\u044C \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0439 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u043D\u0430 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0435\u0439 \u0441\u0442\u0440\u043E\u043A\u0435 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438?",
@@ -7855,6 +8612,8 @@ var ru = {
   SHOW_CARD_CONTEXT_DESC: "\u043F\u0440\u0438\u043C\u0435\u0440: Title > Heading 1 > Subheading > ... > Subheading",
   SHOW_INTERVAL_IN_REVIEW_BUTTONS: "Show next review time in the review buttons",
   SHOW_INTERVAL_IN_REVIEW_BUTTONS_DESC: "Useful to know how far in the future your cards are being pushed.",
+  SHOW_DELETE_BUTTON: "\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C \u043A\u043D\u043E\u043F\u043A\u0443 \u0443\u0434\u0430\u043B\u0435\u043D\u0438\u044F",
+  SHOW_DELETE_BUTTON_DESC: "\u0414\u043E\u0431\u0430\u0432\u043B\u044F\u0435\u0442 \u043A\u043D\u043E\u043F\u043A\u0443 \u0443\u0434\u0430\u043B\u0435\u043D\u0438\u044F \u0432 \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441 \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A.",
   CARD_MODAL_HEIGHT_PERCENT: "\u0412\u044B\u0441\u043E\u0442\u0430 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 \u0432 \u043F\u0440\u043E\u0446\u0435\u043D\u0442\u0430\u0445",
   CARD_MODAL_SIZE_PERCENT_DESC: "\u0415\u0441\u043B\u0438 \u043F\u043E\u043B\u044C\u0437\u0443\u0435\u0442\u0435\u0441\u044C \u043C\u043E\u0431\u0438\u043B\u044C\u043D\u044B\u043C \u0442\u0435\u043B\u0435\u0444\u043E\u043D\u043E\u043C, \u0432\u044B\u0441\u0442\u0430\u0432\u044C\u0442\u0435 100%. \u0418\u043D\u0430\u0447\u0435 \u0443 \u0432\u0430\u0441 \u0431\u0443\u0434\u0443\u0442 \u043E\u0433\u0440\u043E\u043C\u043D\u044B\u0435 \u0438\u0437\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F",
   RESET_DEFAULT: "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u043F\u043E-\u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E",
@@ -7870,6 +8629,23 @@ var ru = {
   REVIEW_DECK_ORDER_PREV_DECK_COMPLETE_SEQUENTIAL: "\u041F\u043E\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u043D\u043E  (\u043F\u043E\u0441\u043B\u0435 \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F \u0432\u0441\u0435\u0445 \u043A\u0430\u0440\u0442 \u0438\u0437 \u043F\u0440\u0435\u0434\u044B\u0434\u0443\u0449\u0435\u0439 \u043A\u043E\u043B\u043E\u0434\u044B)",
   REVIEW_DECK_ORDER_PREV_DECK_COMPLETE_RANDOM: "\u0421\u043B\u0443\u0447\u0430\u0439\u043D\u043E (\u043F\u043E\u0441\u043B\u0435 \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F \u0432\u0441\u0435\u0445 \u043A\u0430\u0440\u0442 \u0438\u0437 \u043F\u0440\u0435\u0434\u044B\u0434\u0443\u0449\u0435\u0439 \u043A\u043E\u043B\u043E\u0434\u044B)",
   REVIEW_DECK_ORDER_RANDOM_DECK_AND_CARD: "\u0421\u043B\u0443\u0447\u0430\u0439\u043D\u0430\u044F \u043A\u0430\u0440\u0442\u0430 \u0438\u0437 \u0441\u043B\u0443\u0447\u0430\u0439\u043D\u043E\u0439 \u043A\u043E\u043B\u043E\u0434\u044B",
+  REVIEW_REMINDERS: "\u041D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u044F \u043E \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u0438",
+  REVIEW_REMINDERS_DESC: "\u041F\u0435\u0440\u0438\u043E\u0434\u0438\u0447\u0435\u0441\u043A\u0438 \u043F\u0440\u043E\u0432\u0435\u0440\u044F\u0435\u0442 \u043D\u0430\u043B\u0438\u0447\u0438\u0435 \u043D\u043E\u0432\u044B\u0445 \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A \u0438\u043B\u0438 \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A \u043A \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u044E \u0438 \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u0435\u0442, \u043A\u043E\u0433\u0434\u0430 \u0438\u0445 \u043F\u043E\u0440\u0430 \u0438\u0437\u0443\u0447\u0438\u0442\u044C.",
+  REVIEW_REMINDER_CHECK_ON_STARTUP: "\u041F\u0440\u043E\u0432\u0435\u0440\u044F\u0442\u044C \u0441\u0440\u0430\u0437\u0443 \u043F\u0440\u0438 \u0437\u0430\u043F\u0443\u0441\u043A\u0435",
+  REVIEW_REMINDER_CHECK_ON_STARTUP_DESC: "\u0412\u044B\u043F\u043E\u043B\u043D\u044F\u0435\u0442 \u043E\u0434\u043D\u0443 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0443, \u043A\u043E\u0433\u0434\u0430 \u0440\u0430\u0441\u043A\u043B\u0430\u0434\u043A\u0430 Obsidian \u043F\u0440\u0438 \u0437\u0430\u043F\u0443\u0441\u043A\u0435 \u0433\u043E\u0442\u043E\u0432\u0430, \u043D\u0435 \u0434\u043E\u0436\u0438\u0434\u0430\u044F\u0441\u044C \u043F\u0435\u0440\u0432\u043E\u0433\u043E \u0438\u043D\u0442\u0435\u0440\u0432\u0430\u043B\u0430.",
+  REVIEW_REMINDER_INTERVAL: "\u0418\u043D\u0442\u0435\u0440\u0432\u0430\u043B \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 (\u0432 \u043C\u0438\u043D\u0443\u0442\u0430\u0445)",
+  REVIEW_REMINDER_INTERVAL_DESC: "\u041F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 \u043A\u0430\u0436\u0434\u044B\u0435 N \u043C\u0438\u043D\u0443\u0442. \u041C\u0438\u043D\u0438\u043C\u0443\u043C 1 \u043C\u0438\u043D\u0443\u0442\u0430, \u043C\u0430\u043A\u0441\u0438\u043C\u0443\u043C 1440 \u043C\u0438\u043D\u0443\u0442.",
+  REVIEW_REMINDER_INTERVAL_MIN_WARNING: "\u0418\u043D\u0442\u0435\u0440\u0432\u0430\u043B \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0439 \u0434\u043E\u043B\u0436\u0435\u043D \u0431\u044B\u0442\u044C \u0447\u0438\u0441\u043B\u043E\u043C \u043E\u0442 1 \u0434\u043E 1440.",
+  REVIEW_REMINDER_MESSAGE: "\u0422\u0435\u043A\u0441\u0442 \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u044F",
+  REVIEW_REMINDER_MESSAGE_DESC: "\u041D\u0435\u043E\u0431\u044F\u0437\u0430\u0442\u0435\u043B\u044C\u043D\u044B\u0439 \u0442\u0435\u043A\u0441\u0442, \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0430\u0435\u043C\u044B\u0439 \u0432 \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0438. \u041E\u0441\u0442\u0430\u0432\u044C\u0442\u0435 \u043F\u0443\u0441\u0442\u044B\u043C, \u0447\u0442\u043E\u0431\u044B \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C \u0442\u0435\u043A\u0441\u0442 \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E.",
+  REVIEW_REMINDER_AUTO_OPEN: "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0447\u0435\u0441\u043A\u0438 \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0442\u044C \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u0435",
+  REVIEW_REMINDER_AUTO_OPEN_DESC: "\u0415\u0441\u043B\u0438 \u0432\u043A\u043B\u044E\u0447\u0435\u043D\u043E, \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u044F \u0441\u0440\u0430\u0437\u0443 \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u044E\u0442 \u0442\u0435\u043A\u0443\u0449\u0438\u0439 \u0441\u0435\u0430\u043D\u0441 \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A.",
+  REVIEW_REMINDER_SHOW_NOTICE: "\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C \u0443\u0432\u0435\u0434\u043E\u043C\u043B\u0435\u043D\u0438\u0435 \u043F\u0440\u0438 \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0438",
+  REVIEW_REMINDER_SHOW_NOTICE_DESC: "\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0435\u0442 \u0432\u0440\u0435\u043C\u0435\u043D\u043D\u043E\u0435 \u0443\u0432\u0435\u0434\u043E\u043C\u043B\u0435\u043D\u0438\u0435, \u043A\u043E\u0433\u0434\u0430 \u0441\u0440\u0430\u0431\u0430\u0442\u044B\u0432\u0430\u0435\u0442 \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0435 \u043E \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u0438.",
+  REVIEW_REMINDER_PLAY_SOUND: "\u0412\u043E\u0441\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442\u044C \u0437\u0432\u0443\u043A \u043F\u0440\u0438 \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0438",
+  REVIEW_REMINDER_PLAY_SOUND_DESC: "\u0412\u043E\u0441\u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442 \u043A\u043E\u0440\u043E\u0442\u043A\u0438\u0439 \u0437\u0432\u0443\u043A\u043E\u0432\u043E\u0439 \u0441\u0438\u0433\u043D\u0430\u043B, \u043A\u043E\u0433\u0434\u0430 \u0441\u0440\u0430\u0431\u0430\u0442\u044B\u0432\u0430\u0435\u0442 \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0435 \u043E \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u0438.",
+  REVIEW_REMINDER_BOUNCE_DOCK: "\u041F\u043E\u0434\u043F\u0440\u044B\u0433\u0438\u0432\u0430\u0442\u044C \u0438\u043A\u043E\u043D\u043A\u0435 \u0432 \u0434\u043E\u043A\u0435 \u043F\u0440\u0438 \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0438",
+  REVIEW_REMINDER_BOUNCE_DOCK_DESC: "\u041D\u0430 \u043A\u043E\u043C\u043F\u044C\u044E\u0442\u0435\u0440\u0435 \u0438\u043A\u043E\u043D\u043A\u0430 \u0432 \u0434\u043E\u043A\u0435 \u043F\u043E\u0434\u043F\u0440\u044B\u0433\u0438\u0432\u0430\u0435\u0442, \u043A\u043E\u0433\u0434\u0430 \u0441\u0440\u0430\u0431\u0430\u0442\u044B\u0432\u0430\u0435\u0442 \u043D\u0430\u043F\u043E\u043C\u0438\u043D\u0430\u043D\u0438\u0435 \u043E \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u0438.",
   DISABLE_CLOZE_CARDS: "\u0412\u044B\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u043A\u0430\u0440\u0442\u044B \u0441 \u043F\u0440\u043E\u043F\u0443\u0441\u043A\u0430\u043C\u0438 (\u043F\u0440\u0438\u043C\u0435\u0440: [...])?",
   CONVERT_CLOZE_PATTERNS_TO_INPUTS: "Convert cloze patterns to input fields",
   CONVERT_CLOZE_PATTERNS_TO_INPUTS_DESC: "Replace cloze patterns with input fields when reviewing cloze cards.",
@@ -7892,6 +8668,8 @@ var ru = {
   REVIEW_PANE_ON_STARTUP: "\u0412\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u043F\u0430\u043D\u0435\u043B\u044C \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A \u043F\u0440\u0438 \u0437\u0430\u043F\u0443\u0441\u043A\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B",
   TAGS_TO_REVIEW: "\u0422\u0435\u0433\u0438 \u0434\u043B\u044F \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F",
   TAGS_TO_REVIEW_DESC: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u0442\u0435\u0433\u0438, \u0440\u0430\u0437\u0434\u0435\u043B\u0435\u043D\u043D\u044B\u0435 Enter-\u0430\u043C\u0438 \u0438\u043B\u0438 \u043F\u0440\u043E\u0431\u0435\u043B\u0430\u043C\u0438, \u043D\u0430\u043F\u0440\u0438\u043C\u0435\u0440: #review #tag2 #tag3.",
+  NOTE_TAGS_TO_IGNORE: "\u0418\u0433\u043D\u043E\u0440\u0438\u0440\u0443\u0435\u043C\u044B\u0435 \u0442\u0435\u0433\u0438",
+  NOTE_TAGS_TO_IGNORE_DESC: "\u0412\u0432\u0435\u0434\u0438\u0442\u0435 \u0442\u0435\u0433\u0438, \u0440\u0430\u0437\u0434\u0435\u043B\u0451\u043D\u043D\u044B\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u0430\u043C\u0438 \u0438\u043B\u0438 \u043F\u0435\u0440\u0435\u0432\u043E\u0434\u0430\u043C\u0438 \u0441\u0442\u0440\u043E\u043A. \u0417\u0430\u043C\u0435\u0442\u043A\u0438, \u0441\u043E\u0434\u0435\u0440\u0436\u0430\u0449\u0438\u0435 \u043B\u044E\u0431\u043E\u0439 \u0438\u0437 \u044D\u0442\u0438\u0445 \u0442\u0435\u0433\u043E\u0432, \u0431\u0443\u0434\u0443\u0442 \u0438\u0441\u043A\u043B\u044E\u0447\u0435\u043D\u044B \u0438\u0437 \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F \u0437\u0430\u043C\u0435\u0442\u043E\u043A.",
   OPEN_RANDOM_NOTE: "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u0441\u043B\u0443\u0447\u0430\u0439\u043D\u0443\u044E \u0437\u0430\u043C\u0435\u0442\u043A\u0443 \u0434\u043B\u044F \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F",
   OPEN_RANDOM_NOTE_DESC: "\u0415\u0441\u043B\u0438 \u0432\u044B\u043A\u043B\u044E\u0447\u0438\u0442\u044C, \u0442\u043E \u0437\u0430\u043C\u0435\u0442\u043A\u0438 \u0431\u0443\u0434\u0443\u0442 \u043E\u0442\u0441\u043E\u0440\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u044B \u043F\u043E \u0432\u0430\u0436\u043D\u043E\u0441\u0442\u0438 (PageRank).",
   AUTO_NEXT_NOTE: "\u041F\u043E\u0441\u043B\u0435 \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F \u0430\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0447\u0435\u0441\u043A\u0438 \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0442\u044C \u0441\u043B\u0435\u0434\u0443\u044E\u0449\u0443\u044E \u0437\u0430\u043C\u0435\u0442\u043A\u0443",
@@ -7903,8 +8681,15 @@ var ru = {
   UI: "User Interface",
   OPEN_IN_TAB: "Open in new tab",
   OPEN_IN_TAB_DESC: "Turn this off to open the plugin in a modal window",
+  STATUS_BAR_SETTINGS: "\u0421\u0442\u0440\u043E\u043A\u0430 \u0441\u043E\u0441\u0442\u043E\u044F\u043D\u0438\u044F",
   SHOW_STATUS_BAR: "Show status bar",
   SHOW_STATUS_BAR_DESC: "Turn this off to hide the flashcard's review status in Obsidian's status bar",
+  SHOW_CARD_STATUS_BAR_ITEM: "\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C \u044D\u043B\u0435\u043C\u0435\u043D\u0442 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 \u0432 \u0441\u0442\u0440\u043E\u043A\u0435 \u0441\u043E\u0441\u0442\u043E\u044F\u043D\u0438\u044F",
+  SHOW_CARD_STATUS_BAR_ITEM_DESC: "\u0412\u044B\u043A\u043B\u044E\u0447\u0438\u0442\u0435, \u0447\u0442\u043E\u0431\u044B \u0441\u043A\u0440\u044B\u0442\u044C \u0441\u0442\u0430\u0442\u0443\u0441 \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 \u0432 \u0441\u0442\u0440\u043E\u043A\u0435 \u0441\u043E\u0441\u0442\u043E\u044F\u043D\u0438\u044F Obsidian",
+  SHOW_NOTE_STATUS_BAR_ITEM: "\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C \u044D\u043B\u0435\u043C\u0435\u043D\u0442 \u0437\u0430\u043C\u0435\u0442\u043A\u0438 \u0432 \u0441\u0442\u0440\u043E\u043A\u0435 \u0441\u043E\u0441\u0442\u043E\u044F\u043D\u0438\u044F",
+  SHOW_NOTE_STATUS_BAR_ITEM_DESC: "\u0412\u044B\u043A\u043B\u044E\u0447\u0438\u0442\u0435, \u0447\u0442\u043E\u0431\u044B \u0441\u043A\u0440\u044B\u0442\u044C \u0441\u0442\u0430\u0442\u0443\u0441 \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F \u0437\u0430\u043C\u0435\u0442\u043A\u0438 \u0432 \u0441\u0442\u0440\u043E\u043A\u0435 \u0441\u043E\u0441\u0442\u043E\u044F\u043D\u0438\u044F Obsidian",
+  SHOW_UPDATE_AVAILABLE_STATUS_BAR_ITEM: "\u041F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0442\u044C \u0432 \u0441\u0442\u0440\u043E\u043A\u0435 \u0441\u043E\u0441\u0442\u043E\u044F\u043D\u0438\u044F \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u043E\u0441\u0442\u044C \u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F",
+  SHOW_UPDATE_AVAILABLE_STATUS_BAR_ITEM_DESC: "\u0412\u044B\u043A\u043B\u044E\u0447\u0438\u0442\u0435, \u0447\u0442\u043E\u0431\u044B \u0441\u043A\u0440\u044B\u0442\u044C \u044D\u043B\u0435\u043C\u0435\u043D\u0442 \u043E \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u043E\u043C \u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0438 \u0438 \u043F\u0440\u0435\u043A\u0440\u0430\u0442\u0438\u0442\u044C \u0437\u0430\u043F\u0440\u043E\u0441 \u043D\u043E\u043C\u0435\u0440\u0430 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0435\u0439 \u0432\u0435\u0440\u0441\u0438\u0438",
   SHOW_RIBBON_ICON: "Show icon in the ribbon bar",
   SHOW_RIBBON_ICON_DESC: "Turn this off to hide the plugin icon from Obsidian's ribbon bar",
   INITIALLY_EXPAND_SUBDECKS_IN_TREE: "\u0414\u0435\u0440\u0435\u0432\u044C\u044F \u043A\u043E\u043B\u043E\u0434 \u0434\u043E\u043B\u0436\u043D\u044B \u0438\u0437\u043D\u0430\u0447\u0430\u043B\u044C\u043D\u043E \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0430\u0442\u044C\u0441\u044F \u043A\u0430\u043A \u0440\u0430\u0437\u0432\u0435\u0440\u043D\u0443\u0442\u044B\u0435",
@@ -7912,6 +8697,8 @@ var ru = {
   ALGORITHM: "\u0410\u043B\u0433\u043E\u0440\u0438\u0442\u043C",
   CHECK_ALGORITHM_WIKI: '\u0417\u0430 \u0434\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0439 \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u0435\u0439 \u043E\u0431\u0440\u0430\u0449\u0430\u0439\u0442\u0435\u0441\u044C \u043A <a href="${algoUrl}">\u0440\u0435\u0430\u043B\u0438\u0437\u0430\u0446\u0438\u044F \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C\u0430</a>.',
   SM2_OSR_VARIANT: "OSR's variant of SM-2",
+  SWITCH_TO_FSRS_ALGORITHM: "\u041F\u0435\u0440\u0435\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A \u043D\u0430 FSRS?",
+  CONFIRM_FSRS_ALGORITHM_SWITCH: "\u041F\u0435\u0440\u0435\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043D\u0430 FSRS \u043C\u043E\u0436\u0435\u0442 \u043F\u0440\u0438\u0432\u0435\u0441\u0442\u0438 \u043A \u043D\u0435\u043F\u0440\u0435\u0434\u0432\u0438\u0434\u0435\u043D\u043D\u043E\u0439 \u043F\u043E\u0442\u0435\u0440\u0435 \u0434\u0430\u043D\u043D\u044B\u0445, \u0442\u0430\u043A \u043A\u0430\u043A \u0430\u043B\u0433\u043E\u0440\u0438\u0442\u043C \u0435\u0449\u0451 \u043D\u0435\u0434\u043E\u0441\u0442\u0430\u0442\u043E\u0447\u043D\u043E \u043F\u0440\u043E\u0442\u0435\u0441\u0442\u0438\u0440\u043E\u0432\u0430\u043D! \u041F\u0435\u0440\u0435\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043C\u0435\u043D\u044F\u0435\u0442 \u0444\u043E\u0440\u043C\u0430\u0442 \u0434\u0430\u043D\u043D\u044B\u0445 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A \u0432\u043E \u0432\u0440\u0435\u043C\u044F \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F. \u042D\u0442\u043E \u0437\u043D\u0430\u0447\u0438\u0442, \u0447\u0442\u043E \u043F\u0435\u0440\u0435\u0437\u0430\u043F\u0438\u0441\u0430\u043D\u043D\u044B\u043C \u0432 \u0444\u043E\u0440\u043C\u0430\u0442\u0435 FSRS \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0430\u043C \u043F\u043E\u0442\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044F \u0433\u043E\u0440\u0430\u0437\u0434\u043E \u0431\u043E\u043B\u044C\u0448\u0435 \u043F\u0430\u0440\u0430\u043C\u0435\u0442\u0440\u043E\u0432, \u0430 \u0437\u043D\u0430\u0447\u0438\u0442, \u0431\u043E\u043B\u0435\u0435 \u0434\u043B\u0438\u043D\u043D\u044B\u0439 \u0438 \u0437\u0430\u043C\u0435\u0442\u043D\u044B\u0439 \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0439 \u0441 \u0434\u0430\u043D\u043D\u044B\u043C\u0438 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F. \u0414\u043B\u044F \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0435\u0432 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u043F\u043E \u0432\u043E\u0437\u043C\u043E\u0436\u043D\u043E\u0441\u0442\u0438 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u0442\u0441\u044F \u043E\u0431\u0440\u0430\u0442\u043D\u0430\u044F \u0441\u043E\u0432\u043C\u0435\u0441\u0442\u0438\u043C\u043E\u0441\u0442\u044C, \u043D\u0430 \u0441\u043B\u0443\u0447\u0430\u0439 \u0435\u0441\u043B\u0438 \u0432\u044B \u0437\u0430\u0445\u043E\u0442\u0438\u0442\u0435 \u0432\u0435\u0440\u043D\u0443\u0442\u044C\u0441\u044F \u043A OSR: \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0431\u0443\u0434\u0443\u0442 \u043F\u0435\u0440\u0435\u0437\u0430\u043F\u0438\u0441\u0430\u043D\u044B \u0432 \u0444\u043E\u0440\u043C\u0430\u0442 OSR, \u043A\u0430\u043A \u0442\u043E\u043B\u044C\u043A\u043E \u0432\u044B \u0438\u0437\u0443\u0447\u0438\u0442\u0435 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0443 \u0441 \u0432\u043A\u043B\u044E\u0447\u0451\u043D\u043D\u044B\u043C OSR.",
   BASE_EASE: "\u0411\u0430\u0437\u043E\u0432\u0430\u044F \u041B\u0451\u0433\u043A\u043E\u0441\u0442\u044C",
   BASE_EASE_DESC: "\u043C\u0438\u043D\u0438\u043C\u0443\u043C = 130, \u043F\u0440\u0435\u0434\u043F\u043E\u0447\u0442\u0438\u0442\u0435\u043B\u044C\u043D\u043E \u043E\u043A\u043E\u043B\u043E 250.",
   BASE_EASE_MIN_WARNING: "\u041B\u0451\u0433\u043A\u043E\u0441\u0442\u044C \u0434\u043E\u043B\u0436\u043D\u0430 \u0431\u044B\u0442\u044C \u043C\u0438\u043D\u0438\u043C\u0443\u043C 130.",
@@ -7943,6 +8730,8 @@ var ru = {
   CONFIRM: "Confirm",
   SCHEDULING_DATA_ALL_DELETION_IN_PROGRESS: "Scheduling data deletion in progress...",
   SCHEDULING_DATA_HAS_BEEN_DELETED: "Scheduling data has been deleted from all notes and flashcards.",
+  USE_CUSTOM_HOTKEYS: "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C \u0441\u0432\u043E\u0438 \u0441\u043E\u0447\u0435\u0442\u0430\u043D\u0438\u044F \u043A\u043B\u0430\u0432\u0438\u0448",
+  USE_CUSTOM_HOTKEYS_DESC: "\u0412\u043A\u043B\u044E\u0447\u0430\u0435\u0442 \u0441\u0432\u043E\u0438 \u0441\u043E\u0447\u0435\u0442\u0430\u043D\u0438\u044F \u043A\u043B\u0430\u0432\u0438\u0448 \u0434\u043B\u044F \u043A\u043E\u043C\u0430\u043D\u0434 \u0438\u0437\u0443\u0447\u0435\u043D\u0438\u044F \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A. \u041F\u043E\u0441\u043B\u0435 \u0432\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u044F \u0441\u0442\u0430\u043D\u0434\u0430\u0440\u0442\u043D\u044B\u0435 \u0441\u043E\u0447\u0435\u0442\u0430\u043D\u0438\u044F \u0440\u0430\u0431\u043E\u0442\u0430\u0442\u044C \u043D\u0435 \u0431\u0443\u0434\u0443\u0442. \u0421\u0432\u043E\u0438 \u0441\u043E\u0447\u0435\u0442\u0430\u043D\u0438\u044F \u043C\u043E\u0436\u043D\u043E \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C \u0442\u043E\u043B\u044C\u043A\u043E \u0441 \u0432\u043A\u043B\u044E\u0447\u0451\u043D\u043D\u043E\u0439 \u043E\u043F\u0446\u0438\u0435\u0439 \xAB\u041E\u0442\u043A\u0440\u044B\u0432\u0430\u0442\u044C \u0432 \u043D\u043E\u0432\u043E\u0439 \u0432\u043A\u043B\u0430\u0434\u043A\u0435\xBB.",
   // sidebar.ts
   NOTES_REVIEW_QUEUE: "\u041E\u0447\u0435\u0440\u0435\u0434\u044C \u0437\u0430\u043C\u0435\u0442\u043E\u043A \u043D\u0430 \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u0435",
   CLOSE: "\u0417\u0430\u043A\u0440\u044B\u0442\u044C",
@@ -7983,6 +8772,7 @@ var ru = {
   MAIN_SETTINGS_PAGE: "MAIN_SETTINGS",
   // NoteReviewQueue.ts
   NOTE_REVIEW_QUEUE_HINT: "Click on the 3 dots next to the note to open the review menu.",
+  NOTE_REVIEW_QUEUE_EMPTY_HINT: "\u0417\u0430\u043C\u0435\u0442\u043E\u043A \u0434\u043B\u044F \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u044F \u043D\u0435\u0442. \u0427\u0442\u043E\u0431\u044B \u0434\u043E\u0431\u0430\u0432\u0438\u0442\u044C \u0437\u0430\u043C\u0435\u0442\u043A\u0438, \u043F\u043E\u0441\u0442\u0430\u0432\u044C\u0442\u0435 \u0442\u0435\u0433 \xABreview\xBB \u0432 \u043E\u0434\u043D\u043E\u0439 \u0438\u0437 \u0441\u0432\u043E\u0438\u0445 \u0437\u0430\u043C\u0435\u0442\u043E\u043A.",
   // StatusBarManager.ts
   OPEN_DECK_FOR_REVIEW: "Open deck for review",
   UPDATE_AVAILABLE: "Update available",
@@ -7997,13 +8787,56 @@ var ru = {
   START_OF_DAY: "Start of day",
   START_OF_DAY_DESC: "The time at which the day begins (Format: HH:MM:SS, Default: 00:00:00)",
   INVALID_START_OF_DAY_WARNING: "Invalid format for start of day",
+  DELETE_SCHEDULING_DATA_IN_NOTES: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0432 \u0437\u0430\u043C\u0435\u0442\u043A\u0430\u0445",
+  DELETE_SCHEDULING_DATA_IN_NOTES_DESC: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0438\u0437 \u0432\u0441\u0435\u0445 \u0437\u0430\u043C\u0435\u0442\u043E\u043A.",
+  DELETE_SCHEDULING_DATA_IN_CARDS: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0432 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0430\u0445",
+  DELETE_SCHEDULING_DATA_IN_CARDS_DESC: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0438\u0437 \u0432\u0441\u0435\u0445 \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A.",
+  CONFIRM_SCHEDULING_DATA_IN_NOTES_DELETION: "\u0412\u044B \u0443\u0432\u0435\u0440\u0435\u043D\u044B, \u0447\u0442\u043E \u0445\u043E\u0442\u0438\u0442\u0435 \u0443\u0434\u0430\u043B\u0438\u0442\u044C \u0432\u0441\u0435 \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0438\u0437 \u0437\u0430\u043C\u0435\u0442\u043E\u043A? \u042D\u0442\u043E \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u043D\u0435\u043B\u044C\u0437\u044F \u043E\u0442\u043C\u0435\u043D\u0438\u0442\u044C.",
+  CONFIRM_SCHEDULING_DATA_IN_CARDS_DELETION: "\u0412\u044B \u0443\u0432\u0435\u0440\u0435\u043D\u044B, \u0447\u0442\u043E \u0445\u043E\u0442\u0438\u0442\u0435 \u0443\u0434\u0430\u043B\u0438\u0442\u044C \u0432\u0441\u0435 \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0438\u0437 \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A? \u042D\u0442\u043E \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u043D\u0435\u043B\u044C\u0437\u044F \u043E\u0442\u043C\u0435\u043D\u0438\u0442\u044C.",
+  SCHEDULING_DATA_IN_NOTES_DELETION_IN_PROGRESS: "\u0423\u0434\u0430\u043B\u0435\u043D\u0438\u0435 \u0434\u0430\u043D\u043D\u044B\u0445 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F...",
+  SCHEDULING_DATA_IN_CARDS_DELETION_IN_PROGRESS: "\u0423\u0434\u0430\u043B\u0435\u043D\u0438\u0435 \u0434\u0430\u043D\u043D\u044B\u0445 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F...",
   // Settings > main-page
   INFO: "Info",
   // Card responses
   AGAIN: "Again",
   // Settings > info
   CHECK_ROADMAP: 'Check out the <a href="${roadMapUrl}">roadmap</a> for upcoming features.',
-  CHECK_DEV_NEWS: 'Check out the <a href="${devNewsUrl}">dev news</a> for the latest development news.'
+  CHECK_DEV_NEWS: 'Check out the <a href="${devNewsUrl}">dev news</a> for the latest development news.',
+  OPEN_MENU: "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u043C\u0435\u043D\u044E",
+  DELETE_NOTE_SCHEDULING_DATA_IN_NOTE: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u044D\u0442\u043E\u0439 \u0437\u0430\u043C\u0435\u0442\u043A\u0438",
+  CONFIRM_NOTE_SCHEDULING_DATA_IN_NOTE_DELETION: "\u0412\u044B \u0443\u0432\u0435\u0440\u0435\u043D\u044B, \u0447\u0442\u043E \u0445\u043E\u0442\u0438\u0442\u0435 \u0443\u0434\u0430\u043B\u0438\u0442\u044C \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u044D\u0442\u043E\u0439 \u0437\u0430\u043C\u0435\u0442\u043A\u0438?",
+  NOTE_SCHEDULING_DATA_IN_NOTE_DELETION_IN_PROGRESS: "\u0423\u0434\u0430\u043B\u0435\u043D\u0438\u0435 \u0434\u0430\u043D\u043D\u044B\u0445 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0437\u0430\u043C\u0435\u0442\u043A\u0438...",
+  DELETE_SCHEDULING_DATA_OF_CARDS_IN_NOTE: "\u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A \u0432 \u0437\u0430\u043C\u0435\u0442\u043A\u0435",
+  CONFIRM_SCHEDULING_DATA_OF_CARDS_IN_NOTE_DELETION: "\u0412\u044B \u0443\u0432\u0435\u0440\u0435\u043D\u044B, \u0447\u0442\u043E \u0445\u043E\u0442\u0438\u0442\u0435 \u0443\u0434\u0430\u043B\u0438\u0442\u044C \u0434\u0430\u043D\u043D\u044B\u0435 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A \u0432 \u0437\u0430\u043C\u0435\u0442\u043A\u0435?",
+  SCHEDULING_DATA_OF_CARDS_IN_NOTE_DELETION_IN_PROGRESS: "\u0423\u0434\u0430\u043B\u0435\u043D\u0438\u0435 \u0434\u0430\u043D\u043D\u044B\u0445 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A \u0432 \u0437\u0430\u043C\u0435\u0442\u043A\u0435...",
+  DELETE_TAGS_WHEN_DELETING_SCHEDULING_DATA: "\u0423\u0434\u0430\u043B\u044F\u0442\u044C \u0442\u0435\u0433\u0438 \u043F\u0440\u0438 \u0443\u0434\u0430\u043B\u0435\u043D\u0438\u0438 \u0434\u0430\u043D\u043D\u044B\u0445 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F",
+  DELETE_TAGS_WHEN_DELETING_SCHEDULING_DATA_DESC: "\u0423\u0434\u0430\u043B\u044F\u0442\u044C \u0442\u0435\u0433\u0438 \u043F\u0440\u0438 \u0443\u0434\u0430\u043B\u0435\u043D\u0438\u0438 \u0434\u0430\u043D\u043D\u044B\u0445 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F",
+  ENABLE_FILE_MENU_DELETE_BUTTON: "\u0412\u043A\u043B\u044E\u0447\u0438\u0442\u044C \u043A\u043D\u043E\u043F\u043A\u0443 \u0443\u0434\u0430\u043B\u0435\u043D\u0438\u044F \u0432 \u043C\u0435\u043D\u044E \u0444\u0430\u0439\u043B\u0430",
+  ENABLE_FILE_MENU_DELETE_BUTTON_DESC: "\u0412\u043A\u043B\u044E\u0447\u0430\u0435\u0442 \u043A\u043D\u043E\u043F\u043A\u0443 \u0443\u0434\u0430\u043B\u0435\u043D\u0438\u044F \u0434\u0430\u043D\u043D\u044B\u0445 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0432 \u043C\u0435\u043D\u044E \u0444\u0430\u0439\u043B\u0430",
+  DATA_PAGE_NAME: "\u0414\u0430\u043D\u043D\u044B\u0435",
+  GROUP_RESET_SETTINGS: "\u0421\u0431\u0440\u043E\u0441 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A",
+  GROUP_RESET_SETTINGS_DESC: "\u0421\u0431\u0440\u043E\u0441\u0438\u0442\u044C \u0432\u0441\u0435 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0434\u043E \u0437\u043D\u0430\u0447\u0435\u043D\u0438\u0439 \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E",
+  RESET_SETTINGS: "\u0421\u0431\u0440\u043E\u0441\u0438\u0442\u044C \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438",
+  CONFIRM_RESET_SETTINGS: "\u0412\u044B \u0443\u0432\u0435\u0440\u0435\u043D\u044B, \u0447\u0442\u043E \u0445\u043E\u0442\u0438\u0442\u0435 \u0441\u0431\u0440\u043E\u0441\u0438\u0442\u044C \u0432\u0441\u0435 \u043D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u0434\u043E \u0437\u043D\u0430\u0447\u0435\u043D\u0438\u0439 \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E?",
+  RESET_SETTINGS_CONFIRMATION: "\u0421\u0431\u0440\u043E\u0441 \u0432\u0441\u0435\u0445 \u043D\u0430\u0441\u0442\u0440\u043E\u0435\u043A \u0434\u043E \u0437\u043D\u0430\u0447\u0435\u043D\u0438\u0439 \u043F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E...",
+  DATE_FORMAT_FOR_NOTE_REVIEW_QUEUE: "\u0424\u043E\u0440\u043C\u0430\u0442 \u0434\u0430\u0442\u044B \u0432 \u043E\u0447\u0435\u0440\u0435\u0434\u0438 \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u044F \u0437\u0430\u043C\u0435\u0442\u043E\u043A",
+  DATE_FORMAT_FOR_NOTE_REVIEW_QUEUE_DESC: '\u0424\u043E\u0440\u043C\u0430\u0442 \u0434\u0430\u0442\u044B \u0432 \u043E\u0447\u0435\u0440\u0435\u0434\u0438 \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u044F \u0437\u0430\u043C\u0435\u0442\u043E\u043A (\u043F\u043E\u0434\u0440\u043E\u0431\u043D\u043E\u0441\u0442\u0438 \u0441\u043C. \u0432 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430\u0446\u0438\u0438 \u043F\u043E <a href="${docsUrl}">moment.js</a>). \u041E\u0431\u043D\u043E\u0432\u043B\u044F\u0435\u0442\u0441\u044F \u0442\u043E\u043B\u044C\u043A\u043E \u043F\u043E\u0441\u043B\u0435 \u043F\u043E\u0432\u0442\u043E\u0440\u043D\u043E\u0433\u043E \u043E\u0442\u043A\u0440\u044B\u0442\u0438\u044F \u043E\u0447\u0435\u0440\u0435\u0434\u0438 \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u044F \u0437\u0430\u043C\u0435\u0442\u043E\u043A.',
+  MIGRATE_TO_FOLDER: "\u041F\u0435\u0440\u0435\u043D\u0435\u0441\u0442\u0438 \u0432 \u043F\u0430\u043F\u043A\u0443",
+  CONFIRM_MIGRATE_TO_FOLDER: "\u0412\u044B \u0443\u0432\u0435\u0440\u0435\u043D\u044B, \u0447\u0442\u043E \u0445\u043E\u0442\u0438\u0442\u0435 \u043F\u0435\u0440\u0435\u0439\u0442\u0438 \u043D\u0430 \u0445\u0440\u0430\u043D\u0435\u043D\u0438\u0435 \u0432 \u043F\u0430\u043F\u043A\u0435?",
+  MIGRATING_TO_FOLDER: "\u041F\u0435\u0440\u0435\u043D\u043E\u0441 \u0432 \u043F\u0430\u043F\u043A\u0443...",
+  USE_CALLOUTS_FOR_SCHEDULING_COMMENTS: "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C \u0432\u044B\u043D\u043E\u0441\u043D\u044B\u0435 \u0431\u043B\u043E\u043A\u0438 \u0434\u043B\u044F \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0435\u0432 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F",
+  USE_CALLOUTS_FOR_SCHEDULING_COMMENTS_DESC: "\u041F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E \u0438\u0441\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u044C \u0432\u044B\u043D\u043E\u0441\u043D\u043E\u0439 \u0431\u043B\u043E\u043A \u043C\u0435\u0442\u0430\u0434\u0430\u043D\u043D\u044B\u0445 sr \u0434\u043B\u044F \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0435\u0432 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0432\u043C\u0435\u0441\u0442\u043E \u043E\u0431\u044B\u0447\u043D\u044B\u0445 \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0435\u0432. \u041A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0438 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0431\u0443\u0434\u0443\u0442 \u0441\u043A\u0440\u044B\u0442\u044B \u0432 \u0432\u044B\u043D\u043E\u0441\u043D\u043E\u043C \u0431\u043B\u043E\u043A\u0435, \u043A\u043E\u0442\u043E\u0440\u044B\u0439 \u0432 \u0440\u0435\u0434\u0430\u043A\u0442\u043E\u0440\u0435 \u0432\u044B\u0433\u043B\u044F\u0434\u0438\u0442 \u043A\u0430\u043A \u043F\u0443\u0441\u0442\u0430\u044F \u0441\u0442\u0440\u043E\u043A\u0430.",
+  MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT_BUTTON: "\u041F\u0435\u0440\u0435\u043D\u0435\u0441\u0442\u0438",
+  MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT_DESC: "\u041F\u0440\u0438 \u043F\u0435\u0440\u0435\u043D\u043E\u0441\u0435 \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0438 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0431\u0443\u0434\u0443\u0442 \u043F\u043E\u043C\u0435\u0449\u0435\u043D\u044B \u0432 \u0432\u044B\u043D\u043E\u0441\u043D\u043E\u0439 \u0431\u043B\u043E\u043A \u043C\u0435\u0442\u0430\u0434\u0430\u043D\u043D\u044B\u0445 sr. \u042D\u0442\u043E\u0442 \u0431\u043B\u043E\u043A \u043F\u0440\u0435\u0434\u043D\u0430\u0437\u043D\u0430\u0447\u0435\u043D \u0434\u043B\u044F \u0442\u043E\u0433\u043E, \u0447\u0442\u043E\u0431\u044B \u0441\u043A\u0440\u044B\u0442\u044C \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0438 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F.",
+  CONFIRM_MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT: "\u041F\u0435\u0440\u0435\u043D\u043E\u0441 \u0438\u0437\u043C\u0435\u043D\u0438\u0442 \u0432\u0441\u0435 \u0432\u0430\u0448\u0438 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438. \u0421\u043D\u0430\u0447\u0430\u043B\u0430 \u0441\u0434\u0435\u043B\u0430\u0439\u0442\u0435 \u0440\u0435\u0437\u0435\u0440\u0432\u043D\u0443\u044E \u043A\u043E\u043F\u0438\u044E \u2014 \u043D\u0430 \u0441\u043B\u0443\u0447\u0430\u0439, \u0435\u0441\u043B\u0438 \u0432\u044B \u0437\u0430\u0445\u043E\u0442\u0438\u0442\u0435 \u043E\u0442\u043C\u0435\u043D\u0438\u0442\u044C \u043F\u0435\u0440\u0435\u043D\u043E\u0441 \u043F\u043E\u0437\u0436\u0435 \u0438\u043B\u0438 \u0435\u0441\u043B\u0438 \u0438\u0437-\u0437\u0430 \u043E\u0448\u0438\u0431\u043A\u0438 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 \u0431\u0443\u0434\u0443\u0442 \u043F\u043E\u0432\u0440\u0435\u0436\u0434\u0435\u043D\u044B. \u0412\u044B \u0443\u0432\u0435\u0440\u0435\u043D\u044B, \u0447\u0442\u043E \u0445\u043E\u0442\u0438\u0442\u0435 \u043F\u0435\u0440\u0435\u043D\u0435\u0441\u0442\u0438 \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0438 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0432 \u0432\u044B\u043D\u043E\u0441\u043D\u044B\u0435 \u0431\u043B\u043E\u043A\u0438 \u043C\u0435\u0442\u0430\u0434\u0430\u043D\u043D\u044B\u0445 sr?",
+  MIGRATING_SCHEDULING_COMMENTS_TO_CALLOUT: "\u041F\u0435\u0440\u0435\u043D\u043E\u0441 \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0435\u0432 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0432 \u0432\u044B\u043D\u043E\u0441\u043D\u044B\u0435 \u0431\u043B\u043E\u043A\u0438 \u043C\u0435\u0442\u0430\u0434\u0430\u043D\u043D\u044B\u0445 sr...",
+  MIGRATE_SCHEDULING_COMMENTS_TO_CALLOUT: "\u041F\u0435\u0440\u0435\u043D\u0435\u0441\u0442\u0438 \u043A\u043E\u043C\u043C\u0435\u043D\u0442\u0430\u0440\u0438\u0438 \u043F\u043B\u0430\u043D\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u044F \u0432 \u0432\u044B\u043D\u043E\u0441\u043D\u043E\u0439 \u0431\u043B\u043E\u043A \u043C\u0435\u0442\u0430\u0434\u0430\u043D\u043D\u044B\u0445 sr",
+  DEFAULT_LOCALE_NAME: "- \u041F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E \u0432 Obsidian -",
+  LANGUAGE_SETTINGS: "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438 \u044F\u0437\u044B\u043A\u0430",
+  LANGUAGE_SETTINGS_DESC: "\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u044F\u0437\u044B\u043A \u0438\u043D\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 \u043F\u043B\u0430\u0433\u0438\u043D\u0430. \u0418\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u044F \u043F\u043E\u043B\u043D\u043E\u0441\u0442\u044C\u044E \u0432\u0441\u0442\u0443\u043F\u044F\u0442 \u0432 \u0441\u0438\u043B\u0443 \u0442\u043E\u043B\u044C\u043A\u043E \u043F\u043E\u0441\u043B\u0435 \u043F\u0435\u0440\u0435\u0437\u0430\u043F\u0443\u0441\u043A\u0430 Obsidian.",
+  DEBUG_LOG: "\u0416\u0443\u0440\u043D\u0430\u043B \u043E\u0442\u043B\u0430\u0434\u043A\u0438",
+  COPY: "\u041A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u0442\u044C",
+  NO_DECKS_TO_REVIEW: "\u041D\u0435\u0442 \u043A\u043E\u043B\u043E\u0434 \u0441 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0430\u043C\u0438 \u0434\u043B\u044F \u043F\u043E\u0432\u0442\u043E\u0440\u0435\u043D\u0438\u044F. \u0423\u0431\u0435\u0434\u0438\u0442\u0435\u0441\u044C, \u0447\u0442\u043E \u0432\u044B \u0441\u043E\u0437\u0434\u0430\u043B\u0438 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438: \u0434\u043E\u0431\u0430\u0432\u044C\u0442\u0435 \u0442\u0435\u0433 \xABflashcards\xBB \u0432 \u0437\u0430\u043C\u0435\u0442\u043A\u0443 \u0438 \u0437\u0430\u0442\u0435\u043C \u0434\u043E\u0431\u0430\u0432\u044C\u0442\u0435 \u0432 \u043D\u0435\u0451 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 (\u043F\u043E\u0434\u0440\u043E\u0431\u043D\u043E\u0441\u0442\u0438 \u043D\u0430 \u0441\u0442\u0440\u0430\u043D\u0438\u0446\u0435 \u043F\u043B\u0430\u0433\u0438\u043D\u0430). \u0415\u0441\u043B\u0438 \u0432\u044B \u0432\u0441\u0451 \u044D\u0442\u043E \u0441\u0434\u0435\u043B\u0430\u043B\u0438, \u0430 \u043A\u043E\u043B\u043E\u0434 \u0437\u0434\u0435\u0441\u044C \u043F\u043E-\u043F\u0440\u0435\u0436\u043D\u0435\u043C\u0443 \u043D\u0435\u0442, \u0442\u043E, \u0441\u043A\u043E\u0440\u0435\u0435 \u0432\u0441\u0435\u0433\u043E, \u044D\u0442\u043E \u043E\u0448\u0438\u0431\u043A\u0430 \u0432 \u043F\u043B\u0430\u0433\u0438\u043D\u0435. \u0418\u0437\u0432\u0435\u0441\u0442\u043D\u0430 \u043E\u0448\u0438\u0431\u043A\u0430, \u0432\u043E\u0437\u043D\u0438\u043A\u0430\u044E\u0449\u0430\u044F, \u043A\u043E\u0433\u0434\u0430 \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0438 \u0438\u0437\u0443\u0447\u0430\u044E\u0442 \u043E\u0447\u0435\u043D\u044C \u0431\u044B\u0441\u0442\u0440\u043E: \u0441\u0438\u0441\u0442\u0435\u043C\u0430 \u0434\u0430\u0451\u0442 \u0441\u0431\u043E\u0439, \u0438 \u043A\u043E\u043B\u043E\u0434\u044B \u043D\u0435 \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0430\u044E\u0442\u0441\u044F. \u041F\u043E\u043F\u0440\u043E\u0431\u0443\u0439\u0442\u0435 \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u0441\u043F\u0438\u0441\u043E\u043A \u043A\u043E\u043B\u043E\u0434 \u0435\u0449\u0451 \u0440\u0430\u0437 \u0447\u0435\u0440\u0435\u0437 \u043D\u0435\u0441\u043A\u043E\u043B\u044C\u043A\u043E \u0441\u0435\u043A\u0443\u043D\u0434."
 };
 var ru_default = ru;
 
@@ -8106,7 +8939,7 @@ var tr = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Kod katk\u0131lar\u0131</a> hakk\u0131nda bilgi al\u0131n.',
   TRANSLATION_CONTRIBUTION_INFO: 'Eklentiyi kendi dilinize \xE7evirmek hakk\u0131nda bilgi i\xE7in <a href="${translationContributionUrl}">\xE7eviri katk\u0131lar\u0131</a> sayfas\u0131n\u0131 ziyaret edin.',
   FOLDERS_TO_IGNORE: "Yoksay\u0131lan Klas\xF6rler",
-  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md. This setting is common to both flashcards and notes.",
+  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "Flash Kartlar",
   FLASHCARD_EASY_LABEL: "Kolay Butonu Metni",
@@ -8348,7 +9181,7 @@ var uk = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">\u041E\u0441\u044C</a> \u044F\u043A \u0437\u0440\u043E\u0431\u0438\u0442\u0438 \u0432\u043D\u0435\u0441\u043E\u043A \u0443 \u043A\u043E\u0434 \u043F\u043B\u0430\u0433\u0456\u043D\u0430.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">\u041E\u0441\u044C</a> \u044F\u043A \u043F\u0435\u0440\u0435\u043A\u043B\u0430\u0441\u0442\u0438 \u043F\u043B\u0430\u0433\u0456\u043D \u043D\u0430 \u0456\u043D\u0448\u0443 \u043C\u043E\u0432\u0443.',
   FOLDERS_TO_IGNORE: "\u0422\u0435\u043A\u0438 \u0434\u043B\u044F \u0456\u0433\u043D\u043E\u0440\u0443\u0432\u0430\u043D\u043D\u044F",
-  FOLDERS_TO_IGNORE_DESC: "\u0412\u0432\u0435\u0434\u0456\u0442\u044C \u0448\u043B\u044F\u0445\u0438 \u0442\u0435\u043A \u0430\u0431\u043E glob-\u0448\u0430\u0431\u043B\u043E\u043D\u0438 \u0432 \u043E\u043A\u0440\u0435\u043C\u0438\u0445 \u0440\u044F\u0434\u043A\u0430\u0445, \u043D\u0430\u043F\u0440. Templates/Scripts \u0430\u0431\u043E **/*.excalidraw.md. \u0426\u0435 \u043D\u0430\u043B\u0430\u0448\u0442\u0443\u0432\u0430\u043D\u043D\u044F \u0441\u043F\u0456\u043B\u044C\u043D\u0435 \u0434\u043B\u044F \u043A\u0430\u0440\u0442\u043E\u043A \u0456 \u043D\u043E\u0442\u0430\u0442\u043E\u043A.",
+  FOLDERS_TO_IGNORE_DESC: "\u0412\u0432\u0435\u0434\u0456\u0442\u044C \u0448\u043B\u044F\u0445\u0438 \u0442\u0435\u043A \u0430\u0431\u043E glob-\u0448\u0430\u0431\u043B\u043E\u043D\u0438 \u0432 \u043E\u043A\u0440\u0435\u043C\u0438\u0445 \u0440\u044F\u0434\u043A\u0430\u0445, \u043D\u0430\u043F\u0440. Templates/Scripts \u0430\u0431\u043E **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "\u0406\u043D\u0442\u0435\u0433\u0440\u0430\u0446\u0456\u044F \u0437 Obsidian",
   FLASHCARDS: "\u041A\u0430\u0440\u0442\u043A\u0438",
   FLASHCARD_EASY_LABEL: "\u0422\u0435\u043A\u0441\u0442 \u043A\u043D\u043E\u043F\u043A\u0438 \xAB\u041B\u0435\u0433\u043A\u043E\xBB",
@@ -8598,6 +9431,13 @@ var zhCN = {
   GROUP_FLASHCARD_SEPARATORS: "\u95EA\u5B58\u5361\u5206\u9694\u7B26",
   GROUP_DATA_STORAGE: "\u5B58\u50A8\u8BA1\u5212\u6570\u636E",
   GROUP_DATA_STORAGE_DESC: "\u9009\u62E9\u5B58\u50A8\u8BA1\u5212\u6570\u636E\u4F4D\u7F6E",
+  PLUGIN_DATA_STORE_INFO: "\u590D\u4E60\u8BA1\u5212\u6570\u636E\u4FDD\u5B58\u5728\u5E93\u5185\u7684 Markdown \u6587\u4EF6\u4E2D\uFF0C\u4F4D\u7F6E\u7531\u201C\u8BA1\u5212\u6570\u636E\u201D\u4E2D\u7684\u6587\u4EF6\u5939\u8BBE\u7F6E\u51B3\u5B9A\u3002\u6BCF\u7BC7\u7B14\u8BB0\u7684\u5C5E\u6027\u4E2D\u90FD\u4F1A\u6DFB\u52A0\u552F\u4E00\u6807\u8BC6 sr-id\uFF0C\u56E0\u6B64\u65E0\u8BBA\u5728 Obsidian \u5185\u8FD8\u662F\u5728\u5916\u90E8\u91CD\u547D\u540D\u6216\u79FB\u52A8\u7B14\u8BB0\uFF0C\u90FD\u80FD\u4FDD\u7559\u5176\u590D\u4E60\u8BA1\u5212\u3002\u5361\u7247\u7684\u590D\u4E60\u8BA1\u5212\u6309\u5361\u7247\u6587\u672C\u7684\u54C8\u5E0C\u503C\u8BC6\u522B\uFF1B\u4FEE\u6539\u5361\u7247\u6B63\u9762\u4F1A\u91CD\u7F6E\u5176\u590D\u4E60\u8BA1\u5212\u3002",
+  MIGRATE_TO_PLUGIN_DATA: "\u5C06\u590D\u4E60\u8BA1\u5212\u8FC1\u79FB\u5230\u63D2\u4EF6\u6570\u636E\u4E2D\uFF1F",
+  CONFIRM_MIGRATE_TO_PLUGIN_DATA: "\u6240\u6709 <!--SR:...--> \u6CE8\u91CA\u548C sr-* \u7B14\u8BB0\u5C5E\u6027\u90FD\u5C06\u79FB\u81F3\u5E93\u5185\u7684 Markdown \u8BA1\u5212\u6587\u4EF6\uFF0C\u6BCF\u7BC7\u7B14\u8BB0\u7684\u5C5E\u6027\u4E2D\u8FD8\u4F1A\u6DFB\u52A0 sr-id \u4F5C\u4E3A\u56FA\u5B9A\u6807\u8BC6\u3002\u5927\u578B\u5E93\u53EF\u80FD\u9700\u8981\u4E00\u4E9B\u65F6\u95F4\u3002\u8BF7\u7B49\u8FC1\u79FB\u5B8C\u6210\u540E\u518D\u7F16\u8F91\u7B14\u8BB0\u3002",
+  MIGRATING_TO_PLUGIN_DATA: "\u6B63\u5728\u5C06\u590D\u4E60\u8BA1\u5212\u8FC1\u79FB\u5230\u63D2\u4EF6\u6570\u636E\u4E2D\u2026",
+  MIGRATE_TO_NOTES: "\u5C06\u590D\u4E60\u8BA1\u5212\u8FC1\u56DE\u7B14\u8BB0\uFF1F",
+  CONFIRM_MIGRATE_TO_NOTES: "\u6240\u6709\u590D\u4E60\u8BA1\u5212\u6570\u636E\u90FD\u5C06\u4EE5 <!--SR:...--> \u6CE8\u91CA\u548C sr-* \u7B14\u8BB0\u5C5E\u6027\u7684\u5F62\u5F0F\u5199\u56DE\u7B14\u8BB0\u3002\u5927\u578B\u5E93\u53EF\u80FD\u9700\u8981\u4E00\u4E9B\u65F6\u95F4\u3002\u8BF7\u7B49\u8FC1\u79FB\u5B8C\u6210\u540E\u518D\u7F16\u8F91\u7B14\u8BB0\u3002",
+  MIGRATING_TO_NOTES: "\u6B63\u5728\u5C06\u590D\u4E60\u8BA1\u5212\u8FC1\u56DE\u7B14\u8BB0\u2026",
   GROUP_FLASHCARDS_NOTES: "\u95EA\u5361\u548C\u7B14\u8BB0",
   GROUP_CONTRIBUTING: "Contributing",
   CHECK_WIKI: '\u4E86\u89E3\u66F4\u591A, \u8BF7\u70B9\u51FB<a href="${wikiUrl}">wiki</a>.',
@@ -8607,7 +9447,7 @@ var zhCN = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Here\'s</a> how to contribute code to the plugin.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Here\'s</a> how to translate the plugin to another language.',
   FOLDERS_TO_IGNORE: "\u5FFD\u7565\u6B64\u6587\u4EF6\u5939",
-  FOLDERS_TO_IGNORE_DESC: "\u5728\u5355\u72EC\u4E00\u884C\u4E2D\u8F93\u5165\u6587\u4EF6\u5939\u8DEF\u5F84\u6216\u5168\u5C40\u6A21\u5F0F\uFF0C\u4F8B\u5982 Templates/Scripts \u6216 .excalidraw.md\u3002\u6B64\u8BBE\u7F6E\u5BF9\u95EA\u5B58\u5361\u548C\u7B14\u8BB0\u90FD\u901A\u7528\u3002",
+  FOLDERS_TO_IGNORE_DESC: "\u5728\u5355\u72EC\u4E00\u884C\u4E2D\u8F93\u5165\u6587\u4EF6\u5939\u8DEF\u5F84\u6216\u5168\u5C40\u6A21\u5F0F\uFF0C\u4F8B\u5982 Templates/Scripts \u6216 .excalidraw.md\u3002",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "\u5361\u7247",
   FLASHCARD_EASY_LABEL: "\u201C\u7B80\u5355\u201D\u6309\u94AE\u6587\u672C",
@@ -8866,7 +9706,7 @@ var zhTW = {
   CODE_CONTRIBUTION_INFO: '<a href="${codeContributionUrl}">Here\'s</a> how to contribute code to the plugin.',
   TRANSLATION_CONTRIBUTION_INFO: '<a href="${translationContributionUrl}">Here\'s</a> how to translate the plugin to another language.',
   FOLDERS_TO_IGNORE: "\u5FFD\u7565\u6B64\u8CC7\u6599\u593E",
-  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md. This setting is common to both flashcards and notes.",
+  FOLDERS_TO_IGNORE_DESC: "Enter folder paths or glob patterns on separate lines e.g. Templates/Scripts or **/*.excalidraw.md.",
   OBSIDIAN_INTEGRATION: "Integration into Obsidian",
   FLASHCARDS: "\u5361\u7247",
   FLASHCARD_EASY_LABEL: "\u7C21\u55AE\u6309\u9215\u6587\u5B57",
@@ -9066,6 +9906,7 @@ var LocaleManager = class {
       "en-gb": en_gb_default,
       es: es_default,
       fr: fr_default,
+      he: he_default,
       hi: hi_default,
       id: id_default,
       it: it_default,
@@ -9093,12 +9934,16 @@ var LocaleManager = class {
   }
   /**
    * Gets the current translation.
+   * Falls back to english if the current locale has no translation
    */
   currentTranslation() {
     const currentLocale = LocaleManagerInstance.getInstance().currentLocale;
     const currentLocaleMap = this.localeMap[currentLocale];
     if (!currentLocaleMap) {
-      console.warn(`SRS error: Locale ${currentLocale} not found.`);
+      console.warn(
+        `SRS error: Locale ${currentLocale} not found. Using English as a fallback.`
+      );
+      return this.localeMap["en"];
     }
     return currentLocaleMap;
   }
@@ -9128,18 +9973,18 @@ var LocaleManager = class {
 // src/lang/helpers.ts
 LocaleManagerInstance.instance = new LocaleManager();
 function insertParameters(translation, params) {
-  const names2 = Object.keys(params);
+  const names3 = Object.keys(params);
   const vals = Object.values(params);
-  function replaceNamesWithValues(translation2, names3, vals2) {
+  function replaceNamesWithValues(translation2, names4, vals2) {
     let result = translation2;
-    for (let i2 = 0; i2 < names3.length; i2++) {
-      const name = names3[i2];
+    for (let i2 = 0; i2 < names4.length; i2++) {
+      const name = names4[i2];
       const value = `${vals2[i2]}`;
       result = result.replace("${" + name + "}", value);
     }
     return result;
   }
-  return replaceNamesWithValues(translation, names2, vals);
+  return replaceNamesWithValues(translation, names3, vals);
 }
 function t(translationKey, params) {
   const currentLocale = LocaleManagerInstance.getInstance().currentLocale;
@@ -9247,8 +10092,10 @@ var import_obsidian2 = require("obsidian");
 // src/data/constants.ts
 var SR_COMMENT_AND_WHITESPACE_FINDER = /\s?<!--SR:!.+?-->/g;
 var SM2_SCHEDULE_INFO_EXTRACTOR = /<!--SR:!(.+?),(\d+),(\d+),*(\d+)*-->/gm;
+var YAML_FRONT_MATTER_REGEX = /^---\r?\n((?:.*\r?\n)*?)---/;
 var MULTI_SCHEDULING_EXTRACTOR = /!([\d-]+),(\d+),(\d+)/gm;
 var OBSIDIAN_TAG_AT_STARTOFLINE_REGEX = /^#[^\s#]+/gi;
+var OBSIDIAN_TAG_CHAR = "[^\\s\\u2000-\\u206F\\u2E00-\\u2E7F'!\"#$%&()*+,.:;<=>?@^`{|}~\\[\\]\\\\]";
 var OBSIDIAN_BLOCK_ID_ENDOFLINE_REGEX = / (\^[a-zA-Z0-9-]+)$/;
 var SR_METADATA_CALLOUT = "> [!sr|card-metadata]";
 var PREFERRED_DATE_FORMAT = "YYYY-MM-DD";
@@ -9256,6 +10103,7 @@ var ALLOWED_DATE_FORMATS = [PREFERRED_DATE_FORMAT, "DD-MM-YYYY", "ddd MMM DD YYY
 var TICKS_PER_DAY = 24 * 3600 * 1e3;
 var SR_HTML_COMMENT_BEGIN = "<!--SR:";
 var SR_HTML_COMMENT_END = "-->";
+var SR_SUSPENDED_FLAG = "suspended";
 var SR_TAB_VIEW = "spaced-repetition-tab-view";
 var DEBUG_MODE_ENABLED = false;
 
@@ -9271,6 +10119,140 @@ var DataStore = class _DataStore {
 
 // src/data/data-structures/card/questions/question-type.ts
 var import_clozecraft = __toESM(require_dist());
+
+// src/data/data-structures/card/questions/math-cloze.ts
+var CLOZE_COLOR = "#2196f3";
+var HIDDEN_COLOR = "gray";
+var OPEN = "\uE010";
+var CLOSE = "\uE011";
+var SEP = "\uE012";
+var KEY = "\uE013";
+var MATH_CLOZE_PATTERN = `${OPEN}[123${SEP}]answer[${SEP}hint]${CLOSE}`;
+var MATH_CLOZE_TOKEN = new RegExp(`${OPEN}[^${CLOSE}]*${CLOSE}`, "g");
+function containsMathCloze(text) {
+  return /\\cloze\s*[[{]/.test(text);
+}
+function tokenizeMathClozes(text) {
+  const clozes = findMathClozes(text);
+  let out = "";
+  let cursor = 0;
+  clozes.forEach((cloze, k) => {
+    const seq = cloze.seq === null ? "" : cloze.seq + SEP;
+    out += text.slice(cursor, cloze.start) + OPEN + seq + KEY + k + KEY + CLOSE;
+    cursor = cloze.end;
+  });
+  return { text: out + text.slice(cursor), clozes };
+}
+function restoreMathClozes(text, clozes) {
+  const token = new RegExp(`${OPEN}[^${CLOSE}]*?${KEY}(\\d+)${KEY}[^${CLOSE}]*${CLOSE}`, "g");
+  const key = new RegExp(`${KEY}(\\d+)${KEY}`, "g");
+  const restore = (match2, k, offset, whole) => separated(
+    whole.slice(0, offset),
+    clozes[Number(k)].answer,
+    whole.slice(offset + match2.length)
+  );
+  return text.replace(token, restore).replace(key, restore);
+}
+function separated(before, answer, after) {
+  const endsInCommand = /\\[A-Za-z]+$/;
+  const startsWithLetter = /^[A-Za-z]/;
+  const startsWithLetterOrToken = new RegExp(`^[A-Za-z${OPEN}${KEY}]`);
+  const lead = endsInCommand.test(before) && startsWithLetter.test(answer) ? " " : "";
+  const trail = endsInCommand.test(answer) && startsWithLetterOrToken.test(after) ? " " : "";
+  return lead + answer + trail;
+}
+var MathClozeFormatter = class {
+  constructor(inner, clozes) {
+    this.inner = inner;
+    this.clozes = clozes;
+  }
+  asking(answer, hint) {
+    const cloze = this.lookup(answer);
+    if (!cloze) return this.inner.asking(answer, hint);
+    return `{\\color{${CLOZE_COLOR}}{${placeholder(cloze)}}}`;
+  }
+  showingAnswer(answer, hint) {
+    const cloze = this.lookup(answer);
+    if (!cloze) return this.inner.showingAnswer(answer, hint);
+    return `{\\color{${CLOZE_COLOR}}{${cloze.answer}}}`;
+  }
+  hiding(answer, hint) {
+    const cloze = this.lookup(answer);
+    if (!cloze) return this.inner.hiding(answer, hint);
+    return `{\\color{${HIDDEN_COLOR}}{${placeholder(cloze)}}}`;
+  }
+  lookup(answer) {
+    const m2 = answer == null ? void 0 : answer.match(new RegExp(`^${KEY}(\\d+)${KEY}$`));
+    return m2 ? this.clozes[Number(m2[1])] : null;
+  }
+};
+function placeholder(cloze) {
+  const hint = cloze.hint.trim();
+  return hint.length ? `[\\text{${hint}}]` : "[\\ldots]";
+}
+function findMathClozes(text) {
+  var _a2;
+  const result = [];
+  const cmd = "\\cloze";
+  let i2 = text.indexOf(cmd);
+  while (i2 !== -1) {
+    const after = i2 + cmd.length;
+    if (/[a-zA-Z]/.test((_a2 = text[after]) != null ? _a2 : "")) {
+      i2 = text.indexOf(cmd, after);
+      continue;
+    }
+    const seq = readSeqArgument(text, after);
+    const answer = seq !== void 0 && readBraceGroup(text, seq ? seq.end : after);
+    const hint = answer && (nextNonSpace(text, answer.end) === "{" ? readBraceGroup(text, answer.end) : { content: "", end: answer.end });
+    if (answer && hint) {
+      result.push({
+        start: i2,
+        end: hint.end,
+        seq: seq ? seq.content : null,
+        answer: answer.content,
+        hint: hint.content
+      });
+      i2 = text.indexOf(cmd, hint.end);
+    } else {
+      i2 = text.indexOf(cmd, after);
+    }
+  }
+  return result;
+}
+function readSeqArgument(text, pos) {
+  let p2 = pos;
+  while (p2 < text.length && /\s/.test(text[p2])) p2++;
+  if (text[p2] !== "[") return null;
+  const close = text.indexOf("]", p2);
+  const content = close === -1 ? "" : text.slice(p2 + 1, close).trim();
+  if (!/^(\d+|[ash]+)$/.test(content)) return void 0;
+  return { content, end: close + 1 };
+}
+function nextNonSpace(text, pos) {
+  var _a2;
+  let p2 = pos;
+  while (p2 < text.length && /\s/.test(text[p2])) p2++;
+  return (_a2 = text[p2]) != null ? _a2 : "";
+}
+function readBraceGroup(text, pos) {
+  let p2 = pos;
+  while (p2 < text.length && /\s/.test(text[p2])) p2++;
+  if (text[p2] !== "{") return null;
+  let depth = 0;
+  for (let j2 = p2; j2 < text.length; j2++) {
+    const ch = text[j2];
+    if (ch === "\\") {
+      j2++;
+      continue;
+    }
+    if (ch === "{") depth++;
+    else if (ch === "}") {
+      depth--;
+      if (depth === 0) return { content: text.slice(p2 + 1, j2), end: j2 + 1 };
+    }
+  }
+  return null;
+}
 
 // src/data/data-store/base/data-store-algorithm.ts
 var DataStoreAlgorithm = class _DataStoreAlgorithm {
@@ -9448,6 +10430,7 @@ var TopicPathWithWs = class {
 };
 
 // src/utils/strings.ts
+var escapeRegexString = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 function literalStringReplace(text, searchStr, replacementStr) {
   let result = text;
   const startIdx = text.indexOf(searchStr);
@@ -9548,7 +10531,30 @@ var MultiLineTextFinder = class _MultiLineTextFinder {
     }
     return result;
   }
+  /**
+   * Returns the line directly below the text that findAndReplace() would replace.
+   *
+   * @param sourceText The text to search in.
+   * @param searchText The text to search for.
+   * @returns The line below, or null if there is none, the search text isn't found, or it is followed by
+   * other text on its last line.
+   */
+  static findLineBelow(sourceText, searchText) {
+    var _a2;
+    const matchIdx = sourceText.indexOf(searchText);
+    if (matchIdx >= 0) {
+      const [restOfLine, lineBelow] = splitTextIntoLineArray(
+        sourceText.substring(matchIdx + searchText.length)
+      );
+      return restOfLine.trim().length === 0 ? lineBelow != null ? lineBelow : null : null;
+    }
+    const sourceTextArray = splitTextIntoLineArray(sourceText);
+    const searchTextArray = splitTextIntoLineArray(searchText);
+    const lineNo = _MultiLineTextFinder.find(sourceTextArray, searchTextArray);
+    return lineNo === null ? null : (_a2 = sourceTextArray[lineNo + searchTextArray.length]) != null ? _a2 : null;
+  }
   static find(sourceText, searchText) {
+    if (searchText.length === 0) return null;
     let result = null;
     let searchIdx = 0;
     const maxSearchIdx = searchText.length - 1;
@@ -9563,6 +10569,9 @@ var MultiLineTextFinder = class _MultiLineTextFinder {
         searchIdx++;
       } else {
         searchIdx = 0;
+        if (maxSearchIdx > 0 && searchText[0].trim() === sourceLine) {
+          searchIdx = 1;
+        }
       }
     }
     return result;
@@ -9651,7 +10660,9 @@ var Question = class _Question {
   formatForNote(settings) {
     let result = this.questionText.formatTopicAndQuestion();
     const blockId = this.questionText.obsidianBlockId;
-    const hasSchedule = this.cards.some((card) => card.hasSchedule);
+    const hasSchedule = this.cards.some(
+      (card) => card.hasSchedule || card.isSuspended
+    );
     if (hasSchedule) {
       result = result.trimEnd();
       const scheduleHtml = DataStoreAlgorithm.getInstance().questionFormatScheduleAsHtmlComment(this);
@@ -9682,10 +10693,29 @@ ${scheduleHtml}`;
     }
     return result;
   }
+  /**
+   * Obsidian's editor treats text directly below a quote as part of that quote, so text directly below
+   * the metadata callout would be hidden together with the schedule.
+   *
+   * Cards that are themselves inside a quote are left alone, as a blank line would split the user's quote.
+   */
+  needsBlankLineAfterCallout(noteText, replacementText) {
+    const originalText = this.questionText.original;
+    if (!replacementText.includes(SR_METADATA_CALLOUT) || originalText.trimStart().startsWith(">")) {
+      return false;
+    }
+    const lineBelow = MultiLineTextFinder.findLineBelow(noteText, originalText);
+    return lineBelow !== null && lineBelow.trim().length > 0;
+  }
   updateQuestionWithinNoteText(noteText, settings) {
     const originalText = this.questionText.original;
     const replacementText = this.formatForNote(settings);
-    let newText = MultiLineTextFinder.findAndReplace(noteText, originalText, replacementText);
+    const blankLine = this.needsBlankLineAfterCallout(noteText, replacementText) ? "\n" : "";
+    let newText = MultiLineTextFinder.findAndReplace(
+      noteText,
+      originalText,
+      replacementText + blankLine
+    );
     if (newText) {
       this.questionText = QuestionText.create(
         replacementText,
@@ -9733,6 +10763,135 @@ ${scheduleHtml}`;
     return result;
   }
 };
+
+// src/utils/math-spans.ts
+function findMathSpans(text) {
+  const spans = [];
+  let fence = null;
+  let displayStart = -1;
+  let offset = 0;
+  for (const line of text.split("\n")) {
+    const fenceMatch = line.match(/^\s*(`{3,}|~{3,})/);
+    if (displayStart < 0 && fence !== null) {
+      if (fenceMatch && fenceMatch[1][0] === fence[0] && fenceMatch[1].length >= fence.length)
+        fence = null;
+    } else if (displayStart < 0 && fenceMatch) {
+      fence = fenceMatch[1];
+    } else {
+      displayStart = scanLine(line, offset, displayStart, spans);
+    }
+    offset += line.length + 1;
+  }
+  return spans;
+}
+function scanLine(line, offset, displayStart, spans) {
+  let j2 = 0;
+  while (j2 < line.length) {
+    const c2 = line[j2];
+    if (displayStart >= 0) {
+      if (c2 === "\\") {
+        j2 += 2;
+      } else if (line.startsWith("$$", j2)) {
+        spans.push({ start: displayStart, end: offset + j2 + 2 });
+        displayStart = -1;
+        j2 += 2;
+      } else {
+        j2++;
+      }
+      continue;
+    }
+    if (c2 === "\\") {
+      j2 += 2;
+    } else if (c2 === "`") {
+      let run = 1;
+      while (line[j2 + run] === "`") run++;
+      const close = findBacktickRun(line, j2 + run, run);
+      j2 = close >= 0 ? close + run : j2 + run;
+    } else if (line.startsWith("$$", j2)) {
+      displayStart = offset + j2;
+      j2 += 2;
+    } else if (c2 === "$") {
+      const close = findInlineMathClose(line, j2);
+      if (close >= 0) {
+        spans.push({ start: offset + j2, end: offset + close + 1 });
+        j2 = close + 1;
+      } else {
+        j2++;
+      }
+    } else {
+      j2++;
+    }
+  }
+  return displayStart;
+}
+function findBacktickRun(line, from, run) {
+  for (let k = from; k < line.length; k++) {
+    if (line[k] !== "`") continue;
+    let len = 1;
+    while (line[k + len] === "`") len++;
+    if (len === run) return k;
+    k += len - 1;
+  }
+  return -1;
+}
+function findInlineMathClose(line, open) {
+  var _a2;
+  const first = line[open + 1];
+  if (first === void 0 || /\s/.test(first)) return -1;
+  for (let k = open + 1; k < line.length; k++) {
+    const c2 = line[k];
+    if (c2 === "\\") {
+      k++;
+      continue;
+    }
+    if (c2 !== "$") continue;
+    if (line[k + 1] === "$") return -1;
+    if (/\s/.test(line[k - 1]) || /[0-9]/.test((_a2 = line[k + 1]) != null ? _a2 : "")) continue;
+    return k;
+  }
+  return -1;
+}
+function splitMath(text, spans = findMathSpans(text)) {
+  const blank = (s2) => s2.replace(/[^\n]/g, " ");
+  let textOnly = "";
+  let mathOnly = "";
+  let cursor = 0;
+  for (const span of spans) {
+    const before = text.slice(cursor, span.start);
+    const math = text.slice(span.start, span.end);
+    textOnly += before + blank(math);
+    mathOnly += blank(before) + math;
+    cursor = span.end;
+  }
+  const rest = text.slice(cursor);
+  return { textOnly: textOnly + rest, mathOnly: mathOnly + blank(rest) };
+}
+function maskMath(text, keep) {
+  const spans = findMathSpans(text);
+  if (spans.length === 0) return { masked: text, restore: (s2) => s2 };
+  const originals = [];
+  const hide = (s2) => {
+    if (s2.length === 0) return "";
+    originals.push(s2);
+    return `\uE000${originals.length - 1}\uE001`;
+  };
+  let masked = "";
+  let cursor = 0;
+  for (const span of spans) {
+    masked += text.slice(cursor, span.start);
+    const math = text.slice(span.start, span.end);
+    let last = 0;
+    for (const m2 of keep ? math.matchAll(keep) : []) {
+      masked += hide(math.slice(last, m2.index)) + m2[0];
+      last = m2.index + m2[0].length;
+    }
+    masked += hide(math.slice(last));
+    cursor = span.end;
+  }
+  masked += text.slice(cursor);
+  const restore = (s2) => s2.replace(/\uE000(\d+)\uE001/g, (_2, k) => originals[Number(k)]);
+  return { masked, restore };
+}
 
 // src/data/data-structures/card/questions/question-type.ts
 var CardFrontBack = class {
@@ -9803,15 +10962,18 @@ var QuestionTypeMultiLineReversed = class {
 };
 var QuestionTypeCloze = class {
   expand(questionText, settings) {
-    const clozecrafter = new import_clozecraft.ClozeCrafter(settings.clozePatterns);
-    const clozeNote = clozecrafter.createClozeNote(questionText);
-    const clozeFormatter = settings.convertClozePatternsToInputs ? new QuestionTypeClozeInputFormatter() : new QuestionTypeClozeFormatter();
-    let front, back;
+    const { text: tokenized, clozes } = tokenizeMathClozes(questionText);
+    const { masked: text, restore: restoreMath } = maskMath(tokenized, MATH_CLOZE_TOKEN);
+    const patterns = clozes.length > 0 ? [MATH_CLOZE_PATTERN, ...settings.clozePatterns] : settings.clozePatterns;
+    const clozeNote = new import_clozecraft.ClozeCrafter(patterns).createClozeNote(text);
+    const textFormatter = settings.convertClozePatternsToInputs ? new QuestionTypeClozeInputFormatter() : new QuestionTypeClozeFormatter();
+    const clozeFormatter = new MathClozeFormatter(textFormatter, clozes);
     const result = [];
     if (clozeNote === null) return result;
     for (let i2 = 0; i2 < clozeNote.numCards; i2++) {
-      front = clozeNote.getCardFront(i2, clozeFormatter);
-      back = clozeNote.getCardBack(i2, clozeFormatter);
+      const render = (side) => restoreMathClozes(restoreMath(side), clozes);
+      const front = render(clozeNote.getCardFront(i2, clozeFormatter));
+      const back = render(clozeNote.getCardBack(i2, clozeFormatter));
       result.push(new CardFrontBack(front, back));
     }
     return result;
@@ -9875,7 +11037,7 @@ function formatDate(arg1, arg2, arg3, format = PREFERRED_DATE_FORMAT) {
     _date = arg1;
   }
   if (!_date) return "";
-  let result = format;
+  let result = typeof arg2 === "string" ? arg2 : format;
   result = result.replaceAll(/YYYY/g, _date.getFullYear().toString().padStart(4, "0"));
   result = result.replaceAll(/MM/g, (_date.getMonth() + 1).toString().padStart(2, "0"));
   result = result.replaceAll(/DD/g, _date.getDate().toString().padStart(2, "0"));
@@ -9893,7 +11055,7 @@ var LiveDateProvider = class {
   }
   get today() {
     let result = (0, import_moment.default)().startOf("day");
-    if (this.dayBoundary && this.dayBoundary.hour !== 0 && this.dayBoundary.minute !== 0 && this.dayBoundary.second !== 0) {
+    if (this.dayBoundary && (this.dayBoundary.hour !== 0 || this.dayBoundary.minute !== 0 || this.dayBoundary.second !== 0)) {
       const nowTime = (0, import_moment.default)();
       const customDayBoundary = (0, import_moment.default)().hour(this.dayBoundary.hour).minute(this.dayBoundary.minute).second(this.dayBoundary.second).millisecond(0);
       if (nowTime.isBefore(customDayBoundary)) {
@@ -10055,6 +11217,20 @@ var FlashcardReviewSequencer = class {
   }
   skipCurrentCard() {
     this.cardSequencer.deleteCurrentQuestionFromAllDecks();
+  }
+  /**
+   * Suspends the current card (and only that card, not its siblings), similar to Anki's "suspend card".
+   *
+   * The suspended flag is written to the card's scheduling comment, and the card is removed from all decks,
+   * so that it isn't shown again (in review or cram mode) until it is unsuspended.
+   */
+  async suspendCurrentCard() {
+    const card = this.currentCard;
+    if (card === null) throw new Error("suspendCurrentCard: There is no current card");
+    card.isSuspended = true;
+    await DataStore.getInstance().writeSchedule(card.question);
+    this.cardSequencer.deleteCurrentRepItemFromAllDecks();
+    this._originalDeckTree.deleteCardFromAllDecks(card, false);
   }
   deleteCurrentCard() {
     this.cardSequencer.deleteCurrentRepItemFromAllDecks();
@@ -10238,13 +11414,45 @@ var import_obsidian17 = require("obsidian");
 var import_moment3 = __toESM(require_moment());
 var import_obsidian12 = require("obsidian");
 
+// src/ui/obsidian-ui-components/content-container/card-container/context-section/context-cloze-formatter.ts
+var import_ClozePattern = __toESM(require_ClozePattern());
+var import_ClozeTypeEnum = __toESM(require_ClozeTypeEnum());
+function maskContextClozes(context, patterns) {
+  var _a2;
+  if (patterns.length === 0) return context;
+  const matches = patterns.flatMap((rawPattern) => {
+    let pattern;
+    try {
+      pattern = new import_ClozePattern.ClozePattern(rawPattern);
+    } catch (e2) {
+      return [];
+    }
+    return import_ClozeTypeEnum.ClozeTypesPriority.flatMap(
+      (type) => Array.from(context.matchAll(pattern.getClozeRegex(type).regex))
+    );
+  });
+  matches.sort((a2, b2) => {
+    var _a3, _b;
+    return ((_a3 = a2.index) != null ? _a3 : 0) - ((_b = b2.index) != null ? _b : 0) || b2[0].length - a2[0].length;
+  });
+  let result = "";
+  let end = 0;
+  for (const match2 of matches) {
+    const start = (_a2 = match2.index) != null ? _a2 : 0;
+    if (start < end) continue;
+    result += context.slice(end, start) + "[...]";
+    end = start + match2[0].length;
+  }
+  return result + context.slice(end);
+}
+
 // src/ui/obsidian-ui-components/content-container/card-container/context-section/context-section.tsx
 var ContextSectionComponent = class {
   constructor(parentEl) {
     this.contextSection = parentEl.createDiv();
     this.contextSection.addClass("sr-context");
   }
-  updateCardContext(showContextInCards, currentQuestion, currentNote) {
+  updateCardContext(showContextInCards, currentQuestion, currentNote, clozePatterns, showAnswers) {
     if (!showContextInCards) {
       this.contextSection.setText("");
       this.contextSection.addClass("sr-is-hidden");
@@ -10253,21 +11461,26 @@ var ContextSectionComponent = class {
     if (this.contextSection.hasClass("sr-is-hidden")) {
       this.contextSection.removeClass("sr-is-hidden");
     }
+    const maskClozes = !showAnswers && currentQuestion.questionType === 4 /* Cloze */;
     this.contextSection.setText(
-      ` ${this._formatQuestionContextText(currentQuestion.questionContext, currentNote)}`
+      ` ${this._formatQuestionContextText(
+        currentQuestion.questionContext,
+        currentNote,
+        maskClozes ? clozePatterns : []
+      )}`
     );
   }
-  _formatQuestionContextText(questionContext, currentNote) {
+  _formatQuestionContextText(questionContext, currentNote, clozePatternsToMask) {
     const separator = " > ";
     let result = currentNote.file.basename;
     questionContext.forEach((context) => {
       if (context.startsWith("[[") && context.endsWith("]]")) {
         context = context.replace("[[", "").replace("]]", "");
-        if (context.contains("|")) {
+        if (context.includes("|")) {
           context = context.split("|")[1];
         }
       }
-      result += separator + context;
+      result += separator + maskContextClozes(context, clozePatternsToMask);
     });
     return result;
   }
@@ -10749,7 +11962,7 @@ var MenuButtonComponent = class extends SRButtonComponent {
 
 // src/ui/obsidian-ui-components/content-container/card-container/toolbar/toolbar-buttons/card-menu-button.tsx
 var CardMenuButtonComponent = class extends MenuButtonComponent {
-  constructor(container, isExtended, showDeleteButton, isModal, isResetButtonDisabled, deleteCurrentCard, editClickHandler, jumpToCurrentCard, displayCurrentCardInfoNotice, skipCurrentCard, onOpenResetModalClick, closeModal, classNames) {
+  constructor(container, isExtended, showDeleteButton, isModal, isResetButtonDisabled, deleteCurrentCard, editClickHandler, jumpToCurrentCard, displayCurrentCardInfoNotice, skipCurrentCard, suspendCurrentCard, onOpenResetModalClick, closeModal, classNames) {
     super(
       container,
       (evt) => {
@@ -10762,6 +11975,7 @@ var CardMenuButtonComponent = class extends MenuButtonComponent {
           editClickHandler,
           onOpenResetModalClick,
           skipCurrentCard,
+          suspendCurrentCard,
           jumpToCurrentCard,
           displayCurrentCardInfoNotice,
           deleteCurrentCard,
@@ -10776,7 +11990,7 @@ var CardMenuButtonComponent = class extends MenuButtonComponent {
   setResetButtonDisabled(disabled) {
     this.isResetButtonDisabled = disabled;
   }
-  buildMenu(cardMenu, showDeleteButton, isModal, isExtended, editClickHandler, onOpenResetModalClick, skipCurrentCard, jumpToCurrentCard, displayCurrentCardInfoNotice, deleteCurrentCard, closeModal) {
+  buildMenu(cardMenu, showDeleteButton, isModal, isExtended, editClickHandler, onOpenResetModalClick, skipCurrentCard, suspendCurrentCard, jumpToCurrentCard, displayCurrentCardInfoNotice, deleteCurrentCard, closeModal) {
     if (isExtended) {
       cardMenu.addItem((item) => {
         item.setTitle(t("EDIT_CARD")).setIcon("pencil").onClick(() => {
@@ -10791,6 +12005,11 @@ var CardMenuButtonComponent = class extends MenuButtonComponent {
       cardMenu.addItem((item) => {
         item.setTitle(t("SKIP")).setIcon("chevrons-right").onClick(() => {
           skipCurrentCard();
+        });
+      });
+      cardMenu.addItem((item) => {
+        item.setTitle(t("SUSPEND_CARD")).setIcon("pause").onClick(async () => {
+          await suspendCurrentCard();
         });
       });
     }
@@ -10870,6 +12089,20 @@ var SkipButtonComponent = class extends SRButtonComponent {
   }
 };
 
+// src/ui/obsidian-ui-components/content-container/card-container/toolbar/toolbar-buttons/suspend-button.tsx
+var SuspendButtonComponent = class extends SRButtonComponent {
+  constructor(container, suspendClickHandler, classNames) {
+    super(container, {
+      classNames: ["sr-suspend-button", ...classNames != null ? classNames : []],
+      icon: "pause",
+      tooltip: t("SUSPEND_CARD"),
+      onClick: () => {
+        void suspendClickHandler();
+      }
+    });
+  }
+};
+
 // src/ui/obsidian-ui-components/content-container/modal-close-button.tsx
 var ModalCloseButtonComponent = class extends SRButtonComponent {
   constructor(container, closeModal, classNames) {
@@ -10886,7 +12119,7 @@ var ModalCloseButtonComponent = class extends SRButtonComponent {
 
 // src/ui/obsidian-ui-components/content-container/card-container/toolbar/toolbar.tsx
 var CardToolbarComponent = class {
-  constructor(parentEl, showDeleteButton, deleteCurrentCard, backToDeckHandler, editClickHandler, jumpToCurrentCard, displayCurrentCardInfoNotice, skipCurrentCard, onOpenResetModalClick, closeModal) {
+  constructor(parentEl, showDeleteButton, deleteCurrentCard, backToDeckHandler, editClickHandler, jumpToCurrentCard, displayCurrentCardInfoNotice, skipCurrentCard, suspendCurrentCard, onOpenResetModalClick, closeModal) {
     this.toolbar = parentEl.createDiv();
     this.toolbar.addClass("sr-card-toolbar");
     const isModal = closeModal !== void 0;
@@ -10914,6 +12147,11 @@ var CardToolbarComponent = class {
       () => skipCurrentCard(),
       EmulatedPlatform().isPhone || import_obsidian9.Platform.isPhone ? ["mod-raised"] : ["clickable-icon"]
     );
+    new SuspendButtonComponent(
+      this.toolbar,
+      suspendCurrentCard,
+      EmulatedPlatform().isPhone || import_obsidian9.Platform.isPhone ? ["mod-raised"] : ["clickable-icon"]
+    );
     this.toolbar.createDiv("sr-divider");
     this.shortMenuButton = new CardMenuButtonComponent(
       this.toolbar,
@@ -10927,6 +12165,7 @@ var CardToolbarComponent = class {
       jumpToCurrentCard,
       displayCurrentCardInfoNotice,
       skipCurrentCard,
+      suspendCurrentCard,
       onOpenResetModalClick,
       closeModal,
       EmulatedPlatform().isPhone || import_obsidian9.Platform.isPhone ? ["mod-raised", "sr-short-menu-button"] : ["clickable-icon", "sr-short-menu-button"]
@@ -10943,6 +12182,7 @@ var CardToolbarComponent = class {
       jumpToCurrentCard,
       displayCurrentCardInfoNotice,
       skipCurrentCard,
+      suspendCurrentCard,
       onOpenResetModalClick,
       closeModal,
       EmulatedPlatform().isPhone || import_obsidian9.Platform.isPhone ? ["mod-raised", "sr-extended-menu-button"] : ["clickable-icon", "sr-extended-menu-button"]
@@ -10974,7 +12214,7 @@ var CardToolbarComponent = class {
       currentDeck.deckName,
       currentDeckTotalCardsInQueue,
       currentDeckTotalCardsInQueue - currentDeckStats.cardsInQueueOfThisDeckCount,
-      flashcardCardOrder === "EveryCardRandomDeckAndCard"
+      flashcardCardOrder === "EveryCardRandomDeckAndCard" || flashcardCardOrder === "DueFirstRandomDeckAndCard"
     );
   }
   /**
@@ -11080,12 +12320,13 @@ var RenderMarkdownWrapper = class {
 
 // src/ui/obsidian-ui-components/content-container/card-container/card-container.tsx
 var CardContainer = class {
-  constructor(app, plugin, settings, parentEl, deleteCurrentCard, backToDeckHandler, editCardHandler, processReviewHandler, skipCardHandler, showAnswerHandler, jumpToCurrentCardHandler, displayCurrentCardInfoNoticeHandler, closeModal) {
+  constructor(app, plugin, settings, parentEl, deleteCurrentCard, backToDeckHandler, editCardHandler, processReviewHandler, skipCardHandler, suspendCardHandler, showAnswerHandler, jumpToCurrentCardHandler, displayCurrentCardInfoNoticeHandler, closeModal) {
     this.contextSection = null;
     this.pendingClock = null;
     this.pendingResumeTimeout = null;
     this.clozeInputs = null;
     this.clozeAnswers = null;
+    this.selectedMultipleChoiceIndex = null;
     this._keydownHandler = (e2) => {
       if (!this.plugin.isInitialized) throw new Error("SR plugin or data not initialized!!!");
       if (this.plugin.uiManager === null) throw new Error("UI manager not initialized!!!");
@@ -11097,6 +12338,11 @@ var CardContainer = class {
         e2.preventDefault();
         e2.stopPropagation();
       };
+      if (e2.key === "@") {
+        void this.suspendCardHandler();
+        consumeKeyEvent();
+        return;
+      }
       switch (e2.code) {
         case "KeyS":
           this.skipCardHandler();
@@ -11158,6 +12404,7 @@ var CardContainer = class {
     this.cardState = 2 /* Closed */;
     this.processReviewHandler = processReviewHandler;
     this.skipCardHandler = skipCardHandler;
+    this.suspendCardHandler = suspendCardHandler;
     this.showAnswerHandler = showAnswerHandler;
     this.jumpToCardHandler = jumpToCurrentCardHandler;
     this.view = parentEl.createDiv();
@@ -11172,6 +12419,7 @@ var CardContainer = class {
       jumpToCurrentCardHandler,
       displayCurrentCardInfoNoticeHandler,
       this.skipCardHandler,
+      this.suspendCardHandler,
       () => {
         new ConfirmationModal(
           app,
@@ -11236,6 +12484,7 @@ var CardContainer = class {
     }
   }
   async drawCardFront(sessionData, settings) {
+    this.selectedMultipleChoiceIndex = null;
     this.toolbar.setResetButtonDisabled(true);
     this.cardState = sessionData.cardData.currentCardState;
     this._updateInfoBar(sessionData, settings.flashcardCardOrder);
@@ -11249,13 +12498,15 @@ var CardContainer = class {
       }
     }
   }
-  drawCardContext(sessionData, settings) {
+  drawCardContext(sessionData, settings, showAnswers = false) {
     if (settings.showContextInCards) {
       this.contextSection = new ContextSectionComponent(this.content);
       this.contextSection.updateCardContext(
         settings.showContextInCards,
         sessionData.currentQuestion,
-        sessionData.currentNote
+        sessionData.currentNote,
+        settings.clozePatterns,
+        showAnswers
       );
     }
   }
@@ -11274,6 +12525,29 @@ var CardContainer = class {
       // sessionData.cardData.currentCardState
     );
     this.content.scrollTop = 0;
+    const listItems = this.content.findAll("li.task-list-item");
+    listItems.forEach((li, index) => {
+      li.addClass("sr-multiple-choice-option");
+      const checkbox = li.querySelector("input[type='checkbox']");
+      if (checkbox) {
+        if (this.cardState === 1 /* Back */) {
+          if (checkbox.checked) {
+            li.addClass("sr-multiple-choice-correct");
+          } else if (this.selectedMultipleChoiceIndex === index) {
+            li.addClass("sr-multiple-choice-wrong");
+          }
+        }
+      }
+      if (this.cardState === 0 /* Front */) {
+        li.addEventListener("click", (e2) => {
+          e2.preventDefault();
+          e2.stopPropagation();
+          this.selectedMultipleChoiceIndex = index;
+          li.addClass("sr-multiple-choice-selected");
+          this.showAnswerHandler();
+        });
+      }
+    });
   }
   drawPendingState(nextPendingDueUnix) {
     this.toolbar.setResetButtonDisabled(true);
@@ -11380,7 +12654,7 @@ var CardContainer = class {
       this.content.appendChild(hr);
     } else {
       this.content.empty();
-      this.drawCardContext(sessionData, settings);
+      this.drawCardContext(sessionData, settings, true);
     }
     const wrapper = new RenderMarkdownWrapper(
       this.app,
@@ -11744,16 +13018,13 @@ var FlashcardEditModal = class _FlashcardEditModal extends import_obsidian16.Mod
     this.cardType = this.currentCard.question.questionType;
     this.separator = this.getSeparatorFromCardType(this.cardType, settings);
     if (this.separator !== null) {
-      this.textFront = this.currentCard.question.questionText.actualQuestion.split(
-        this.separator
-      )[0];
-      this.textBack = this.currentCard.question.questionText.actualQuestion.split(
-        this.separator
-      )[1];
-      if (this.cardType === 2 /* MultiLineBasic */ || this.cardType === 3 /* MultiLineReversed */) {
-        this.textBack = this.textBack.trimStart();
-        this.textFront = this.textFront.trimEnd();
-      }
+      const [{ front, back }] = CardFrontBackUtil.expand(
+        this.cardType,
+        this.currentCard.question.questionText.actualQuestion,
+        settings
+      );
+      this.textFront = front;
+      this.textBack = back;
     } else {
       this.textFront = this.modalText;
       this.textBack = "";
@@ -11812,12 +13083,12 @@ var FlashcardEditModal = class _FlashcardEditModal extends import_obsidian16.Mod
     });
     this.open();
   }
-  static Prompt(app, settings, currentCard, placeholder, textDirection) {
+  static Prompt(app, settings, currentCard, placeholder2, textDirection) {
     const newPromptModal = new _FlashcardEditModal(
       app,
       settings,
       currentCard,
-      placeholder,
+      placeholder2,
       textDirection
     );
     return newPromptModal.waitForClose;
@@ -11915,6 +13186,7 @@ var ContentManager = class {
       this._doEditQuestionText.bind(this),
       this._processReview.bind(this),
       this._skipCurrentCard.bind(this),
+      () => this._suspendCurrentCard(),
       this._showAnswer.bind(this),
       this._jumpToCurrentCard.bind(this),
       this._displayCurrentCardInfoNotice.bind(this),
@@ -12165,6 +13437,18 @@ var ContentManager = class {
   async _skipCurrentCard() {
     if (this.reviewSequencer === null) return;
     this.reviewSequencer.skipCurrentCard();
+    await this._showNextCard();
+  }
+  async _suspendCurrentCard() {
+    if (this.reviewSequencer === null)
+      throw new Error("Cannot suspend card: no review session is open");
+    const timeNow = (0, import_moment4.now)();
+    if (timeNow - this.lastPressedOnProcessReview < this.dataManager.data.settings.reviewButtonDelay) {
+      return;
+    }
+    this.lastPressedOnProcessReview = timeNow;
+    await this.reviewSequencer.suspendCurrentCard();
+    new import_obsidian17.Notice(t("CARD_SUSPENDED"));
     await this._showNextCard();
   }
   _displayCurrentCardInfoNotice() {
@@ -12430,22 +13714,6 @@ var import_obsidian29 = require("obsidian");
 var import_obsidian21 = require("obsidian");
 
 // node_modules/.pnpm/balanced-match@4.0.4/node_modules/balanced-match/dist/esm/index.js
-var balanced = (a2, b2, str) => {
-  const ma = a2 instanceof RegExp ? maybeMatch(a2, str) : a2;
-  const mb = b2 instanceof RegExp ? maybeMatch(b2, str) : b2;
-  const r2 = ma !== null && mb != null && range(ma, mb, str);
-  return r2 && {
-    start: r2[0],
-    end: r2[1],
-    pre: str.slice(0, r2[0]),
-    body: str.slice(r2[0] + ma.length, r2[1]),
-    post: str.slice(r2[1] + mb.length)
-  };
-};
-var maybeMatch = (reg, str) => {
-  const m2 = str.match(reg);
-  return m2 ? m2[0] : null;
-};
 var range = (a2, b2, str) => {
   let begs, beg, left, right = void 0, result;
   let ai = str.indexOf(a2);
@@ -12482,12 +13750,12 @@ var range = (a2, b2, str) => {
   return result;
 };
 
-// node_modules/.pnpm/brace-expansion@5.0.6/node_modules/brace-expansion/dist/esm/index.js
-var escSlash = "\0SLASH" + Math.random() + "\0";
-var escOpen = "\0OPEN" + Math.random() + "\0";
-var escClose = "\0CLOSE" + Math.random() + "\0";
-var escComma = "\0COMMA" + Math.random() + "\0";
-var escPeriod = "\0PERIOD" + Math.random() + "\0";
+// node_modules/.pnpm/brace-expansion@5.1.0/node_modules/brace-expansion/dist/esm/index.js
+var escSlash = "\0SLASH" + Math.random().toFixed(16) + "\0";
+var escOpen = "\0OPEN" + Math.random().toFixed(16) + "\0";
+var escClose = "\0CLOSE" + Math.random().toFixed(16) + "\0";
+var escComma = "\0COMMA" + Math.random().toFixed(16) + "\0";
+var escPeriod = "\0PERIOD" + Math.random().toFixed(16) + "\0";
 var escSlashPattern = new RegExp(escSlash, "g");
 var escOpenPattern = new RegExp(escOpen, "g");
 var escClosePattern = new RegExp(escClose, "g");
@@ -12499,6 +13767,11 @@ var closePattern = /\\}/g;
 var commaPattern = /\\,/g;
 var periodPattern = /\\\./g;
 var EXPANSION_MAX = 1e5;
+var EXPANSION_MAX_LENGTH = 4e6;
+var EXPANSION_MAX_DEPTH = 1e3;
+var EXPANSION_MAX_REWRITES = 1e3;
+var EXPANSION_MAX_STEPS = 2e7;
+var CALL_STEPS = 16;
 function numeric(str) {
   return !isNaN(str) ? parseInt(str, 10) : str.charCodeAt(0);
 }
@@ -12508,36 +13781,110 @@ function escapeBraces(str) {
 function unescapeBraces(str) {
   return str.replace(escSlashPattern, "\\").replace(escOpenPattern, "{").replace(escClosePattern, "}").replace(escCommaPattern, ",").replace(escPeriodPattern, ".");
 }
-function parseCommaParts(str) {
-  if (!str) {
-    return [""];
+function pushAll(target, items) {
+  for (let i2 = 0; i2 < items.length; i2++) {
+    target.push(items[i2]);
   }
+}
+function balancedWithBudget(str, masked, budget) {
+  if (budget.remaining < 0) {
+    return void 0;
+  }
+  const r2 = range("{", "}", masked);
+  const unmatched = r2 !== void 0 && masked.indexOf("{") < r2[0];
+  budget.remaining -= r2 && !unmatched ? r2[1] + 1 : str.length;
+  if (!r2 || budget.remaining < 0) {
+    return void 0;
+  }
+  return {
+    end: r2[1],
+    pre: str.slice(0, r2[0]),
+    body: str.slice(r2[0] + 1, r2[1]),
+    post: str.slice(r2[1] + 1),
+    unmatched
+  };
+}
+function maskUnmatchedOpens(masked, budget) {
+  budget.remaining -= masked.length;
+  const open = [];
+  for (let i2 = 0; i2 < masked.length; i2++) {
+    const c2 = masked.charCodeAt(i2);
+    if (c2 === 123) {
+      open.push(i2);
+    } else if (c2 === 125 && open.length) {
+      open.pop();
+    }
+  }
+  let out = "";
+  let last = 0;
+  for (let i2 = 0; i2 < open.length; i2++) {
+    const at2 = open[i2];
+    out += masked.slice(last, at2) + "\0";
+    last = at2 + 1;
+  }
+  return out + masked.slice(last);
+}
+function commaSetFollows(str, budget) {
+  budget.remaining -= str.length;
+  if (budget.remaining < 0) {
+    return false;
+  }
+  let close = false;
+  for (let i2 = str.length - 1; i2 >= 0; i2--) {
+    const c2 = str.charCodeAt(i2);
+    if (c2 === 125) {
+      close = true;
+    } else if (c2 === 10 || c2 === 13 || c2 === 8232 || c2 === 8233) {
+      close = false;
+    } else if (c2 === 44 && close && str.charCodeAt(i2 + 1) !== 44) {
+      return true;
+    }
+  }
+  return false;
+}
+function parseCommaParts(str, budget) {
   const parts = [];
-  const m2 = balanced("{", "}", str);
-  if (!m2) {
-    return str.split(",");
+  let carry = "";
+  for (; ; ) {
+    const m2 = balancedWithBudget(str, str, budget);
+    if (budget.remaining < 0) {
+      return void 0;
+    }
+    if (!m2) {
+      const tail = str.split(",");
+      tail[0] = carry + tail[0];
+      pushAll(parts, tail);
+      return parts;
+    }
+    const { pre, body, post } = m2;
+    const p2 = pre.split(",");
+    p2[0] = carry + p2[0];
+    p2[p2.length - 1] += "{" + body + "}";
+    if (!post.length) {
+      pushAll(parts, p2);
+      return parts;
+    }
+    carry = p2.pop();
+    pushAll(parts, p2);
+    str = post;
   }
-  const { pre, body, post } = m2;
-  const p2 = pre.split(",");
-  p2[p2.length - 1] += "{" + body + "}";
-  const postParts = parseCommaParts(post);
-  if (post.length) {
-    ;
-    p2[p2.length - 1] += postParts.shift();
-    p2.push.apply(p2, postParts);
-  }
-  parts.push.apply(parts, p2);
-  return parts;
+}
+function bound(value, fallback) {
+  return value === void 0 || isNaN(value) ? fallback : value;
 }
 function expand(str, options = {}) {
   if (!str) {
     return [];
   }
-  const { max = EXPANSION_MAX } = options;
+  const max = bound(options.max, EXPANSION_MAX);
+  const maxLength = bound(options.maxLength, EXPANSION_MAX_LENGTH);
+  const maxDepth = bound(options.maxDepth, EXPANSION_MAX_DEPTH);
+  const maxRewrites = bound(options.maxRewrites, EXPANSION_MAX_REWRITES);
+  const maxSteps = bound(options.maxSteps, EXPANSION_MAX_STEPS);
   if (str.slice(0, 2) === "{}") {
     str = "\\{\\}" + str.slice(2);
   }
-  return expand_(escapeBraces(str), max, true).map(unescapeBraces);
+  return expand_(escapeBraces(str), max, maxLength, maxDepth, 0, maxRewrites, { remaining: maxSteps }, true).map(unescapeBraces);
 }
 function embrace(str) {
   return "{" + str + "}";
@@ -12551,129 +13898,275 @@ function lte(i2, y2) {
 function gte(i2, y2) {
   return i2 >= y2;
 }
-function expand_(str, max, isTop) {
-  const expansions = [];
-  const m2 = balanced("{", "}", str);
-  if (!m2)
-    return [str];
-  const pre = m2.pre;
-  const post = m2.post.length ? expand_(m2.post, max, false) : [""];
-  if (/\$$/.test(m2.pre)) {
-    for (let k = 0; k < post.length && k < max; k++) {
-      const expansion = pre + "{" + m2.body + "}" + post[k];
-      expansions.push(expansion);
+function combine(acc, pre, values, max, maxLength, dropEmpties, budget) {
+  const out = [];
+  let length = 0;
+  let nonEmpty;
+  outer: for (let a2 = 0; a2 < acc.length; a2++) {
+    const prefix2 = acc[a2] + pre;
+    let vs = values;
+    if (dropEmpties && !prefix2) {
+      if (!nonEmpty)
+        nonEmpty = values.filter((v2) => v2);
+      vs = nonEmpty;
     }
-  } else {
+    for (let v2 = 0; v2 < vs.length; v2++) {
+      if (out.length >= max)
+        break outer;
+      const expansion = prefix2 + vs[v2];
+      if (length + expansion.length > maxLength)
+        break outer;
+      out.push(expansion);
+      length += expansion.length;
+    }
+  }
+  budget.remaining -= out.length;
+  return out;
+}
+function expandSequence(body, isAlphaSequence, max, maxLength, budget) {
+  const n2 = body.split(/\.\./);
+  const N2 = [];
+  if (n2[0] === void 0 || n2[1] === void 0) {
+    return N2;
+  }
+  const x2 = numeric(n2[0]);
+  const y2 = numeric(n2[1]);
+  const width = Math.max(n2[0].length, n2[1].length);
+  let incr = n2.length === 3 && n2[2] !== void 0 ? Math.max(Math.abs(numeric(n2[2])), 1) : 1;
+  let test = lte;
+  const reverse = y2 < x2;
+  if (reverse) {
+    incr *= -1;
+    test = gte;
+  }
+  const pad = n2.some(isPadded);
+  const cost = pad ? width : 1;
+  let length = 0;
+  for (let i2 = x2; test(i2, y2) && N2.length < max; i2 += incr) {
+    budget.remaining -= cost;
+    if (budget.remaining < 0) {
+      return void 0;
+    }
+    let c2;
+    if (isAlphaSequence) {
+      c2 = String.fromCharCode(i2);
+      if (c2 === "\\") {
+        c2 = "";
+      }
+    } else {
+      c2 = String(i2);
+      if (pad) {
+        const need = width - c2.length;
+        if (need > 0) {
+          const z2 = new Array(need + 1).join("0");
+          if (i2 < 0) {
+            c2 = "-" + z2 + c2.slice(1);
+          } else {
+            c2 = z2 + c2;
+          }
+        }
+      }
+    }
+    if (length + c2.length > maxLength)
+      break;
+    N2.push(c2);
+    length += c2.length;
+  }
+  return N2;
+}
+function expand_(str, max, maxLength, maxDepth, depth, maxRewrites, budget, isTop) {
+  budget.remaining -= CALL_STEPS;
+  if (depth > maxDepth) {
+    return [str];
+  }
+  let acc = [""];
+  let rewrites = 0;
+  let dropEmpties = false;
+  let firstGroup = true;
+  let masked = str;
+  for (; ; ) {
+    const m2 = balancedWithBudget(str, masked, budget);
+    if (!m2) {
+      return combine(acc, str, [""], max, maxLength, dropEmpties, budget);
+    }
+    if (m2.unmatched) {
+      masked = maskUnmatchedOpens(masked, budget);
+    }
+    const pre = m2.pre;
+    const literal2 = () => combine(acc, pre + "{" + m2.body + "}" + m2.post, [""], max, maxLength, dropEmpties, budget);
+    if (/\$$/.test(pre)) {
+      acc = combine(acc, pre + "{" + m2.body + "}", [""], max, maxLength, dropEmpties && !m2.post.length, budget);
+      firstGroup = false;
+      if (!m2.post.length)
+        break;
+      str = m2.post;
+      masked = masked.slice(m2.end + 1);
+      continue;
+    }
     const isNumericSequence = /^-?\d+\.\.-?\d+(?:\.\.-?\d+)?$/.test(m2.body);
     const isAlphaSequence = /^[a-zA-Z]\.\.[a-zA-Z](?:\.\.-?\d+)?$/.test(m2.body);
     const isSequence = isNumericSequence || isAlphaSequence;
     const isOptions = m2.body.indexOf(",") >= 0;
     if (!isSequence && !isOptions) {
-      if (m2.post.match(/,(?!,).*\}/)) {
+      if (rewrites < maxRewrites && commaSetFollows(m2.post, budget)) {
+        rewrites++;
         str = m2.pre + "{" + m2.body + escClose + m2.post;
-        return expand_(str, max, true);
+        masked = masked.slice(0, m2.end) + escClose + masked.slice(m2.end + 1);
+        isTop = true;
+        continue;
       }
-      return [str];
+      return literal2();
     }
-    let n2;
+    if (firstGroup) {
+      dropEmpties = isTop && !isSequence;
+      firstGroup = false;
+    }
+    let values;
     if (isSequence) {
-      n2 = m2.body.split(/\.\./);
+      values = expandSequence(m2.body, isAlphaSequence, max, maxLength, budget);
+      if (!values) {
+        return literal2();
+      }
     } else {
-      n2 = parseCommaParts(m2.body);
+      let n2 = parseCommaParts(m2.body, budget);
+      if (!n2) {
+        return literal2();
+      }
       if (n2.length === 1 && n2[0] !== void 0) {
-        n2 = expand_(n2[0], max, false).map(embrace);
+        n2 = expand_(n2[0], max, maxLength, maxDepth, depth + 1, maxRewrites, budget, false).map(embrace);
+        if (budget.remaining < 0) {
+          return literal2();
+        }
         if (n2.length === 1) {
-          return post.map((p2) => m2.pre + n2[0] + p2);
-        }
-      }
-    }
-    let N2;
-    if (isSequence && n2[0] !== void 0 && n2[1] !== void 0) {
-      const x2 = numeric(n2[0]);
-      const y2 = numeric(n2[1]);
-      const width = Math.max(n2[0].length, n2[1].length);
-      let incr = n2.length === 3 && n2[2] !== void 0 ? Math.max(Math.abs(numeric(n2[2])), 1) : 1;
-      let test = lte;
-      const reverse = y2 < x2;
-      if (reverse) {
-        incr *= -1;
-        test = gte;
-      }
-      const pad = n2.some(isPadded);
-      N2 = [];
-      for (let i2 = x2; test(i2, y2) && N2.length < max; i2 += incr) {
-        let c2;
-        if (isAlphaSequence) {
-          c2 = String.fromCharCode(i2);
-          if (c2 === "\\") {
-            c2 = "";
+          const next2 = combine(acc, pre + n2[0], [""], max, maxLength, dropEmpties && !m2.post.length, budget);
+          if (budget.remaining < 0) {
+            return literal2();
           }
-        } else {
-          c2 = String(i2);
-          if (pad) {
-            const need = width - c2.length;
-            if (need > 0) {
-              const z2 = new Array(need + 1).join("0");
-              if (i2 < 0) {
-                c2 = "-" + z2 + c2.slice(1);
-              } else {
-                c2 = z2 + c2;
-              }
-            }
+          acc = next2;
+          if (!m2.post.length)
+            break;
+          str = m2.post;
+          masked = masked.slice(m2.end + 1);
+          continue;
+        }
+      }
+      let dropsEmpties = dropEmpties && !m2.post.length && !pre;
+      for (let d2 = 0; dropsEmpties && d2 < acc.length; d2++) {
+        if (acc[d2]) {
+          dropsEmpties = false;
+        }
+      }
+      values = [];
+      let valuesLength = 0;
+      outer: for (let j2 = 0; j2 < n2.length; j2++) {
+        const expanded = expand_(n2[j2], max, maxLength, maxDepth, depth + 1, maxRewrites, budget, false);
+        if (budget.remaining < 0) {
+          return literal2();
+        }
+        for (let k = 0; k < expanded.length; k++) {
+          const v2 = expanded[k];
+          if (dropsEmpties && !v2)
+            continue;
+          if (values.length >= max || valuesLength + v2.length > maxLength) {
+            break outer;
           }
-        }
-        N2.push(c2);
-      }
-    } else {
-      N2 = [];
-      for (let j2 = 0; j2 < n2.length; j2++) {
-        N2.push.apply(N2, expand_(n2[j2], max, false));
-      }
-    }
-    for (let j2 = 0; j2 < N2.length; j2++) {
-      for (let k = 0; k < post.length && expansions.length < max; k++) {
-        const expansion = pre + N2[j2] + post[k];
-        if (!isTop || isSequence || expansion) {
-          expansions.push(expansion);
+          values.push(v2);
+          valuesLength += v2.length;
         }
       }
     }
+    const next = combine(acc, pre, values, max, maxLength, dropEmpties && !m2.post.length, budget);
+    if (budget.remaining < 0) {
+      return literal2();
+    }
+    acc = next;
+    if (!m2.post.length)
+      break;
+    str = m2.post;
+    masked = masked.slice(m2.end + 1);
   }
-  return expansions;
+  return acc;
 }
 
-// node_modules/.pnpm/minimatch@10.2.5/node_modules/minimatch/dist/esm/assert-valid-pattern.js
-var MAX_PATTERN_LENGTH = 1024 * 64;
-var assertValidPattern = (pattern) => {
-  if (typeof pattern !== "string") {
-    throw new TypeError("invalid pattern");
+// node_modules/.pnpm/@isaacs+nonrecursive-glob-match@1.1.0/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/numeric-range.js
+var digit = (a2, b2) => a2 === b2 ? { t: "lit", ch: String(a2) } : { t: "class", re: new RegExp(`^[${a2}-${b2}]$`) };
+var prefix = (d2, alts) => alts.map((s2) => [digit(d2, d2), ...s2]);
+var fixed = (a2, b2) => {
+  if (!a2)
+    return [[]];
+  let lo = +a2[0];
+  let hi2 = +b2[0];
+  const ra = a2.slice(1);
+  const rb = b2.slice(1);
+  if (lo === hi2)
+    return prefix(lo, fixed(ra, rb));
+  const zeros = "0".repeat(ra.length);
+  const nines = "9".repeat(ra.length);
+  const out = [];
+  if (ra !== zeros)
+    out.push(...prefix(lo++, fixed(ra, nines)));
+  const last = rb === nines ? [] : prefix(hi2--, fixed(zeros, rb));
+  if (lo <= hi2) {
+    out.push([digit(lo, hi2), ...Array.from(ra, () => digit(0, 9))]);
   }
-  if (pattern.length > MAX_PATTERN_LENGTH) {
-    throw new TypeError("pattern is too long");
+  out.push(...last);
+  return out;
+};
+var nonneg = (a2, b2, width) => {
+  if (width) {
+    return fixed(String(a2).padStart(width, "0"), String(b2).padStart(width, "0"));
   }
+  const out = [];
+  for (let len = String(a2).length; len <= String(b2).length; len++) {
+    const lo = Math.max(a2, len === 1 ? 0 : 10 ** (len - 1));
+    const hi2 = Math.min(b2, 10 ** len - 1);
+    out.push(...fixed(String(lo), String(hi2)));
+  }
+  return out;
+};
+var numericRange = (loStr, hiStr) => {
+  let lo = Number(loStr);
+  let hi2 = Number(hiStr);
+  if (!Number.isSafeInteger(lo) || !Number.isSafeInteger(hi2))
+    return;
+  if (lo > hi2)
+    [lo, hi2] = [hi2, lo];
+  const padded = /^-?0\d/.test(loStr) || /^-?0\d/.test(hiStr);
+  const width = padded ? Math.max(loStr.length, hiStr.length) : 0;
+  const out = [];
+  if (lo < 0) {
+    const neg = nonneg(Math.max(-hi2, 1), -lo, width && width - 1);
+    out.push(...neg.map((s2) => [{ t: "lit", ch: "-" }, ...s2]));
+  }
+  if (hi2 >= 0)
+    out.push(...nonneg(Math.max(lo, 0), hi2, width));
+  return out;
 };
 
-// node_modules/.pnpm/minimatch@10.2.5/node_modules/minimatch/dist/esm/brace-expressions.js
+// node_modules/.pnpm/@isaacs+nonrecursive-glob-match@1.1.0/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/parse-class.js
 var posixClasses = {
-  "[:alnum:]": ["\\p{L}\\p{Nl}\\p{Nd}", true],
-  "[:alpha:]": ["\\p{L}\\p{Nl}", true],
-  "[:ascii:]": ["\\x00-\\x7f", false],
-  "[:blank:]": ["\\p{Zs}\\t", true],
-  "[:cntrl:]": ["\\p{Cc}", true],
-  "[:digit:]": ["\\p{Nd}", true],
-  "[:graph:]": ["\\p{Z}\\p{C}", true, true],
-  "[:lower:]": ["\\p{Ll}", true],
+  "[:alnum:]": ["\\p{L}\\p{Nl}\\p{Nd}"],
+  "[:alpha:]": ["\\p{L}\\p{Nl}"],
+  "[:ascii:]": ["\\x00-\\x7f"],
+  "[:blank:]": ["\\p{Zs}\\t"],
+  "[:cntrl:]": ["\\p{Cc}"],
+  "[:digit:]": ["\\p{Nd}"],
+  "[:graph:]": ["\\p{Z}\\p{C}", true],
+  "[:lower:]": ["\\p{Ll}"],
   "[:print:]": ["\\p{C}", true],
-  "[:punct:]": ["\\p{P}", true],
-  "[:space:]": ["\\p{Z}\\t\\r\\n\\v\\f", true],
-  "[:upper:]": ["\\p{Lu}", true],
-  "[:word:]": ["\\p{L}\\p{Nl}\\p{Nd}\\p{Pc}", true],
-  "[:xdigit:]": ["A-Fa-f0-9", false]
+  "[:punct:]": ["\\p{P}\\p{S}"],
+  "[:space:]": ["\\p{Z}\\t\\r\\n\\v\\f"],
+  "[:upper:]": ["\\p{Lu}"],
+  "[:word:]": ["\\p{L}\\p{Nl}\\p{Nd}\\p{Pc}"],
+  "[:xdigit:]": ["A-Fa-f0-9"]
 };
 var braceEscape = (s2) => s2.replace(/[[\]\\-]/g, "\\$&");
-var regexpEscape = (s2) => s2.replace(/[-[\]{}()*+?.,\\^$|#\s]/g, "\\$&");
-var rangesToString = (ranges) => ranges.join("");
-var parseClass = (glob, position) => {
+var noMatch = /$./;
+var parseClass = (glob, position, nocase = false, form) => {
+  const norm = (c2) => {
+    const n2 = form ? c2.normalize(form) : c2;
+    return [...n2].length === 1 ? n2 : c2;
+  };
   const pos = position;
   if (glob.charAt(pos) !== "[") {
     throw new Error("not in a brace expression");
@@ -12682,13 +14175,12 @@ var parseClass = (glob, position) => {
   const negs = [];
   let i2 = pos + 1;
   let sawStart = false;
-  let uflag = false;
   let escaping = false;
   let negate = false;
   let endPos = pos;
   let rangeStart = "";
   WHILE: while (i2 < glob.length) {
-    const c2 = glob.charAt(i2);
+    const c2 = String.fromCodePoint(glob.codePointAt(i2));
     if ((c2 === "!" || c2 === "^") && i2 === pos + 1) {
       negate = true;
       i2++;
@@ -12707,807 +14199,937 @@ var parseClass = (glob, position) => {
       }
     }
     if (c2 === "[" && !escaping) {
-      for (const [cls, [unip, u2, neg]] of Object.entries(posixClasses)) {
+      for (const [cls, [unip, neg]] of Object.entries(posixClasses)) {
         if (glob.startsWith(cls, i2)) {
           if (rangeStart) {
-            return ["$.", false, glob.length - pos, true];
+            return [noMatch, glob.length - pos];
           }
           i2 += cls.length;
           if (neg)
             negs.push(unip);
           else
             ranges.push(unip);
-          uflag = uflag || u2;
           continue WHILE;
         }
       }
     }
     escaping = false;
+    const n2 = norm(c2);
     if (rangeStart) {
-      if (c2 > rangeStart) {
-        ranges.push(braceEscape(rangeStart) + "-" + braceEscape(c2));
-      } else if (c2 === rangeStart) {
-        ranges.push(braceEscape(c2));
+      if (n2.codePointAt(0) > rangeStart.codePointAt(0)) {
+        ranges.push(braceEscape(rangeStart) + "-" + braceEscape(n2));
+      } else if (n2 === rangeStart) {
+        ranges.push(braceEscape(n2));
       }
       rangeStart = "";
-      i2++;
+      i2 += c2.length;
       continue;
     }
-    if (glob.startsWith("-]", i2 + 1)) {
-      ranges.push(braceEscape(c2 + "-"));
-      i2 += 2;
+    if (glob.startsWith("-]", i2 + c2.length)) {
+      ranges.push(braceEscape(n2 + "-"));
+      i2 += c2.length + 1;
       continue;
     }
-    if (glob.startsWith("-", i2 + 1)) {
-      rangeStart = c2;
-      i2 += 2;
+    if (glob.startsWith("-", i2 + c2.length)) {
+      rangeStart = n2;
+      i2 += c2.length + 1;
       continue;
     }
-    ranges.push(braceEscape(c2));
-    i2++;
+    ranges.push(braceEscape(n2));
+    i2 += c2.length;
   }
   if (endPos < i2) {
-    return ["", false, 0, false];
+    return [noMatch, 0];
   }
   if (!ranges.length && !negs.length) {
-    return ["$.", false, glob.length - pos, true];
+    return [noMatch, glob.length - pos];
   }
-  if (negs.length === 0 && ranges.length === 1 && /^\\?.$/.test(ranges[0]) && !negate) {
-    const r2 = ranges[0].length === 2 ? ranges[0].slice(-1) : ranges[0];
-    return [regexpEscape(r2), false, endPos - pos, false];
-  }
-  const sranges = "[" + (negate ? "^" : "") + rangesToString(ranges) + "]";
-  const snegs = "[" + (negate ? "" : "^") + rangesToString(negs) + "]";
-  const comb = ranges.length && negs.length ? "(" + sranges + "|" + snegs + ")" : ranges.length ? sranges : snegs;
-  return [comb, uflag, endPos - pos, true];
+  const sranges = "[" + (negate ? "^" : "") + ranges.join("") + "]";
+  const snegs = "[" + (negate ? "" : "^") + negs.join("") + "]";
+  const comb = "^" + (ranges.length && negs.length ? "(" + sranges + "|" + snegs + ")" : ranges.length ? sranges : snegs);
+  return [new RegExp(comb, nocase ? "iu" : "u"), endPos - pos];
 };
 
-// node_modules/.pnpm/minimatch@10.2.5/node_modules/minimatch/dist/esm/unescape.js
+// node_modules/.pnpm/@isaacs+nonrecursive-glob-match@1.1.0/node_modules/@isaacs/nonrecursive-glob-match/dist/esm/index.js
+var MATCH = { t: "match", id: 0 };
+var extTypes = "!?+*@";
+var lit = (ch) => ({ t: "lit", ch });
+var reEscape = (s2) => s2.replace(/[\\^$.*+?()[\]{}|/]/g, "\\$&");
+var newFoldRe = (s2) => new RegExp(`^${reEscape(s2)}$`, "iu");
+var foldCache = /* @__PURE__ */ new Map();
+var foldRe = (ch) => {
+  let re = foldCache.get(ch);
+  if (!re) {
+    re = newFoldRe(ch);
+    if (foldCache.size >= 1e3)
+      foldCache.clear();
+    foldCache.set(ch, re);
+  }
+  return re;
+};
+var litMatch = (l2, c2) => {
+  var _a2;
+  if (c2 === l2.ch)
+    return true;
+  if (!l2.re)
+    return false;
+  const code = c2.charCodeAt(0);
+  if (code >= 128)
+    return l2.re.test(c2);
+  const ascii = (_a2 = l2.ascii) != null ? _a2 : l2.ascii = new Uint8Array(128);
+  ascii[code] || (ascii[code] = l2.re.test(c2) ? 1 : 2);
+  return ascii[code] === 1;
+};
+var tokenize = (p2, nocase, noext, form, mark) => {
+  const toks = [];
+  for (let i2 = 0; i2 < p2.length; ) {
+    const c2 = String.fromCodePoint(p2.codePointAt(i2));
+    if (mark) {
+      const m2 = c2 === "\\" && p2.startsWith(mark, i2 + 1) ? 1 : 0;
+      if (m2 || c2 === mark) {
+        const start = i2 + m2 + mark.length;
+        const end = p2.indexOf(mark, start);
+        const r2 = /^(-?\d+)\.\.(-?\d+)$/.exec(p2.slice(start, end));
+        const alts = end !== -1 && r2 && numericRange(r2[1], r2[2]);
+        if (alts) {
+          toks.push({ t: "ext", type: "@", alts });
+          i2 = end + mark.length;
+          continue;
+        }
+      }
+    }
+    if (c2 === "\\") {
+      const e2 = p2.codePointAt(i2 + 1);
+      const ch = e2 === void 0 ? c2 : String.fromCodePoint(e2);
+      toks.push(lit(ch));
+      i2 += 1 + ch.length;
+      continue;
+    }
+    if (c2 === "[") {
+      const [re, consumed] = parseClass(p2, i2, nocase, form);
+      if (consumed) {
+        toks.push({ t: "class", re });
+        i2 += consumed;
+        continue;
+      }
+    }
+    if (!noext && extTypes.includes(c2) && p2[i2 + 1] === "(") {
+      toks.push({ t: "open", type: c2 });
+      i2 += 2;
+      continue;
+    }
+    toks.push(!noext && c2 === "|" ? { t: "bar" } : !noext && c2 === ")" ? { t: "close" } : c2 === "*" ? { t: "star" } : c2 === "?" ? { t: "any" } : lit(c2));
+    i2 += c2.length;
+  }
+  return toks;
+};
+var pair = (toks) => {
+  const pairs = /* @__PURE__ */ new Map();
+  const stack = [];
+  toks.forEach((tok, i2) => {
+    if (tok.t === "open")
+      stack.push(i2);
+    else if (tok.t === "close" && stack.length)
+      pairs.set(stack.pop(), i2);
+  });
+  return pairs;
+};
+var build = (toks, pairs, start, end, top) => {
+  let seq = [];
+  const alts = [seq];
+  for (let i2 = start; i2 < end; i2++) {
+    const tok = toks[i2];
+    const close = pairs.get(i2);
+    if (tok.t === "open" && close !== void 0) {
+      const sub = build(toks, pairs, i2 + 1, close, false);
+      seq.push({ t: "ext", type: tok.type, alts: sub });
+      i2 = close;
+    } else if (tok.t === "bar" && !top) {
+      alts.push(seq = []);
+    } else if (tok.t === "open") {
+      seq.push(lit(tok.type), lit("("));
+    } else if (tok.t === "bar") {
+      seq.push(lit("|"));
+    } else if (tok.t === "close") {
+      seq.push(lit(")"));
+    } else {
+      seq.push(tok);
+    }
+  }
+  return alts;
+};
+var normalize = (items, form) => {
+  const out = [];
+  let run = "";
+  const flush = () => {
+    for (const ch of run.normalize(form))
+      out.push(lit(ch));
+    run = "";
+  };
+  for (const it3 of items) {
+    if (it3.t === "lit") {
+      run += it3.ch;
+      continue;
+    }
+    flush();
+    out.push(it3.t === "ext" ? { ...it3, alts: it3.alts.map((a2) => normalize(a2, form)) } : it3);
+  }
+  flush();
+  return out;
+};
+var compile = (items, nocase) => {
+  let id2 = 1;
+  const split = (out) => ({ t: "split", id: id2++, out });
+  const seq = (items2, next) => items2.reduceRight((next2, it3) => item(it3, next2), next);
+  const item = (it3, next) => {
+    switch (it3.t) {
+      case "lit":
+        const re = nocase ? foldRe(it3.ch) : void 0;
+        return { t: "lit", id: id2++, ch: it3.ch, re, next };
+      case "any":
+      case "star":
+        return { t: it3.t, id: id2++, next };
+      case "class":
+        return { t: "class", id: id2++, re: it3.re, next };
+    }
+    const alts = (next2) => it3.alts.map((a2) => seq(a2, next2));
+    switch (it3.type) {
+      case "@":
+        return split(alts(next));
+      case "?":
+        return split([next, ...alts(next)]);
+      case "!":
+        return { t: "neg", id: id2++, sub: split(alts(MATCH)), next };
+    }
+    const after = split([]);
+    const entry = split(alts(after));
+    after.out.push(next, entry);
+    return it3.type === "*" ? after : entry;
+  };
+  const start = seq(items, MATCH);
+  return [start, id2];
+};
+var show = (start) => {
+  const lines = [];
+  const seen = /* @__PURE__ */ new Set();
+  const ref = (n2) => n2.t === "match" ? "match" : String(n2.id);
+  const walk = (n2, indent) => {
+    if (n2.t === "match" || seen.has(n2))
+      return;
+    seen.add(n2);
+    const line = (desc) => lines.push(`${indent}${n2.id}: ${desc}`);
+    switch (n2.t) {
+      case "split":
+        line(`split -> ${n2.out.map(ref).join(", ")}`);
+        for (const o2 of n2.out)
+          walk(o2, indent);
+        return;
+      case "neg":
+        line(`!(${ref(n2.sub)}) -> ${ref(n2.next)}`);
+        walk(n2.sub, indent + "  ");
+        return walk(n2.next, indent);
+      case "lit":
+        line(`${JSON.stringify(n2.ch)} -> ${ref(n2.next)}`);
+        break;
+      case "class":
+        line(`${n2.re} -> ${ref(n2.next)}`);
+        break;
+      default:
+        line(`${n2.t === "any" ? "?" : "*"} -> ${ref(n2.next)}`);
+    }
+    walk(n2.next, indent);
+  };
+  walk(start, "");
+  return [`start -> ${ref(start)}`, ...lines].join("\n");
+};
+var State = class {
+  constructor(gen) {
+    // set by the Sim, to mark the nodes that this state has
+    __publicField(this, "gen");
+    __publicField(this, "threads", []);
+    __publicField(this, "match", false);
+    __publicField(this, "runs", []);
+    // the sorted ids of the threads, with 0 for a match, once the
+    // state is done
+    __publicField(this, "ids", []);
+    this.gen = gen;
+  }
+  // no threads, so nothing more can match
+  get dead() {
+    return !this.threads.length && !this.match && !this.runs.length;
+  }
+};
+var sameState = (a2, b2) => {
+  if (a2.ids.length !== b2.ids.length)
+    return false;
+  if (a2.runs.length !== b2.runs.length)
+    return false;
+  if (a2.ids.some((id2, i2) => id2 !== b2.ids[i2]))
+    return false;
+  return a2.runs.every((r2) => b2.runs.some((o2) => o2.neg === r2.neg && sameState(o2.state, r2.state)));
+};
+var marks = (size) => ({
+  has: new Float64Array(size),
+  seen: new Float64Array(size),
+  gen: 0
+});
+var _marks, _Sim_instances, visit_fn, addThread_fn;
+var Sim = class {
+  constructor(dots, dotStart, marks2) {
+    __privateAdd(this, _Sim_instances);
+    // `.` and `..` only match literal dots, even with `dot:true`
+    __publicField(this, "dots");
+    // the string starts with `.`, and `dot:true` is not set
+    __publicField(this, "dotStart");
+    __privateAdd(this, _marks);
+    this.dots = dots;
+    this.dotStart = dotStart;
+    __privateSet(this, _marks, marks2);
+  }
+  state() {
+    return new State(++__privateGet(this, _marks).gen);
+  }
+  // sort the ids of a state, once it has all of its threads
+  done(state) {
+    state.ids = state.threads.map((n2) => n2.id).sort((a2, b2) => a2 - b2);
+    if (state.match)
+      state.ids.unshift(MATCH.id);
+    return state;
+  }
+  // wildcards only match a leading dot if `dot:true`. In a negated
+  // sub-pattern, this does not apply, because the negation itself
+  // can not match a leading dot.
+  restricted(i2, top) {
+    return top && (this.dots || this.dotStart && i2 === 0);
+  }
+  add(state, node, i2, top) {
+    switch (node.t) {
+      case "split":
+        if (!__privateMethod(this, _Sim_instances, visit_fn).call(this, state, node))
+          return;
+        for (const o2 of node.out)
+          this.add(state, o2, i2, top);
+        return;
+      case "neg":
+        if (!__privateMethod(this, _Sim_instances, visit_fn).call(this, state, node))
+          return;
+        const sub = this.state();
+        this.add(sub, node.sub, i2, false);
+        this.done(sub);
+        return this.addRun(state, { t: "run", neg: node, state: sub }, i2, top);
+      case "star":
+        if (this.restricted(i2, top))
+          return;
+        if (__privateMethod(this, _Sim_instances, addThread_fn).call(this, state, node))
+          this.add(state, node.next, i2, top);
+        return;
+      case "match":
+        state.match = true;
+        return;
+      default:
+        __privateMethod(this, _Sim_instances, addThread_fn).call(this, state, node);
+    }
+  }
+  addRun(state, run, i2, top) {
+    for (const r2 of state.runs) {
+      if (r2.neg === run.neg && sameState(r2.state, run.state))
+        return;
+    }
+    state.runs.push(run);
+    if (!run.state.match) {
+      this.add(state, run.neg.next, i2, top);
+    }
+  }
+  // the threads after char `c`, at index `i`
+  step(state, c2, i2, top) {
+    const next = this.state();
+    for (const th2 of state.threads) {
+      switch (th2.t) {
+        case "lit":
+          if (litMatch(th2, c2)) {
+            this.add(next, th2.next, i2 + 1, top);
+          }
+          break;
+        case "any":
+          if (!this.restricted(i2, top))
+            this.add(next, th2.next, i2 + 1, top);
+          break;
+        case "class":
+          if (!this.restricted(i2, top) && th2.re.test(c2)) {
+            this.add(next, th2.next, i2 + 1, top);
+          }
+          break;
+        case "star":
+          if (!this.restricted(i2, top))
+            this.add(next, th2, i2 + 1, top);
+      }
+    }
+    if (!this.restricted(i2, top)) {
+      for (const run of state.runs) {
+        if (run.state.dead) {
+          this.addRun(next, run, i2 + 1, top);
+          continue;
+        }
+        const sub = this.step(run.state, c2, i2, false);
+        this.addRun(next, { t: "run", neg: run.neg, state: sub }, i2 + 1, top);
+      }
+    }
+    return this.done(next);
+  }
+};
+_marks = new WeakMap();
+_Sim_instances = new WeakSet();
+// true the first time that the state walks through the node, so
+// that loops in the graph stop
+visit_fn = function(state, node) {
+  const { seen } = __privateGet(this, _marks);
+  if (seen[node.id] === state.gen)
+    return false;
+  seen[node.id] = state.gen;
+  return true;
+};
+addThread_fn = function(state, node) {
+  const { has } = __privateGet(this, _marks);
+  if (has[node.id] === state.gen)
+    return false;
+  has[node.id] = state.gen;
+  state.threads.push(node);
+  return true;
+};
+var stateKey = (state) => {
+  const ids = state.ids.join();
+  if (!state.runs.length)
+    return ids;
+  const runs = state.runs.map((r2) => `${r2.neg.id}(${stateKey(r2.state)})`);
+  return `${ids}|${runs.sort().join("|")}`;
+};
+var DFA_BUDGET = 1 << 18;
+var _start, _states, _size, _plain, _dotStart, _sim, _dotSim, _Dfa_instances, make_fn, intern_fn, clear_fn;
+var Dfa = class {
+  constructor(start, marks2) {
+    __privateAdd(this, _Dfa_instances);
+    __privateAdd(this, _start);
+    __privateAdd(this, _states, /* @__PURE__ */ new Map());
+    __privateAdd(this, _size, 0);
+    __privateAdd(this, _plain);
+    __privateAdd(this, _dotStart);
+    __privateAdd(this, _sim);
+    __privateAdd(this, _dotSim);
+    __privateSet(this, _start, start);
+    __privateSet(this, _sim, new Sim(false, false, marks2));
+    __privateSet(this, _dotSim, new Sim(false, true, marks2));
+  }
+  start(dotStart) {
+    if (dotStart) {
+      if (__privateGet(this, _dotStart))
+        return __privateGet(this, _dotStart);
+      const state2 = __privateGet(this, _dotSim).state();
+      __privateGet(this, _dotSim).add(state2, __privateGet(this, _start), 0, true);
+      return __privateSet(this, _dotStart, __privateMethod(this, _Dfa_instances, make_fn).call(this, __privateGet(this, _dotSim).done(state2)));
+    }
+    if (__privateGet(this, _plain))
+      return __privateGet(this, _plain);
+    const state = __privateGet(this, _sim).state();
+    __privateGet(this, _sim).add(state, __privateGet(this, _start), 0, true);
+    return __privateSet(this, _plain, __privateMethod(this, _Dfa_instances, intern_fn).call(this, __privateGet(this, _sim).done(state)));
+  }
+  // the next state, after a miss in `d.ascii`
+  next(d2, c2) {
+    const code = c2.charCodeAt(0);
+    const found = code < 128 ? void 0 : d2.next.get(c2);
+    if (found)
+      return found;
+    const n2 = d2 === __privateGet(this, _dotStart) ? __privateMethod(this, _Dfa_instances, intern_fn).call(this, __privateGet(this, _dotSim).step(d2.state, c2, 0, true)) : __privateMethod(this, _Dfa_instances, intern_fn).call(this, __privateGet(this, _sim).step(d2.state, c2, 1, true));
+    if (code < 128) {
+      if (!d2.ascii) {
+        d2.ascii = new Array(128);
+        __privateSet(this, _size, __privateGet(this, _size) + 128);
+      }
+      d2.ascii[code] = n2;
+    } else {
+      d2.next.set(c2, n2);
+    }
+    __privateWrapper(this, _size)._++;
+    return n2;
+  }
+};
+_start = new WeakMap();
+_states = new WeakMap();
+_size = new WeakMap();
+_plain = new WeakMap();
+_dotStart = new WeakMap();
+_sim = new WeakMap();
+_dotSim = new WeakMap();
+_Dfa_instances = new WeakSet();
+make_fn = function(state) {
+  return {
+    state,
+    match: state.match,
+    dead: state.dead,
+    next: /* @__PURE__ */ new Map()
+  };
+};
+intern_fn = function(state) {
+  const key = stateKey(state);
+  const found = __privateGet(this, _states).get(key);
+  if (found)
+    return found;
+  if (__privateGet(this, _size) > DFA_BUDGET)
+    __privateMethod(this, _Dfa_instances, clear_fn).call(this);
+  const d2 = __privateMethod(this, _Dfa_instances, make_fn).call(this, state);
+  __privateGet(this, _states).set(key, d2);
+  __privateSet(this, _size, __privateGet(this, _size) + (key.length + 1));
+  return d2;
+};
+clear_fn = function() {
+  __privateGet(this, _states).clear();
+  __privateSet(this, _size, 0);
+  __privateSet(this, _plain, void 0);
+  __privateSet(this, _dotStart, void 0);
+};
+var linear = (start) => {
+  const nodes = [];
+  for (let n2 = start; n2.t !== "match"; n2 = n2.next) {
+    if (n2.t === "split" || n2.t === "neg")
+      return void 0;
+    nodes.push(n2);
+  }
+  return nodes;
+};
+var testLinear = (nodes, chars, start, end) => {
+  var _a2;
+  let ni = 0;
+  let ci = start;
+  let starNi = -1;
+  let starCi = 0;
+  while (ci < end) {
+    const n2 = nodes[ni];
+    if ((n2 == null ? void 0 : n2.t) === "star") {
+      starNi = ni++;
+      starCi = ci;
+      continue;
+    }
+    const c2 = chars[ci];
+    if (n2 && (n2.t === "any" || n2.t === "lit" && litMatch(n2, c2) || n2.t === "class" && n2.re.test(c2))) {
+      ni++;
+      ci++;
+      continue;
+    }
+    if (starNi === -1)
+      return false;
+    ni = starNi + 1;
+    ci = ++starCi;
+  }
+  while (((_a2 = nodes[ni]) == null ? void 0 : _a2.t) === "star")
+    ni++;
+  return ni === nodes.length;
+};
+var lengths = (items) => {
+  let min = 0;
+  let max = 0;
+  for (const it3 of items) {
+    const [lo, hi2] = itemLengths(it3);
+    min += lo;
+    max += hi2;
+  }
+  return [min, max];
+};
+var itemLengths = (it3) => {
+  if (it3.t === "star")
+    return [0, Infinity];
+  if (it3.t !== "ext")
+    return [1, 1];
+  if (it3.type === "!")
+    return [0, Infinity];
+  const alts = it3.alts.map(lengths);
+  const min = Math.min(...alts.map((a2) => a2[0]));
+  const max = Math.max(...alts.map((a2) => a2[1]));
+  const loop = max === 0 ? 0 : Infinity;
+  return it3.type === "@" ? [min, max] : it3.type === "?" ? [0, max] : it3.type === "*" ? [0, loop] : [min, loop];
+};
+var hasAffix = (lits, chars, start) => {
+  for (let j2 = 0; j2 < lits.length; j2++) {
+    if (!litMatch(lits[j2], chars[start + j2]))
+      return false;
+  }
+  return true;
+};
+var slashOrSurrogate = /[/\ud800-\udfff]/;
+var surrogate = /[\ud800-\udfff]/;
+var codePoints = (s2) => surrogate.test(s2) ? [...s2] : s2;
+var noSlash = (s2) => {
+  if (s2.includes("/")) {
+    throw new Error("can only match a single path portion, got: " + s2);
+  }
+};
+var _start2, _size2, _marks2, _dotsSim, _literal, _literalFold, _literalRe, _linear, _wild, _min, _max, _prefix, _suffix, _prefixStr, _suffixStr, _affix, _dfa, _form, _Matcher_instances, test_fn;
+var Matcher = class {
+  constructor(pattern, options = {}) {
+    __privateAdd(this, _Matcher_instances);
+    __publicField(this, "pattern");
+    __publicField(this, "options");
+    __privateAdd(this, _start2);
+    // the number of node ids
+    __privateAdd(this, _size2);
+    __privateAdd(this, _marks2);
+    // the Sim for strings that are only `.` or `..`
+    __privateAdd(this, _dotsSim);
+    // the string to compare, if the pattern has no magic. With
+    // `nocase:true`, the RegExp that folds case is made when it is
+    // first used.
+    __privateAdd(this, _literal);
+    __privateAdd(this, _literalFold, false);
+    __privateAdd(this, _literalRe);
+    // the nodes between the prefix and suffix, if the graph is a
+    // single chain
+    __privateAdd(this, _linear);
+    // the linear nodes are only `*` and `?`, so the length bounds and
+    // the prefix and suffix decide the match
+    __privateAdd(this, _wild, false);
+    // the least and most chars that a match can have
+    __privateAdd(this, _min, 0);
+    __privateAdd(this, _max, Infinity);
+    // the literals that a match must start and end with. Each one
+    // matches exactly one char, and they are distinct items in the
+    // pattern, so a string that does not have them can not match.
+    __privateAdd(this, _prefix, []);
+    __privateAdd(this, _suffix, []);
+    // the prefix and suffix as strings, if they do not fold case
+    __privateAdd(this, _prefixStr);
+    __privateAdd(this, _suffixStr);
+    // there is a prefix or suffix to check
+    __privateAdd(this, _affix, false);
+    __privateAdd(this, _dfa);
+    __privateAdd(this, _form);
+    var _a2, _b;
+    if (pattern.includes("/")) {
+      throw new Error("can only match a single path portion, got pattern: " + pattern);
+    }
+    this.pattern = pattern;
+    this.options = options;
+    const { nocase = false, noext = false, normalize: n2 } = options;
+    __privateSet(this, _form, n2 === true ? "NFC" : n2 || void 0);
+    const literal2 = /^[?*+@]\(\)$/.test(pattern);
+    const toks = tokenize(pattern, nocase, noext || literal2, __privateGet(this, _form), options.rangeMark);
+    let [items] = build(toks, pair(toks), 0, toks.length, true);
+    if (__privateGet(this, _form))
+      items = normalize(items, __privateGet(this, _form));
+    const [start, size] = compile(items, nocase);
+    __privateSet(this, _start2, start);
+    __privateSet(this, _size2, size);
+    if (items.every((it3) => it3.t === "lit")) {
+      __privateSet(this, _literal, items.map((it3) => it3.ch).join(""));
+      __privateSet(this, _literalFold, nocase);
+    } else {
+      const lit2 = (it3) => it3.t !== "lit" ? void 0 : nocase ? { ch: it3.ch, re: foldRe(it3.ch) } : { ch: it3.ch };
+      for (const it3 of items) {
+        const l2 = lit2(it3);
+        if (!l2)
+          break;
+        __privateGet(this, _prefix).push(l2);
+      }
+      for (let j2 = items.length - 1; j2 >= 0; j2--) {
+        const l2 = lit2(items[j2]);
+        if (!l2)
+          break;
+        __privateGet(this, _suffix).unshift(l2);
+      }
+      __privateSet(this, _affix, !!(__privateGet(this, _prefix).length || __privateGet(this, _suffix).length));
+      if (!nocase) {
+        __privateSet(this, _prefixStr, __privateGet(this, _prefix).map((l2) => l2.ch).join(""));
+        __privateSet(this, _suffixStr, __privateGet(this, _suffix).map((l2) => l2.ch).join(""));
+      }
+      __privateSet(this, _linear, (_a2 = linear(__privateGet(this, _start2))) == null ? void 0 : _a2.slice(__privateGet(this, _prefix).length, -__privateGet(this, _suffix).length || void 0));
+      __privateSet(this, _wild, !!((_b = __privateGet(this, _linear)) == null ? void 0 : _b.every((n3) => n3.t === "star" || n3.t === "any")));
+      const [min, max] = lengths(items);
+      __privateSet(this, _min, min);
+      __privateSet(this, _max, max);
+    }
+  }
+  test(s2) {
+    if (__privateGet(this, _form)) {
+      noSlash(s2);
+      return __privateMethod(this, _Matcher_instances, test_fn).call(this, s2.normalize(__privateGet(this, _form)));
+    }
+    if (slashOrSurrogate.test(s2)) {
+      noSlash(s2);
+      return __privateMethod(this, _Matcher_instances, test_fn).call(this, s2, [...s2]);
+    }
+    return __privateMethod(this, _Matcher_instances, test_fn).call(this, s2, s2);
+  }
+  /**
+   * The same as {@link Matcher#test}, but the string is not checked
+   * for `/` chars, so the result for a string that has one is not
+   * defined. Only use it for a string that is known to be one path
+   * portion, such as a part of a path that was split on `/`. It can
+   * be faster, because some patterns do not need to look at each char
+   * of the string.
+   */
+  testUnchecked(s2) {
+    return __privateMethod(this, _Matcher_instances, test_fn).call(this, __privateGet(this, _form) ? s2.normalize(__privateGet(this, _form)) : s2);
+  }
+  /** a readable listing of the state machine */
+  toString() {
+    return show(__privateGet(this, _start2));
+  }
+};
+_start2 = new WeakMap();
+_size2 = new WeakMap();
+_marks2 = new WeakMap();
+_dotsSim = new WeakMap();
+_literal = new WeakMap();
+_literalFold = new WeakMap();
+_literalRe = new WeakMap();
+_linear = new WeakMap();
+_wild = new WeakMap();
+_min = new WeakMap();
+_max = new WeakMap();
+_prefix = new WeakMap();
+_suffix = new WeakMap();
+_prefixStr = new WeakMap();
+_suffixStr = new WeakMap();
+_affix = new WeakMap();
+_dfa = new WeakMap();
+_form = new WeakMap();
+_Matcher_instances = new WeakSet();
+// Test a string that has no `/`. `chars` indexes it by code point.
+// If it is not given, it is only found if a step needs it.
+test_fn = function(s2, chars) {
+  var _a2, _b, _c, _d, _e, _f, _g;
+  if (__privateGet(this, _literal) !== void 0) {
+    return __privateGet(this, _literalFold) ? ((_a2 = __privateGet(this, _literalRe)) != null ? _a2 : __privateSet(this, _literalRe, newFoldRe(__privateGet(this, _literal)))).test(s2) : s2 === __privateGet(this, _literal);
+  }
+  const min = __privateGet(this, _min);
+  const max = __privateGet(this, _max);
+  if (chars === void 0) {
+    const most = s2.length;
+    const least = most + 1 >> 1;
+    if (most < min || least > max)
+      return false;
+    if (least < min || most > max)
+      chars = codePoints(s2);
+  }
+  if (chars !== void 0 && (chars.length < min || chars.length > max)) {
+    return false;
+  }
+  const prefix2 = __privateGet(this, _prefix).length;
+  if (__privateGet(this, _affix)) {
+    if (__privateGet(this, _prefixStr) !== void 0 && __privateGet(this, _suffixStr) !== void 0) {
+      if (!s2.startsWith(__privateGet(this, _prefixStr)) || !s2.endsWith(__privateGet(this, _suffixStr))) {
+        return false;
+      }
+    } else {
+      chars != null ? chars : chars = codePoints(s2);
+      const end = chars.length - __privateGet(this, _suffix).length;
+      if (!hasAffix(__privateGet(this, _prefix), chars, 0) || !hasAffix(__privateGet(this, _suffix), chars, end)) {
+        return false;
+      }
+    }
+  }
+  const dotStart = !this.options.dot && s2.startsWith(".");
+  if (__privateGet(this, _linear)) {
+    if (s2 === "." || s2 === "..")
+      return false;
+    if (dotStart && !prefix2)
+      return false;
+    if (__privateGet(this, _wild))
+      return true;
+    chars != null ? chars : chars = codePoints(s2);
+    const end = chars.length - __privateGet(this, _suffix).length;
+    return testLinear(__privateGet(this, _linear), chars, prefix2, end);
+  }
+  chars != null ? chars : chars = codePoints(s2);
+  if (s2 === "." || s2 === "..") {
+    (_b = __privateGet(this, _marks2)) != null ? _b : __privateSet(this, _marks2, marks(__privateGet(this, _size2)));
+    const sim = (_c = __privateGet(this, _dotsSim)) != null ? _c : __privateSet(this, _dotsSim, new Sim(true, false, __privateGet(this, _marks2)));
+    const start = sim.state();
+    sim.add(start, __privateGet(this, _start2), 0, true);
+    let state = sim.done(start);
+    for (let i2 = 0; i2 < chars.length; i2++) {
+      state = sim.step(state, chars[i2], i2, true);
+    }
+    return state.match;
+  }
+  (_d = __privateGet(this, _marks2)) != null ? _d : __privateSet(this, _marks2, marks(__privateGet(this, _size2)));
+  const dfa = (_e = __privateGet(this, _dfa)) != null ? _e : __privateSet(this, _dfa, new Dfa(__privateGet(this, _start2), __privateGet(this, _marks2)));
+  let d2 = dfa.start(dotStart);
+  const str = chars === s2;
+  for (let i2 = 0; i2 < chars.length; i2++) {
+    if (d2.dead)
+      return false;
+    const code = str ? s2.charCodeAt(i2) : chars[i2].charCodeAt(0);
+    d2 = (_g = (_f = d2.ascii) == null ? void 0 : _f[code]) != null ? _g : dfa.next(d2, chars[i2]);
+  }
+  return d2.match;
+};
+
+// node_modules/.pnpm/minimatch@11.0.9/node_modules/minimatch/dist/esm/assert-valid-pattern.js
+var MAX_PATTERN_LENGTH = 1024 * 64;
+var assertValidPattern = (pattern) => {
+  if (typeof pattern !== "string") {
+    throw new TypeError("invalid pattern");
+  }
+  if (pattern.length > MAX_PATTERN_LENGTH) {
+    throw new TypeError("pattern is too long");
+  }
+};
+
+// node_modules/.pnpm/minimatch@11.0.9/node_modules/minimatch/dist/esm/escape.js
+var escape = (s2, { windowsPathsNoEscape = false, magicalBraces = false } = {}) => {
+  const e2 = magicalBraces ? windowsPathsNoEscape ? s2.replace(/[?*()[\]{}]/g, "[$&]") : s2.replace(/[?*()[\]\\{}]/g, "\\$&") : windowsPathsNoEscape ? s2.replace(/[?*()[\]]/g, "[$&]") : s2.replace(/[?*()[\]\\]/g, "\\$&");
+  const c2 = e2.charAt(0);
+  if (c2 === "#") {
+    return (windowsPathsNoEscape ? "[#]" : "\\#") + e2.slice(1);
+  }
+  if (c2 === "!") {
+    return (windowsPathsNoEscape ? "@(!)" : "\\!") + e2.slice(1);
+  }
+  return e2;
+};
+
+// node_modules/.pnpm/minimatch@11.0.9/node_modules/minimatch/dist/esm/unescape.js
 var unescape = (s2, { windowsPathsNoEscape = false, magicalBraces = true } = {}) => {
+  if (windowsPathsNoEscape && s2.startsWith("@(!)")) {
+    return "!" + unescape(s2.slice(4), { windowsPathsNoEscape, magicalBraces });
+  }
   if (magicalBraces) {
     return windowsPathsNoEscape ? s2.replace(/\[([^/\\])\]/g, "$1") : s2.replace(/((?!\\).|^)\[([^/\\])\]/g, "$1$2").replace(/\\([^/])/g, "$1");
   }
   return windowsPathsNoEscape ? s2.replace(/\[([^/\\{}])\]/g, "$1") : s2.replace(/((?!\\).|^)\[([^/\\{}])\]/g, "$1$2").replace(/\\([^/{}])/g, "$1");
 };
 
-// node_modules/.pnpm/minimatch@10.2.5/node_modules/minimatch/dist/esm/ast.js
-var _a;
-var types = /* @__PURE__ */ new Set(["!", "?", "+", "*", "@"]);
-var isExtglobType = (c2) => types.has(c2);
-var isExtglobAST = (c2) => isExtglobType(c2.type);
-var adoptionMap = /* @__PURE__ */ new Map([
-  ["!", ["@"]],
-  ["?", ["?", "@"]],
-  ["@", ["@"]],
-  ["*", ["*", "+", "?", "@"]],
-  ["+", ["+", "@"]]
-]);
-var adoptionWithSpaceMap = /* @__PURE__ */ new Map([
-  ["!", ["?"]],
-  ["@", ["?"]],
-  ["+", ["?", "*"]]
-]);
-var adoptionAnyMap = /* @__PURE__ */ new Map([
-  ["!", ["?", "@"]],
-  ["?", ["?", "@"]],
-  ["@", ["?", "@"]],
-  ["*", ["*", "+", "?", "@"]],
-  ["+", ["+", "@", "?", "*"]]
-]);
-var usurpMap = /* @__PURE__ */ new Map([
-  ["!", /* @__PURE__ */ new Map([["!", "@"]])],
-  [
-    "?",
-    /* @__PURE__ */ new Map([
-      ["*", "*"],
-      ["+", "*"]
-    ])
-  ],
-  [
-    "@",
-    /* @__PURE__ */ new Map([
-      ["!", "!"],
-      ["?", "?"],
-      ["@", "@"],
-      ["*", "*"],
-      ["+", "+"]
-    ])
-  ],
-  [
-    "+",
-    /* @__PURE__ */ new Map([
-      ["?", "*"],
-      ["*", "*"]
-    ])
-  ]
-]);
-var startNoTraversal = "(?!(?:^|/)\\.\\.?(?:$|/))";
-var startNoDot = "(?!\\.)";
-var addPatternStart = /* @__PURE__ */ new Set(["[", "."]);
-var justDots = /* @__PURE__ */ new Set(["..", "."]);
-var reSpecials = new Set("().*{}+?[]^$\\!");
-var regExpEscape = (s2) => s2.replace(/[-[\]{}()*+?.,\\^$|#\s]/g, "\\$&");
-var qmark = "[^/]";
-var star = qmark + "*?";
-var starNoEmpty = qmark + "+?";
-var ID = 0;
-var _root, _hasMagic, _uflag, _parts, _parent, _parentIndex, _negs, _filledNegs, _options, _toString, _emptyExt, _AST_instances, fillNegs_fn, _AST_static, parseAST_fn, canAdoptWithSpace_fn, canAdopt_fn, canAdoptType_fn, adoptWithSpace_fn, adopt_fn, canUsurpType_fn, canUsurp_fn, usurp_fn, flatten_fn, partsToRegExp_fn, parseGlob_fn;
-var AST = class {
-  constructor(type, parent, options = {}) {
-    __privateAdd(this, _AST_instances);
-    __publicField(this, "type");
-    __privateAdd(this, _root);
-    __privateAdd(this, _hasMagic);
-    __privateAdd(this, _uflag, false);
-    __privateAdd(this, _parts, []);
-    __privateAdd(this, _parent);
-    __privateAdd(this, _parentIndex);
-    __privateAdd(this, _negs);
-    __privateAdd(this, _filledNegs, false);
-    __privateAdd(this, _options);
-    __privateAdd(this, _toString);
-    // set to true if it's an extglob with no children
-    // (which really means one child of '')
-    __privateAdd(this, _emptyExt, false);
-    __publicField(this, "id", ++ID);
-    this.type = type;
-    if (type)
-      __privateSet(this, _hasMagic, true);
-    __privateSet(this, _parent, parent);
-    __privateSet(this, _root, __privateGet(this, _parent) ? __privateGet(__privateGet(this, _parent), _root) : this);
-    __privateSet(this, _options, __privateGet(this, _root) === this ? options : __privateGet(__privateGet(this, _root), _options));
-    __privateSet(this, _negs, __privateGet(this, _root) === this ? [] : __privateGet(__privateGet(this, _root), _negs));
-    if (type === "!" && !__privateGet(__privateGet(this, _root), _filledNegs))
-      __privateGet(this, _negs).push(this);
-    __privateSet(this, _parentIndex, __privateGet(this, _parent) ? __privateGet(__privateGet(this, _parent), _parts).length : 0);
-  }
-  get depth() {
-    var _a2, _b;
-    return ((_b = (_a2 = __privateGet(this, _parent)) == null ? void 0 : _a2.depth) != null ? _b : -1) + 1;
-  }
-  [/* @__PURE__ */ Symbol.for("nodejs.util.inspect.custom")]() {
-    var _a2;
-    return {
-      "@@type": "AST",
-      id: this.id,
-      type: this.type,
-      root: __privateGet(this, _root).id,
-      parent: (_a2 = __privateGet(this, _parent)) == null ? void 0 : _a2.id,
-      depth: this.depth,
-      partsLength: __privateGet(this, _parts).length,
-      parts: __privateGet(this, _parts)
-    };
-  }
-  get hasMagic() {
-    if (__privateGet(this, _hasMagic) !== void 0)
-      return __privateGet(this, _hasMagic);
-    for (const p2 of __privateGet(this, _parts)) {
-      if (typeof p2 === "string")
-        continue;
-      if (p2.type || p2.hasMagic)
-        return __privateSet(this, _hasMagic, true);
-    }
-    return __privateGet(this, _hasMagic);
-  }
-  // reconstructs the pattern
-  toString() {
-    return __privateGet(this, _toString) !== void 0 ? __privateGet(this, _toString) : !this.type ? __privateSet(this, _toString, __privateGet(this, _parts).map((p2) => String(p2)).join("")) : __privateSet(this, _toString, this.type + "(" + __privateGet(this, _parts).map((p2) => String(p2)).join("|") + ")");
-  }
-  push(...parts) {
-    for (const p2 of parts) {
-      if (p2 === "")
-        continue;
-      if (typeof p2 !== "string" && !(p2 instanceof _a && __privateGet(p2, _parent) === this)) {
-        throw new Error("invalid part: " + p2);
-      }
-      __privateGet(this, _parts).push(p2);
-    }
-  }
-  toJSON() {
-    var _a2;
-    const ret = this.type === null ? __privateGet(this, _parts).slice().map((p2) => typeof p2 === "string" ? p2 : p2.toJSON()) : [this.type, ...__privateGet(this, _parts).map((p2) => p2.toJSON())];
-    if (this.isStart() && !this.type)
-      ret.unshift([]);
-    if (this.isEnd() && (this === __privateGet(this, _root) || __privateGet(__privateGet(this, _root), _filledNegs) && ((_a2 = __privateGet(this, _parent)) == null ? void 0 : _a2.type) === "!")) {
-      ret.push({});
-    }
-    return ret;
-  }
-  isStart() {
-    var _a2;
-    if (__privateGet(this, _root) === this)
-      return true;
-    if (!((_a2 = __privateGet(this, _parent)) == null ? void 0 : _a2.isStart()))
-      return false;
-    if (__privateGet(this, _parentIndex) === 0)
-      return true;
-    const p2 = __privateGet(this, _parent);
-    for (let i2 = 0; i2 < __privateGet(this, _parentIndex); i2++) {
-      const pp = __privateGet(p2, _parts)[i2];
-      if (!(pp instanceof _a && pp.type === "!")) {
-        return false;
-      }
-    }
-    return true;
-  }
-  isEnd() {
-    var _a2, _b, _c;
-    if (__privateGet(this, _root) === this)
-      return true;
-    if (((_a2 = __privateGet(this, _parent)) == null ? void 0 : _a2.type) === "!")
-      return true;
-    if (!((_b = __privateGet(this, _parent)) == null ? void 0 : _b.isEnd()))
-      return false;
-    if (!this.type)
-      return (_c = __privateGet(this, _parent)) == null ? void 0 : _c.isEnd();
-    const pl2 = __privateGet(this, _parent) ? __privateGet(__privateGet(this, _parent), _parts).length : 0;
-    return __privateGet(this, _parentIndex) === pl2 - 1;
-  }
-  copyIn(part) {
-    if (typeof part === "string")
-      this.push(part);
-    else
-      this.push(part.clone(this));
-  }
-  clone(parent) {
-    const c2 = new _a(this.type, parent);
-    for (const p2 of __privateGet(this, _parts)) {
-      c2.copyIn(p2);
-    }
-    return c2;
-  }
-  static fromGlob(pattern, options = {}) {
-    var _a2;
-    const ast = new _a(null, void 0, options);
-    __privateMethod(_a2 = _a, _AST_static, parseAST_fn).call(_a2, pattern, ast, 0, options, 0);
-    return ast;
-  }
-  // returns the regular expression if there's magic, or the unescaped
-  // string if not.
-  toMMPattern() {
-    if (this !== __privateGet(this, _root))
-      return __privateGet(this, _root).toMMPattern();
-    const glob = this.toString();
-    const [re, body, hasMagic, uflag] = this.toRegExpSource();
-    const anyMagic = hasMagic || __privateGet(this, _hasMagic) || __privateGet(this, _options).nocase && !__privateGet(this, _options).nocaseMagicOnly && glob.toUpperCase() !== glob.toLowerCase();
-    if (!anyMagic) {
-      return body;
-    }
-    const flags = (__privateGet(this, _options).nocase ? "i" : "") + (uflag ? "u" : "");
-    return Object.assign(new RegExp(`^${re}$`, flags), {
-      _src: re,
-      _glob: glob
-    });
-  }
-  get options() {
-    return __privateGet(this, _options);
-  }
-  // returns the string match, the regexp source, whether there's magic
-  // in the regexp (so a regular expression is required) and whether or
-  // not the uflag is needed for the regular expression (for posix classes)
-  // TODO: instead of injecting the start/end at this point, just return
-  // the BODY of the regexp, along with the start/end portions suitable
-  // for binding the start/end in either a joined full-path makeRe context
-  // (where we bind to (^|/), or a standalone matchPart context (where
-  // we bind to ^, and not /).  Otherwise slashes get duped!
-  //
-  // In part-matching mode, the start is:
-  // - if not isStart: nothing
-  // - if traversal possible, but not allowed: ^(?!\.\.?$)
-  // - if dots allowed or not possible: ^
-  // - if dots possible and not allowed: ^(?!\.)
-  // end is:
-  // - if not isEnd(): nothing
-  // - else: $
-  //
-  // In full-path matching mode, we put the slash at the START of the
-  // pattern, so start is:
-  // - if first pattern: same as part-matching mode
-  // - if not isStart(): nothing
-  // - if traversal possible, but not allowed: /(?!\.\.?(?:$|/))
-  // - if dots allowed or not possible: /
-  // - if dots possible and not allowed: /(?!\.)
-  // end is:
-  // - if last pattern, same as part-matching mode
-  // - else nothing
-  //
-  // Always put the (?:$|/) on negated tails, though, because that has to be
-  // there to bind the end of the negated pattern portion, and it's easier to
-  // just stick it in now rather than try to inject it later in the middle of
-  // the pattern.
-  //
-  // We can just always return the same end, and leave it up to the caller
-  // to know whether it's going to be used joined or in parts.
-  // And, if the start is adjusted slightly, can do the same there:
-  // - if not isStart: nothing
-  // - if traversal possible, but not allowed: (?:/|^)(?!\.\.?$)
-  // - if dots allowed or not possible: (?:/|^)
-  // - if dots possible and not allowed: (?:/|^)(?!\.)
-  //
-  // But it's better to have a simpler binding without a conditional, for
-  // performance, so probably better to return both start options.
-  //
-  // Then the caller just ignores the end if it's not the first pattern,
-  // and the start always gets applied.
-  //
-  // But that's always going to be $ if it's the ending pattern, or nothing,
-  // so the caller can just attach $ at the end of the pattern when building.
-  //
-  // So the todo is:
-  // - better detect what kind of start is needed
-  // - return both flavors of starting pattern
-  // - attach $ at the end of the pattern when creating the actual RegExp
-  //
-  // Ah, but wait, no, that all only applies to the root when the first pattern
-  // is not an extglob. If the first pattern IS an extglob, then we need all
-  // that dot prevention biz to live in the extglob portions, because eg
-  // +(*|.x*) can match .xy but not .yx.
-  //
-  // So, return the two flavors if it's #root and the first child is not an
-  // AST, otherwise leave it to the child AST to handle it, and there,
-  // use the (?:^|/) style of start binding.
-  //
-  // Even simplified further:
-  // - Since the start for a join is eg /(?!\.) and the start for a part
-  // is ^(?!\.), we can just prepend (?!\.) to the pattern (either root
-  // or start or whatever) and prepend ^ or / at the Regexp construction.
-  toRegExpSource(allowDot) {
-    var _a2;
-    const dot = allowDot != null ? allowDot : !!__privateGet(this, _options).dot;
-    if (__privateGet(this, _root) === this) {
-      __privateMethod(this, _AST_instances, flatten_fn).call(this);
-      __privateMethod(this, _AST_instances, fillNegs_fn).call(this);
-    }
-    if (!isExtglobAST(this)) {
-      const noEmpty = this.isStart() && this.isEnd() && !__privateGet(this, _parts).some((s2) => typeof s2 !== "string");
-      const src = __privateGet(this, _parts).map((p2) => {
-        var _a3;
-        const [re, _2, hasMagic, uflag] = typeof p2 === "string" ? __privateMethod(_a3 = _a, _AST_static, parseGlob_fn).call(_a3, p2, __privateGet(this, _hasMagic), noEmpty) : p2.toRegExpSource(allowDot);
-        __privateSet(this, _hasMagic, __privateGet(this, _hasMagic) || hasMagic);
-        __privateSet(this, _uflag, __privateGet(this, _uflag) || uflag);
-        return re;
-      }).join("");
-      let start2 = "";
-      if (this.isStart()) {
-        if (typeof __privateGet(this, _parts)[0] === "string") {
-          const dotTravAllowed = __privateGet(this, _parts).length === 1 && justDots.has(__privateGet(this, _parts)[0]);
-          if (!dotTravAllowed) {
-            const aps = addPatternStart;
-            const needNoTrav = (
-              // dots are allowed, and the pattern starts with [ or .
-              dot && aps.has(src.charAt(0)) || // the pattern starts with \., and then [ or .
-              src.startsWith("\\.") && aps.has(src.charAt(2)) || // the pattern starts with \.\., and then [ or .
-              src.startsWith("\\.\\.") && aps.has(src.charAt(4))
-            );
-            const needNoDot = !dot && !allowDot && aps.has(src.charAt(0));
-            start2 = needNoTrav ? startNoTraversal : needNoDot ? startNoDot : "";
-          }
-        }
-      }
-      let end = "";
-      if (this.isEnd() && __privateGet(__privateGet(this, _root), _filledNegs) && ((_a2 = __privateGet(this, _parent)) == null ? void 0 : _a2.type) === "!") {
-        end = "(?:$|\\/)";
-      }
-      const final2 = start2 + src + end;
-      return [
-        final2,
-        unescape(src),
-        __privateSet(this, _hasMagic, !!__privateGet(this, _hasMagic)),
-        __privateGet(this, _uflag)
-      ];
-    }
-    const repeated = this.type === "*" || this.type === "+";
-    const start = this.type === "!" ? "(?:(?!(?:" : "(?:";
-    let body = __privateMethod(this, _AST_instances, partsToRegExp_fn).call(this, dot);
-    if (this.isStart() && this.isEnd() && !body && this.type !== "!") {
-      const s2 = this.toString();
-      const me = this;
-      __privateSet(me, _parts, [s2]);
-      me.type = null;
-      __privateSet(me, _hasMagic, void 0);
-      return [s2, unescape(this.toString()), false, false];
-    }
-    let bodyDotAllowed = !repeated || allowDot || dot || !startNoDot ? "" : __privateMethod(this, _AST_instances, partsToRegExp_fn).call(this, true);
-    if (bodyDotAllowed === body) {
-      bodyDotAllowed = "";
-    }
-    if (bodyDotAllowed) {
-      body = `(?:${body})(?:${bodyDotAllowed})*?`;
-    }
-    let final = "";
-    if (this.type === "!" && __privateGet(this, _emptyExt)) {
-      final = (this.isStart() && !dot ? startNoDot : "") + starNoEmpty;
-    } else {
-      const close = this.type === "!" ? (
-        // !() must match something,but !(x) can match ''
-        "))" + (this.isStart() && !dot && !allowDot ? startNoDot : "") + star + ")"
-      ) : this.type === "@" ? ")" : this.type === "?" ? ")?" : this.type === "+" && bodyDotAllowed ? ")" : this.type === "*" && bodyDotAllowed ? `)?` : `)${this.type}`;
-      final = start + body + close;
-    }
-    return [
-      final,
-      unescape(body),
-      __privateSet(this, _hasMagic, !!__privateGet(this, _hasMagic)),
-      __privateGet(this, _uflag)
-    ];
-  }
-};
-_root = new WeakMap();
-_hasMagic = new WeakMap();
-_uflag = new WeakMap();
-_parts = new WeakMap();
-_parent = new WeakMap();
-_parentIndex = new WeakMap();
-_negs = new WeakMap();
-_filledNegs = new WeakMap();
-_options = new WeakMap();
-_toString = new WeakMap();
-_emptyExt = new WeakMap();
-_AST_instances = new WeakSet();
-fillNegs_fn = function() {
-  if (this !== __privateGet(this, _root))
-    throw new Error("should only call on root");
-  if (__privateGet(this, _filledNegs))
-    return this;
-  this.toString();
-  __privateSet(this, _filledNegs, true);
-  let n2;
-  while (n2 = __privateGet(this, _negs).pop()) {
-    if (n2.type !== "!")
-      continue;
-    let p2 = n2;
-    let pp = __privateGet(p2, _parent);
-    while (pp) {
-      for (let i2 = __privateGet(p2, _parentIndex) + 1; !pp.type && i2 < __privateGet(pp, _parts).length; i2++) {
-        for (const part of __privateGet(n2, _parts)) {
-          if (typeof part === "string") {
-            throw new Error("string part in extglob AST??");
-          }
-          part.copyIn(__privateGet(pp, _parts)[i2]);
-        }
-      }
-      p2 = pp;
-      pp = __privateGet(p2, _parent);
-    }
-  }
-  return this;
-};
-_AST_static = new WeakSet();
-parseAST_fn = function(str, ast, pos, opt, extDepth) {
-  var _a2, _b, _c, _d, _e;
-  const maxDepth = (_a2 = opt.maxExtglobRecursion) != null ? _a2 : 2;
-  let escaping = false;
-  let inBrace = false;
-  let braceStart = -1;
-  let braceNeg = false;
-  if (ast.type === null) {
-    let i3 = pos;
-    let acc2 = "";
-    while (i3 < str.length) {
-      const c2 = str.charAt(i3++);
-      if (escaping || c2 === "\\") {
-        escaping = !escaping;
-        acc2 += c2;
-        continue;
-      }
-      if (inBrace) {
-        if (i3 === braceStart + 1) {
-          if (c2 === "^" || c2 === "!") {
-            braceNeg = true;
-          }
-        } else if (c2 === "]" && !(i3 === braceStart + 2 && braceNeg)) {
-          inBrace = false;
-        }
-        acc2 += c2;
-        continue;
-      } else if (c2 === "[") {
-        inBrace = true;
-        braceStart = i3;
-        braceNeg = false;
-        acc2 += c2;
-        continue;
-      }
-      const doRecurse = !opt.noext && isExtglobType(c2) && str.charAt(i3) === "(" && extDepth <= maxDepth;
-      if (doRecurse) {
-        ast.push(acc2);
-        acc2 = "";
-        const ext2 = new _a(c2, ast);
-        i3 = __privateMethod(_b = _a, _AST_static, parseAST_fn).call(_b, str, ext2, i3, opt, extDepth + 1);
-        ast.push(ext2);
-        continue;
-      }
-      acc2 += c2;
-    }
-    ast.push(acc2);
-    return i3;
-  }
-  let i2 = pos + 1;
-  let part = new _a(null, ast);
-  const parts = [];
-  let acc = "";
-  while (i2 < str.length) {
-    const c2 = str.charAt(i2++);
-    if (escaping || c2 === "\\") {
-      escaping = !escaping;
-      acc += c2;
-      continue;
-    }
-    if (inBrace) {
-      if (i2 === braceStart + 1) {
-        if (c2 === "^" || c2 === "!") {
-          braceNeg = true;
-        }
-      } else if (c2 === "]" && !(i2 === braceStart + 2 && braceNeg)) {
-        inBrace = false;
-      }
-      acc += c2;
-      continue;
-    } else if (c2 === "[") {
-      inBrace = true;
-      braceStart = i2;
-      braceNeg = false;
-      acc += c2;
-      continue;
-    }
-    const doRecurse = !opt.noext && isExtglobType(c2) && str.charAt(i2) === "(" && /* c8 ignore start - the maxDepth is sufficient here */
-    (extDepth <= maxDepth || ast && __privateMethod(_c = ast, _AST_instances, canAdoptType_fn).call(_c, c2));
-    if (doRecurse) {
-      const depthAdd = ast && __privateMethod(_d = ast, _AST_instances, canAdoptType_fn).call(_d, c2) ? 0 : 1;
-      part.push(acc);
-      acc = "";
-      const ext2 = new _a(c2, part);
-      part.push(ext2);
-      i2 = __privateMethod(_e = _a, _AST_static, parseAST_fn).call(_e, str, ext2, i2, opt, extDepth + depthAdd);
-      continue;
-    }
-    if (c2 === "|") {
-      part.push(acc);
-      acc = "";
-      parts.push(part);
-      part = new _a(null, ast);
-      continue;
-    }
-    if (c2 === ")") {
-      if (acc === "" && __privateGet(ast, _parts).length === 0) {
-        __privateSet(ast, _emptyExt, true);
-      }
-      part.push(acc);
-      acc = "";
-      ast.push(...parts, part);
-      return i2;
-    }
-    acc += c2;
-  }
-  ast.type = null;
-  __privateSet(ast, _hasMagic, void 0);
-  __privateSet(ast, _parts, [str.substring(pos - 1)]);
-  return i2;
-};
-canAdoptWithSpace_fn = function(child) {
-  return __privateMethod(this, _AST_instances, canAdopt_fn).call(this, child, adoptionWithSpaceMap);
-};
-canAdopt_fn = function(child, map3 = adoptionMap) {
-  if (!child || typeof child !== "object" || child.type !== null || __privateGet(child, _parts).length !== 1 || this.type === null) {
-    return false;
-  }
-  const gc = __privateGet(child, _parts)[0];
-  if (!gc || typeof gc !== "object" || gc.type === null) {
-    return false;
-  }
-  return __privateMethod(this, _AST_instances, canAdoptType_fn).call(this, gc.type, map3);
-};
-canAdoptType_fn = function(c2, map3 = adoptionAnyMap) {
-  var _a2;
-  return !!((_a2 = map3.get(this.type)) == null ? void 0 : _a2.includes(c2));
-};
-adoptWithSpace_fn = function(child, index) {
-  const gc = __privateGet(child, _parts)[0];
-  const blank = new _a(null, gc, this.options);
-  __privateGet(blank, _parts).push("");
-  gc.push(blank);
-  __privateMethod(this, _AST_instances, adopt_fn).call(this, child, index);
-};
-adopt_fn = function(child, index) {
-  const gc = __privateGet(child, _parts)[0];
-  __privateGet(this, _parts).splice(index, 1, ...__privateGet(gc, _parts));
-  for (const p2 of __privateGet(gc, _parts)) {
-    if (typeof p2 === "object")
-      __privateSet(p2, _parent, this);
-  }
-  __privateSet(this, _toString, void 0);
-};
-canUsurpType_fn = function(c2) {
-  const m2 = usurpMap.get(this.type);
-  return !!(m2 == null ? void 0 : m2.has(c2));
-};
-canUsurp_fn = function(child) {
-  if (!child || typeof child !== "object" || child.type !== null || __privateGet(child, _parts).length !== 1 || this.type === null || __privateGet(this, _parts).length !== 1) {
-    return false;
-  }
-  const gc = __privateGet(child, _parts)[0];
-  if (!gc || typeof gc !== "object" || gc.type === null) {
-    return false;
-  }
-  return __privateMethod(this, _AST_instances, canUsurpType_fn).call(this, gc.type);
-};
-usurp_fn = function(child) {
-  const m2 = usurpMap.get(this.type);
-  const gc = __privateGet(child, _parts)[0];
-  const nt2 = m2 == null ? void 0 : m2.get(gc.type);
-  if (!nt2)
-    return false;
-  __privateSet(this, _parts, __privateGet(gc, _parts));
-  for (const p2 of __privateGet(this, _parts)) {
-    if (typeof p2 === "object") {
-      __privateSet(p2, _parent, this);
-    }
-  }
-  this.type = nt2;
-  __privateSet(this, _toString, void 0);
-  __privateSet(this, _emptyExt, false);
-};
-flatten_fn = function() {
-  var _a2, _b;
-  if (!isExtglobAST(this)) {
-    for (const p2 of __privateGet(this, _parts)) {
-      if (typeof p2 === "object") {
-        __privateMethod(_a2 = p2, _AST_instances, flatten_fn).call(_a2);
-      }
-    }
-  } else {
-    let iterations = 0;
-    let done = false;
-    do {
-      done = true;
-      for (let i2 = 0; i2 < __privateGet(this, _parts).length; i2++) {
-        const c2 = __privateGet(this, _parts)[i2];
-        if (typeof c2 === "object") {
-          __privateMethod(_b = c2, _AST_instances, flatten_fn).call(_b);
-          if (__privateMethod(this, _AST_instances, canAdopt_fn).call(this, c2)) {
-            done = false;
-            __privateMethod(this, _AST_instances, adopt_fn).call(this, c2, i2);
-          } else if (__privateMethod(this, _AST_instances, canAdoptWithSpace_fn).call(this, c2)) {
-            done = false;
-            __privateMethod(this, _AST_instances, adoptWithSpace_fn).call(this, c2, i2);
-          } else if (__privateMethod(this, _AST_instances, canUsurp_fn).call(this, c2)) {
-            done = false;
-            __privateMethod(this, _AST_instances, usurp_fn).call(this, c2);
-          }
-        }
-      }
-    } while (!done && ++iterations < 10);
-  }
-  __privateSet(this, _toString, void 0);
-};
-partsToRegExp_fn = function(dot) {
-  return __privateGet(this, _parts).map((p2) => {
-    if (typeof p2 === "string") {
-      throw new Error("string type in extglob ast??");
-    }
-    const [re, _2, _hasMagic2, uflag] = p2.toRegExpSource(dot);
-    __privateSet(this, _uflag, __privateGet(this, _uflag) || uflag);
-    return re;
-  }).filter((p2) => !(this.isStart() && this.isEnd()) || !!p2).join("|");
-};
-parseGlob_fn = function(glob, hasMagic, noEmpty = false) {
-  let escaping = false;
-  let re = "";
-  let uflag = false;
-  let inStar = false;
-  for (let i2 = 0; i2 < glob.length; i2++) {
-    const c2 = glob.charAt(i2);
-    if (escaping) {
-      escaping = false;
-      re += (reSpecials.has(c2) ? "\\" : "") + c2;
-      continue;
-    }
-    if (c2 === "*") {
-      if (inStar)
-        continue;
-      inStar = true;
-      re += noEmpty && /^[*]+$/.test(glob) ? starNoEmpty : star;
-      hasMagic = true;
-      continue;
-    } else {
-      inStar = false;
-    }
-    if (c2 === "\\") {
-      if (i2 === glob.length - 1) {
-        re += "\\\\";
-      } else {
-        escaping = true;
-      }
-      continue;
-    }
-    if (c2 === "[") {
-      const [src, needUflag, consumed, magic] = parseClass(glob, i2);
-      if (consumed) {
-        re += src;
-        uflag = uflag || needUflag;
-        i2 += consumed - 1;
-        hasMagic = hasMagic || magic;
-        continue;
-      }
-    }
-    if (c2 === "?") {
-      re += qmark;
-      hasMagic = true;
-      continue;
-    }
-    re += regExpEscape(c2);
-  }
-  return [re, unescape(glob), !!hasMagic, uflag];
-};
-__privateAdd(AST, _AST_static);
-_a = AST;
-
-// node_modules/.pnpm/minimatch@10.2.5/node_modules/minimatch/dist/esm/escape.js
-var escape = (s2, { windowsPathsNoEscape = false, magicalBraces = false } = {}) => {
-  if (magicalBraces) {
-    return windowsPathsNoEscape ? s2.replace(/[?*()[\]{}]/g, "[$&]") : s2.replace(/[?*()[\]\\{}]/g, "\\$&");
-  }
-  return windowsPathsNoEscape ? s2.replace(/[?*()[\]]/g, "[$&]") : s2.replace(/[?*()[\]\\]/g, "\\$&");
-};
-
-// node_modules/.pnpm/minimatch@10.2.5/node_modules/minimatch/dist/esm/index.js
-var minimatch = (p2, pattern, options = {}) => {
+// node_modules/.pnpm/minimatch@11.0.9/node_modules/minimatch/dist/esm/index.js
+var DEFAULT_BRACE_EXPAND_MAX = 1e5;
+var DEFAULT_GLOB_STAR_RECURSION_MAX = 200;
+var AWE_KEY = "allowWindowsEscape";
+var minimatch = (p2, pattern, options) => {
   assertValidPattern(pattern);
-  if (!options.nocomment && pattern.charAt(0) === "#") {
+  if (!(options == null ? void 0 : options.nocomment) && pattern.charAt(0) === "#") {
     return false;
   }
-  return new Minimatch(pattern, options).match(p2);
+  return cachedMinimatch(pattern, options).match(p2);
 };
-var starDotExtRE = /^\*+([^+@!?*[(]*)$/;
-var starDotExtTest = (ext2) => (f2) => !f2.startsWith(".") && f2.endsWith(ext2);
-var starDotExtTestDot = (ext2) => (f2) => f2.endsWith(ext2);
-var starDotExtTestNocase = (ext2) => {
-  ext2 = ext2.toLowerCase();
-  return (f2) => !f2.startsWith(".") && f2.toLowerCase().endsWith(ext2);
+var cache = /* @__PURE__ */ new Map();
+var oldCache = /* @__PURE__ */ new Map();
+var cacheSize = 0;
+var cacheTotalWeight = 0;
+var cacheMax = 256;
+var cacheMaxWeight = 1 << 15;
+var cacheMaxEntryWeight = 1 << 12;
+var cacheWeight = (mm) => {
+  let w2 = mm.pattern.length;
+  for (const s2 of mm.globSet) {
+    w2 += s2.length + 1;
+    if (w2 > cacheMaxEntryWeight)
+      break;
+  }
+  return w2;
 };
-var starDotExtTestNocaseDot = (ext2) => {
-  ext2 = ext2.toLowerCase();
-  return (f2) => f2.toLowerCase().endsWith(ext2);
+var tri = (v2) => v2 === void 0 ? 0 : v2 ? 2 : 1;
+var booleanWeights = new Map(Object.keys({
+  nobrace: 0,
+  nocomment: 0,
+  nonegate: 0,
+  noglobstar: 0,
+  noext: 0,
+  nonull: 0,
+  partial: 0,
+  dot: 0,
+  nocase: 0,
+  nocaseMagicOnly: 0,
+  magicalBraces: 0,
+  matchBase: 0,
+  flipNegate: 0,
+  preserveMultipleSlashes: 0,
+  windowsNoMagicRoot: 0
+}).map((k, i2) => [k, 24 * 3 ** i2]));
+var optionsKey = (o2) => {
+  var _a2;
+  let n2 = 0;
+  let wpe = false;
+  for (const k in o2) {
+    const v2 = o2[k];
+    switch (k) {
+      // the same test as the Minimatch constructor
+      case "windowsPathsNoEscape":
+        if (v2)
+          wpe = true;
+        break;
+      case AWE_KEY:
+        if (v2 === false)
+          wpe = true;
+        break;
+      case "platform": {
+        const p2 = v2 || defaultPlatform;
+        if (p2 === defaultPlatform)
+          break;
+        if (p2 === "darwin")
+          n2 += 3;
+        else if (p2 === "win32")
+          n2 += 6;
+        else if (p2 === "linux")
+          n2 += 9;
+        else
+          return JSON.stringify(o2);
+        break;
+      }
+      case "optimizationLevel":
+        if (v2 === void 0)
+          break;
+        n2 += v2 >= 2 ? 1 : v2 >= 1 ? 0 : 2;
+        break;
+      case "braceExpandMax":
+        if (v2 !== void 0 && v2 !== DEFAULT_BRACE_EXPAND_MAX) {
+          return JSON.stringify(o2);
+        }
+        break;
+      case "maxGlobstarRecursion":
+        if (v2 !== void 0 && v2 !== DEFAULT_GLOB_STAR_RECURSION_MAX) {
+          return JSON.stringify(o2);
+        }
+        break;
+      case "normalize":
+        if (v2 !== void 0)
+          return JSON.stringify(o2);
+        break;
+      default:
+        n2 += ((_a2 = booleanWeights.get(k)) != null ? _a2 : 0) * tri(v2);
+    }
+  }
+  return wpe ? n2 + 12 : n2;
 };
-var starDotStarRE = /^\*+\.\*+$/;
-var starDotStarTest = (f2) => !f2.startsWith(".") && f2.includes(".");
-var starDotStarTestDot = (f2) => f2 !== "." && f2 !== ".." && f2.includes(".");
-var dotStarRE = /^\.\*+$/;
-var dotStarTest = (f2) => f2 !== "." && f2 !== ".." && f2.startsWith(".");
-var starRE = /^\*+$/;
-var starTest = (f2) => f2.length !== 0 && !f2.startsWith(".");
-var starTestDot = (f2) => f2.length !== 0 && f2 !== "." && f2 !== "..";
-var qmarksRE = /^\?+([^+@!?*[(]*)?$/;
-var qmarksTestNocase = ([$0, ext2 = ""]) => {
-  const noext = qmarksTestNoExt([$0]);
-  if (!ext2)
-    return noext;
-  ext2 = ext2.toLowerCase();
-  return (f2) => noext(f2) && f2.toLowerCase().endsWith(ext2);
+var copyOptions = (o2) => {
+  const copy = {};
+  for (const k in o2)
+    copy[k] = o2[k];
+  return copy;
 };
-var qmarksTestNocaseDot = ([$0, ext2 = ""]) => {
-  const noext = qmarksTestNoExtDot([$0]);
-  if (!ext2)
-    return noext;
-  ext2 = ext2.toLowerCase();
-  return (f2) => noext(f2) && f2.toLowerCase().endsWith(ext2);
+var cachedMinimatch = (pattern, options) => {
+  var _a2, _b, _c;
+  const key = options ? optionsKey(options) : 0;
+  let mm = (_a2 = cache.get(key)) == null ? void 0 : _a2.get(pattern);
+  if (mm)
+    return mm;
+  mm = (_c = (_b = oldCache.get(key)) == null ? void 0 : _b.get(pattern)) != null ? _c : new Minimatch(pattern, copyOptions(options));
+  const weight = cacheWeight(mm);
+  if (weight > cacheMaxEntryWeight)
+    return mm;
+  if (cacheSize >= cacheMax || cacheTotalWeight + weight > cacheMaxWeight) {
+    oldCache = cache;
+    cache = /* @__PURE__ */ new Map();
+    cacheSize = 0;
+    cacheTotalWeight = 0;
+  }
+  let byPattern = cache.get(key);
+  if (!byPattern)
+    cache.set(key, byPattern = /* @__PURE__ */ new Map());
+  byPattern.set(pattern, mm);
+  cacheSize++;
+  cacheTotalWeight += weight;
+  return mm;
 };
-var qmarksTestDot = ([$0, ext2 = ""]) => {
-  const noext = qmarksTestNoExtDot([$0]);
-  return !ext2 ? noext : (f2) => noext(f2) && f2.endsWith(ext2);
-};
-var qmarksTest = ([$0, ext2 = ""]) => {
-  const noext = qmarksTestNoExt([$0]);
-  return !ext2 ? noext : (f2) => noext(f2) && f2.endsWith(ext2);
-};
-var qmarksTestNoExt = ([$0]) => {
-  const len = $0.length;
-  return (f2) => f2.length === len && !f2.startsWith(".");
-};
-var qmarksTestNoExtDot = ([$0]) => {
-  const len = $0.length;
-  return (f2) => f2.length === len && f2 !== "." && f2 !== "..";
-};
-var defaultPlatform = typeof process === "object" && process ? typeof process.env === "object" && process.env && process.env.__MINIMATCH_TESTING_PLATFORM__ || process.platform : "posix";
+var _a;
+var defaultPlatform = typeof process === "object" && process ? ((_a = process.env) == null ? void 0 : _a.__MINIMATCH_TESTING_PLATFORM__) || process.platform : "posix";
 var path = {
   win32: { sep: "\\" },
   posix: { sep: "/" }
@@ -13516,11 +15138,10 @@ var sep = defaultPlatform === "win32" ? path.win32.sep : path.posix.sep;
 minimatch.sep = sep;
 var GLOBSTAR = /* @__PURE__ */ Symbol("globstar **");
 minimatch.GLOBSTAR = GLOBSTAR;
-var qmark2 = "[^/]";
-var star2 = qmark2 + "*?";
-var twoStarDot = "(?:(?!(?:\\/|^)(?:\\.{1,2})($|\\/)).)*?";
-var twoStarNoDot = "(?:(?!(?:\\/|^)\\.).)*?";
-var filter = (pattern, options = {}) => (p2) => minimatch(p2, pattern, options);
+var filter = (pattern, options) => {
+  let mm;
+  return (p2) => (mm != null ? mm : mm = cachedMinimatch(pattern, options)).match(p2);
+};
 minimatch.filter = filter;
 var ext = (a2, b2 = {}) => Object.assign({}, a2, b2);
 var defaults = (def) => {
@@ -13538,21 +15159,10 @@ var defaults = (def) => {
         return orig.defaults(ext(def, options)).Minimatch;
       }
     },
-    AST: class AST extends orig.AST {
-      /* c8 ignore start */
-      constructor(type, parent, options = {}) {
-        super(type, parent, ext(def, options));
-      }
-      /* c8 ignore stop */
-      static fromGlob(pattern, options = {}) {
-        return orig.AST.fromGlob(pattern, ext(def, options));
-      }
-    },
     unescape: (s2, options = {}) => orig.unescape(s2, ext(def, options)),
     escape: (s2, options = {}) => orig.escape(s2, ext(def, options)),
     filter: (pattern, options = {}) => orig.filter(pattern, ext(def, options)),
     defaults: (options) => orig.defaults(ext(def, options)),
-    makeRe: (pattern, options = {}) => orig.makeRe(pattern, ext(def, options)),
     braceExpand: (pattern, options = {}) => orig.braceExpand(pattern, ext(def, options)),
     match: (list, pattern, options = {}) => orig.match(list, pattern, ext(def, options)),
     sep: orig.sep,
@@ -13565,11 +15175,33 @@ var braceExpand = (pattern, options = {}) => {
   if (options.nobrace || !/\{(?:(?!\{).)*\}/.test(pattern)) {
     return [pattern];
   }
-  return expand(pattern, { max: options.braceExpandMax });
+  let p2 = pattern.replace(/\\\\/g, "\\\\\\\\");
+  if (options.windowsPathsNoEscape || options[AWE_KEY] === false) {
+    p2 = p2.replace(/\[([{}])\]/g, "[\\$1]");
+  }
+  return expand(p2, { max: options.braceExpandMax });
 };
 minimatch.braceExpand = braceExpand;
-var makeRe = (pattern, options = {}) => new Minimatch(pattern, options).makeRe();
-minimatch.makeRe = makeRe;
+var RANGE_MIN = 100;
+var rangeRe = /(?<![\\$])\{(-?\d+)\.\.(-?\d+)\}/g;
+var inRepeatOrNegExt = (portion, mark) => {
+  const stack = [];
+  for (let i2 = 0; i2 < portion.length; i2++) {
+    const c2 = portion.charAt(i2);
+    if (c2 === "\\") {
+      i2++;
+    } else if (c2 === mark) {
+      if (stack.some((t3) => t3 !== "@" && t3 !== "?"))
+        return true;
+    } else if (portion.charAt(i2 + 1) === "(" && "!?+*@".includes(c2)) {
+      stack.push(c2);
+      i2++;
+    } else if (c2 === ")") {
+      stack.pop();
+    }
+  }
+  return false;
+};
 var match = (list, pattern, options = {}) => {
   const mm = new Minimatch(pattern, options);
   list = list.filter((f2) => mm.match(f2));
@@ -13580,8 +15212,142 @@ var match = (list, pattern, options = {}) => {
 };
 minimatch.match = match;
 var globMagic = /[?*]|[+@!]\(.*?\)|\[|\]/;
-var regExpEscape2 = (s2) => s2.replace(/[-[\]{}()*+?.,\\^$|#\s]/g, "\\$&");
-var _Minimatch_instances, matchGlobstar_fn, matchGlobStarBodySections_fn, matchOne_fn;
+var classEnd = (pattern, start) => {
+  let i2 = start + 1;
+  if (pattern.charAt(i2) === "!" || pattern.charAt(i2) === "^")
+    i2++;
+  let sawStart = false;
+  for (; i2 < pattern.length; i2++) {
+    const c2 = pattern.charAt(i2);
+    if (c2 === "]" && sawStart)
+      return i2;
+    sawStart = true;
+    if (c2 === "\\")
+      i2++;
+  }
+  return -1;
+};
+var literal = (pattern, noext) => {
+  if (!noext && (pattern === "+()" || pattern === "@()"))
+    return pattern;
+  let lit2 = "";
+  for (let i2 = 0; i2 < pattern.length; i2++) {
+    const c2 = pattern.charAt(i2);
+    if (c2 === "\\") {
+      lit2 += pattern.charAt(++i2) || c2;
+    } else if (c2 === "*" || c2 === "?") {
+      return void 0;
+    } else if (c2 === "[") {
+      const close = classEnd(pattern, i2);
+      if (close === -1) {
+        lit2 += c2;
+        continue;
+      }
+      let body = pattern.slice(i2 + 1, close);
+      if (body.startsWith("\\"))
+        body = body.slice(1);
+      if ([...body].length !== 1 || "!^".includes(pattern.charAt(i2 + 1))) {
+        return void 0;
+      }
+      lit2 += body;
+      i2 = close;
+    } else if (!noext && "+@!".includes(c2) && pattern.charAt(i2 + 1) === "(" && pattern.includes(")", i2 + 2)) {
+      return void 0;
+    } else {
+      lit2 += c2;
+    }
+  }
+  return lit2;
+};
+var MAX_EXTGLOBS = 256;
+var extglobCount = (pattern) => {
+  let n2 = 0;
+  for (let i2 = 0; i2 < pattern.length - 1; i2++) {
+    const c2 = pattern.charAt(i2);
+    if (c2 === "\\") {
+      i2++;
+    } else if ("+@!?*".includes(c2) && pattern.charAt(i2 + 1) === "(") {
+      n2++;
+      i2++;
+    }
+  }
+  return n2;
+};
+var assertValidExtglobs = (pattern) => {
+  if (extglobCount(pattern) > MAX_EXTGLOBS) {
+    throw new TypeError("pattern has too many extglobs");
+  }
+};
+var extSafe = (pattern) => {
+  if (/^[?*+@]\(\)$/.test(pattern) || pattern.includes("[:"))
+    return false;
+  let depth = 0;
+  for (let i2 = 0; i2 < pattern.length; i2++) {
+    const c2 = pattern.charAt(i2);
+    if (c2 === "\\") {
+      if (++i2 === pattern.length)
+        return false;
+    } else if (c2 === "[") {
+      const close = classEnd(pattern, i2);
+      if (close !== -1)
+        i2 = close;
+    } else if ("+@!?*".includes(c2) && pattern.charAt(i2 + 1) === "(") {
+      depth++;
+      i2++;
+    } else if (c2 === ")") {
+      if (!depth--)
+        return false;
+    } else if (c2 === "|" && !depth) {
+      return false;
+    }
+  }
+  return !depth;
+};
+var lastSplit;
+var lastChecked;
+var portionMatch = (p2, f2) => typeof p2 === "string" ? f2 === p2 : f2 !== "" && p2.testUnchecked(f2);
+var endIndex = (p2, last, lastStart, prev, prevStart) => portionMatch(p2, last) ? lastStart : prev !== void 0 && portionMatch(p2, prev) ? prevStart : -1;
+var isDots = (p2) => p2 === "." || p2 === "..";
+var isDrive = (p2) => typeof p2 === "string" && /^[a-z]:$/i.test(p2);
+var isLongUNC = (p2) => typeof p2 === "string" && /^unc$/i.test(p2);
+var uncHost = (p2) => {
+  if (p2[0] !== "" || p2[1] !== "")
+    return -1;
+  const h3 = p2[2] !== "?" ? 2 : isLongUNC(p2[3]) ? 4 : -1;
+  const host = p2[h3];
+  const share = p2[h3 + 1];
+  return h3 !== -1 && host !== void 0 && host !== "" && host !== GLOBSTAR && share !== void 0 && share !== "" && share !== GLOBSTAR ? h3 : -1;
+};
+var walkable = (p2, dot) => !isDots(p2) && (dot || !p2.startsWith("."));
+var dotPortion = (f2, start, end, dot, sep2) => {
+  for (let k = start; k < end; ) {
+    if (f2.charCodeAt(k) === 46) {
+      if (!dot)
+        return true;
+      const n2 = f2.charCodeAt(k + 1) === 46 ? k + 2 : k + 1;
+      if (n2 >= end || isSep(f2.charCodeAt(n2), sep2))
+        return true;
+    }
+    const s2 = nextSep(f2, k, sep2);
+    if (s2 === -1)
+      return false;
+    k = s2 + 1;
+    while (k < end && isSep(f2.charCodeAt(k), sep2))
+      k++;
+  }
+  return false;
+};
+var isSep = (c2, sep2) => sep2 === "/" ? c2 === 47 : sep2 === "\\" ? c2 === 92 : c2 === 47 || c2 === 92;
+var nextSep = (f2, from, sep2) => {
+  if (sep2 !== "both")
+    return f2.indexOf(sep2, from);
+  const s2 = f2.indexOf("/", from);
+  const b2 = f2.indexOf("\\", from);
+  return s2 === -1 ? b2 : b2 === -1 ? s2 : Math.min(s2, b2);
+};
+var lastSep = (f2, from, sep2) => sep2 !== "both" ? f2.lastIndexOf(sep2, from) : Math.max(f2.lastIndexOf("/", from), f2.lastIndexOf("\\", from));
+var PENDING = {};
+var _endCheck, _literalCheck, _level2, _form2, _literals, _shapes, _endRows, _matchers, _pending, _rangeMark, _globstarParts, _Minimatch_instances, norm_fn, rootIndex_fn, mergeKeys_fn, canMatch_fn, matchShape_fn, walk_fn, cachedSplit_fn, split_fn, levelTwoFileOptimize_fn, matchRow_fn, matchGlobstar_fn, getGlobstarParts_fn, matchGlobStarBodySections_fn, matchOne_fn, expandBraces_fn, slashSplit_fn;
 var Minimatch = class {
   constructor(pattern, options = {}) {
     __privateAdd(this, _Minimatch_instances);
@@ -13602,22 +15368,42 @@ var Minimatch = class {
     __publicField(this, "platform");
     __publicField(this, "windowsNoMagicRoot");
     __publicField(this, "maxGlobstarRecursion");
-    __publicField(this, "regexp");
-    var _a2;
+    // the path can be checked against the last portion, and the string
+    // portions, of each row before it is split. See #canMatch.
+    __privateAdd(this, _endCheck);
+    __privateAdd(this, _literalCheck);
+    // level 2 resolves `.` and `..` portions in the path
+    __privateAdd(this, _level2);
+    // the unicode normalization form, if any
+    __privateAdd(this, _form2);
+    // the string portions of each row in the set
+    __privateAdd(this, _literals, []);
+    // the rows that #canMatch can match without splitting the path
+    __privateAdd(this, _shapes, []);
+    // the rows whose last portion can be checked against the path's
+    __privateAdd(this, _endRows, []);
+    // brace expansion can make the same portion in many rows, so they
+    // share one Matcher, and the states that it caches
+    __privateAdd(this, _matchers, /* @__PURE__ */ new Map());
+    // parse() returns PENDING in place of a Matcher
+    __privateAdd(this, _pending, false);
+    // the char that marks numeric ranges in globSet, if any
+    __privateAdd(this, _rangeMark);
+    // the GlobstarParts of each pattern row, by start index and partial
+    __privateAdd(this, _globstarParts, /* @__PURE__ */ new WeakMap());
+    var _a2, _b;
     assertValidPattern(pattern);
     options = options || {};
     this.options = options;
-    this.maxGlobstarRecursion = (_a2 = options.maxGlobstarRecursion) != null ? _a2 : 200;
+    this.maxGlobstarRecursion = (_a2 = options.maxGlobstarRecursion) != null ? _a2 : DEFAULT_GLOB_STAR_RECURSION_MAX;
     this.pattern = pattern;
     this.platform = options.platform || defaultPlatform;
     this.isWindows = this.platform === "win32";
-    const awe = "allowWindowsEscape";
-    this.windowsPathsNoEscape = !!options.windowsPathsNoEscape || options[awe] === false;
+    this.windowsPathsNoEscape = !!options.windowsPathsNoEscape || options[AWE_KEY] === false;
     if (this.windowsPathsNoEscape) {
       this.pattern = this.pattern.replace(/\\/g, "/");
     }
     this.preserveMultipleSlashes = !!options.preserveMultipleSlashes;
-    this.regexp = null;
     this.negate = false;
     this.nonegate = !!options.nonegate;
     this.comment = false;
@@ -13628,7 +15414,39 @@ var Minimatch = class {
     this.globSet = [];
     this.globParts = [];
     this.set = [];
+    __privateSet(this, _endCheck, !this.preserveMultipleSlashes);
+    __privateSet(this, _level2, ((_b = options.optimizationLevel) != null ? _b : 1) >= 2);
+    const n2 = options.normalize;
+    __privateSet(this, _form2, n2 === true ? "NFC" : n2 || void 0);
     this.make();
+    const drives = this.set.map((row) => __privateMethod(this, _Minimatch_instances, rootIndex_fn).call(this, row));
+    __privateSet(this, _endRows, this.set.map((row, r2) => __privateGet(this, _endCheck) && row.length - 1 > drives[r2]));
+    __privateSet(this, _literals, this.set.map((row, r2) => {
+      const end = __privateGet(this, _endRows)[r2] ? row.length - 1 : row.length;
+      const lits = row.slice(drives[r2] + 1, end).filter((p2) => typeof p2 === "string" && !!p2);
+      return [...new Set(lits)];
+    }));
+    __privateSet(this, _literalCheck, __privateGet(this, _literals).some((l2) => l2.length));
+    __privateSet(this, _shapes, this.set.map((row, r2) => {
+      const [p0, p1, p2] = row;
+      if (__privateGet(this, _endRows)[r2] && row.length === 2) {
+        if (p0 === GLOBSTAR && p1 !== GLOBSTAR)
+          return "tail";
+      }
+      if (__privateGet(this, _endRows)[r2] && options.matchBase && row.length === 1 && p0 !== GLOBSTAR && p0 !== "") {
+        return "base";
+      }
+      if (!__privateGet(this, _endCheck) || drives[r2] !== -1)
+        return void 0;
+      if (row.length === 3 && p0 === GLOBSTAR && p2 === GLOBSTAR && p1 !== GLOBSTAR && p1 !== "" && // the portion between is only matched below this limit
+      this.maxGlobstarRecursion > 0) {
+        return "mid";
+      }
+      if (row.length === 2 && p1 === GLOBSTAR && p0 !== GLOBSTAR && p0 !== "") {
+        return "head";
+      }
+      return void 0;
+    }));
   }
   hasMagic() {
     if (this.options.magicalBraces && this.set.length > 1) {
@@ -13642,8 +15460,6 @@ var Minimatch = class {
     }
     return false;
   }
-  debug(..._2) {
-  }
   make() {
     const pattern = this.pattern;
     const options = this.options;
@@ -13656,40 +15472,102 @@ var Minimatch = class {
       return;
     }
     this.parseNegate();
-    this.globSet = [...new Set(this.braceExpand())];
-    if (options.debug) {
-      this.debug = (...args) => console.error(...args);
-    }
-    this.debug(this.pattern, this.globSet);
-    const rawGlobParts = this.globSet.map((s2) => this.slashSplit(s2));
+    this.globSet = [...new Set(__privateMethod(this, _Minimatch_instances, expandBraces_fn).call(this))];
+    const rawGlobParts = this.globSet.map((s2) => __privateMethod(this, _Minimatch_instances, slashSplit_fn).call(this, s2));
     this.globParts = this.preprocess(rawGlobParts);
-    this.debug(this.pattern, this.globParts);
+    __privateSet(this, _pending, true);
     let set2 = this.globParts.map((s2, _2, __) => {
       if (this.isWindows && this.windowsNoMagicRoot) {
-        const isUNC = s2[0] === "" && s2[1] === "" && (s2[2] === "?" || !globMagic.test(s2[2])) && !globMagic.test(s2[3]);
-        const isDrive = /^[a-z]:/i.test(s2[0]);
+        const n2 = s2[2] === "?" && isLongUNC(s2[3]) ? 6 : 4;
+        const isUNC = s2[0] === "" && s2[1] === "" && (s2[2] === "?" || !globMagic.test(s2[2])) && s2.slice(3, n2).every((p2) => !globMagic.test(p2));
+        const isDrive2 = /^[a-z]:/i.test(s2[0]);
         if (isUNC) {
           return [
-            ...s2.slice(0, 4),
-            ...s2.slice(4).map((ss) => this.parse(ss))
+            ...s2.slice(0, n2).map((p2) => __privateMethod(this, _Minimatch_instances, norm_fn).call(this, p2)),
+            ...s2.slice(n2).map((ss) => this.parse(ss))
           ];
-        } else if (isDrive) {
-          return [s2[0], ...s2.slice(1).map((ss) => this.parse(ss))];
+        } else if (isDrive2) {
+          return [
+            __privateMethod(this, _Minimatch_instances, norm_fn).call(this, s2[0]),
+            ...s2.slice(1).map((ss) => this.parse(ss))
+          ];
         }
       }
       return s2.map((ss) => this.parse(ss));
     });
-    this.debug(this.pattern, set2);
     this.set = set2.filter((s2) => s2.indexOf(false) === -1);
     if (this.isWindows) {
       for (let i2 = 0; i2 < this.set.length; i2++) {
         const p2 = this.set[i2];
-        if (p2[0] === "" && p2[1] === "" && this.globParts[i2][2] === "?" && typeof p2[3] === "string" && /^[a-z]:$/i.test(p2[3])) {
+        if (p2[0] === "" && p2[1] === "" && this.globParts[i2][2] === "?" && (isDrive(p2[3]) || isLongUNC(this.globParts[i2][3]))) {
+          if (isLongUNC(this.globParts[i2][3]))
+            p2[3] = "UNC";
           p2[2] = "?";
         }
       }
     }
-    this.debug(this.pattern, this.set);
+    if (!options.noext)
+      this.mergeRows();
+    __privateSet(this, _pending, false);
+    this.set.forEach((row, i2) => {
+      for (let k = 0; k < row.length; k++) {
+        if (row[k] === PENDING) {
+          row[k] = this.parse(this.globParts[i2][k]);
+        }
+      }
+    });
+  }
+  // Merge rows that only differ in one portion, where each of them
+  // is a Matcher, into one row that matches any of them with
+  // `@(a|b|...)`. Then a path is only walked once for all of them,
+  // for example with `**/*.{js,ts}`.
+  mergeRows() {
+    let merged = true;
+    while (merged) {
+      merged = false;
+      if (this.set.length < 2)
+        return;
+      let keys = __privateMethod(this, _Minimatch_instances, mergeKeys_fn).call(this);
+      const len = Math.max(0, ...this.set.map((r2) => r2.length));
+      for (let k = 0; k < len; k++) {
+        const groups = /* @__PURE__ */ new Map();
+        const R2 = this.set.length + 1;
+        this.set.forEach((row, i2) => {
+          if (!(row[k] instanceof Matcher || row[k] === PENDING) || !extSafe(this.globParts[i2][k])) {
+            return;
+          }
+          const { pre, suf } = keys[i2];
+          const key = pre[k] * R2 + suf[k + 1];
+          const g2 = groups.get(key);
+          if (g2)
+            g2.push(i2);
+          else
+            groups.set(key, [i2]);
+        });
+        const drop = /* @__PURE__ */ new Set();
+        for (const g2 of groups.values()) {
+          if (g2.length < 2)
+            continue;
+          const [first, ...rest] = g2;
+          const alts = g2.map((i2) => this.globParts[i2][k]);
+          const glob = `@(${alts.join("|")})`;
+          if (extglobCount(glob) > MAX_EXTGLOBS)
+            continue;
+          this.globParts[first][k] = glob;
+          this.set[first][k] = this.parse(glob);
+          for (const i2 of rest)
+            drop.add(i2);
+        }
+        if (drop.size) {
+          merged = true;
+          this.set = this.set.filter((_2, i2) => !drop.has(i2));
+          this.globParts = this.globParts.filter((_2, i2) => !drop.has(i2));
+          if (this.set.length < 2)
+            return;
+          keys = __privateMethod(this, _Minimatch_instances, mergeKeys_fn).call(this);
+        }
+      }
+    }
   }
   // various transforms to equivalent pattern sets that are
   // faster to process in a filesystem walk.  The goal is to
@@ -13736,13 +15614,14 @@ var Minimatch = class {
   // get rid of adjascent ** and resolve .. portions
   levelOneOptimize(globParts) {
     return globParts.map((parts) => {
+      const root = __privateMethod(this, _Minimatch_instances, rootIndex_fn).call(this, parts) + 1;
       parts = parts.reduce((set2, part) => {
         const prev = set2[set2.length - 1];
         if (part === "**" && prev === "**") {
           return set2;
         }
         if (part === "..") {
-          if (prev && prev !== ".." && prev !== "." && prev !== "**") {
+          if (set2.length > root && prev && prev !== ".." && prev !== "." && prev !== "**") {
             set2.pop();
             return set2;
           }
@@ -13752,41 +15631,6 @@ var Minimatch = class {
       }, []);
       return parts.length === 0 ? [""] : parts;
     });
-  }
-  levelTwoFileOptimize(parts) {
-    if (!Array.isArray(parts)) {
-      parts = this.slashSplit(parts);
-    }
-    let didSomething = false;
-    do {
-      didSomething = false;
-      if (!this.preserveMultipleSlashes) {
-        for (let i2 = 1; i2 < parts.length - 1; i2++) {
-          const p2 = parts[i2];
-          if (i2 === 1 && p2 === "" && parts[0] === "")
-            continue;
-          if (p2 === "." || p2 === "") {
-            didSomething = true;
-            parts.splice(i2, 1);
-            i2--;
-          }
-        }
-        if (parts[0] === "." && parts.length === 2 && (parts[1] === "." || parts[1] === "")) {
-          didSomething = true;
-          parts.pop();
-        }
-      }
-      let dd = 0;
-      while (-1 !== (dd = parts.indexOf("..", dd + 1))) {
-        const p2 = parts[dd - 1];
-        if (p2 && p2 !== "." && p2 !== ".." && p2 !== "**" && !(this.isWindows && /^[a-z]:$/i.test(p2))) {
-          didSomething = true;
-          parts.splice(dd - 1, 2);
-          dd -= 2;
-        }
-      }
-    } while (didSomething);
-    return parts.length === 0 ? [""] : parts;
   }
   // First phase: single-pattern processing
   // <pre> is 1 or more portions
@@ -13807,6 +15651,9 @@ var Minimatch = class {
   // **/*/<rest> -> */**/<rest> <== not valid because ** doesn't follow
   // this WOULD be allowed if ** did follow symlinks, or * didn't
   firstPhasePreProcess(globParts) {
+    const { braceExpandMax = DEFAULT_BRACE_EXPAND_MAX } = this.options;
+    let splitCells = 0;
+    const maxSplitCells = 1e6;
     let didSomething = false;
     do {
       didSomething = false;
@@ -13828,10 +15675,15 @@ var Minimatch = class {
           if (!p2 || p2 === "." || p2 === ".." || !p22 || p22 === "." || p22 === "..") {
             continue;
           }
+          const addedCells = parts.length - 1;
+          if (globParts.length >= braceExpandMax || splitCells + addedCells > maxSplitCells) {
+            throw new RangeError(`optimizationLevel 2: too many patterns from '**/..'`);
+          }
           didSomething = true;
           parts.splice(gs, 1);
           const other = parts.slice(0);
           other[gs] = "**";
+          splitCells += addedCells;
           globParts.push(other);
           gs--;
         }
@@ -13851,7 +15703,8 @@ var Minimatch = class {
             parts.pop();
           }
         }
-        let dd = 0;
+        const root = __privateMethod(this, _Minimatch_instances, rootIndex_fn).call(this, parts) + 1;
+        let dd = root;
         while (-1 !== (dd = parts.indexOf("..", dd + 1))) {
           const p2 = parts[dd - 1];
           if (p2 && p2 !== "." && p2 !== ".." && p2 !== "**") {
@@ -13861,7 +15714,7 @@ var Minimatch = class {
             parts.splice(dd - 1, 2, ...splin);
             if (parts.length === 0)
               parts.push("");
-            dd -= 2;
+            dd = Math.max(dd - 2, root);
           }
         }
       }
@@ -13869,60 +15722,53 @@ var Minimatch = class {
     return globParts;
   }
   // second phase: multi-pattern dedupes
-  // {<pre>/*/<rest>,<pre>/<p>/<rest>} -> <pre>/*/<rest>
   // {<pre>/<rest>,<pre>/<rest>} -> <pre>/<rest>
-  // {<pre>/**/<rest>,<pre>/<rest>} -> <pre>/**/<rest>
-  //
-  // {<pre>/**/<rest>,<pre>/**/<p>/<rest>} -> <pre>/**/<rest>
-  // ^-- not valid because ** doens't follow symlinks
+  // {<pre>/*/<rest>,<pre>/<p>/<rest>} -> <pre>/*/<rest>
   secondPhasePreProcess(globParts) {
-    for (let i2 = 0; i2 < globParts.length - 1; i2++) {
-      for (let j2 = i2 + 1; j2 < globParts.length; j2++) {
-        const matched = this.partsMatch(globParts[i2], globParts[j2], !this.preserveMultipleSlashes);
-        if (matched) {
-          globParts[i2] = [];
-          globParts[j2] = matched;
-          break;
-        }
-      }
-    }
-    return globParts.filter((gs) => gs.length);
-  }
-  partsMatch(a2, b2, emptyGSMatch = false) {
-    let ai = 0;
-    let bi = 0;
-    let result = [];
-    let which = "";
-    while (ai < a2.length && bi < b2.length) {
-      if (a2[ai] === b2[bi]) {
-        result.push(which === "b" ? b2[bi] : a2[ai]);
-        ai++;
-        bi++;
-      } else if (emptyGSMatch && a2[ai] === "**" && b2[bi] === a2[ai + 1]) {
-        result.push(a2[ai]);
-        ai++;
-      } else if (emptyGSMatch && b2[bi] === "**" && a2[ai] === b2[bi + 1]) {
-        result.push(b2[bi]);
-        bi++;
-      } else if (a2[ai] === "*" && b2[bi] && (this.options.dot || !b2[bi].startsWith(".")) && b2[bi] !== "**") {
-        if (which === "b")
-          return false;
-        which = "a";
-        result.push(a2[ai]);
-        ai++;
-        bi++;
-      } else if (b2[bi] === "*" && a2[ai] && (this.options.dot || !a2[ai].startsWith(".")) && a2[ai] !== "**") {
-        if (which === "a")
-          return false;
-        which = "b";
-        result.push(b2[bi]);
-        ai++;
-        bi++;
-      } else {
+    const keys = /* @__PURE__ */ new Set();
+    const rows = globParts.filter((parts) => {
+      const key = parts.join("/");
+      if (keys.has(key))
         return false;
+      keys.add(key);
+      return true;
+    });
+    const stars = /* @__PURE__ */ new Map();
+    for (const parts of rows) {
+      const s2 = [];
+      for (let i2 = 0; i2 < parts.length; i2++) {
+        if (parts[i2] === "*")
+          s2.push(i2);
       }
+      if (s2.length)
+        stars.set(s2.join(","), s2);
     }
-    return a2.length === b2.length && result;
+    if (!stars.size || rows.length * stars.size > 1e5)
+      return rows;
+    const { dot } = this.options;
+    return rows.filter((parts) => {
+      for (const s2 of stars.values()) {
+        if (s2[s2.length - 1] >= parts.length)
+          continue;
+        const c2 = [...parts];
+        let ok = true;
+        let changed = false;
+        for (const i2 of s2) {
+          const p2 = parts[i2];
+          if (p2 === "*")
+            continue;
+          if (!p2 || p2 === "**" || !dot && p2.startsWith(".")) {
+            ok = false;
+            break;
+          }
+          c2[i2] = "*";
+          changed = true;
+        }
+        if (ok && changed && keys.has(c2.join("/")))
+          return false;
+      }
+      return true;
+    });
   }
   parseNegate() {
     if (this.nonegate)
@@ -13938,42 +15784,6 @@ var Minimatch = class {
       this.pattern = pattern.slice(negateOffset);
     this.negate = negate;
   }
-  // set partial to true to test if, for example,
-  // "/a/b" matches the start of "/*/b/*/d"
-  // Partial means, if you run out of file before you run
-  // out of pattern, then that's fine, as long as all
-  // the parts match.
-  matchOne(file, pattern, partial = false) {
-    let fileStartIndex = 0;
-    let patternStartIndex = 0;
-    if (this.isWindows) {
-      const fileDrive = typeof file[0] === "string" && /^[a-z]:$/i.test(file[0]);
-      const fileUNC = !fileDrive && file[0] === "" && file[1] === "" && file[2] === "?" && /^[a-z]:$/i.test(file[3]);
-      const patternDrive = typeof pattern[0] === "string" && /^[a-z]:$/i.test(pattern[0]);
-      const patternUNC = !patternDrive && pattern[0] === "" && pattern[1] === "" && pattern[2] === "?" && typeof pattern[3] === "string" && /^[a-z]:$/i.test(pattern[3]);
-      const fdi = fileUNC ? 3 : fileDrive ? 0 : void 0;
-      const pdi = patternUNC ? 3 : patternDrive ? 0 : void 0;
-      if (typeof fdi === "number" && typeof pdi === "number") {
-        const [fd, pd] = [
-          file[fdi],
-          pattern[pdi]
-        ];
-        if (fd.toLowerCase() === pd.toLowerCase()) {
-          pattern[pdi] = fd;
-          patternStartIndex = pdi;
-          fileStartIndex = fdi;
-        }
-      }
-    }
-    const { optimizationLevel = 1 } = this.options;
-    if (optimizationLevel >= 2) {
-      file = this.levelTwoFileOptimize(file);
-    }
-    if (pattern.includes(GLOBSTAR)) {
-      return __privateMethod(this, _Minimatch_instances, matchGlobstar_fn).call(this, file, pattern, partial, fileStartIndex, patternStartIndex);
-    }
-    return __privateMethod(this, _Minimatch_instances, matchOne_fn).call(this, file, pattern, partial, fileStartIndex, patternStartIndex);
-  }
   braceExpand() {
     return braceExpand(this.pattern, this.options);
   }
@@ -13984,98 +15794,31 @@ var Minimatch = class {
       return GLOBSTAR;
     if (pattern === "")
       return "";
-    let m2;
-    let fastTest = null;
-    if (m2 = pattern.match(starRE)) {
-      fastTest = options.dot ? starTestDot : starTest;
-    } else if (m2 = pattern.match(starDotExtRE)) {
-      fastTest = (options.nocase ? options.dot ? starDotExtTestNocaseDot : starDotExtTestNocase : options.dot ? starDotExtTestDot : starDotExtTest)(m2[1]);
-    } else if (m2 = pattern.match(qmarksRE)) {
-      fastTest = (options.nocase ? options.dot ? qmarksTestNocaseDot : qmarksTestNocase : options.dot ? qmarksTestDot : qmarksTest)(m2);
-    } else if (m2 = pattern.match(starDotStarRE)) {
-      fastTest = options.dot ? starDotStarTestDot : starDotStarTest;
-    } else if (m2 = pattern.match(dotStarRE)) {
-      fastTest = dotStarTest;
+    const { nocase, nocaseMagicOnly, noext = false, dot, normalize: normalize2 } = options;
+    const rangeMark = __privateGet(this, _rangeMark);
+    const lit2 = rangeMark && pattern.includes(rangeMark) ? void 0 : literal(pattern, noext);
+    if (lit2 !== void 0 && !(nocase && !nocaseMagicOnly && pattern.toUpperCase() !== pattern.toLowerCase())) {
+      return __privateMethod(this, _Minimatch_instances, norm_fn).call(this, lit2);
     }
-    const re = AST.fromGlob(pattern, this.options).toMMPattern();
-    if (fastTest && typeof re === "object") {
-      Reflect.defineProperty(re, "test", { value: fastTest });
-    }
-    return re;
-  }
-  makeRe() {
-    if (this.regexp || this.regexp === false)
-      return this.regexp;
-    const set2 = this.set;
-    if (!set2.length) {
-      this.regexp = false;
-      return this.regexp;
-    }
-    const options = this.options;
-    const twoStar = options.noglobstar ? star2 : options.dot ? twoStarDot : twoStarNoDot;
-    const flags = new Set(options.nocase ? ["i"] : []);
-    let re = set2.map((pattern) => {
-      const pp = pattern.map((p2) => {
-        if (p2 instanceof RegExp) {
-          for (const f2 of p2.flags.split(""))
-            flags.add(f2);
-        }
-        return typeof p2 === "string" ? regExpEscape2(p2) : p2 === GLOBSTAR ? GLOBSTAR : p2._src;
+    if (__privateGet(this, _pending))
+      return PENDING;
+    let m2 = __privateGet(this, _matchers).get(pattern);
+    if (!m2) {
+      if (!noext)
+        assertValidExtglobs(pattern);
+      m2 = new Matcher(pattern, {
+        nocase,
+        noext,
+        dot,
+        normalize: normalize2,
+        ...rangeMark && { rangeMark }
       });
-      pp.forEach((p2, i2) => {
-        const next = pp[i2 + 1];
-        const prev = pp[i2 - 1];
-        if (p2 !== GLOBSTAR || prev === GLOBSTAR) {
-          return;
-        }
-        if (prev === void 0) {
-          if (next !== void 0 && next !== GLOBSTAR) {
-            pp[i2 + 1] = "(?:\\/|" + twoStar + "\\/)?" + next;
-          } else {
-            pp[i2] = twoStar;
-          }
-        } else if (next === void 0) {
-          pp[i2 - 1] = prev + "(?:\\/|\\/" + twoStar + ")?";
-        } else if (next !== GLOBSTAR) {
-          pp[i2 - 1] = prev + "(?:\\/|\\/" + twoStar + "\\/)" + next;
-          pp[i2 + 1] = GLOBSTAR;
-        }
-      });
-      const filtered = pp.filter((p2) => p2 !== GLOBSTAR);
-      if (this.partial && filtered.length >= 1) {
-        const prefixes = [];
-        for (let i2 = 1; i2 <= filtered.length; i2++) {
-          prefixes.push(filtered.slice(0, i2).join("/"));
-        }
-        return "(?:" + prefixes.join("|") + ")";
-      }
-      return filtered.join("/");
-    }).join("|");
-    const [open, close] = set2.length > 1 ? ["(?:", ")"] : ["", ""];
-    re = "^" + open + re + close + "$";
-    if (this.partial) {
-      re = "^(?:\\/|" + open + re.slice(1, -1) + close + ")$";
+      __privateGet(this, _matchers).set(pattern, m2);
     }
-    if (this.negate)
-      re = "^(?!" + re + ").+$";
-    try {
-      this.regexp = new RegExp(re, [...flags].join(""));
-    } catch (e2) {
-      this.regexp = false;
-    }
-    return this.regexp;
-  }
-  slashSplit(p2) {
-    if (this.preserveMultipleSlashes) {
-      return p2.split("/");
-    } else if (this.isWindows && /^\/\/[^/]+/.test(p2)) {
-      return ["", ...p2.split(/\/+/)];
-    } else {
-      return p2.split(/\/+/);
-    }
+    return m2;
   }
   match(f2, partial = this.partial) {
-    this.debug("match", f2, this.pattern);
+    var _a2;
     if (this.comment) {
       return false;
     }
@@ -14086,25 +15829,31 @@ var Minimatch = class {
       return true;
     }
     const options = this.options;
-    if (this.isWindows) {
-      f2 = f2.split("\\").join("/");
+    let split = __privateMethod(this, _Minimatch_instances, cachedSplit_fn).call(this, f2);
+    if (!split) {
+      if (!partial && !__privateGet(this, _form2) && (__privateGet(this, _endCheck) || __privateGet(this, _literalCheck)) && lastChecked !== f2) {
+        lastChecked = f2;
+        const can = __privateMethod(this, _Minimatch_instances, canMatch_fn).call(this, f2);
+        if (can === "no")
+          return options.flipNegate ? false : this.negate;
+        if (can === "yes")
+          return options.flipNegate ? true : !this.negate;
+      }
+      split = __privateMethod(this, _Minimatch_instances, split_fn).call(this, f2);
     }
-    const ff = this.slashSplit(f2);
-    this.debug(this.pattern, "split", ff);
+    const ff = split.parts;
+    const resolved = __privateGet(this, _level2) ? (_a2 = split.resolved) != null ? _a2 : split.resolved = __privateMethod(this, _Minimatch_instances, levelTwoFileOptimize_fn).call(this, ff) : ff;
     const set2 = this.set;
-    this.debug(this.pattern, "set", set2);
     let filename = ff[ff.length - 1];
     if (!filename) {
       for (let i2 = ff.length - 2; !filename && i2 >= 0; i2--) {
         filename = ff[i2];
       }
     }
-    for (const pattern of set2) {
-      let file = ff;
-      if (options.matchBase && pattern.length === 1) {
-        file = [filename];
-      }
-      const hit = this.matchOne(file, pattern, partial);
+    for (let r2 = 0; r2 < set2.length; r2++) {
+      const pattern = set2[r2];
+      const shape = partial ? void 0 : __privateGet(this, _shapes)[r2];
+      const hit = shape === "base" ? portionMatch(pattern[0], filename) : shape ? __privateMethod(this, _Minimatch_instances, matchShape_fn).call(this, resolved, pattern, shape) : options.matchBase && pattern.length === 1 ? __privateMethod(this, _Minimatch_instances, matchRow_fn).call(this, [filename], [filename], pattern, partial) : __privateMethod(this, _Minimatch_instances, matchRow_fn).call(this, ff, resolved, pattern, partial);
       if (hit) {
         if (options.flipNegate) {
           return true;
@@ -14121,22 +15870,348 @@ var Minimatch = class {
     return minimatch.defaults(def).Minimatch;
   }
 };
+_endCheck = new WeakMap();
+_literalCheck = new WeakMap();
+_level2 = new WeakMap();
+_form2 = new WeakMap();
+_literals = new WeakMap();
+_shapes = new WeakMap();
+_endRows = new WeakMap();
+_matchers = new WeakMap();
+_pending = new WeakMap();
+_rangeMark = new WeakMap();
+_globstarParts = new WeakMap();
 _Minimatch_instances = new WeakSet();
+// a string portion of a pattern, normalized if the option is set
+norm_fn = function(p2) {
+  return __privateGet(this, _form2) ? p2.normalize(__privateGet(this, _form2)) : p2;
+};
+// On Windows, the index of the last root portion of a row, as
+// #matchRow finds it: 0 for `c:/...`, 3 for `//?/c:/...` and
+// `//host/share/...`, and 5 for `//?/UNC/host/share/...`. Otherwise
+// -1.
+rootIndex_fn = function(row) {
+  if (!this.isWindows)
+    return -1;
+  if (isDrive(row[0]))
+    return 0;
+  const uncDrive = row[0] === "" && row[1] === "" && row[2] === "?" && isDrive(row[3]);
+  if (uncDrive)
+    return 3;
+  const h3 = uncHost(row);
+  return h3 === -1 ? -1 : h3 + 1;
+};
+// For each row, number ids for its prefixes and suffixes, such that
+// pre[k] identifies parts[0..k) and suf[k] identifies parts[k..n).
+// Two rows are the same other than at portion k exactly when they
+// have the same pre[k] and suf[k + 1]. This is linear in the size of
+// the rows, where joining the whole row for every k was quadratic.
+mergeKeys_fn = function() {
+  const partIds = /* @__PURE__ */ new Map();
+  const ids = this.globParts.map((parts) => parts.map((s2) => {
+    let id2 = partIds.get(s2);
+    if (id2 === void 0)
+      partIds.set(s2, id2 = partIds.size);
+    return id2;
+  }));
+  const P2 = partIds.size;
+  const len = Math.max(0, ...ids.map((r2) => r2.length));
+  const keys = ids.map((r2) => ({
+    pre: [0],
+    suf: new Array(r2.length + 1).fill(0)
+  }));
+  for (let k = 0; k < len; k++) {
+    const m2 = /* @__PURE__ */ new Map();
+    ids.forEach((r2, i2) => {
+      if (k >= r2.length)
+        return;
+      const { pre } = keys[i2];
+      const key = pre[k] * P2 + r2[k];
+      let id2 = m2.get(key);
+      if (id2 === void 0)
+        m2.set(key, id2 = m2.size + 1);
+      pre.push(id2);
+    });
+  }
+  for (let k = len - 1; k >= 0; k--) {
+    const m2 = /* @__PURE__ */ new Map();
+    ids.forEach((r2, i2) => {
+      if (k >= r2.length)
+        return;
+      const { suf } = keys[i2];
+      const key = suf[k + 1] * P2 + r2[k];
+      let id2 = m2.get(key);
+      if (id2 === void 0)
+        m2.set(key, id2 = m2.size + 1);
+      suf[k] = id2;
+    });
+  }
+  return keys;
+};
+// Check the path against each row before it is split. 'no' if no
+// row can match, so it does not need to be split. 'yes' if a row of
+// `**` and one more portion matches. 'maybe' if it must be split to
+// know. None of this applies with partial, where the path can end
+// before the row does.
+//
+// On Windows, `\` is a separator in the path too, and the portions of
+// a row up to its drive letter or UNC share are not checked (see
+// #rootIndex).
+//
+// Each string portion of a row must be a portion of the path, so the
+// path must contain it. Level 2 can only take portions out of the
+// path, so this is still true then.
+//
+// The last portion of a row must match the last portion of the path,
+// or the one before a trailing `/` (as a/* and a/**/* match a/b/).
+// This does not apply to rows that end in **, rows that end in a
+// root, or preserveMultipleSlashes (which can leave more
+// than one '' at the end). At level 2, it does not apply if that
+// portion is `.` or `..`, which can be
+// resolved away. Level 2 only takes other portions out of the
+// middle of the path.
+//
+// A row of `**/x` then matches if the ** can walk the portions
+// before the one that x matches, the same as #matchGlobstar. At
+// level 2, this is only known if none of them are `.` or `..`, so
+// that the path does not change when it is resolved.
+canMatch_fn = function(f2) {
+  const sep2 = !this.isWindows || !f2.includes("\\") ? "/" : f2.includes("/") ? "both" : "\\";
+  let ends = __privateGet(this, _endCheck) ? 0 : -1;
+  let last = "";
+  let lastStart = 0;
+  let prev;
+  let prevStart = 0;
+  const dot = !!this.options.dot;
+  ROWS: for (let r2 = 0; r2 < this.set.length; r2++) {
+    const row = this.set[r2];
+    const p2 = row[row.length - 1];
+    let end = ends !== -1 && __privateGet(this, _endRows)[r2] && p2 !== GLOBSTAR;
+    if (end && ends === 0) {
+      const i2 = lastSep(f2, f2.length, sep2);
+      lastStart = i2 + 1;
+      last = f2.slice(lastStart);
+      if (last === "" && i2 >= 0) {
+        let j2 = i2;
+        while (j2 > 0 && isSep(f2.charCodeAt(j2 - 1), sep2))
+          j2--;
+        prevStart = j2 === 0 ? 0 : lastSep(f2, j2 - 1, sep2) + 1;
+        prev = f2.slice(prevStart, j2);
+      }
+      const resolves = __privateGet(this, _level2) && (isDots(last) || last === "" && prev !== void 0 && isDots(prev));
+      ends = resolves ? -1 : 1;
+      end = !resolves;
+    }
+    let tailStart = -1;
+    if (end && typeof p2 === "string") {
+      tailStart = endIndex(p2, last, lastStart, prev, prevStart);
+      if (tailStart === -1)
+        continue;
+    }
+    if (__privateGet(this, _literalCheck)) {
+      for (const l2 of __privateGet(this, _literals)[r2]) {
+        if (!f2.includes(l2))
+          continue ROWS;
+      }
+    }
+    if (end && typeof p2 === "object") {
+      tailStart = endIndex(p2, last, lastStart, prev, prevStart);
+      if (tailStart === -1)
+        continue;
+    }
+    const shape = __privateGet(this, _shapes)[r2];
+    if (shape === "base" && end)
+      return "yes";
+    if (shape === "tail" && end) {
+      if (__privateGet(this, _level2) && dotPortion(f2, 0, tailStart, true, sep2)) {
+        return "maybe";
+      }
+      if (!dotPortion(f2, 0, tailStart, dot, sep2))
+        return "yes";
+      continue;
+    }
+    if (shape === "mid" || shape === "head") {
+      const m2 = __privateMethod(this, _Minimatch_instances, walk_fn).call(this, f2, row, shape === "head", dot, sep2);
+      if (m2 !== "no")
+        return m2;
+      continue;
+    }
+    return "maybe";
+  }
+  return "no";
+};
+// Match a row of a known shape against the split path, the same as
+// #matchGlobstar and #matchGlobStarBodySections do. None of these
+// rows have a drive letter, so they start at the first portion.
+matchShape_fn = function(file, row, shape) {
+  const dot = !!this.options.dot;
+  const n2 = file.length;
+  if (shape === "head") {
+    if (n2 < 2 || !portionMatch(row[0], file[0])) {
+      return false;
+    }
+    for (let i2 = 1; i2 < n2; i2++)
+      if (!walkable(file[i2], dot))
+        return false;
+    return true;
+  }
+  const x2 = row[1];
+  if (shape === "tail") {
+    let t3 = n2 - 1;
+    if (!portionMatch(x2, file[t3])) {
+      if (file[t3] !== "" || n2 === 1 || !portionMatch(x2, file[--t3])) {
+        return false;
+      }
+    }
+    for (let i2 = 0; i2 < t3; i2++)
+      if (!walkable(file[i2], dot))
+        return false;
+    return true;
+  }
+  for (let k = 0; k < n2; k++) {
+    if (portionMatch(x2, file[k]) && k + 1 < n2) {
+      let i2 = k + 1;
+      while (i2 < n2 && walkable(file[i2], dot))
+        i2++;
+      if (i2 === n2)
+        return true;
+    }
+    if (!walkable(file[k], dot))
+      return false;
+  }
+  return false;
+};
+// Match a row of `**/x/**` or `x/**` against the path, the same as
+// #matchGlobstar and #matchGlobStarBodySections do once it is split.
+// x must match a portion (the first one, for `x/**`), the ** before
+// it must be able to walk the portions before that one, and there
+// must be a portion after it, which the ** after it can walk. At
+// level 2, this is only known if no portion is `.` or `..`.
+walk_fn = function(f2, row, head, dot, sep2) {
+  if (__privateGet(this, _level2) && dotPortion(f2, 0, f2.length, true, sep2))
+    return "maybe";
+  const x2 = row[head ? 0 : 1];
+  let s2 = 0;
+  for (let e2 = nextSep(f2, s2, sep2); e2 !== -1; e2 = nextSep(f2, s2, sep2)) {
+    let next = e2 + 1;
+    while (next < f2.length && isSep(f2.charCodeAt(next), sep2))
+      next++;
+    const hit = typeof x2 === "string" ? e2 - s2 === x2.length && f2.startsWith(x2, s2) : e2 > s2 && x2.testUnchecked(f2.slice(s2, e2));
+    if (hit && !dotPortion(f2, next, f2.length, dot, sep2))
+      return "yes";
+    if (head || dotPortion(f2, s2, next, dot, sep2))
+      return "no";
+    s2 = next;
+  }
+  return "no";
+};
+// the last split, if it was the same path with the same split
+// settings
+cachedSplit_fn = function(f2) {
+  const last = lastSplit;
+  return (last == null ? void 0 : last.f) === f2 && last.isWindows === this.isWindows && last.preserveMultipleSlashes === this.preserveMultipleSlashes && last.normalize === __privateGet(this, _form2) ? last : void 0;
+};
+// split a path for match(), and keep the parts for the next call
+split_fn = function(f2) {
+  const { isWindows, preserveMultipleSlashes } = this;
+  let parts = __privateMethod(this, _Minimatch_instances, slashSplit_fn).call(this, isWindows ? f2.split("\\").join("/") : f2);
+  const normalize2 = __privateGet(this, _form2);
+  if (normalize2)
+    parts = parts.map((p2) => p2.normalize(normalize2));
+  lastSplit = {
+    f: f2,
+    isWindows,
+    preserveMultipleSlashes,
+    normalize: normalize2,
+    parts
+  };
+  return lastSplit;
+};
+// resolve `.` and `..` portions of a path, for level 2
+levelTwoFileOptimize_fn = function(file) {
+  const parts = [...file];
+  let didSomething = false;
+  do {
+    didSomething = false;
+    if (!this.preserveMultipleSlashes) {
+      for (let i2 = 1; i2 < parts.length - 1; i2++) {
+        const p2 = parts[i2];
+        if (i2 === 1 && p2 === "" && parts[0] === "")
+          continue;
+        if (p2 === "." || p2 === "") {
+          didSomething = true;
+          parts.splice(i2, 1);
+          i2--;
+        }
+      }
+      if (parts[0] === "." && parts.length === 2 && (parts[1] === "." || parts[1] === "")) {
+        didSomething = true;
+        parts.pop();
+      }
+    }
+    const root = __privateMethod(this, _Minimatch_instances, rootIndex_fn).call(this, parts) + 1;
+    let dd = root;
+    while (-1 !== (dd = parts.indexOf("..", dd + 1))) {
+      const p2 = parts[dd - 1];
+      if (p2 && p2 !== "." && p2 !== ".." && p2 !== "**") {
+        didSomething = true;
+        parts.splice(dd - 1, 2);
+        dd = Math.max(dd - 2, root);
+      }
+    }
+  } while (didSomething);
+  return parts.length === 0 ? [""] : parts;
+};
+// Match the parts of a path against one row of the set. `resolved`
+// is the parts after level 2 resolves `.` and `..` in them, or the
+// same parts below level 2. Set partial to true to test if, for
+// example, "/a/b" matches the start of "/*/b/*/d". Partial means, if
+// you run out of file before you run out of pattern, then that's
+// fine, as long as all the parts match.
+matchRow_fn = function(file, resolved, pattern, partial) {
+  let fileStartIndex = 0;
+  let patternStartIndex = 0;
+  const fh = this.isWindows ? uncHost(resolved) : -1;
+  const ph = fh === -1 ? -1 : uncHost(pattern);
+  if (ph !== -1) {
+    const host = pattern[ph];
+    const share = pattern[ph + 1];
+    if (typeof host !== "string" || typeof share !== "string") {
+      fileStartIndex = fh;
+      patternStartIndex = ph;
+    } else if (resolved[fh].toLowerCase() === host.toLowerCase() && resolved[fh + 1].toLowerCase() === share.toLowerCase()) {
+      fileStartIndex = fh + 2;
+      patternStartIndex = ph + 2;
+    }
+  } else if (this.isWindows) {
+    const fileDrive = typeof file[0] === "string" && /^[a-z]:$/i.test(file[0]);
+    const fileUNC = !fileDrive && file[0] === "" && file[1] === "" && file[2] === "?" && /^[a-z]:$/i.test(file[3]);
+    const patternDrive = typeof pattern[0] === "string" && /^[a-z]:$/i.test(pattern[0]);
+    const patternUNC = !patternDrive && pattern[0] === "" && pattern[1] === "" && pattern[2] === "?" && typeof pattern[3] === "string" && /^[a-z]:$/i.test(pattern[3]);
+    const fdi = fileUNC ? 3 : fileDrive ? 0 : void 0;
+    const pdi = patternUNC ? 3 : patternDrive ? 0 : void 0;
+    if (typeof fdi === "number" && typeof pdi === "number") {
+      const [fd, pd] = [
+        file[fdi],
+        pattern[pdi]
+      ];
+      if (fd.toLowerCase() === pd.toLowerCase()) {
+        patternStartIndex = pdi + 1;
+        fileStartIndex = fdi + 1;
+      }
+    }
+  }
+  file = resolved;
+  if (pattern.includes(GLOBSTAR)) {
+    return __privateMethod(this, _Minimatch_instances, matchGlobstar_fn).call(this, file, pattern, partial, fileStartIndex, patternStartIndex);
+  }
+  return __privateMethod(this, _Minimatch_instances, matchOne_fn).call(this, file, pattern, partial, fileStartIndex, patternStartIndex);
+};
 matchGlobstar_fn = function(file, pattern, partial, fileIndex, patternIndex) {
-  const firstgs = pattern.indexOf(GLOBSTAR, patternIndex);
-  const lastgs = pattern.lastIndexOf(GLOBSTAR);
-  const [head, body, tail] = partial ? [
-    pattern.slice(patternIndex, firstgs),
-    pattern.slice(firstgs + 1),
-    []
-  ] : [
-    pattern.slice(patternIndex, firstgs),
-    pattern.slice(firstgs + 1, lastgs),
-    pattern.slice(lastgs + 1)
-  ];
+  const { head, body, tail, segments } = __privateMethod(this, _Minimatch_instances, getGlobstarParts_fn).call(this, pattern, partial, patternIndex);
   if (head.length) {
-    const fileHead = file.slice(fileIndex, fileIndex + head.length);
-    if (!__privateMethod(this, _Minimatch_instances, matchOne_fn).call(this, fileHead, head, partial, 0, 0)) {
+    const headEnd = fileIndex + head.length;
+    if (!__privateMethod(this, _Minimatch_instances, matchOne_fn).call(this, file, head, partial, fileIndex, 0, headEnd)) {
       return false;
     }
     fileIndex += head.length;
@@ -14162,8 +16237,8 @@ matchGlobstar_fn = function(file, pattern, partial, fileIndex, patternIndex) {
   }
   if (!body.length) {
     let sawSome = !!fileTailMatch;
-    for (let i3 = fileIndex; i3 < file.length - fileTailMatch; i3++) {
-      const f2 = String(file[i3]);
+    for (let i2 = fileIndex; i2 < file.length - fileTailMatch; i2++) {
+      const f2 = String(file[i2]);
       sawSome = true;
       if (f2 === "." || f2 === ".." || !this.options.dot && f2.startsWith(".")) {
         return false;
@@ -14171,33 +16246,57 @@ matchGlobstar_fn = function(file, pattern, partial, fileIndex, patternIndex) {
     }
     return partial || sawSome;
   }
-  const bodySegments = [[[], 0]];
-  let currentBody = bodySegments[0];
+  return !!__privateMethod(this, _Minimatch_instances, matchGlobStarBodySections_fn).call(this, file, segments, file.length - fileTailMatch, fileIndex, 0, partial, 0, !!fileTailMatch, /* @__PURE__ */ new Set());
+};
+// Split the pattern into head, tail, and middle of ** delimited
+// parts. The tail has to be at the end, and the others just have to
+// be found in order from the head. These only depend on the pattern
+// row, so they are kept for the next path.
+getGlobstarParts_fn = function(pattern, partial, patternIndex) {
+  let byStart = __privateGet(this, _globstarParts).get(pattern);
+  if (!byStart) {
+    byStart = [];
+    __privateGet(this, _globstarParts).set(pattern, byStart);
+  }
+  const key = patternIndex * 2 + (partial ? 1 : 0);
+  const found = byStart[key];
+  if (found)
+    return found;
+  const firstgs = pattern.indexOf(GLOBSTAR, patternIndex);
+  const lastgs = pattern.lastIndexOf(GLOBSTAR);
+  const head = pattern.slice(patternIndex, firstgs);
+  const body = pattern.slice(firstgs + 1, partial ? void 0 : lastgs);
+  const tail = partial ? [] : pattern.slice(lastgs + 1);
+  const segments = [[[], 0]];
+  let current = segments[0];
   let nonGsParts = 0;
   const nonGsPartsSums = [0];
   for (const b2 of body) {
     if (b2 === GLOBSTAR) {
       nonGsPartsSums.push(nonGsParts);
-      currentBody = [[], 0];
-      bodySegments.push(currentBody);
+      current = [[], 0];
+      segments.push(current);
     } else {
-      currentBody[0].push(b2);
+      current[0].push(b2);
       nonGsParts++;
     }
   }
-  let i2 = bodySegments.length - 1;
-  const fileLength = file.length - fileTailMatch;
-  for (const b2 of bodySegments) {
-    b2[1] = fileLength - (nonGsPartsSums[i2--] + b2[0].length);
-  }
-  return !!__privateMethod(this, _Minimatch_instances, matchGlobStarBodySections_fn).call(this, file, bodySegments, fileIndex, 0, partial, 0, !!fileTailMatch);
+  segments.forEach((b2, i2) => {
+    b2[1] = nonGsParts - nonGsPartsSums[i2];
+  });
+  const parts = { head, body, tail, segments };
+  byStart[key] = parts;
+  return parts;
 };
 // return false for "nope, not matching"
 // return null for "not matching, cannot keep trying"
-matchGlobStarBodySections_fn = function(file, bodySegments, fileIndex, bodyIndex, partial, globStarDepth, sawTail) {
+matchGlobStarBodySections_fn = function(file, bodySegments, fileLength, fileIndex, bodyIndex, partial, globStarDepth, sawTail, tried) {
   const bs = bodySegments[bodyIndex];
   if (!bs) {
-    for (let i2 = fileIndex; i2 < file.length; i2++) {
+    if (partial) {
+      return fileIndex >= fileLength || fileIndex === fileLength - 1 && file[fileIndex] === "";
+    }
+    for (let i2 = fileIndex; i2 < fileLength; i2++) {
       sawTail = true;
       const f2 = file[i2];
       if (f2 === "." || f2 === ".." || !this.options.dot && f2.startsWith(".")) {
@@ -14206,15 +16305,22 @@ matchGlobStarBodySections_fn = function(file, bodySegments, fileIndex, bodyIndex
     }
     return sawTail;
   }
-  const [body, after] = bs;
+  const [body, need] = bs;
+  const after = partial ? fileLength : fileLength - need;
   while (fileIndex <= after) {
-    const m2 = __privateMethod(this, _Minimatch_instances, matchOne_fn).call(this, file.slice(0, fileIndex + body.length), body, partial, fileIndex, 0);
+    const key = bodyIndex * (file.length + 1) + fileIndex;
+    if (tried.has(key))
+      return false;
+    tried.add(key);
+    const m2 = __privateMethod(this, _Minimatch_instances, matchOne_fn).call(this, file, body, partial, fileIndex, 0, fileIndex + body.length);
     if (m2 && globStarDepth < this.maxGlobstarRecursion) {
-      const sub = __privateMethod(this, _Minimatch_instances, matchGlobStarBodySections_fn).call(this, file, bodySegments, fileIndex + body.length, bodyIndex + 1, partial, globStarDepth + 1, sawTail);
+      const sub = __privateMethod(this, _Minimatch_instances, matchGlobStarBodySections_fn).call(this, file, bodySegments, fileLength, fileIndex + body.length, bodyIndex + 1, partial, globStarDepth + 1, sawTail, tried);
       if (sub !== false) {
         return sub;
       }
     }
+    if (fileIndex === after)
+      break;
     const f2 = file[fileIndex];
     if (f2 === "." || f2 === ".." || !this.options.dot && f2.startsWith(".")) {
       return false;
@@ -14223,28 +16329,18 @@ matchGlobStarBodySections_fn = function(file, bodySegments, fileIndex, bodyIndex
   }
   return partial || null;
 };
-matchOne_fn = function(file, pattern, partial, fileIndex, patternIndex) {
+matchOne_fn = function(file, pattern, partial, fileIndex, patternIndex, fileEnd = file.length) {
   let fi;
   let pi;
   let pl2;
   let fl;
-  for (fi = fileIndex, pi = patternIndex, fl = file.length, pl2 = pattern.length; fi < fl && pi < pl2; fi++, pi++) {
-    this.debug("matchOne loop");
+  for (fi = fileIndex, pi = patternIndex, fl = Math.min(fileEnd, file.length), pl2 = pattern.length; fi < fl && pi < pl2; fi++, pi++) {
     let p2 = pattern[pi];
     let f2 = file[fi];
-    this.debug(pattern, p2, f2);
     if (p2 === false || p2 === GLOBSTAR) {
       return false;
     }
-    let hit;
-    if (typeof p2 === "string") {
-      hit = f2 === p2;
-      this.debug("string match", p2, f2, hit);
-    } else {
-      hit = p2.test(f2);
-      this.debug("pattern match", p2, f2, hit);
-    }
-    if (!hit)
+    if (!portionMatch(p2, f2))
       return false;
   }
   if (fi === fl && pi === pl2) {
@@ -14257,7 +16353,56 @@ matchOne_fn = function(file, pattern, partial, fileIndex, patternIndex) {
     throw new Error("wtf?");
   }
 };
-minimatch.AST = AST;
+// Expand braces, except numeric ranges such as {0..999} with at
+// least RANGE_MIN values. Each of those stays in its pattern as
+// `<mark>0..999<mark>`, for the Matcher to test. If a range might
+// be inside a [...] class, expand all of them instead.
+expandBraces_fn = function() {
+  const { pattern } = this;
+  if (this.options.nobrace)
+    return this.braceExpand();
+  let code = 57344;
+  while (pattern.includes(String.fromCharCode(code))) {
+    if (++code > 63743)
+      return this.braceExpand();
+  }
+  const mark = String.fromCharCode(code);
+  let found = false;
+  const marked = pattern.replace(rangeRe, (m2, lo, hi2) => {
+    const a2 = Number(lo);
+    const b2 = Number(hi2);
+    if (!Number.isSafeInteger(a2) || !Number.isSafeInteger(b2) || Math.abs(a2 - b2) + 1 < RANGE_MIN) {
+      return m2;
+    }
+    found = true;
+    return `${mark}${lo}..${hi2}${mark}`;
+  });
+  if (!found)
+    return this.braceExpand();
+  const set2 = braceExpand(marked, this.options);
+  for (const p2 of set2) {
+    for (const portion of p2.split("/")) {
+      const c2 = portion.indexOf("[");
+      if (c2 !== -1 && c2 < portion.lastIndexOf(mark)) {
+        return this.braceExpand();
+      }
+      if (!this.options.noext && inRepeatOrNegExt(portion, mark)) {
+        return this.braceExpand();
+      }
+    }
+  }
+  __privateSet(this, _rangeMark, mark);
+  return set2;
+};
+slashSplit_fn = function(p2) {
+  if (this.preserveMultipleSlashes) {
+    return p2.split("/");
+  } else if (this.isWindows && /^\/\/[^/]+/.test(p2)) {
+    return ["", ...p2.split(/\/+/)];
+  } else {
+    return p2.split(/\/+/);
+  }
+};
 minimatch.Minimatch = Minimatch;
 minimatch.escape = escape;
 minimatch.unescape = unescape;
@@ -14275,6 +16420,7 @@ var DEFAULT_SETTINGS = {
   // flashcards
   flashcardTags: ["#flashcards"],
   flashcardTagsToIgnore: [],
+  flashcardFoldersToIgnore: ["**/*.excalidraw.md"],
   convertFoldersToDecks: false,
   burySiblingCards: false,
   flashcardCardOrder: "DueFirstRandom",
@@ -14378,6 +16524,9 @@ function upgradeSettings(settings) {
   if (settings.editLaterTag) {
     settings.editLaterTag = void 0;
   }
+  if ((settings.flashcardFoldersToIgnore === null || settings.flashcardFoldersToIgnore === void 0) && settings.noteFoldersToIgnore) {
+    settings.flashcardFoldersToIgnore = [...settings.noteFoldersToIgnore];
+  }
   if (settings.scheduleDataVaultLocation === null || settings.scheduleDataVaultLocation === void 0 || settings.scheduleDataVaultLocation.trim() === "") {
     settings.scheduleDataVaultLocation = DEFAULT_SETTINGS.scheduleDataVaultLocation;
   }
@@ -14413,7 +16562,10 @@ var SettingsUtil = class _SettingsUtil {
   static isFlashcardTag(settings, tag) {
     return _SettingsUtil.isTagInList(settings.flashcardTags, tag);
   }
-  static isPathInFoldersToIgnore(settings, path2) {
+  static isPathInFlashcardFoldersToIgnore(settings, path2) {
+    return settings.flashcardFoldersToIgnore.some((folder) => pathMatchesPattern(path2, folder));
+  }
+  static isPathInNoteFoldersToIgnore(settings, path2) {
     return settings.noteFoldersToIgnore.some((folder) => pathMatchesPattern(path2, folder));
   }
   static isAnyTagANoteReviewTag(settings, tags) {
@@ -14765,29 +16917,27 @@ var FlashcardsPage = class extends SettingsPage {
       );
     }).addSetting((setting) => {
       setting.setName(t("FOLDERS_TO_IGNORE")).setDesc(t("FOLDERS_TO_IGNORE_DESC")).addTextArea(
-        (text) => text.setValue(this.settingsManager.settings.noteFoldersToIgnore.join("\n")).onChange((value) => {
+        (text) => text.setValue(
+          this.settingsManager.settings.flashcardFoldersToIgnore.join("\n")
+        ).onChange((value) => {
           this.applySettingsUpdate(async () => {
-            this.settingsManager.settings.noteFoldersToIgnore = value.split(/\n+/).map((v2) => v2.trim()).filter((v2) => v2);
+            this.settingsManager.settings.flashcardFoldersToIgnore = value.split(/\n+/).map((v2) => v2.trim()).filter((v2) => v2);
             await this.settingsManager.save();
           });
         })
       );
     });
     new import_obsidian22.SettingGroup(this.containerEl).setHeading(t("GROUP_FLASHCARD_REVIEW")).addSetting((setting) => {
-      setting.setName(t("BURY_SIBLINGS_TILL_NEXT_DAY")).setDesc(t("BURY_SIBLINGS_TILL_NEXT_DAY_DESC")).addToggle(
-        (toggle) => toggle.setValue(this.settingsManager.settings.burySiblingCards).onChange(async (value) => {
-          this.settingsManager.settings.burySiblingCards = value;
-          await this.settingsManager.save();
-        })
-      );
-    }).addSetting((setting) => {
       setting.setName(t("REVIEW_CARD_ORDER_WITHIN_DECK")).addDropdown(
         (dropdown) => dropdown.addOptions({
           NewFirstSequential: t("REVIEW_CARD_ORDER_NEW_FIRST_SEQUENTIAL"),
           DueFirstSequential: t("REVIEW_CARD_ORDER_DUE_FIRST_SEQUENTIAL"),
           NewFirstRandom: t("REVIEW_CARD_ORDER_NEW_FIRST_RANDOM"),
           DueFirstRandom: t("REVIEW_CARD_ORDER_DUE_FIRST_RANDOM"),
-          EveryCardRandomDeckAndCard: t("REVIEW_CARD_ORDER_RANDOM_DECK_AND_CARD")
+          EveryCardRandomDeckAndCard: t("REVIEW_CARD_ORDER_RANDOM_DECK_AND_CARD"),
+          DueFirstRandomDeckAndCard: t(
+            "REVIEW_CARD_ORDER_DUE_FIRST_RANDOM_DECK_AND_CARD"
+          )
         }).setValue(this.settingsManager.settings.flashcardCardOrder).onChange(async (value) => {
           this.settingsManager.settings.flashcardCardOrder = value;
           await this.settingsManager.save();
@@ -14795,7 +16945,10 @@ var FlashcardsPage = class extends SettingsPage {
         })
       );
     }).addSetting((setting) => {
-      const deckOrderEnabled = this.settingsManager.settings.flashcardCardOrder !== "EveryCardRandomDeckAndCard";
+      const deckOrderEnabled = ![
+        "EveryCardRandomDeckAndCard",
+        "DueFirstRandomDeckAndCard"
+      ].includes(this.settingsManager.settings.flashcardCardOrder);
       setting.setName(t("REVIEW_DECK_ORDER")).addDropdown(
         (dropdown) => dropdown.addOptions(
           deckOrderEnabled ? {
@@ -15155,6 +17308,15 @@ function hasInlineMarker(text, marker) {
   if (markerIdx === -1) return false;
   return !markerInsideCodeBlock(text, marker, markerIdx);
 }
+function hasEmptyAnswer(cardType, cardText, options) {
+  if (cardType !== 2 /* MultiLineBasic */ && cardType !== 3 /* MultiLineReversed */) {
+    return false;
+  }
+  const separator = cardType === 2 /* MultiLineBasic */ ? options.multilineCardSeparator : options.multilineReversedCardSeparator;
+  const textLines = cardText.split("\n");
+  const separatorIdx = textLines.findIndex((line) => line.trim() === separator);
+  return textLines.slice(separatorIdx + 1).every((line) => line.trim().length === 0);
+}
 function parse(text, options) {
   if (debugParser) {
     console.log("Text to parse:\n<<<" + text + ">>>");
@@ -15169,12 +17331,16 @@ function parse(text, options) {
   let cardType = null;
   let firstLineNo = 0, lastLineNo;
   const clozecrafter = new import_clozecraft2.ClozeCrafter(options.clozePatterns);
-  const lines = text.replaceAll("\r\n", "\n").split("\n");
+  const normalized = text.replaceAll("\r\n", "\n");
+  const lines = normalized.split("\n");
+  const textOnlyLines = splitMath(normalized).textOnly.split("\n");
   for (let i2 = 0; i2 < lines.length; i2++) {
     const currentLine = lines[i2], currentTrimmed = lines[i2].trim();
     if (currentLine.startsWith("<!--") && !currentLine.startsWith("<!--SR:")) {
-      while (i2 + 1 < lines.length && !currentLine.includes("-->")) i2++;
-      i2++;
+      while (i2 < lines.length && !lines[i2].includes("-->")) i2++;
+      if (cardText.length === 0) {
+        firstLineNo = i2 + 1;
+      }
       continue;
     }
     const isEmptyLine = currentTrimmed.length === 0;
@@ -15187,10 +17353,17 @@ function parse(text, options) {
       hasMultilineCardEndMarker
     ) {
       if (cardType) {
-        lastLineNo = i2 - 1;
-        cards.push(
-          new ParsedQuestionInfo(cardType, cardText.trimEnd(), firstLineNo, lastLineNo)
-        );
+        if (!hasEmptyAnswer(cardType, cardText, options)) {
+          lastLineNo = i2 - 1;
+          cards.push(
+            new ParsedQuestionInfo(
+              cardType,
+              cardText.trimEnd(),
+              firstLineNo,
+              lastLineNo
+            )
+          );
+        }
         cardType = null;
       }
       cardText = "";
@@ -15201,10 +17374,12 @@ function parse(text, options) {
       cardText += "\n";
     }
     cardText += currentLine.trimEnd();
-    for (const { separator, type } of inlineSeparators) {
-      if (hasInlineMarker(currentLine, separator)) {
-        cardType = type;
-        break;
+    if (cardType === null) {
+      for (const { separator, type } of inlineSeparators) {
+        if (hasInlineMarker(currentLine, separator)) {
+          cardType = type;
+          break;
+        }
       }
     }
     if (cardType === 0 /* SingleLineBasic */ || cardType === 1 /* SingleLineReversed */) {
@@ -15242,11 +17417,11 @@ function parse(text, options) {
       }
       cardText += "\n" + codeBlockClose;
       i2++;
-    } else if (cardType === null && clozecrafter.isClozeNote(currentLine)) {
+    } else if (cardType === null && (clozecrafter.isClozeNote(textOnlyLines[i2]) || containsMathCloze(currentLine))) {
       cardType = 4 /* Cloze */;
     }
   }
-  if (cardType && cardText) {
+  if (cardType && cardText && !hasEmptyAnswer(cardType, cardText, options)) {
     lastLineNo = lines.length - 1;
     cards.push(new ParsedQuestionInfo(cardType, cardText.trimEnd(), firstLineNo, lastLineNo));
   }
@@ -15875,57 +18050,87 @@ var SchedulingPage = class extends SettingsPage {
   }
 };
 
-// node_modules/.pnpm/@kurkle+color@0.3.4/node_modules/@kurkle/color/dist/color.esm.js
-function round(v2) {
-  return v2 + 0.5 | 0;
+// node_modules/.pnpm/@kurkle+color@0.6.6/node_modules/@kurkle/color/dist/color.esm.js
+function round(value) {
+  return value + 0.5 | 0;
 }
-var lim = (v2, l2, h3) => Math.max(Math.min(v2, h3), l2);
-function p2b(v2) {
-  return lim(round(v2 * 2.55), 0, 255);
+var lim = (value, min, max) => Math.max(Math.min(value, max), min);
+function p2b(percent) {
+  return lim(round(percent * 255 / 100), 0, 255);
 }
-function n2b(v2) {
-  return lim(round(v2 * 255), 0, 255);
+function n2b(ratio) {
+  return lim(round(ratio * 255), 0, 255);
 }
-function b2n(v2) {
-  return lim(round(v2 / 2.55) / 100, 0, 1);
+function b2n(byte) {
+  return lim(round(byte / 2.55) / 100, 0, 1);
 }
-function n2p(v2) {
-  return lim(round(v2 * 100), 0, 100);
+function n2p(ratio) {
+  return lim(round(ratio * 100), 0, 100);
 }
-var map$1 = { 0: 0, 1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6, 7: 7, 8: 8, 9: 9, A: 10, B: 11, C: 12, D: 13, E: 14, F: 15, a: 10, b: 11, c: 12, d: 13, e: 14, f: 15 };
+function parseAlpha(value, percent) {
+  if (value === void 0) {
+    return 255;
+  }
+  const v2 = value === "none" ? 0 : +value;
+  return percent ? p2b(v2) : n2b(v2);
+}
+var map = {
+  0: 0,
+  1: 1,
+  2: 2,
+  3: 3,
+  4: 4,
+  5: 5,
+  6: 6,
+  7: 7,
+  8: 8,
+  9: 9,
+  A: 10,
+  a: 10,
+  B: 11,
+  b: 11,
+  C: 12,
+  c: 12,
+  D: 13,
+  d: 13,
+  E: 14,
+  e: 14,
+  F: 15,
+  f: 15
+};
 var hex = [..."0123456789ABCDEF"];
 var h1 = (b2) => hex[b2 & 15];
 var h2 = (b2) => hex[(b2 & 240) >> 4] + hex[b2 & 15];
 var eq = (b2) => (b2 & 240) >> 4 === (b2 & 15);
 var isShort = (v2) => eq(v2.r) && eq(v2.g) && eq(v2.b) && eq(v2.a);
 function hexParse(str) {
-  var len = str.length;
-  var ret;
-  if (str[0] === "#") {
-    if (len === 4 || len === 5) {
-      ret = {
-        r: 255 & map$1[str[1]] * 17,
-        g: 255 & map$1[str[2]] * 17,
-        b: 255 & map$1[str[3]] * 17,
-        a: len === 5 ? map$1[str[4]] * 17 : 255
-      };
-    } else if (len === 7 || len === 9) {
-      ret = {
-        r: map$1[str[1]] << 4 | map$1[str[2]],
-        g: map$1[str[3]] << 4 | map$1[str[4]],
-        b: map$1[str[5]] << 4 | map$1[str[6]],
-        a: len === 9 ? map$1[str[7]] << 4 | map$1[str[8]] : 255
-      };
-    }
+  if (str[0] !== "#") {
+    return;
   }
-  return ret;
+  const len = str.length;
+  if (len === 4 || len === 5) {
+    return {
+      a: len === 5 ? map[str[4]] << 4 | map[str[4]] : 255,
+      b: map[str[3]] << 4 | map[str[3]],
+      g: map[str[2]] << 4 | map[str[2]],
+      r: map[str[1]] << 4 | map[str[1]]
+    };
+  }
+  if (len === 7 || len === 9) {
+    return {
+      a: len === 9 ? map[str[7]] << 4 | map[str[8]] : 255,
+      b: map[str[5]] << 4 | map[str[6]],
+      g: map[str[3]] << 4 | map[str[4]],
+      r: map[str[1]] << 4 | map[str[2]]
+    };
+  }
 }
 var alpha = (a2, f2) => a2 < 255 ? f2(a2) : "";
-function hexString(v2) {
-  var f2 = isShort(v2) ? h1 : h2;
-  return v2 ? "#" + f2(v2.r) + f2(v2.g) + f2(v2.b) + alpha(v2.a, f2) : void 0;
+function hexString(color2) {
+  const f2 = color2 && isShort(color2) ? h1 : h2;
+  return color2 ? `#${f2(color2.r)}${f2(color2.g)}${f2(color2.b)}${alpha(color2.a, f2)}` : void 0;
 }
-var HUE_RE = /^(hsla?|hwb|hsv)\(\s*([-+.e\d]+)(?:deg)?[\s,]+([-+.e\d]+)%[\s,]+([-+.e\d]+)%(?:[\s,]+([-+.e\d]+)(%)?)?\s*\)$/;
+var HUE_RE = /^(hsla?|hwb|hsv)\(\s*([-+.e\d]+)(?:deg)?[\s,]+([-+.e\d]+)%[\s,]+([-+.e\d]+)%(?:[\s,/]+([-+.e\d]+)(%)?)?\s*\)$/;
 function hsl2rgbn(h3, s2, l2) {
   const a2 = s2 * Math.min(l2, 1 - l2);
   const f2 = (n2, k = (n2 + h3 / 30) % 12) => l2 - a2 * Math.max(Math.min(k - 3, 9 - k, 1), -1);
@@ -15958,15 +18163,17 @@ function hueValue(r2, g2, b2, d2, max) {
   }
   return (r2 - g2) / d2 + 4;
 }
-function rgb2hsl(v2) {
+function rgb2hsl(color2) {
   const range2 = 255;
-  const r2 = v2.r / range2;
-  const g2 = v2.g / range2;
-  const b2 = v2.b / range2;
+  const r2 = color2.r / range2;
+  const g2 = color2.g / range2;
+  const b2 = color2.b / range2;
   const max = Math.max(r2, g2, b2);
   const min = Math.min(r2, g2, b2);
   const l2 = (max + min) / 2;
-  let h3, s2, d2;
+  let h3 = 0;
+  let s2 = 0;
+  let d2;
   if (max !== min) {
     d2 = max - min;
     s2 = l2 > 0.5 ? d2 / (2 - max - min) : d2 / (max + min);
@@ -15992,14 +18199,11 @@ function hue(h3) {
 }
 function hueParse(str) {
   const m2 = HUE_RE.exec(str);
-  let a2 = 255;
   let v2;
   if (!m2) {
-    return;
+    return void 0;
   }
-  if (m2[5] !== v2) {
-    a2 = m2[6] ? p2b(+m2[5]) : n2b(+m2[5]);
-  }
+  const a2 = parseAlpha(m2[5], m2[6]);
   const h3 = hue(+m2[2]);
   const p1 = +m2[3] / 100;
   const p2 = +m2[4] / 100;
@@ -16011,315 +18215,242 @@ function hueParse(str) {
     v2 = hsl2rgb(h3, p1, p2);
   }
   return {
-    r: v2[0],
-    g: v2[1],
+    a: a2,
     b: v2[2],
-    a: a2
+    g: v2[1],
+    r: v2[0]
   };
 }
-function rotate(v2, deg) {
-  var h3 = rgb2hsl(v2);
-  h3[0] = hue(h3[0] + deg);
-  h3 = hsl2rgb(h3);
-  v2.r = h3[0];
-  v2.g = h3[1];
-  v2.b = h3[2];
+function rotate(color2, degrees) {
+  const h3 = rgb2hsl(color2);
+  const rgb = hsl2rgbn(hue(h3[0] + degrees), h3[1], h3[2]);
+  color2.r = n2b(rgb[0]);
+  color2.g = n2b(rgb[1]);
+  color2.b = n2b(rgb[2]);
 }
-function hslString(v2) {
-  if (!v2) {
-    return;
+function hslString(color2) {
+  if (!color2) {
+    return void 0;
   }
-  const a2 = rgb2hsl(v2);
+  const a2 = rgb2hsl(color2);
   const h3 = a2[0];
   const s2 = n2p(a2[1]);
   const l2 = n2p(a2[2]);
-  return v2.a < 255 ? `hsla(${h3}, ${s2}%, ${l2}%, ${b2n(v2.a)})` : `hsl(${h3}, ${s2}%, ${l2}%)`;
+  return color2.a < 255 ? `hsla(${h3}, ${s2}%, ${l2}%, ${b2n(color2.a)})` : `hsl(${h3}, ${s2}%, ${l2}%)`;
 }
-var map = {
-  x: "dark",
-  Z: "light",
-  Y: "re",
-  X: "blu",
-  W: "gr",
-  V: "medium",
-  U: "slate",
-  A: "ee",
-  T: "ol",
-  S: "or",
-  B: "ra",
-  C: "lateg",
-  D: "ights",
-  R: "in",
-  Q: "turquois",
-  E: "hi",
-  P: "ro",
-  O: "al",
-  N: "le",
-  M: "de",
-  L: "yello",
-  F: "en",
-  K: "ch",
-  G: "arks",
-  H: "ea",
-  I: "ightg",
-  J: "wh"
-};
-var names$1 = {
-  OiceXe: "f0f8ff",
-  antiquewEte: "faebd7",
-  aqua: "ffff",
-  aquamarRe: "7fffd4",
-  azuY: "f0ffff",
-  beige: "f5f5dc",
-  bisque: "ffe4c4",
-  black: "0",
-  blanKedOmond: "ffebcd",
-  Xe: "ff",
-  XeviTet: "8a2be2",
-  bPwn: "a52a2a",
-  burlywood: "deb887",
-  caMtXe: "5f9ea0",
-  KartYuse: "7fff00",
-  KocTate: "d2691e",
-  cSO: "ff7f50",
-  cSnflowerXe: "6495ed",
-  cSnsilk: "fff8dc",
-  crimson: "dc143c",
-  cyan: "ffff",
-  xXe: "8b",
-  xcyan: "8b8b",
-  xgTMnPd: "b8860b",
-  xWay: "a9a9a9",
-  xgYF: "6400",
-  xgYy: "a9a9a9",
-  xkhaki: "bdb76b",
-  xmagFta: "8b008b",
-  xTivegYF: "556b2f",
-  xSange: "ff8c00",
-  xScEd: "9932cc",
-  xYd: "8b0000",
-  xsOmon: "e9967a",
-  xsHgYF: "8fbc8f",
-  xUXe: "483d8b",
-  xUWay: "2f4f4f",
-  xUgYy: "2f4f4f",
-  xQe: "ced1",
-  xviTet: "9400d3",
-  dAppRk: "ff1493",
-  dApskyXe: "bfff",
-  dimWay: "696969",
-  dimgYy: "696969",
-  dodgerXe: "1e90ff",
-  fiYbrick: "b22222",
-  flSOwEte: "fffaf0",
-  foYstWAn: "228b22",
-  fuKsia: "ff00ff",
-  gaRsbSo: "dcdcdc",
-  ghostwEte: "f8f8ff",
-  gTd: "ffd700",
-  gTMnPd: "daa520",
-  Way: "808080",
-  gYF: "8000",
-  gYFLw: "adff2f",
-  gYy: "808080",
-  honeyMw: "f0fff0",
-  hotpRk: "ff69b4",
-  RdianYd: "cd5c5c",
-  Rdigo: "4b0082",
-  ivSy: "fffff0",
-  khaki: "f0e68c",
-  lavFMr: "e6e6fa",
-  lavFMrXsh: "fff0f5",
-  lawngYF: "7cfc00",
-  NmoncEffon: "fffacd",
-  ZXe: "add8e6",
-  ZcSO: "f08080",
-  Zcyan: "e0ffff",
-  ZgTMnPdLw: "fafad2",
-  ZWay: "d3d3d3",
-  ZgYF: "90ee90",
-  ZgYy: "d3d3d3",
-  ZpRk: "ffb6c1",
-  ZsOmon: "ffa07a",
-  ZsHgYF: "20b2aa",
-  ZskyXe: "87cefa",
-  ZUWay: "778899",
-  ZUgYy: "778899",
-  ZstAlXe: "b0c4de",
-  ZLw: "ffffe0",
-  lime: "ff00",
-  limegYF: "32cd32",
-  lRF: "faf0e6",
-  magFta: "ff00ff",
-  maPon: "800000",
-  VaquamarRe: "66cdaa",
-  VXe: "cd",
-  VScEd: "ba55d3",
-  VpurpN: "9370db",
-  VsHgYF: "3cb371",
-  VUXe: "7b68ee",
-  VsprRggYF: "fa9a",
-  VQe: "48d1cc",
-  VviTetYd: "c71585",
-  midnightXe: "191970",
-  mRtcYam: "f5fffa",
-  mistyPse: "ffe4e1",
-  moccasR: "ffe4b5",
-  navajowEte: "ffdead",
-  navy: "80",
-  Tdlace: "fdf5e6",
-  Tive: "808000",
-  TivedBb: "6b8e23",
-  Sange: "ffa500",
-  SangeYd: "ff4500",
-  ScEd: "da70d6",
-  pOegTMnPd: "eee8aa",
-  pOegYF: "98fb98",
-  pOeQe: "afeeee",
-  pOeviTetYd: "db7093",
-  papayawEp: "ffefd5",
-  pHKpuff: "ffdab9",
-  peru: "cd853f",
-  pRk: "ffc0cb",
-  plum: "dda0dd",
-  powMrXe: "b0e0e6",
-  purpN: "800080",
-  YbeccapurpN: "663399",
-  Yd: "ff0000",
-  Psybrown: "bc8f8f",
-  PyOXe: "4169e1",
-  saddNbPwn: "8b4513",
-  sOmon: "fa8072",
-  sandybPwn: "f4a460",
-  sHgYF: "2e8b57",
-  sHshell: "fff5ee",
-  siFna: "a0522d",
-  silver: "c0c0c0",
-  skyXe: "87ceeb",
-  UXe: "6a5acd",
-  UWay: "708090",
-  UgYy: "708090",
-  snow: "fffafa",
-  sprRggYF: "ff7f",
-  stAlXe: "4682b4",
-  tan: "d2b48c",
-  teO: "8080",
-  tEstN: "d8bfd8",
-  tomato: "ff6347",
-  Qe: "40e0d0",
-  viTet: "ee82ee",
-  JHt: "f5deb3",
-  wEte: "ffffff",
-  wEtesmoke: "f5f5f5",
-  Lw: "ffff00",
-  LwgYF: "9acd32"
-};
+var names = "alicebluef0f8ff antiquewhitefaebd7 aqua00ffff aquamarine7fffd4 azuref0ffff beigef5f5dc bisqueffe4c4 black000000 blanchedalmondffebcd blue0000ff blueviolet8a2be2 browna52a2a burlywooddeb887 cadetblue5f9ea0 chartreuse7fff00 chocolated2691e coralff7f50 cornflowerblue6495ed cornsilkfff8dc crimsondc143c cyan00ffff darkblue00008b darkcyan008b8b darkgoldenrodb8860b darkgraya9a9a9 darkgreen006400 darkgreya9a9a9 darkkhakibdb76b darkmagenta8b008b darkolivegreen556b2f darkorangeff8c00 darkorchid9932cc darkred8b0000 darksalmone9967a darkseagreen8fbc8f darkslateblue483d8b darkslategray2f4f4f darkslategrey2f4f4f darkturquoise00ced1 darkviolet9400d3 deeppinkff1493 deepskyblue00bfff dimgray696969 dimgrey696969 dodgerblue1e90ff firebrickb22222 floralwhitefffaf0 forestgreen228b22 fuchsiaff00ff gainsborodcdcdc ghostwhitef8f8ff goldffd700 goldenroddaa520 gray808080 green008000 greenyellowadff2f grey808080 honeydewf0fff0 hotpinkff69b4 indianredcd5c5c indigo4b0082 ivoryfffff0 khakif0e68c lavendere6e6fa lavenderblushfff0f5 lawngreen7cfc00 lemonchiffonfffacd lightblueadd8e6 lightcoralf08080 lightcyane0ffff lightgoldenrodyellowfafad2 lightgrayd3d3d3 lightgreen90ee90 lightgreyd3d3d3 lightpinkffb6c1 lightsalmonffa07a lightseagreen20b2aa lightskyblue87cefa lightslategray778899 lightslategrey778899 lightsteelblueb0c4de lightyellowffffe0 lime00ff00 limegreen32cd32 linenfaf0e6 magentaff00ff maroon800000 mediumaquamarine66cdaa mediumblue0000cd mediumorchidba55d3 mediumpurple9370db mediumseagreen3cb371 mediumslateblue7b68ee mediumspringgreen00fa9a mediumturquoise48d1cc mediumvioletredc71585 midnightblue191970 mintcreamf5fffa mistyroseffe4e1 moccasinffe4b5 navajowhiteffdead navy000080 oldlacefdf5e6 olive808000 olivedrab6b8e23 orangeffa500 orangeredff4500 orchidda70d6 palegoldenrodeee8aa palegreen98fb98 paleturquoiseafeeee palevioletreddb7093 papayawhipffefd5 peachpuffffdab9 perucd853f pinkffc0cb plumdda0dd powderblueb0e0e6 purple800080 rebeccapurple663399 redff0000 rosybrownbc8f8f royalblue4169e1 saddlebrown8b4513 salmonfa8072 sandybrownf4a460 seagreen2e8b57 seashellfff5ee siennaa0522d silverc0c0c0 skyblue87ceeb slateblue6a5acd slategray708090 slategrey708090 snowfffafa springgreen00ff7f steelblue4682b4 tand2b48c teal008080 thistled8bfd8 tomatoff6347 turquoise40e0d0 violetee82ee wheatf5deb3 whiteffffff whitesmokef5f5f5 yellowffff00 yellowgreen9acd32";
 function unpack() {
   const unpacked = {};
-  const keys = Object.keys(names$1);
-  const tkeys = Object.keys(map);
-  let i2, j2, k, ok, nk;
-  for (i2 = 0; i2 < keys.length; i2++) {
-    ok = nk = keys[i2];
-    for (j2 = 0; j2 < tkeys.length; j2++) {
-      k = tkeys[j2];
-      nk = nk.replace(k, map[k]);
-    }
-    k = parseInt(names$1[ok], 16);
-    unpacked[nk] = [k >> 16 & 255, k >> 8 & 255, k & 255];
+  for (const entry of names.split(" ")) {
+    const k = parseInt(entry.slice(-6), 16);
+    unpacked[entry.slice(0, -6)] = [k >> 16 & 255, k >> 8 & 255, k & 255];
   }
   return unpacked;
 }
-var names;
+var names2;
 function nameParse(str) {
-  if (!names) {
-    names = unpack();
-    names.transparent = [0, 0, 0, 0];
+  if (!names2) {
+    names2 = unpack();
+    names2.transparent = [0, 0, 0, 0];
   }
-  const a2 = names[str.toLowerCase()];
+  const a2 = names2[str.toLowerCase()];
   return a2 && {
-    r: a2[0],
-    g: a2[1],
+    a: a2.length === 4 ? a2[3] : 255,
     b: a2[2],
-    a: a2.length === 4 ? a2[3] : 255
+    g: a2[1],
+    r: a2[0]
   };
 }
-var RGB_RE = /^rgba?\(\s*([-+.\d]+)(%)?[\s,]+([-+.e\d]+)(%)?[\s,]+([-+.e\d]+)(%)?(?:[\s,/]+([-+.e\d]+)(%)?)?\s*\)$/;
+function linear2srgb(linear2) {
+  return linear2 <= 31308e-7 ? linear2 * 12.92 : linear2 ** (1 / 2.4) * 1.055 - 0.055;
+}
+function srgb2linear(srgb) {
+  return srgb <= 0.04045 ? srgb / 12.92 : ((srgb + 0.055) / 1.055) ** 2.4;
+}
+function interpolate(from, to, t3) {
+  const r2 = srgb2linear(b2n(from.r));
+  const g2 = srgb2linear(b2n(from.g));
+  const b2 = srgb2linear(b2n(from.b));
+  return {
+    a: from.a + t3 * (to.a - from.a),
+    b: n2b(linear2srgb(b2 + t3 * (srgb2linear(b2n(to.b)) - b2))),
+    g: n2b(linear2srgb(g2 + t3 * (srgb2linear(b2n(to.g)) - g2))),
+    r: n2b(linear2srgb(r2 + t3 * (srgb2linear(b2n(to.r)) - r2)))
+  };
+}
+var OKLCH_RE = /^oklch\(\s*([-+.e\d]+|none)(%)?[\s,]+([-+.e\d]+|none)(%)?[\s,]+([-+.e\d]+|none)(deg|rad|grad|turn)?(?:[\s,/]+([-+.e\d]+|none)(%)?)?\s*\)$/;
+var HUE_UNITS = {
+  deg: 1,
+  grad: 0.9,
+  rad: 180 / Math.PI,
+  turn: 360
+};
+function rgb2oklab(r2, g2, b2) {
+  const R2 = srgb2linear(r2 / 255);
+  const G2 = srgb2linear(g2 / 255);
+  const B2 = srgb2linear(b2 / 255);
+  const l2 = Math.cbrt(0.4122214708 * R2 + 0.5363325363 * G2 + 0.0514459929 * B2);
+  const m2 = Math.cbrt(0.2119034982 * R2 + 0.6806995451 * G2 + 0.1073969566 * B2);
+  const s2 = Math.cbrt(0.0883024619 * R2 + 0.2817188376 * G2 + 0.6299787005 * B2);
+  return [
+    0.2104542553 * l2 + 0.793617785 * m2 - 0.0040720468 * s2,
+    1.9779984951 * l2 - 2.428592205 * m2 + 0.4505937099 * s2,
+    0.0259040371 * l2 + 0.7827717662 * m2 - 0.808675766 * s2
+  ];
+}
+function oklab2rgbn(L2, a2, b2) {
+  const l0 = L2 + 0.3963377774 * a2 + 0.2158037573 * b2;
+  const m0 = L2 - 0.1055613458 * a2 - 0.0638541728 * b2;
+  const s0 = L2 - 0.0894841775 * a2 - 1.291485548 * b2;
+  const l2 = l0 * l0 * l0;
+  const m2 = m0 * m0 * m0;
+  const s2 = s0 * s0 * s0;
+  return [
+    linear2srgb(4.0767416621 * l2 - 3.3077115913 * m2 + 0.2309699292 * s2),
+    linear2srgb(-1.2684380046 * l2 + 2.6097574011 * m2 - 0.3413193965 * s2),
+    linear2srgb(-0.0041960863 * l2 - 0.7034186147 * m2 + 1.707614701 * s2)
+  ];
+}
+function rgb2oklch(color2) {
+  const [L2, a2, b2] = rgb2oklab(color2.r, color2.g, color2.b);
+  const C2 = Math.hypot(a2, b2);
+  let H2 = 0;
+  if (C2 >= 1e-4) {
+    H2 = Math.atan2(b2, a2) * 180 / Math.PI;
+    if (H2 < 0) {
+      H2 += 360;
+    }
+  }
+  return [L2, C2, H2];
+}
+function oklch2rgb(l2, c2, h3) {
+  let L2;
+  let C2;
+  let H2;
+  if (Array.isArray(l2)) {
+    L2 = l2[0];
+    C2 = l2[1];
+    H2 = l2[2];
+  } else {
+    L2 = l2;
+    C2 = c2;
+    H2 = h3;
+  }
+  const rad = H2 * Math.PI / 180;
+  const rgb = oklab2rgbn(L2, C2 * Math.cos(rad), C2 * Math.sin(rad));
+  rgb[0] = n2b(rgb[0]);
+  rgb[1] = n2b(rgb[1]);
+  rgb[2] = n2b(rgb[2]);
+  return rgb;
+}
+function component(v2) {
+  return v2 === "none" ? 0 : +v2;
+}
+function oklchParse(str) {
+  const m2 = OKLCH_RE.exec(str);
+  if (!m2) {
+    return void 0;
+  }
+  const rawL = component(m2[1]);
+  const l2 = lim(m2[2] ? rawL / 100 : rawL, 0, 1);
+  const rawC = component(m2[3]);
+  const c2 = Math.max(m2[4] ? rawC / 100 * 0.4 : rawC, 0);
+  const h3 = component(m2[5]) * (m2[6] ? HUE_UNITS[m2[6]] : 1);
+  const a2 = parseAlpha(m2[7], !!m2[8]);
+  const rgb = oklch2rgb(l2, c2, h3);
+  return {
+    a: a2,
+    b: rgb[2],
+    g: rgb[1],
+    r: rgb[0]
+  };
+}
+function oklchString(color2) {
+  if (!color2) {
+    return void 0;
+  }
+  const [L2, C2, H2] = rgb2oklch(color2);
+  const l2 = Math.round(L2 * 1e4) / 1e4;
+  const c2 = Math.round(C2 * 1e4) / 1e4;
+  const h3 = Math.round(H2 * 100) / 100;
+  return color2.a < 255 ? `oklch(${l2} ${c2} ${h3} / ${b2n(color2.a)})` : `oklch(${l2} ${c2} ${h3})`;
+}
+var NUMBER = String.raw`([-+]?(?:\d*\.\d+|\d+)(?:[eE][-+]?\d+)?)`;
+var RGB_RE = new RegExp(
+  String.raw`^rgba?\(\s*${NUMBER}(%)?[\s,]+${NUMBER}(%)?[\s,]+${NUMBER}(%)?(?:[\s,/]+${NUMBER}(%)?)?\s*\)$`
+);
 function rgbParse(str) {
   const m2 = RGB_RE.exec(str);
   let a2 = 255;
   let r2, g2, b2;
   if (!m2) {
-    return;
+    return void 0;
   }
-  if (m2[7] !== r2) {
+  if (m2[7] !== void 0) {
     const v2 = +m2[7];
     a2 = m2[8] ? p2b(v2) : lim(v2 * 255, 0, 255);
   }
   r2 = +m2[1];
   g2 = +m2[3];
   b2 = +m2[5];
-  r2 = 255 & (m2[2] ? p2b(r2) : lim(r2, 0, 255));
-  g2 = 255 & (m2[4] ? p2b(g2) : lim(g2, 0, 255));
-  b2 = 255 & (m2[6] ? p2b(b2) : lim(b2, 0, 255));
+  r2 = m2[2] ? p2b(r2) : round(lim(r2, 0, 255));
+  g2 = m2[4] ? p2b(g2) : round(lim(g2, 0, 255));
+  b2 = m2[6] ? p2b(b2) : round(lim(b2, 0, 255));
   return {
-    r: r2,
-    g: g2,
+    a: a2,
     b: b2,
-    a: a2
+    g: g2,
+    r: r2
   };
 }
-function rgbString(v2) {
-  return v2 && (v2.a < 255 ? `rgba(${v2.r}, ${v2.g}, ${v2.b}, ${b2n(v2.a)})` : `rgb(${v2.r}, ${v2.g}, ${v2.b})`);
+function rgbString(color2) {
+  return color2 && (color2.a < 255 ? `rgba(${color2.r}, ${color2.g}, ${color2.b}, ${b2n(color2.a)})` : `rgb(${color2.r}, ${color2.g}, ${color2.b})`);
 }
-var to = (v2) => v2 <= 31308e-7 ? v2 * 12.92 : Math.pow(v2, 1 / 2.4) * 1.055 - 0.055;
-var from = (v2) => v2 <= 0.04045 ? v2 / 12.92 : Math.pow((v2 + 0.055) / 1.055, 2.4);
-function interpolate(rgb1, rgb2, t3) {
-  const r2 = from(b2n(rgb1.r));
-  const g2 = from(b2n(rgb1.g));
-  const b2 = from(b2n(rgb1.b));
-  return {
-    r: n2b(to(r2 + t3 * (from(b2n(rgb2.r)) - r2))),
-    g: n2b(to(g2 + t3 * (from(b2n(rgb2.g)) - g2))),
-    b: n2b(to(b2 + t3 * (from(b2n(rgb2.b)) - b2))),
-    a: rgb1.a + t3 * (rgb2.a - rgb1.a)
-  };
-}
+var COMMENT_REGEXP = /\/\*[\s\S]*?\*\//g;
 function modHSL(v2, i2, ratio) {
   if (v2) {
-    let tmp = rgb2hsl(v2);
+    const tmp = rgb2hsl(v2);
     tmp[i2] = Math.max(0, Math.min(tmp[i2] + tmp[i2] * ratio, i2 === 0 ? 360 : 1));
-    tmp = hsl2rgb(tmp);
-    v2.r = tmp[0];
-    v2.g = tmp[1];
-    v2.b = tmp[2];
+    const rgb = hsl2rgbn(tmp[0], tmp[1], tmp[2]);
+    v2.r = n2b(rgb[0]);
+    v2.g = n2b(rgb[1]);
+    v2.b = n2b(rgb[2]);
   }
 }
 function clone(v2, proto) {
   return v2 ? Object.assign(proto || {}, v2) : v2;
 }
 function fromObject(input) {
-  var v2 = { r: 0, g: 0, b: 0, a: 255 };
+  let v2 = { a: 255, b: 0, g: 0, r: 0 };
   if (Array.isArray(input)) {
     if (input.length >= 3) {
-      v2 = { r: input[0], g: input[1], b: input[2], a: 255 };
+      v2 = { a: 255, b: input[2], g: input[1], r: input[0] };
       if (input.length > 3) {
         v2.a = n2b(input[3]);
       }
     }
   } else {
-    v2 = clone(input, { r: 0, g: 0, b: 0, a: 1 });
+    v2 = clone(input, { a: 1, b: 0, g: 0, r: 0 });
     v2.a = n2b(v2.a);
   }
   return v2;
 }
 function functionParse(str) {
-  if (str.charAt(0) === "r") {
-    return rgbParse(str);
+  const clean = (str.indexOf("/*") === -1 ? str : str.replace(COMMENT_REGEXP, "")).trim();
+  const first = clean.charAt(0);
+  if (first === "r") {
+    return rgbParse(clean);
   }
-  return hueParse(str);
+  if (first === "o") {
+    return oklchParse(clean);
+  }
+  return hueParse(clean);
 }
 var Color = class _Color {
+  /**
+   * constructor
+   * @param input
+   */
   constructor(input) {
     if (input instanceof _Color) {
       return input;
@@ -16331,108 +18462,213 @@ var Color = class _Color {
     } else if (type === "string") {
       v2 = hexParse(input) || nameParse(input) || functionParse(input);
     }
-    this._rgb = v2;
-    this._valid = !!v2;
+    this.h = v2;
+    this.i = !!v2;
   }
+  /**
+   * `true` if this is a valid color
+   * @returns {boolean}
+   */
   get valid() {
-    return this._valid;
+    return this.i;
   }
+  /**
+   * @returns {RGBA} - the color
+   */
   get rgb() {
-    var v2 = clone(this._rgb);
+    const v2 = clone(this.h);
     if (v2) {
       v2.a = b2n(v2.a);
     }
     return v2;
   }
+  /**
+   * @param obj - the color
+   */
   set rgb(obj) {
-    this._rgb = fromObject(obj);
+    this.h = fromObject(obj);
   }
+  /**
+   * rgb(a) string
+   * @return {string|undefined}
+   */
   rgbString() {
-    return this._valid ? rgbString(this._rgb) : void 0;
+    return this.i ? rgbString(this.h) : void 0;
   }
+  /**
+   * hex string
+   * @return {string|undefined}
+   */
   hexString() {
-    return this._valid ? hexString(this._rgb) : void 0;
+    return this.i ? hexString(this.h) : void 0;
   }
+  /**
+   * hsl(a) string
+   * @return {string|undefined}
+   */
   hslString() {
-    return this._valid ? hslString(this._rgb) : void 0;
+    return this.i ? hslString(this.h) : void 0;
   }
-  mix(color2, weight) {
+  /**
+   * oklch string
+   * @return {string|undefined}
+   */
+  oklchString() {
+    return this.i ? oklchString(this.h) : void 0;
+  }
+  /**
+   * Mix another color to this color.
+   * @param color - Color to mix in
+   * @param weight - 0..1
+   * @returns {Color}
+   */
+  mix(color2, weight = 0.5) {
     if (color2) {
-      const c1 = this.rgb;
-      const c2 = color2.rgb;
-      let w2;
-      const p2 = weight === w2 ? 0.5 : weight;
-      const w3 = 2 * p2 - 1;
-      const a2 = c1.a - c2.a;
-      const w1 = ((w3 * a2 === -1 ? w3 : (w3 + a2) / (1 + w3 * a2)) + 1) / 2;
-      w2 = 1 - w1;
-      c1.r = 255 & w1 * c1.r + w2 * c2.r + 0.5;
-      c1.g = 255 & w1 * c1.g + w2 * c2.g + 0.5;
-      c1.b = 255 & w1 * c1.b + w2 * c2.b + 0.5;
-      c1.a = p2 * c1.a + (1 - p2) * c2.a;
-      this.rgb = c1;
+      const v1 = this.h;
+      const v2 = color2.h;
+      const a1 = b2n(v1.a);
+      const a2 = b2n(v2.a);
+      const w2 = 2 * weight - 1;
+      const a3 = a1 - a2;
+      const w1 = ((w2 * a3 === -1 ? w2 : (w2 + a3) / (1 + w2 * a3)) + 1) / 2;
+      const w22 = 1 - w1;
+      v1.r = 255 & w1 * v1.r + w22 * v2.r + 0.5;
+      v1.g = 255 & w1 * v1.g + w22 * v2.g + 0.5;
+      v1.b = 255 & w1 * v1.b + w22 * v2.b + 0.5;
+      v1.a = n2b(weight * a1 + (1 - weight) * a2);
     }
     return this;
   }
+  /**
+   * Interpolate a color value between this and `color`
+   * @param color
+   * @param t - 0..1
+   * @returns {Color}
+   */
   interpolate(color2, t3) {
     if (color2) {
-      this._rgb = interpolate(this._rgb, color2._rgb, t3);
+      this.h = interpolate(this.h, color2.h, t3);
     }
     return this;
   }
+  /**
+   * Clone
+   * @returns {Color}
+   */
   clone() {
     return new _Color(this.rgb);
   }
+  /**
+   * Set alpha
+   * @param a - the alpha [0..1]
+   * @returns {Color}
+   */
   alpha(a2) {
-    this._rgb.a = n2b(a2);
+    this.h.a = n2b(a2);
     return this;
   }
+  /**
+   * Make clearer
+   * @param ratio - ratio [0..1]
+   * @returns {Color}
+   */
   clearer(ratio) {
-    const rgb = this._rgb;
+    const rgb = this.h;
     rgb.a *= 1 - ratio;
     return this;
   }
+  /**
+   * Convert to grayscale
+   * @returns {Color}
+   */
   greyscale() {
-    const rgb = this._rgb;
+    const rgb = this.h;
     const val = round(rgb.r * 0.3 + rgb.g * 0.59 + rgb.b * 0.11);
     rgb.r = rgb.g = rgb.b = val;
     return this;
   }
+  /**
+   * Opaquer
+   * @param ratio - ratio [0..1]
+   * @returns {Color}
+   */
   opaquer(ratio) {
-    const rgb = this._rgb;
+    const rgb = this.h;
     rgb.a *= 1 + ratio;
     return this;
   }
+  /**
+   * Negates the rgb value
+   * @returns {Color}
+   */
   negate() {
-    const v2 = this._rgb;
+    const v2 = this.h;
     v2.r = 255 - v2.r;
     v2.g = 255 - v2.g;
     v2.b = 255 - v2.b;
     return this;
   }
+  /**
+   * Lighten
+   * @param ratio - ratio [0..1]
+   * @returns {Color}
+   */
   lighten(ratio) {
-    modHSL(this._rgb, 2, ratio);
+    modHSL(this.h, 2, ratio);
     return this;
   }
+  /**
+   * Darken
+   * @param ratio - ratio [0..1]
+   * @returns {Color}
+   */
   darken(ratio) {
-    modHSL(this._rgb, 2, -ratio);
+    modHSL(this.h, 2, -ratio);
     return this;
   }
+  /**
+   * Saturate
+   * @param ratio - ratio [0..1]
+   * @returns {Color}
+   */
   saturate(ratio) {
-    modHSL(this._rgb, 1, ratio);
+    modHSL(this.h, 1, ratio);
     return this;
   }
+  /**
+   * Desaturate
+   * @param ratio - ratio [0..1]
+   * @returns {Color}
+   */
   desaturate(ratio) {
-    modHSL(this._rgb, 1, -ratio);
+    modHSL(this.h, 1, -ratio);
     return this;
   }
+  /**
+   * Rotate
+   * @param deg - degrees to rotate
+   * @returns {Color}
+   */
   rotate(deg) {
-    rotate(this._rgb, deg);
+    rotate(this.h, deg);
     return this;
   }
 };
 
-// node_modules/.pnpm/chart.js@4.5.1/node_modules/chart.js/dist/chunks/helpers.dataset.js
+// node_modules/.pnpm/chart.js@4.6.2/node_modules/chart.js/dist/chunks/helpers.dataset.js
+function isPatternOrGradient(value) {
+  if (value && typeof value === "object") {
+    const type = value.toString();
+    return type === "[object CanvasPattern]" || type === "[object CanvasGradient]";
+  }
+  return false;
+}
+function color(value) {
+  return isPatternOrGradient(value) ? value : new Color(value);
+}
+function getHoverColor(value) {
+  return isPatternOrGradient(value) ? value : new Color(value).saturate(0.5).darken(0.1).hexString();
+}
 function noop() {
 }
 var uid = /* @__PURE__ */ (() => {
@@ -16581,13 +18817,10 @@ function _mergerIf(key, target, source) {
     target[key] = clone2(sval);
   }
 }
-var keyResolvers = {
-  // Chart.helpers.core resolveObjectKey should resolve empty key to root object
-  "": (v2) => v2,
-  // default resolvers
-  x: (o2) => o2.x,
-  y: (o2) => o2.y
-};
+var keyResolvers = /* @__PURE__ */ Object.create(null);
+keyResolvers[""] = (v2) => v2;
+keyResolvers.x = (o2) => o2.x;
+keyResolvers.y = (o2) => o2.y;
 function _splitKey(key) {
   const parts = key.split(".");
   const keys = [];
@@ -16751,572 +18984,6 @@ function _int16Range(value) {
 function _isBetween(value, start, end, epsilon = 1e-6) {
   return value >= Math.min(start, end) - epsilon && value <= Math.max(start, end) + epsilon;
 }
-function _lookup(table, value, cmp) {
-  cmp = cmp || ((index) => table[index] < value);
-  let hi2 = table.length - 1;
-  let lo = 0;
-  let mid;
-  while (hi2 - lo > 1) {
-    mid = lo + hi2 >> 1;
-    if (cmp(mid)) {
-      lo = mid;
-    } else {
-      hi2 = mid;
-    }
-  }
-  return {
-    lo,
-    hi: hi2
-  };
-}
-var _lookupByKey = (table, key, value, last) => _lookup(table, value, last ? (index) => {
-  const ti = table[index][key];
-  return ti < value || ti === value && table[index + 1][key] === value;
-} : (index) => table[index][key] < value);
-var _rlookupByKey = (table, key, value) => _lookup(table, value, (index) => table[index][key] >= value);
-function _filterBetween(values, min, max) {
-  let start = 0;
-  let end = values.length;
-  while (start < end && values[start] < min) {
-    start++;
-  }
-  while (end > start && values[end - 1] > max) {
-    end--;
-  }
-  return start > 0 || end < values.length ? values.slice(start, end) : values;
-}
-var arrayEvents = [
-  "push",
-  "pop",
-  "shift",
-  "splice",
-  "unshift"
-];
-function listenArrayEvents(array, listener) {
-  if (array._chartjs) {
-    array._chartjs.listeners.push(listener);
-    return;
-  }
-  Object.defineProperty(array, "_chartjs", {
-    configurable: true,
-    enumerable: false,
-    value: {
-      listeners: [
-        listener
-      ]
-    }
-  });
-  arrayEvents.forEach((key) => {
-    const method = "_onData" + _capitalize(key);
-    const base = array[key];
-    Object.defineProperty(array, key, {
-      configurable: true,
-      enumerable: false,
-      value(...args) {
-        const res = base.apply(this, args);
-        array._chartjs.listeners.forEach((object) => {
-          if (typeof object[method] === "function") {
-            object[method](...args);
-          }
-        });
-        return res;
-      }
-    });
-  });
-}
-function unlistenArrayEvents(array, listener) {
-  const stub = array._chartjs;
-  if (!stub) {
-    return;
-  }
-  const listeners = stub.listeners;
-  const index = listeners.indexOf(listener);
-  if (index !== -1) {
-    listeners.splice(index, 1);
-  }
-  if (listeners.length > 0) {
-    return;
-  }
-  arrayEvents.forEach((key) => {
-    delete array[key];
-  });
-  delete array._chartjs;
-}
-function _arrayUnique(items) {
-  const set2 = new Set(items);
-  if (set2.size === items.length) {
-    return items;
-  }
-  return Array.from(set2);
-}
-var requestAnimFrame = (function() {
-  if (typeof window === "undefined") {
-    return function(callback2) {
-      return callback2();
-    };
-  }
-  return window.requestAnimationFrame;
-})();
-function throttled(fn2, thisArg) {
-  let argsToUse = [];
-  let ticking = false;
-  return function(...args) {
-    argsToUse = args;
-    if (!ticking) {
-      ticking = true;
-      requestAnimFrame.call(window, () => {
-        ticking = false;
-        fn2.apply(thisArg, argsToUse);
-      });
-    }
-  };
-}
-function debounce(fn2, delay) {
-  let timeout;
-  return function(...args) {
-    if (delay) {
-      clearTimeout(timeout);
-      timeout = setTimeout(fn2, delay, args);
-    } else {
-      fn2.apply(this, args);
-    }
-    return delay;
-  };
-}
-var _toLeftRightCenter = (align) => align === "start" ? "left" : align === "end" ? "right" : "center";
-var _alignStartEnd = (align, start, end) => align === "start" ? start : align === "end" ? end : (start + end) / 2;
-var _textX = (align, left, right, rtl) => {
-  const check = rtl ? "left" : "right";
-  return align === check ? right : align === "center" ? (left + right) / 2 : left;
-};
-var atEdge = (t3) => t3 === 0 || t3 === 1;
-var elasticIn = (t3, s2, p2) => -(Math.pow(2, 10 * (t3 -= 1)) * Math.sin((t3 - s2) * TAU / p2));
-var elasticOut = (t3, s2, p2) => Math.pow(2, -10 * t3) * Math.sin((t3 - s2) * TAU / p2) + 1;
-var effects = {
-  linear: (t3) => t3,
-  easeInQuad: (t3) => t3 * t3,
-  easeOutQuad: (t3) => -t3 * (t3 - 2),
-  easeInOutQuad: (t3) => (t3 /= 0.5) < 1 ? 0.5 * t3 * t3 : -0.5 * (--t3 * (t3 - 2) - 1),
-  easeInCubic: (t3) => t3 * t3 * t3,
-  easeOutCubic: (t3) => (t3 -= 1) * t3 * t3 + 1,
-  easeInOutCubic: (t3) => (t3 /= 0.5) < 1 ? 0.5 * t3 * t3 * t3 : 0.5 * ((t3 -= 2) * t3 * t3 + 2),
-  easeInQuart: (t3) => t3 * t3 * t3 * t3,
-  easeOutQuart: (t3) => -((t3 -= 1) * t3 * t3 * t3 - 1),
-  easeInOutQuart: (t3) => (t3 /= 0.5) < 1 ? 0.5 * t3 * t3 * t3 * t3 : -0.5 * ((t3 -= 2) * t3 * t3 * t3 - 2),
-  easeInQuint: (t3) => t3 * t3 * t3 * t3 * t3,
-  easeOutQuint: (t3) => (t3 -= 1) * t3 * t3 * t3 * t3 + 1,
-  easeInOutQuint: (t3) => (t3 /= 0.5) < 1 ? 0.5 * t3 * t3 * t3 * t3 * t3 : 0.5 * ((t3 -= 2) * t3 * t3 * t3 * t3 + 2),
-  easeInSine: (t3) => -Math.cos(t3 * HALF_PI) + 1,
-  easeOutSine: (t3) => Math.sin(t3 * HALF_PI),
-  easeInOutSine: (t3) => -0.5 * (Math.cos(PI * t3) - 1),
-  easeInExpo: (t3) => t3 === 0 ? 0 : Math.pow(2, 10 * (t3 - 1)),
-  easeOutExpo: (t3) => t3 === 1 ? 1 : -Math.pow(2, -10 * t3) + 1,
-  easeInOutExpo: (t3) => atEdge(t3) ? t3 : t3 < 0.5 ? 0.5 * Math.pow(2, 10 * (t3 * 2 - 1)) : 0.5 * (-Math.pow(2, -10 * (t3 * 2 - 1)) + 2),
-  easeInCirc: (t3) => t3 >= 1 ? t3 : -(Math.sqrt(1 - t3 * t3) - 1),
-  easeOutCirc: (t3) => Math.sqrt(1 - (t3 -= 1) * t3),
-  easeInOutCirc: (t3) => (t3 /= 0.5) < 1 ? -0.5 * (Math.sqrt(1 - t3 * t3) - 1) : 0.5 * (Math.sqrt(1 - (t3 -= 2) * t3) + 1),
-  easeInElastic: (t3) => atEdge(t3) ? t3 : elasticIn(t3, 0.075, 0.3),
-  easeOutElastic: (t3) => atEdge(t3) ? t3 : elasticOut(t3, 0.075, 0.3),
-  easeInOutElastic(t3) {
-    const s2 = 0.1125;
-    const p2 = 0.45;
-    return atEdge(t3) ? t3 : t3 < 0.5 ? 0.5 * elasticIn(t3 * 2, s2, p2) : 0.5 + 0.5 * elasticOut(t3 * 2 - 1, s2, p2);
-  },
-  easeInBack(t3) {
-    const s2 = 1.70158;
-    return t3 * t3 * ((s2 + 1) * t3 - s2);
-  },
-  easeOutBack(t3) {
-    const s2 = 1.70158;
-    return (t3 -= 1) * t3 * ((s2 + 1) * t3 + s2) + 1;
-  },
-  easeInOutBack(t3) {
-    let s2 = 1.70158;
-    if ((t3 /= 0.5) < 1) {
-      return 0.5 * (t3 * t3 * (((s2 *= 1.525) + 1) * t3 - s2));
-    }
-    return 0.5 * ((t3 -= 2) * t3 * (((s2 *= 1.525) + 1) * t3 + s2) + 2);
-  },
-  easeInBounce: (t3) => 1 - effects.easeOutBounce(1 - t3),
-  easeOutBounce(t3) {
-    const m2 = 7.5625;
-    const d2 = 2.75;
-    if (t3 < 1 / d2) {
-      return m2 * t3 * t3;
-    }
-    if (t3 < 2 / d2) {
-      return m2 * (t3 -= 1.5 / d2) * t3 + 0.75;
-    }
-    if (t3 < 2.5 / d2) {
-      return m2 * (t3 -= 2.25 / d2) * t3 + 0.9375;
-    }
-    return m2 * (t3 -= 2.625 / d2) * t3 + 0.984375;
-  },
-  easeInOutBounce: (t3) => t3 < 0.5 ? effects.easeInBounce(t3 * 2) * 0.5 : effects.easeOutBounce(t3 * 2 - 1) * 0.5 + 0.5
-};
-function isPatternOrGradient(value) {
-  if (value && typeof value === "object") {
-    const type = value.toString();
-    return type === "[object CanvasPattern]" || type === "[object CanvasGradient]";
-  }
-  return false;
-}
-function color(value) {
-  return isPatternOrGradient(value) ? value : new Color(value);
-}
-function getHoverColor(value) {
-  return isPatternOrGradient(value) ? value : new Color(value).saturate(0.5).darken(0.1).hexString();
-}
-var numbers = [
-  "x",
-  "y",
-  "borderWidth",
-  "radius",
-  "tension"
-];
-var colors = [
-  "color",
-  "borderColor",
-  "backgroundColor"
-];
-function applyAnimationsDefaults(defaults3) {
-  defaults3.set("animation", {
-    delay: void 0,
-    duration: 1e3,
-    easing: "easeOutQuart",
-    fn: void 0,
-    from: void 0,
-    loop: void 0,
-    to: void 0,
-    type: void 0
-  });
-  defaults3.describe("animation", {
-    _fallback: false,
-    _indexable: false,
-    _scriptable: (name) => name !== "onProgress" && name !== "onComplete" && name !== "fn"
-  });
-  defaults3.set("animations", {
-    colors: {
-      type: "color",
-      properties: colors
-    },
-    numbers: {
-      type: "number",
-      properties: numbers
-    }
-  });
-  defaults3.describe("animations", {
-    _fallback: "animation"
-  });
-  defaults3.set("transitions", {
-    active: {
-      animation: {
-        duration: 400
-      }
-    },
-    resize: {
-      animation: {
-        duration: 0
-      }
-    },
-    show: {
-      animations: {
-        colors: {
-          from: "transparent"
-        },
-        visible: {
-          type: "boolean",
-          duration: 0
-        }
-      }
-    },
-    hide: {
-      animations: {
-        colors: {
-          to: "transparent"
-        },
-        visible: {
-          type: "boolean",
-          easing: "linear",
-          fn: (v2) => v2 | 0
-        }
-      }
-    }
-  });
-}
-function applyLayoutsDefaults(defaults3) {
-  defaults3.set("layout", {
-    autoPadding: true,
-    padding: {
-      top: 0,
-      right: 0,
-      bottom: 0,
-      left: 0
-    }
-  });
-}
-var intlCache = /* @__PURE__ */ new Map();
-function getNumberFormat(locale, options) {
-  options = options || {};
-  const cacheKey = locale + JSON.stringify(options);
-  let formatter = intlCache.get(cacheKey);
-  if (!formatter) {
-    formatter = new Intl.NumberFormat(locale, options);
-    intlCache.set(cacheKey, formatter);
-  }
-  return formatter;
-}
-function formatNumber(num, locale, options) {
-  return getNumberFormat(locale, options).format(num);
-}
-var formatters = {
-  values(value) {
-    return isArray(value) ? value : "" + value;
-  },
-  numeric(tickValue, index, ticks) {
-    if (tickValue === 0) {
-      return "0";
-    }
-    const locale = this.chart.options.locale;
-    let notation;
-    let delta = tickValue;
-    if (ticks.length > 1) {
-      const maxTick = Math.max(Math.abs(ticks[0].value), Math.abs(ticks[ticks.length - 1].value));
-      if (maxTick < 1e-4 || maxTick > 1e15) {
-        notation = "scientific";
-      }
-      delta = calculateDelta(tickValue, ticks);
-    }
-    const logDelta = log10(Math.abs(delta));
-    const numDecimal = isNaN(logDelta) ? 1 : Math.max(Math.min(-1 * Math.floor(logDelta), 20), 0);
-    const options = {
-      notation,
-      minimumFractionDigits: numDecimal,
-      maximumFractionDigits: numDecimal
-    };
-    Object.assign(options, this.options.ticks.format);
-    return formatNumber(tickValue, locale, options);
-  },
-  logarithmic(tickValue, index, ticks) {
-    if (tickValue === 0) {
-      return "0";
-    }
-    const remain = ticks[index].significand || tickValue / Math.pow(10, Math.floor(log10(tickValue)));
-    if ([
-      1,
-      2,
-      3,
-      5,
-      10,
-      15
-    ].includes(remain) || index > 0.8 * ticks.length) {
-      return formatters.numeric.call(this, tickValue, index, ticks);
-    }
-    return "";
-  }
-};
-function calculateDelta(tickValue, ticks) {
-  let delta = ticks.length > 3 ? ticks[2].value - ticks[1].value : ticks[1].value - ticks[0].value;
-  if (Math.abs(delta) >= 1 && tickValue !== Math.floor(tickValue)) {
-    delta = tickValue - Math.floor(tickValue);
-  }
-  return delta;
-}
-var Ticks = {
-  formatters
-};
-function applyScaleDefaults(defaults3) {
-  defaults3.set("scale", {
-    display: true,
-    offset: false,
-    reverse: false,
-    beginAtZero: false,
-    bounds: "ticks",
-    clip: true,
-    grace: 0,
-    grid: {
-      display: true,
-      lineWidth: 1,
-      drawOnChartArea: true,
-      drawTicks: true,
-      tickLength: 8,
-      tickWidth: (_ctx, options) => options.lineWidth,
-      tickColor: (_ctx, options) => options.color,
-      offset: false
-    },
-    border: {
-      display: true,
-      dash: [],
-      dashOffset: 0,
-      width: 1
-    },
-    title: {
-      display: false,
-      text: "",
-      padding: {
-        top: 4,
-        bottom: 4
-      }
-    },
-    ticks: {
-      minRotation: 0,
-      maxRotation: 50,
-      mirror: false,
-      textStrokeWidth: 0,
-      textStrokeColor: "",
-      padding: 3,
-      display: true,
-      autoSkip: true,
-      autoSkipPadding: 3,
-      labelOffset: 0,
-      callback: Ticks.formatters.values,
-      minor: {},
-      major: {},
-      align: "center",
-      crossAlign: "near",
-      showLabelBackdrop: false,
-      backdropColor: "rgba(255, 255, 255, 0.75)",
-      backdropPadding: 2
-    }
-  });
-  defaults3.route("scale.ticks", "color", "", "color");
-  defaults3.route("scale.grid", "color", "", "borderColor");
-  defaults3.route("scale.border", "color", "", "borderColor");
-  defaults3.route("scale.title", "color", "", "color");
-  defaults3.describe("scale", {
-    _fallback: false,
-    _scriptable: (name) => !name.startsWith("before") && !name.startsWith("after") && name !== "callback" && name !== "parser",
-    _indexable: (name) => name !== "borderDash" && name !== "tickBorderDash" && name !== "dash"
-  });
-  defaults3.describe("scales", {
-    _fallback: "scale"
-  });
-  defaults3.describe("scale.ticks", {
-    _scriptable: (name) => name !== "backdropPadding" && name !== "callback",
-    _indexable: (name) => name !== "backdropPadding"
-  });
-}
-var overrides = /* @__PURE__ */ Object.create(null);
-var descriptors = /* @__PURE__ */ Object.create(null);
-function getScope$1(node, key) {
-  if (!key) {
-    return node;
-  }
-  const keys = key.split(".");
-  for (let i2 = 0, n2 = keys.length; i2 < n2; ++i2) {
-    const k = keys[i2];
-    node = node[k] || (node[k] = /* @__PURE__ */ Object.create(null));
-  }
-  return node;
-}
-function set(root, scope, values) {
-  if (typeof scope === "string") {
-    return merge(getScope$1(root, scope), values);
-  }
-  return merge(getScope$1(root, ""), scope);
-}
-var Defaults = class {
-  constructor(_descriptors2, _appliers) {
-    this.animation = void 0;
-    this.backgroundColor = "rgba(0,0,0,0.1)";
-    this.borderColor = "rgba(0,0,0,0.1)";
-    this.color = "#666";
-    this.datasets = {};
-    this.devicePixelRatio = (context) => context.chart.platform.getDevicePixelRatio();
-    this.elements = {};
-    this.events = [
-      "mousemove",
-      "mouseout",
-      "click",
-      "touchstart",
-      "touchmove"
-    ];
-    this.font = {
-      family: "'Helvetica Neue', 'Helvetica', 'Arial', sans-serif",
-      size: 12,
-      style: "normal",
-      lineHeight: 1.2,
-      weight: null
-    };
-    this.hover = {};
-    this.hoverBackgroundColor = (ctx, options) => getHoverColor(options.backgroundColor);
-    this.hoverBorderColor = (ctx, options) => getHoverColor(options.borderColor);
-    this.hoverColor = (ctx, options) => getHoverColor(options.color);
-    this.indexAxis = "x";
-    this.interaction = {
-      mode: "nearest",
-      intersect: true,
-      includeInvisible: false
-    };
-    this.maintainAspectRatio = true;
-    this.onHover = null;
-    this.onClick = null;
-    this.parsing = true;
-    this.plugins = {};
-    this.responsive = true;
-    this.scale = void 0;
-    this.scales = {};
-    this.showLine = true;
-    this.drawActiveElementsOnTop = true;
-    this.describe(_descriptors2);
-    this.apply(_appliers);
-  }
-  set(scope, values) {
-    return set(this, scope, values);
-  }
-  get(scope) {
-    return getScope$1(this, scope);
-  }
-  describe(scope, values) {
-    return set(descriptors, scope, values);
-  }
-  override(scope, values) {
-    return set(overrides, scope, values);
-  }
-  route(scope, name, targetScope, targetName) {
-    const scopeObject = getScope$1(this, scope);
-    const targetScopeObject = getScope$1(this, targetScope);
-    const privateName = "_" + name;
-    Object.defineProperties(scopeObject, {
-      [privateName]: {
-        value: scopeObject[name],
-        writable: true
-      },
-      [name]: {
-        enumerable: true,
-        get() {
-          const local = this[privateName];
-          const target = targetScopeObject[targetName];
-          if (isObject(local)) {
-            return Object.assign({}, target, local);
-          }
-          return valueOrDefault(local, target);
-        },
-        set(value) {
-          this[privateName] = value;
-        }
-      }
-    });
-  }
-  apply(appliers) {
-    appliers.forEach((apply) => apply(this));
-  }
-};
-var defaults2 = /* @__PURE__ */ new Defaults({
-  _scriptable: (name) => !name.startsWith("on"),
-  _indexable: (name) => name !== "events",
-  hover: {
-    _fallback: "interaction"
-  },
-  interaction: {
-    _scriptable: false,
-    _indexable: false
-  }
-}, [
-  applyAnimationsDefaults,
-  applyLayoutsDefaults,
-  applyScaleDefaults
-]);
 function toFontString(font) {
   if (!font || isNullOrUndef(font.size) || isNullOrUndef(font.family)) {
     return null;
@@ -17334,14 +19001,14 @@ function _measureText(ctx, data, gc, longest, string) {
   }
   return longest;
 }
-function _longestText(ctx, font, arrayOfThings, cache) {
-  cache = cache || {};
-  let data = cache.data = cache.data || {};
-  let gc = cache.garbageCollect = cache.garbageCollect || [];
-  if (cache.font !== font) {
-    data = cache.data = {};
-    gc = cache.garbageCollect = [];
-    cache.font = font;
+function _longestText(ctx, font, arrayOfThings, cache2) {
+  cache2 = cache2 || {};
+  let data = cache2.data = cache2.data || {};
+  let gc = cache2.garbageCollect = cache2.garbageCollect || [];
+  if (cache2.font !== font) {
+    data = cache2.data = {};
+    gc = cache2.garbageCollect = [];
+    cache2.font = font;
   }
   ctx.save();
   ctx.font = font;
@@ -17605,114 +19272,103 @@ function addRoundedRectPath(ctx, rect) {
   ctx.arc(x2 + w2 - radius.topRight, y2 + radius.topRight, radius.topRight, 0, -HALF_PI, true);
   ctx.lineTo(x2 + radius.topLeft, y2);
 }
-var LINE_HEIGHT = /^(normal|(\d+(?:\.\d+)?)(px|em|%)?)$/;
-var FONT_STYLE = /^(normal|italic|initial|inherit|unset|(oblique( -?[0-9]?[0-9]deg)?))$/;
-function toLineHeight(value, size) {
-  const matches = ("" + value).match(LINE_HEIGHT);
-  if (!matches || matches[1] === "normal") {
-    return size * 1.2;
+function _lookup(table, value, cmp) {
+  cmp = cmp || ((index) => table[index] < value);
+  let hi2 = table.length - 1;
+  let lo = 0;
+  let mid;
+  while (hi2 - lo > 1) {
+    mid = lo + hi2 >> 1;
+    if (cmp(mid)) {
+      lo = mid;
+    } else {
+      hi2 = mid;
+    }
   }
-  value = +matches[2];
-  switch (matches[3]) {
-    case "px":
-      return value;
-    case "%":
-      value /= 100;
-      break;
-  }
-  return size * value;
+  return {
+    lo,
+    hi: hi2
+  };
 }
-var numberOrZero = (v2) => +v2 || 0;
-function _readValueToProps(value, props) {
-  const ret = {};
-  const objProps = isObject(props);
-  const keys = objProps ? Object.keys(props) : props;
-  const read = isObject(value) ? objProps ? (prop) => valueOrDefault(value[prop], value[props[prop]]) : (prop) => value[prop] : () => value;
-  for (const prop of keys) {
-    ret[prop] = numberOrZero(read(prop));
+var _lookupByKey = (table, key, value, last) => _lookup(table, value, last ? (index) => {
+  const ti = table[index][key];
+  return ti < value || ti === value && table[index + 1][key] === value;
+} : (index) => table[index][key] < value);
+var _rlookupByKey = (table, key, value) => _lookup(table, value, (index) => table[index][key] >= value);
+function _filterBetween(values, min, max) {
+  let start = 0;
+  let end = values.length;
+  while (start < end && values[start] < min) {
+    start++;
   }
-  return ret;
+  while (end > start && values[end - 1] > max) {
+    end--;
+  }
+  return start > 0 || end < values.length ? values.slice(start, end) : values;
 }
-function toTRBL(value) {
-  return _readValueToProps(value, {
-    top: "y",
-    right: "x",
-    bottom: "y",
-    left: "x"
+var arrayEvents = [
+  "push",
+  "pop",
+  "shift",
+  "splice",
+  "unshift"
+];
+function listenArrayEvents(array, listener) {
+  if (array._chartjs) {
+    array._chartjs.listeners.push(listener);
+    return;
+  }
+  Object.defineProperty(array, "_chartjs", {
+    configurable: true,
+    enumerable: false,
+    value: {
+      listeners: [
+        listener
+      ]
+    }
+  });
+  arrayEvents.forEach((key) => {
+    const method = "_onData" + _capitalize(key);
+    const base = array[key];
+    Object.defineProperty(array, key, {
+      configurable: true,
+      enumerable: false,
+      value(...args) {
+        const res = base.apply(this, args);
+        array._chartjs.listeners.forEach((object) => {
+          if (typeof object[method] === "function") {
+            object[method](...args);
+          }
+        });
+        return res;
+      }
+    });
   });
 }
-function toTRBLCorners(value) {
-  return _readValueToProps(value, [
-    "topLeft",
-    "topRight",
-    "bottomLeft",
-    "bottomRight"
-  ]);
-}
-function toPadding(value) {
-  const obj = toTRBL(value);
-  obj.width = obj.left + obj.right;
-  obj.height = obj.top + obj.bottom;
-  return obj;
-}
-function toFont(options, fallback) {
-  options = options || {};
-  fallback = fallback || defaults2.font;
-  let size = valueOrDefault(options.size, fallback.size);
-  if (typeof size === "string") {
-    size = parseInt(size, 10);
+function unlistenArrayEvents(array, listener) {
+  const stub = array._chartjs;
+  if (!stub) {
+    return;
   }
-  let style = valueOrDefault(options.style, fallback.style);
-  if (style && !("" + style).match(FONT_STYLE)) {
-    console.warn('Invalid font style specified: "' + style + '"');
-    style = void 0;
+  const listeners = stub.listeners;
+  const index = listeners.indexOf(listener);
+  if (index !== -1) {
+    listeners.splice(index, 1);
   }
-  const font = {
-    family: valueOrDefault(options.family, fallback.family),
-    lineHeight: toLineHeight(valueOrDefault(options.lineHeight, fallback.lineHeight), size),
-    size,
-    style,
-    weight: valueOrDefault(options.weight, fallback.weight),
-    string: ""
-  };
-  font.string = toFontString(font);
-  return font;
-}
-function resolve(inputs, context, index, info) {
-  let cacheable = true;
-  let i2, ilen, value;
-  for (i2 = 0, ilen = inputs.length; i2 < ilen; ++i2) {
-    value = inputs[i2];
-    if (value === void 0) {
-      continue;
-    }
-    if (context !== void 0 && typeof value === "function") {
-      value = value(context);
-      cacheable = false;
-    }
-    if (index !== void 0 && isArray(value)) {
-      value = value[index % value.length];
-      cacheable = false;
-    }
-    if (value !== void 0) {
-      if (info && !cacheable) {
-        info.cacheable = false;
-      }
-      return value;
-    }
+  if (listeners.length > 0) {
+    return;
   }
+  arrayEvents.forEach((key) => {
+    delete array[key];
+  });
+  delete array._chartjs;
 }
-function _addGrace(minmax, grace, beginAtZero) {
-  const { min, max } = minmax;
-  const change = toDimension(grace, (max - min) / 2);
-  const keepZero = (value, add) => beginAtZero && value === 0 ? 0 : value + add;
-  return {
-    min: keepZero(min, -Math.abs(change)),
-    max: keepZero(max, change)
-  };
-}
-function createContext(parentContext, context) {
-  return Object.assign(Object.create(parentContext), context);
+function _arrayUnique(items) {
+  const set2 = new Set(items);
+  if (set2.size === items.length) {
+    return items;
+  }
+  return Array.from(set2);
 }
 function _createResolver(scopes, prefixes = [
   ""
@@ -17721,7 +19377,7 @@ function _createResolver(scopes, prefixes = [
   if (typeof fallback === "undefined") {
     fallback = _resolve("_fallback", scopes);
   }
-  const cache = {
+  const cache2 = {
     [Symbol.toStringTag]: "Object",
     _cacheable: true,
     _scopes: scopes,
@@ -17733,7 +19389,7 @@ function _createResolver(scopes, prefixes = [
       ...scopes
     ], prefixes, finalRootScopes, fallback)
   };
-  return new Proxy(cache, {
+  return new Proxy(cache2, {
     /**
     * A trap for the delete operator.
     */
@@ -17786,7 +19442,7 @@ function _createResolver(scopes, prefixes = [
   });
 }
 function _attachContext(proxy, context, subProxy, descriptorDefaults) {
-  const cache = {
+  const cache2 = {
     _cacheable: false,
     _proxy: proxy,
     _context: context,
@@ -17796,7 +19452,7 @@ function _attachContext(proxy, context, subProxy, descriptorDefaults) {
     setContext: (ctx) => _attachContext(proxy, ctx, subProxy, descriptorDefaults),
     override: (scope) => _attachContext(proxy.override(scope), context, subProxy, descriptorDefaults)
   };
-  return new Proxy(cache, {
+  return new Proxy(cache2, {
     /**
     * A trap for the delete operator.
     */
@@ -17862,7 +19518,7 @@ function _descriptors(proxy, defaults3 = {
     isIndexable: isFunction(_indexable) ? _indexable : () => _indexable
   };
 }
-var readKey = (prefix, name) => prefix ? prefix + _capitalize(name) : name;
+var readKey = (prefix2, name) => prefix2 ? prefix2 + _capitalize(name) : name;
 var needsSubResolver = (prop, value) => isObject(value) && prop !== "adapters" && (Object.getPrototypeOf(value) === null || value.constructor === Object);
 function _cached(target, prop, resolve2) {
   if (Object.prototype.hasOwnProperty.call(target, prop) || prop === "constructor") {
@@ -17917,10 +19573,10 @@ function _resolveArray(prop, value, target, isIndexable) {
 function resolveFallback(fallback, prop, value) {
   return isFunction(fallback) ? fallback(prop, value) : fallback;
 }
-var getScope = (key, parent) => key === true ? parent : typeof key === "string" ? resolveObjectKey(parent, key) : void 0;
+var getScope$1 = (key, parent) => key === true ? parent : typeof key === "string" ? resolveObjectKey(parent, key) : void 0;
 function addScopes(set2, parentScopes, key, parentFallback, value) {
   for (const parent of parentScopes) {
-    const scope = getScope(key, parent);
+    const scope = getScope$1(key, parent);
     if (scope) {
       set2.add(scope);
       const fallback = resolveFallback(scope._fallback, key, value);
@@ -17975,8 +19631,8 @@ function subGetTarget(resolver, prop, value) {
 }
 function _resolveWithPrefixes(prop, prefixes, scopes, proxy) {
   let value;
-  for (const prefix of prefixes) {
-    value = _resolve(readKey(prefix, prop), scopes);
+  for (const prefix2 of prefixes) {
+    value = _resolve(readKey(prefix2, prop), scopes);
     if (typeof value !== "undefined") {
       return needsSubResolver(prop, value) ? createSubResolver(scopes, proxy, prop, value) : value;
     }
@@ -18123,6 +19779,22 @@ function getContainerSize(canvas, width, height) {
   };
 }
 var round1 = (v2) => Math.round(v2 * 10) / 10;
+function getContainerHeightFor(canvas, height) {
+  const container = _getParentNode(canvas);
+  const canvasStyle = canvas.style;
+  if (!container || !canvasStyle) {
+    return void 0;
+  }
+  const previousHeight = canvasStyle.height;
+  canvasStyle.height = `${height}px`;
+  const style = getComputedStyle2(container);
+  let containerHeight = parseFloat(style.height);
+  if (style.boxSizing === "border-box") {
+    containerHeight -= getPositionedStyle(style, "padding").height + getPositionedStyle(style, "border", "width").height;
+  }
+  canvasStyle.height = previousHeight;
+  return isNaN(containerHeight) ? void 0 : containerHeight;
+}
 function getMaximumSize(canvas, bbWidth, bbHeight, aspectRatio) {
   const style = getComputedStyle2(canvas);
   const margins = getPositionedStyle(style, "margin");
@@ -18145,8 +19817,14 @@ function getMaximumSize(canvas, bbWidth, bbHeight, aspectRatio) {
   }
   const maintainHeight = bbWidth !== void 0 || bbHeight !== void 0;
   if (maintainHeight && aspectRatio && containerSize.height && height > containerSize.height) {
-    height = containerSize.height;
-    width = round1(Math.floor(height * aspectRatio));
+    const available = getContainerHeightFor(canvas, height);
+    if (available === void 0) {
+      height = containerSize.height;
+      width = round1(Math.floor(height * aspectRatio));
+    } else if (available < height - 0.5) {
+      height = round1(available);
+      width = round1(Math.floor(height * aspectRatio));
+    }
   }
   return {
     width,
@@ -18164,10 +19842,12 @@ function retinaScale(chart, forceRatio, forceStyle) {
     canvas.style.height = `${chart.height}px`;
     canvas.style.width = `${chart.width}px`;
   }
-  if (chart.currentDevicePixelRatio !== pixelRatio || canvas.height !== deviceHeight || canvas.width !== deviceWidth) {
+  const canvasHeight = Math.floor(deviceHeight);
+  const canvasWidth = Math.floor(deviceWidth);
+  if (chart.currentDevicePixelRatio !== pixelRatio || canvas.height !== canvasHeight || canvas.width !== canvasWidth) {
     chart.currentDevicePixelRatio = pixelRatio;
-    canvas.height = deviceHeight;
-    canvas.width = deviceWidth;
+    canvas.height = canvasHeight;
+    canvas.width = canvasWidth;
     chart.ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
     return true;
   }
@@ -18194,6 +19874,583 @@ function readUsedSize(element, property) {
   const value = getStyle(element, property);
   const matches = value && value.match(/^(\d+)(\.\d+)?px$/);
   return matches ? +matches[1] : void 0;
+}
+var atEdge = (t3) => t3 === 0 || t3 === 1;
+var elasticIn = (t3, s2, p2) => -(Math.pow(2, 10 * (t3 -= 1)) * Math.sin((t3 - s2) * TAU / p2));
+var elasticOut = (t3, s2, p2) => Math.pow(2, -10 * t3) * Math.sin((t3 - s2) * TAU / p2) + 1;
+var effects = {
+  linear: (t3) => t3,
+  easeInQuad: (t3) => t3 * t3,
+  easeOutQuad: (t3) => -t3 * (t3 - 2),
+  easeInOutQuad: (t3) => (t3 /= 0.5) < 1 ? 0.5 * t3 * t3 : -0.5 * (--t3 * (t3 - 2) - 1),
+  easeInCubic: (t3) => t3 * t3 * t3,
+  easeOutCubic: (t3) => (t3 -= 1) * t3 * t3 + 1,
+  easeInOutCubic: (t3) => (t3 /= 0.5) < 1 ? 0.5 * t3 * t3 * t3 : 0.5 * ((t3 -= 2) * t3 * t3 + 2),
+  easeInQuart: (t3) => t3 * t3 * t3 * t3,
+  easeOutQuart: (t3) => -((t3 -= 1) * t3 * t3 * t3 - 1),
+  easeInOutQuart: (t3) => (t3 /= 0.5) < 1 ? 0.5 * t3 * t3 * t3 * t3 : -0.5 * ((t3 -= 2) * t3 * t3 * t3 - 2),
+  easeInQuint: (t3) => t3 * t3 * t3 * t3 * t3,
+  easeOutQuint: (t3) => (t3 -= 1) * t3 * t3 * t3 * t3 + 1,
+  easeInOutQuint: (t3) => (t3 /= 0.5) < 1 ? 0.5 * t3 * t3 * t3 * t3 * t3 : 0.5 * ((t3 -= 2) * t3 * t3 * t3 * t3 + 2),
+  easeInSine: (t3) => -Math.cos(t3 * HALF_PI) + 1,
+  easeOutSine: (t3) => Math.sin(t3 * HALF_PI),
+  easeInOutSine: (t3) => -0.5 * (Math.cos(PI * t3) - 1),
+  easeInExpo: (t3) => t3 === 0 ? 0 : Math.pow(2, 10 * (t3 - 1)),
+  easeOutExpo: (t3) => t3 === 1 ? 1 : -Math.pow(2, -10 * t3) + 1,
+  easeInOutExpo: (t3) => atEdge(t3) ? t3 : t3 < 0.5 ? 0.5 * Math.pow(2, 10 * (t3 * 2 - 1)) : 0.5 * (-Math.pow(2, -10 * (t3 * 2 - 1)) + 2),
+  easeInCirc: (t3) => t3 >= 1 ? t3 : -(Math.sqrt(1 - t3 * t3) - 1),
+  easeOutCirc: (t3) => Math.sqrt(1 - (t3 -= 1) * t3),
+  easeInOutCirc: (t3) => (t3 /= 0.5) < 1 ? -0.5 * (Math.sqrt(1 - t3 * t3) - 1) : 0.5 * (Math.sqrt(1 - (t3 -= 2) * t3) + 1),
+  easeInElastic: (t3) => atEdge(t3) ? t3 : elasticIn(t3, 0.075, 0.3),
+  easeOutElastic: (t3) => atEdge(t3) ? t3 : elasticOut(t3, 0.075, 0.3),
+  easeInOutElastic(t3) {
+    const s2 = 0.1125;
+    const p2 = 0.45;
+    return atEdge(t3) ? t3 : t3 < 0.5 ? 0.5 * elasticIn(t3 * 2, s2, p2) : 0.5 + 0.5 * elasticOut(t3 * 2 - 1, s2, p2);
+  },
+  easeInBack(t3) {
+    const s2 = 1.70158;
+    return t3 * t3 * ((s2 + 1) * t3 - s2);
+  },
+  easeOutBack(t3) {
+    const s2 = 1.70158;
+    return (t3 -= 1) * t3 * ((s2 + 1) * t3 + s2) + 1;
+  },
+  easeInOutBack(t3) {
+    let s2 = 1.70158;
+    if ((t3 /= 0.5) < 1) {
+      return 0.5 * (t3 * t3 * (((s2 *= 1.525) + 1) * t3 - s2));
+    }
+    return 0.5 * ((t3 -= 2) * t3 * (((s2 *= 1.525) + 1) * t3 + s2) + 2);
+  },
+  easeInBounce: (t3) => 1 - effects.easeOutBounce(1 - t3),
+  easeOutBounce(t3) {
+    const m2 = 7.5625;
+    const d2 = 2.75;
+    if (t3 < 1 / d2) {
+      return m2 * t3 * t3;
+    }
+    if (t3 < 2 / d2) {
+      return m2 * (t3 -= 1.5 / d2) * t3 + 0.75;
+    }
+    if (t3 < 2.5 / d2) {
+      return m2 * (t3 -= 2.25 / d2) * t3 + 0.9375;
+    }
+    return m2 * (t3 -= 2.625 / d2) * t3 + 0.984375;
+  },
+  easeInOutBounce: (t3) => t3 < 0.5 ? effects.easeInBounce(t3 * 2) * 0.5 : effects.easeOutBounce(t3 * 2 - 1) * 0.5 + 0.5
+};
+var requestAnimFrame = (function() {
+  if (typeof window === "undefined") {
+    return function(callback2) {
+      return callback2();
+    };
+  }
+  return window.requestAnimationFrame;
+})();
+function throttled(fn2, thisArg) {
+  let argsToUse = [];
+  let ticking = false;
+  return function(...args) {
+    argsToUse = args;
+    if (!ticking) {
+      ticking = true;
+      requestAnimFrame.call(window, () => {
+        ticking = false;
+        fn2.apply(thisArg, argsToUse);
+      });
+    }
+  };
+}
+function debounce(fn2, delay) {
+  let timeout;
+  return function(...args) {
+    if (delay) {
+      clearTimeout(timeout);
+      timeout = setTimeout(fn2, delay, ...args);
+    } else {
+      fn2.apply(this, args);
+    }
+    return delay;
+  };
+}
+var _toLeftRightCenter = (align) => align === "start" ? "left" : align === "end" ? "right" : "center";
+var _alignStartEnd = (align, start, end) => align === "start" ? start : align === "end" ? end : (start + end) / 2;
+var _textX = (align, left, right, rtl) => {
+  const check = rtl ? "left" : "right";
+  return align === check ? right : align === "center" ? (left + right) / 2 : left;
+};
+var intlCache = /* @__PURE__ */ new Map();
+function getNumberFormat(locale, options) {
+  options = options || {};
+  const cacheKey = locale + JSON.stringify(options);
+  let formatter = intlCache.get(cacheKey);
+  if (!formatter) {
+    formatter = new Intl.NumberFormat(locale, options);
+    intlCache.set(cacheKey, formatter);
+  }
+  return formatter;
+}
+function formatNumber(num, locale, options) {
+  return getNumberFormat(locale, options).format(num);
+}
+var numbers = [
+  "x",
+  "y",
+  "borderWidth",
+  "radius",
+  "tension"
+];
+var colors = [
+  "color",
+  "borderColor",
+  "backgroundColor"
+];
+function applyAnimationsDefaults(defaults3) {
+  defaults3.set("animation", {
+    delay: void 0,
+    duration: 1e3,
+    easing: "easeOutQuart",
+    fn: void 0,
+    from: void 0,
+    loop: void 0,
+    to: void 0,
+    type: void 0
+  });
+  defaults3.describe("animation", {
+    _fallback: false,
+    _indexable: false,
+    _scriptable: (name) => name !== "onProgress" && name !== "onComplete" && name !== "fn"
+  });
+  defaults3.set("animations", {
+    colors: {
+      type: "color",
+      properties: colors
+    },
+    numbers: {
+      type: "number",
+      properties: numbers
+    }
+  });
+  defaults3.describe("animations", {
+    _fallback: "animation"
+  });
+  defaults3.set("transitions", {
+    active: {
+      animation: {
+        duration: 400
+      }
+    },
+    resize: {
+      animation: {
+        duration: 0
+      }
+    },
+    show: {
+      animations: {
+        colors: {
+          from: "transparent"
+        },
+        visible: {
+          type: "boolean",
+          duration: 0
+        }
+      }
+    },
+    hide: {
+      animations: {
+        colors: {
+          to: "transparent"
+        },
+        visible: {
+          type: "boolean",
+          easing: "linear",
+          fn: (v2) => v2 | 0
+        }
+      }
+    }
+  });
+}
+function applyLayoutsDefaults(defaults3) {
+  defaults3.set("layout", {
+    autoPadding: true,
+    padding: {
+      top: 0,
+      right: 0,
+      bottom: 0,
+      left: 0
+    }
+  });
+}
+function applyNumberFormat(options, format) {
+  Object.assign(options, format);
+  if (options.minimumFractionDigits > options.maximumFractionDigits) {
+    if (format.minimumFractionDigits === void 0) {
+      options.minimumFractionDigits = options.maximumFractionDigits;
+    } else if (format.maximumFractionDigits === void 0) {
+      options.maximumFractionDigits = options.minimumFractionDigits;
+    }
+  }
+  return options;
+}
+var formatters = {
+  values(value) {
+    return isArray(value) ? value : "" + value;
+  },
+  numeric(tickValue, index, ticks) {
+    const locale = this.chart.options.locale;
+    if (tickValue === 0) {
+      return formatNumber(0, locale, applyNumberFormat({
+        minimumFractionDigits: 0,
+        maximumFractionDigits: 0
+      }, this.options.ticks.format));
+    }
+    let notation;
+    let delta = tickValue;
+    if (ticks.length > 1) {
+      const maxTick = Math.max(Math.abs(ticks[0].value), Math.abs(ticks[ticks.length - 1].value));
+      if (maxTick < 1e-4 || maxTick > 1e15) {
+        notation = "scientific";
+      }
+      delta = calculateDelta(tickValue, ticks);
+    }
+    const logDelta = log10(Math.abs(delta));
+    const numDecimal = isNaN(logDelta) ? 1 : Math.max(Math.min(-1 * Math.floor(logDelta), 20), 0);
+    const options = {
+      notation,
+      minimumFractionDigits: numDecimal,
+      maximumFractionDigits: numDecimal
+    };
+    return formatNumber(tickValue, locale, applyNumberFormat(options, this.options.ticks.format));
+  },
+  logarithmic(tickValue, index, ticks) {
+    if (tickValue === 0) {
+      return "0";
+    }
+    const remain = ticks[index].significand || tickValue / Math.pow(10, Math.floor(log10(tickValue)));
+    if ([
+      1,
+      2,
+      3,
+      5,
+      10,
+      15
+    ].includes(remain) || index > 0.8 * ticks.length) {
+      return formatters.numeric.call(this, tickValue, index, ticks);
+    }
+    return "";
+  }
+};
+function calculateDelta(tickValue, ticks) {
+  let delta = ticks.length > 3 ? ticks[2].value - ticks[1].value : ticks[1].value - ticks[0].value;
+  if (Math.abs(delta) >= 1 && tickValue !== Math.floor(tickValue)) {
+    delta = tickValue - Math.floor(tickValue);
+  }
+  return delta;
+}
+var Ticks = {
+  formatters
+};
+function applyScaleDefaults(defaults3) {
+  defaults3.set("scale", {
+    display: true,
+    offset: false,
+    reverse: false,
+    beginAtZero: false,
+    bounds: "ticks",
+    clip: true,
+    grace: 0,
+    grid: {
+      display: true,
+      lineWidth: 1,
+      drawOnChartArea: true,
+      drawTicks: true,
+      tickLength: 8,
+      tickWidth: (_ctx, options) => options.lineWidth,
+      tickColor: (_ctx, options) => options.color,
+      offset: false
+    },
+    border: {
+      display: true,
+      dash: [],
+      dashOffset: 0,
+      width: 1
+    },
+    title: {
+      display: false,
+      text: "",
+      padding: {
+        top: 4,
+        bottom: 4
+      }
+    },
+    ticks: {
+      minRotation: 0,
+      maxRotation: 50,
+      mirror: false,
+      textStrokeWidth: 0,
+      textStrokeColor: "",
+      padding: 3,
+      display: true,
+      autoSkip: true,
+      autoSkipPadding: 3,
+      labelOffset: 0,
+      callback: Ticks.formatters.values,
+      minor: {},
+      major: {},
+      align: "center",
+      crossAlign: "near",
+      showLabelBackdrop: false,
+      backdropColor: "rgba(255, 255, 255, 0.75)",
+      backdropPadding: 2
+    }
+  });
+  defaults3.route("scale.ticks", "color", "", "color");
+  defaults3.route("scale.grid", "color", "", "borderColor");
+  defaults3.route("scale.border", "color", "", "borderColor");
+  defaults3.route("scale.title", "color", "", "color");
+  defaults3.describe("scale", {
+    _fallback: false,
+    _scriptable: (name) => !name.startsWith("before") && !name.startsWith("after") && name !== "callback" && name !== "parser",
+    _indexable: (name) => name !== "borderDash" && name !== "tickBorderDash" && name !== "dash"
+  });
+  defaults3.describe("scales", {
+    _fallback: "scale"
+  });
+  defaults3.describe("scale.ticks", {
+    _scriptable: (name) => name !== "backdropPadding" && name !== "callback",
+    _indexable: (name) => name !== "backdropPadding"
+  });
+}
+var overrides = /* @__PURE__ */ Object.create(null);
+var descriptors = /* @__PURE__ */ Object.create(null);
+function getScope(node, key) {
+  if (!key) {
+    return node;
+  }
+  const keys = key.split(".");
+  for (let i2 = 0, n2 = keys.length; i2 < n2; ++i2) {
+    const k = keys[i2];
+    node = node[k] || (node[k] = /* @__PURE__ */ Object.create(null));
+  }
+  return node;
+}
+function set(root, scope, values) {
+  if (typeof scope === "string") {
+    return merge(getScope(root, scope), values);
+  }
+  return merge(getScope(root, ""), scope);
+}
+var Defaults = class {
+  constructor(_descriptors2, _appliers) {
+    this.animation = void 0;
+    this.backgroundColor = "rgba(0,0,0,0.1)";
+    this.borderColor = "rgba(0,0,0,0.1)";
+    this.color = "#666";
+    this.datasets = {};
+    this.devicePixelRatio = (context) => context.chart.platform.getDevicePixelRatio();
+    this.elements = {};
+    this.events = [
+      "mousemove",
+      "mouseout",
+      "click",
+      "touchstart",
+      "touchmove"
+    ];
+    this.font = {
+      family: "'Helvetica Neue', 'Helvetica', 'Arial', sans-serif",
+      size: 12,
+      style: "normal",
+      lineHeight: 1.2,
+      weight: null
+    };
+    this.hover = {};
+    this.hoverBackgroundColor = (ctx, options) => getHoverColor(options.backgroundColor);
+    this.hoverBorderColor = (ctx, options) => getHoverColor(options.borderColor);
+    this.hoverColor = (ctx, options) => getHoverColor(options.color);
+    this.indexAxis = "x";
+    this.interaction = {
+      mode: "nearest",
+      intersect: true,
+      includeInvisible: false
+    };
+    this.maintainAspectRatio = true;
+    this.onHover = null;
+    this.onClick = null;
+    this.parsing = true;
+    this.plugins = {};
+    this.responsive = true;
+    this.scale = void 0;
+    this.scales = {};
+    this.showLine = true;
+    this.drawActiveElementsOnTop = true;
+    this.describe(_descriptors2);
+    this.apply(_appliers);
+  }
+  set(scope, values) {
+    return set(this, scope, values);
+  }
+  get(scope) {
+    return getScope(this, scope);
+  }
+  describe(scope, values) {
+    return set(descriptors, scope, values);
+  }
+  override(scope, values) {
+    return set(overrides, scope, values);
+  }
+  route(scope, name, targetScope, targetName) {
+    const scopeObject = getScope(this, scope);
+    const targetScopeObject = getScope(this, targetScope);
+    const privateName = "_" + name;
+    Object.defineProperties(scopeObject, {
+      [privateName]: {
+        value: scopeObject[name],
+        writable: true
+      },
+      [name]: {
+        enumerable: true,
+        get() {
+          const local = this[privateName];
+          const target = targetScopeObject[targetName];
+          if (isObject(local)) {
+            return Object.assign({}, target, local);
+          }
+          return valueOrDefault(local, target);
+        },
+        set(value) {
+          this[privateName] = value;
+        }
+      }
+    });
+  }
+  apply(appliers) {
+    appliers.forEach((apply) => apply(this));
+  }
+};
+var defaults2 = /* @__PURE__ */ new Defaults({
+  _scriptable: (name) => !name.startsWith("on"),
+  _indexable: (name) => name !== "events",
+  hover: {
+    _fallback: "interaction"
+  },
+  interaction: {
+    _scriptable: false,
+    _indexable: false
+  }
+}, [
+  applyAnimationsDefaults,
+  applyLayoutsDefaults,
+  applyScaleDefaults
+]);
+var LINE_HEIGHT = /^(normal|(\d+(?:\.\d+)?)(px|em|%)?)$/;
+var FONT_STYLE = /^(normal|italic|initial|inherit|unset|(oblique( -?[0-9]?[0-9]deg)?))$/;
+function toLineHeight(value, size) {
+  const matches = ("" + value).match(LINE_HEIGHT);
+  if (!matches || matches[1] === "normal") {
+    return size * 1.2;
+  }
+  value = +matches[2];
+  switch (matches[3]) {
+    case "px":
+      return value;
+    case "%":
+      value /= 100;
+      break;
+  }
+  return size * value;
+}
+var numberOrZero = (v2) => +v2 || 0;
+function _readValueToProps(value, props) {
+  const ret = {};
+  const objProps = isObject(props);
+  const keys = objProps ? Object.keys(props) : props;
+  const read = isObject(value) ? objProps ? (prop) => valueOrDefault(value[prop], value[props[prop]]) : (prop) => value[prop] : () => value;
+  for (const prop of keys) {
+    ret[prop] = numberOrZero(read(prop));
+  }
+  return ret;
+}
+function toTRBL(value) {
+  return _readValueToProps(value, {
+    top: "y",
+    right: "x",
+    bottom: "y",
+    left: "x"
+  });
+}
+function toTRBLCorners(value) {
+  return _readValueToProps(value, [
+    "topLeft",
+    "topRight",
+    "bottomLeft",
+    "bottomRight"
+  ]);
+}
+function toPadding(value) {
+  const obj = toTRBL(value);
+  obj.width = obj.left + obj.right;
+  obj.height = obj.top + obj.bottom;
+  return obj;
+}
+function toFont(options, fallback) {
+  options = options || {};
+  fallback = fallback || defaults2.font;
+  let size = valueOrDefault(options.size, fallback.size);
+  if (typeof size === "string") {
+    size = parseInt(size, 10);
+  }
+  let style = valueOrDefault(options.style, fallback.style);
+  if (style && !("" + style).match(FONT_STYLE)) {
+    console.warn('Invalid font style specified: "' + style + '"');
+    style = void 0;
+  }
+  const font = {
+    family: valueOrDefault(options.family, fallback.family),
+    lineHeight: toLineHeight(valueOrDefault(options.lineHeight, fallback.lineHeight), size),
+    size,
+    style,
+    weight: valueOrDefault(options.weight, fallback.weight),
+    string: ""
+  };
+  font.string = toFontString(font);
+  return font;
+}
+function resolve(inputs, context, index, info) {
+  let cacheable = true;
+  let i2, ilen, value;
+  for (i2 = 0, ilen = inputs.length; i2 < ilen; ++i2) {
+    value = inputs[i2];
+    if (value === void 0) {
+      continue;
+    }
+    if (context !== void 0 && typeof value === "function") {
+      value = value(context);
+      cacheable = false;
+    }
+    if (index !== void 0 && isArray(value)) {
+      value = value[index % value.length];
+      cacheable = false;
+    }
+    if (value !== void 0) {
+      if (info && !cacheable) {
+        info.cacheable = false;
+      }
+      return value;
+    }
+  }
+}
+function _addGrace(minmax, grace, beginAtZero) {
+  const { min, max } = minmax;
+  const change = toDimension(grace, (max - min) / 2);
+  const keepZero = (value, add) => beginAtZero && value === 0 ? 0 : value + add;
+  return {
+    min: keepZero(min, -Math.abs(change)),
+    max: keepZero(max, change)
+  };
+}
+function createContext(parentContext, context) {
+  return Object.assign(Object.create(parentContext), context);
 }
 var getRightToLeftAdapter = function(rectX, width) {
   return {
@@ -18285,7 +20542,7 @@ function getDatasetClipArea(chart, meta) {
   };
 }
 
-// node_modules/.pnpm/chart.js@4.5.1/node_modules/chart.js/dist/chart.js
+// node_modules/.pnpm/chart.js@4.6.2/node_modules/chart.js/dist/chart.js
 var Animator = class {
   constructor() {
     this._request = null;
@@ -18424,48 +20681,48 @@ var Animator = class {
 var animator = /* @__PURE__ */ new Animator();
 var transparent = "transparent";
 var interpolators = {
-  boolean(from2, to2, factor) {
-    return factor > 0.5 ? to2 : from2;
+  boolean(from, to, factor) {
+    return factor > 0.5 ? to : from;
   },
-  color(from2, to2, factor) {
-    const c0 = color(from2 || transparent);
-    const c1 = c0.valid && color(to2 || transparent);
-    return c1 && c1.valid ? c1.mix(c0, factor).hexString() : to2;
+  color(from, to, factor) {
+    const c0 = color(from || transparent);
+    const c1 = c0.valid && color(to || transparent);
+    return c1 && c1.valid ? c1.mix(c0, factor).hexString() : to;
   },
-  number(from2, to2, factor) {
-    return from2 + (to2 - from2) * factor;
+  number(from, to, factor) {
+    return from + (to - from) * factor;
   }
 };
 var Animation = class {
-  constructor(cfg, target, prop, to2) {
+  constructor(cfg, target, prop, to) {
     const currentValue = target[prop];
-    to2 = resolve([
+    to = resolve([
       cfg.to,
-      to2,
+      to,
       currentValue,
       cfg.from
     ]);
-    const from2 = resolve([
+    const from = resolve([
       cfg.from,
       currentValue,
-      to2
+      to
     ]);
     this._active = true;
-    this._fn = cfg.fn || interpolators[cfg.type || typeof from2];
+    this._fn = cfg.fn || interpolators[cfg.type || typeof from];
     this._easing = effects[cfg.easing] || effects.linear;
     this._start = Math.floor(Date.now() + (cfg.delay || 0));
     this._duration = this._total = Math.floor(cfg.duration);
     this._loop = !!cfg.loop;
     this._target = target;
     this._prop = prop;
-    this._from = from2;
-    this._to = to2;
+    this._from = from;
+    this._to = to;
     this._promises = void 0;
   }
   active() {
     return this._active;
   }
-  update(cfg, to2, date) {
+  update(cfg, to, date) {
     if (this._active) {
       this._notify(false);
       const currentValue = this._target[this._prop];
@@ -18477,14 +20734,14 @@ var Animation = class {
       this._loop = !!cfg.loop;
       this._to = resolve([
         cfg.to,
-        to2,
+        to,
         currentValue,
         cfg.from
       ]);
       this._from = resolve([
         cfg.from,
         currentValue,
-        to2
+        to
       ]);
     }
   }
@@ -18499,24 +20756,24 @@ var Animation = class {
     const elapsed = date - this._start;
     const duration = this._duration;
     const prop = this._prop;
-    const from2 = this._from;
+    const from = this._from;
     const loop = this._loop;
-    const to2 = this._to;
+    const to = this._to;
     let factor;
-    this._active = from2 !== to2 && (loop || elapsed < duration);
+    this._active = from !== to && (loop || elapsed < duration);
     if (!this._active) {
-      this._target[prop] = to2;
+      this._target[prop] = to;
       this._notify(true);
       return;
     }
     if (elapsed < 0) {
-      this._target[prop] = from2;
+      this._target[prop] = from;
       return;
     }
     factor = elapsed / duration % 2;
     factor = loop && factor > 1 ? 2 - factor : factor;
     factor = this._easing(Math.min(1, Math.max(0, factor)));
-    this._target[prop] = this._fn(from2, to2, factor);
+    this._target[prop] = this._fn(from, to, factor);
   }
   wait() {
     const promises = this._promises || (this._promises = []);
@@ -18833,7 +21090,7 @@ function clearStacks(meta, items) {
   for (const parsed of items) {
     const stacks = parsed._stacks;
     if (!stacks || stacks[axis] === void 0 || stacks[axis][datasetIndex] === void 0) {
-      return;
+      continue;
     }
     delete stacks[axis][datasetIndex];
     if (stacks[axis]._visualValues !== void 0 && stacks[axis]._visualValues[datasetIndex] !== void 0) {
@@ -19221,9 +21478,9 @@ var DatasetController = class {
   }
   _resolveElementOptions(elementType, mode = "default", index) {
     const active = mode === "active";
-    const cache = this._cachedDataOpts;
+    const cache2 = this._cachedDataOpts;
     const cacheKey = elementType + "-" + mode;
-    const cached = cache[cacheKey];
+    const cached = cache2[cacheKey];
     const sharing = this.enableOptionSharing && defined(index);
     if (cached) {
       return cloneIfNotShared(cached, sharing);
@@ -19240,20 +21497,20 @@ var DatasetController = class {
       ""
     ];
     const scopes = config.getOptionScopes(this.getDataset(), scopeKeys);
-    const names2 = Object.keys(defaults2.elements[elementType]);
+    const names3 = Object.keys(defaults2.elements[elementType]);
     const context = () => this.getContext(index, active, mode);
-    const values = config.resolveNamedOptions(scopes, names2, context, prefixes);
+    const values = config.resolveNamedOptions(scopes, names3, context, prefixes);
     if (values.$shared) {
       values.$shared = sharing;
-      cache[cacheKey] = Object.freeze(cloneIfNotShared(values, sharing));
+      cache2[cacheKey] = Object.freeze(cloneIfNotShared(values, sharing));
     }
     return values;
   }
   _resolveAnimations(index, transition, active) {
     const chart = this.chart;
-    const cache = this._cachedDataOpts;
+    const cache2 = this._cachedDataOpts;
     const cacheKey = `animation-${transition}`;
-    const cached = cache[cacheKey];
+    const cached = cache2[cacheKey];
     if (cached) {
       return cached;
     }
@@ -19266,7 +21523,7 @@ var DatasetController = class {
     }
     const animations = new Animations(chart, options && options.animations);
     if (options && options._cacheable) {
-      cache[cacheKey] = Object.freeze(animations);
+      cache2[cacheKey] = Object.freeze(animations);
     }
     return animations;
   }
@@ -19424,7 +21681,7 @@ var DatasetController = class {
       ]);
     }
     const newCount = arguments.length - 2;
-    if (newCount) {
+    if (newCount > 0) {
       this._sync([
         "_insertElements",
         start,
@@ -20196,11 +22453,12 @@ __publicField(DoughnutController, "defaults", {
   circumference: 360,
   radius: "100%",
   spacing: 0,
+  spacingMode: "angular",
   indexAxis: "r"
 });
 __publicField(DoughnutController, "descriptors", {
-  _scriptable: (name) => name !== "spacing",
-  _indexable: (name) => name !== "spacing" && !name.startsWith("borderDash") && !name.startsWith("hoverBorderDash")
+  _scriptable: (name) => name !== "spacing" && name !== "spacingMode",
+  _indexable: (name) => name !== "spacing" && name !== "spacingMode" && !name.startsWith("borderDash") && !name.startsWith("hoverBorderDash")
 });
 __publicField(DoughnutController, "overrides", {
   aspectRatio: 1,
@@ -20722,7 +22980,6 @@ function placeBoxes(boxes, chartArea, params, stacks) {
   for (const layout of boxes) {
     const box = layout.box;
     const stack = stacks[layout.stack] || {
-      count: 1,
       placed: 0,
       weight: 1
     };
@@ -21333,13 +23590,13 @@ function getPixelForGridLine(scale, index, offsetGridLines) {
   return lineValue;
 }
 function garbageCollect(caches, length) {
-  each(caches, (cache) => {
-    const gc = cache.gc;
+  each(caches, (cache2) => {
+    const gc = cache2.gc;
     const gcLen = gc.length / 2;
     let i2;
     if (gcLen > length) {
       for (i2 = 0; i2 < gcLen; ++i2) {
-        delete cache.data[gc[i2]];
+        delete cache2.data[gc[i2]];
       }
       gc.splice(0, gcLen);
     }
@@ -21569,7 +23826,12 @@ var Scale = class _Scale extends Element {
       this.beforeDataLimits();
       this.determineDataLimits();
       this.afterDataLimits();
-      this._range = _addGrace(this, grace, beginAtZero);
+      const range2 = _addGrace(this, grace, beginAtZero);
+      const { minDefined, maxDefined } = this.getUserBounds();
+      this._range = {
+        min: minDefined ? this.min : range2.min,
+        max: maxDefined ? this.max : range2.max
+      };
       this._dataLimitsCached = true;
     }
     this.beforeBuildTicks();
@@ -21864,25 +24126,25 @@ var Scale = class _Scale extends Element {
     const increment = Math.floor(length / getTicksLimit(length, maxTicksLimit));
     let widestLabelSize = 0;
     let highestLabelSize = 0;
-    let i2, j2, jlen, label, tickFont, fontString, cache, lineHeight, width, height, nestedLabel;
+    let i2, j2, jlen, label, tickFont, fontString, cache2, lineHeight, width, height, nestedLabel;
     for (i2 = 0; i2 < length; i2 += increment) {
       label = ticks[i2].label;
       tickFont = this._resolveTickFontOptions(i2);
       ctx.font = fontString = tickFont.string;
-      cache = caches[fontString] = caches[fontString] || {
+      cache2 = caches[fontString] = caches[fontString] || {
         data: {},
         gc: []
       };
       lineHeight = tickFont.lineHeight;
       width = height = 0;
       if (!isNullOrUndef(label) && !isArray(label)) {
-        width = _measureText(ctx, cache.data, cache.gc, width, label);
+        width = _measureText(ctx, cache2.data, cache2.gc, width, label);
         height = lineHeight;
       } else if (isArray(label)) {
         for (j2 = 0, jlen = label.length; j2 < jlen; ++j2) {
           nestedLabel = label[j2];
           if (!isNullOrUndef(nestedLabel) && !isArray(nestedLabel)) {
-            width = _measureText(ctx, cache.data, cache.gc, width, nestedLabel);
+            width = _measureText(ctx, cache2.data, cache2.gc, width, nestedLabel);
             height += lineHeight;
           }
         }
@@ -22137,6 +24399,8 @@ var Scale = class _Scale extends Element {
       }
     }
     const labelSizes = this._getLabelSizes();
+    const lastTick = ticks.length - 1;
+    const firstTickOnRight = lastTick > 0 && this.getPixelForTick(0) > this.getPixelForTick(lastTick);
     for (i2 = 0, ilen = ticks.length; i2 < ilen; ++i2) {
       tick = ticks[i2];
       label = tick.label;
@@ -22154,9 +24418,9 @@ var Scale = class _Scale extends Element {
         x2 = pixel;
         if (textAlign === "inner") {
           if (i2 === ilen - 1) {
-            tickTextAlign = !this.options.reverse ? "right" : "left";
+            tickTextAlign = !firstTickOnRight ? "right" : "left";
           } else if (i2 === 0) {
-            tickTextAlign = !this.options.reverse ? "left" : "right";
+            tickTextAlign = !firstTickOnRight ? "left" : "right";
           } else {
             tickTextAlign = "center";
           }
@@ -22203,19 +24467,12 @@ var Scale = class _Scale extends Element {
             top -= height;
             break;
         }
-        switch (textAlign) {
+        switch (tickTextAlign) {
           case "center":
             left -= width / 2;
             break;
           case "right":
             left -= width;
-            break;
-          case "inner":
-            if (i2 === ilen - 1) {
-              left -= width;
-            } else if (i2 > 0) {
-              left -= width / 2;
-            }
             break;
         }
         backdrop = {
@@ -22497,7 +24754,9 @@ var Scale = class _Scale extends Element {
       translation: [
         titleX,
         titleY
-      ]
+      ],
+      strokeColor: title.strokeColor,
+      strokeWidth: title.strokeWidth
     });
   }
   draw(chartArea) {
@@ -22719,11 +24978,11 @@ var Registry = class {
       }
     });
   }
-  _exec(method, registry2, component) {
+  _exec(method, registry2, component2) {
     const camelMethod = _capitalize(method);
-    callback(component["before" + camelMethod], [], component);
-    registry2[method](component);
-    callback(component["after" + camelMethod], [], component);
+    callback(component2["before" + camelMethod], [], component2);
+    registry2[method](component2);
+    callback(component2["after" + camelMethod], [], component2);
   }
   _getRegistryForType(type) {
     for (let i2 = 0; i2 < this._typedRegistries.length; i2++) {
@@ -23097,17 +25356,17 @@ var Config = class {
   }
   _cachedScopes(mainScope, resetCache) {
     const _scopeCache = this._scopeCache;
-    let cache = _scopeCache.get(mainScope);
-    if (!cache || resetCache) {
-      cache = /* @__PURE__ */ new Map();
-      _scopeCache.set(mainScope, cache);
+    let cache2 = _scopeCache.get(mainScope);
+    if (!cache2 || resetCache) {
+      cache2 = /* @__PURE__ */ new Map();
+      _scopeCache.set(mainScope, cache2);
     }
-    return cache;
+    return cache2;
   }
   getOptionScopes(mainScope, keyLists, resetCache) {
     const { options, type } = this;
-    const cache = this._cachedScopes(mainScope, resetCache);
-    const cached = cache.get(keyLists);
+    const cache2 = this._cachedScopes(mainScope, resetCache);
+    const cached = cache2.get(keyLists);
     if (cached) {
       return cached;
     }
@@ -23127,7 +25386,7 @@ var Config = class {
       array.push(/* @__PURE__ */ Object.create(null));
     }
     if (keysCached.has(keyLists)) {
-      cache.set(keyLists, array);
+      cache2.set(keyLists, array);
     }
     return array;
   }
@@ -23144,7 +25403,7 @@ var Config = class {
       descriptors
     ];
   }
-  resolveNamedOptions(scopes, names2, context, prefixes = [
+  resolveNamedOptions(scopes, names3, context, prefixes = [
     ""
   ]) {
     const result = {
@@ -23152,13 +25411,13 @@ var Config = class {
     };
     const { resolver, subPrefixes } = getResolver(this._resolverCache, scopes, prefixes);
     let options = resolver;
-    if (needContext(resolver, names2)) {
+    if (needContext(resolver, names3)) {
       result.$shared = false;
       context = isFunction(context) ? context() : context;
       const subResolver = this.createResolver(scopes, context, subPrefixes);
       options = _attachContext(resolver, context, subResolver);
     }
-    for (const prop of names2) {
+    for (const prop of names3) {
       result[prop] = options[prop];
     }
     return result;
@@ -23171,27 +25430,27 @@ var Config = class {
   }
 };
 function getResolver(resolverCache, scopes, prefixes) {
-  let cache = resolverCache.get(scopes);
-  if (!cache) {
-    cache = /* @__PURE__ */ new Map();
-    resolverCache.set(scopes, cache);
+  let cache2 = resolverCache.get(scopes);
+  if (!cache2) {
+    cache2 = /* @__PURE__ */ new Map();
+    resolverCache.set(scopes, cache2);
   }
   const cacheKey = prefixes.join();
-  let cached = cache.get(cacheKey);
+  let cached = cache2.get(cacheKey);
   if (!cached) {
     const resolver = _createResolver(scopes, prefixes);
     cached = {
       resolver,
       subPrefixes: prefixes.filter((p2) => !p2.toLowerCase().includes("hover"))
     };
-    cache.set(cacheKey, cached);
+    cache2.set(cacheKey, cached);
   }
   return cached;
 }
 var hasFunction = (value) => isObject(value) && Object.getOwnPropertyNames(value).some((key) => isFunction(value[key]));
-function needContext(proxy, names2) {
+function needContext(proxy, names3) {
   const { isScriptable, isIndexable } = _descriptors(proxy);
-  for (const prop of names2) {
+  for (const prop of names3) {
     const scriptable = isScriptable(prop);
     const indexable = isIndexable(prop);
     const value = (indexable || scriptable) && proxy[prop];
@@ -23201,7 +25460,7 @@ function needContext(proxy, names2) {
   }
   return false;
 }
-var version = "4.5.1";
+var version = "4.6.2";
 var KNOWN_POSITIONS = [
   "top",
   "bottom",
@@ -23407,7 +25666,9 @@ var Chart = class {
       newSize
     ], this);
     if (this.attached) {
-      if (this._doResize(mode)) {
+      if (mode === "attach" || !this.chartArea) {
+        this.update(mode);
+      } else if (this._doResize(mode)) {
         this.render();
       }
     }
@@ -23970,17 +26231,17 @@ var Chart = class {
     this._responsiveListeners = void 0;
   }
   updateHoverStyle(items, mode, enabled) {
-    const prefix = enabled ? "set" : "remove";
+    const prefix2 = enabled ? "set" : "remove";
     let meta, item, i2, ilen;
     if (mode === "dataset") {
       meta = this.getDatasetMeta(items[0].datasetIndex);
-      meta.controller["_" + prefix + "DatasetHoverStyle"]();
+      meta.controller["_" + prefix2 + "DatasetHoverStyle"]();
     }
     for (i2 = 0, ilen = items.length; i2 < ilen; ++i2) {
       item = items[i2];
       const controller = item && this.getDatasetMeta(item.datasetIndex).controller;
       if (controller) {
-        controller[prefix + "HoverStyle"](item.element, item.datasetIndex, item.index);
+        controller[prefix2 + "HoverStyle"](item.element, item.datasetIndex, item.index);
       }
     }
   }
@@ -23999,7 +26260,7 @@ var Chart = class {
         element: meta.data[index],
         index
       };
-    });
+    }).filter(({ element }) => element);
     const changed = !_elementsEqual(active, lastActive);
     if (changed) {
       this._active = active;
@@ -24164,32 +26425,75 @@ function rThetaToXY(r2, theta, x2, y2) {
     y: y2 + r2 * Math.sin(theta)
   };
 }
-function pathArc(ctx, element, offset, spacing, end, circular) {
+function pathFullCircle(ctx, element, offset, spacing) {
   const { x: x2, y: y2, startAngle: start, pixelMargin, innerRadius: innerR } = element;
   const outerRadius = Math.max(element.outerRadius + spacing + offset - pixelMargin, 0);
   const innerRadius = innerR > 0 ? innerR + spacing + offset + pixelMargin : 0;
-  let spacingOffset = 0;
+  ctx.beginPath();
+  ctx.arc(x2, y2, outerRadius, start, start + TAU);
+  if (innerRadius > 0) {
+    ctx.moveTo(x2 + Math.cos(start) * innerRadius, y2 + Math.sin(start) * innerRadius);
+    ctx.arc(x2, y2, innerRadius, start + TAU, start, true);
+  }
+  ctx.closePath();
+}
+function pathArc(ctx, element, offset, spacing, end, circular) {
+  const { x: x2, y: y2, startAngle: start, pixelMargin, innerRadius: innerR } = element;
+  const { spacingMode = "angular" } = element.options;
   const alpha2 = end - start;
+  if (circular && element.options.selfJoin && Math.abs(alpha2) >= TAU - 1e-4) {
+    pathFullCircle(ctx, element, offset, spacing);
+    return;
+  }
+  const outerRadius = Math.max(element.outerRadius + spacing + offset - pixelMargin, 0);
+  let innerRadius = innerR > 0 ? innerR + spacing + offset + pixelMargin : 0;
+  let outerSpacingOffset = 0;
+  let innerSpacingOffset = 0;
+  const beta = outerRadius > 0 ? Math.max(1e-3, alpha2 * outerRadius - offset / PI) / outerRadius : 1e-3;
+  const angleOffset = (alpha2 - beta) / 2;
   if (spacing) {
     const noSpacingInnerRadius = innerR > 0 ? innerR - spacing : 0;
     const noSpacingOuterRadius = outerRadius > 0 ? outerRadius - spacing : 0;
-    const avNogSpacingRadius = (noSpacingInnerRadius + noSpacingOuterRadius) / 2;
-    const adjustedAngle = avNogSpacingRadius !== 0 ? alpha2 * avNogSpacingRadius / (avNogSpacingRadius + spacing) : alpha2;
-    spacingOffset = (alpha2 - adjustedAngle) / 2;
+    const avgNoSpacingRadius = (noSpacingInnerRadius + noSpacingOuterRadius) / 2;
+    const proportionalOffset = (() => {
+      const adjustedAngle = avgNoSpacingRadius !== 0 ? alpha2 * avgNoSpacingRadius / (avgNoSpacingRadius + spacing) : alpha2;
+      return (alpha2 - adjustedAngle) / 2;
+    })();
+    const angularOffset = avgNoSpacingRadius > 0 ? Math.asin(Math.min(1, spacing / avgNoSpacingRadius)) : 0;
+    const maxOffset = Math.max(0, beta / 2 - 1e-3);
+    const maxOffsetSin = Math.sin(maxOffset);
+    if (spacingMode === "parallel") {
+      if (innerRadius === 0 && maxOffsetSin > 0) {
+        const minInnerRadius = spacing / maxOffsetSin;
+        const maxInnerRadius = Math.max(0, outerRadius - 1e-3);
+        innerRadius = Math.min(minInnerRadius, maxInnerRadius);
+      }
+      const maxParallelSpacing = Math.min(outerRadius > 0 ? outerRadius * maxOffsetSin : Number.POSITIVE_INFINITY, innerRadius > 0 ? innerRadius * maxOffsetSin : Number.POSITIVE_INFINITY);
+      const parallelSpacing = Math.min(spacing, maxParallelSpacing);
+      outerSpacingOffset = outerRadius > 0 ? Math.asin(Math.min(1, parallelSpacing / outerRadius)) : Math.min(maxOffset, angularOffset);
+      innerSpacingOffset = innerRadius > 0 ? Math.asin(Math.min(1, parallelSpacing / innerRadius)) : outerSpacingOffset;
+    } else if (spacingMode === "proportional") {
+      outerSpacingOffset = Math.min(maxOffset, proportionalOffset);
+      innerSpacingOffset = Math.min(maxOffset, proportionalOffset);
+    } else {
+      outerSpacingOffset = Math.min(maxOffset, angularOffset);
+      innerSpacingOffset = Math.min(maxOffset, angularOffset);
+    }
   }
-  const beta = Math.max(1e-3, alpha2 * outerRadius - offset / PI) / outerRadius;
-  const angleOffset = (alpha2 - beta) / 2;
-  const startAngle = start + angleOffset + spacingOffset;
-  const endAngle = end - angleOffset - spacingOffset;
-  const { outerStart, outerEnd, innerStart, innerEnd } = parseBorderRadius$1(element, innerRadius, outerRadius, endAngle - startAngle);
+  const outerStartAngle = start + angleOffset + outerSpacingOffset;
+  const outerEndAngle = end - angleOffset - outerSpacingOffset;
+  const innerStartAngle = start + angleOffset + innerSpacingOffset;
+  const innerEndAngle = end - angleOffset - innerSpacingOffset;
+  const angleDelta = Math.min(outerEndAngle - outerStartAngle, innerEndAngle - innerStartAngle);
+  const { outerStart, outerEnd, innerStart, innerEnd } = parseBorderRadius$1(element, innerRadius, outerRadius, angleDelta);
   const outerStartAdjustedRadius = outerRadius - outerStart;
   const outerEndAdjustedRadius = outerRadius - outerEnd;
-  const outerStartAdjustedAngle = startAngle + outerStart / outerStartAdjustedRadius;
-  const outerEndAdjustedAngle = endAngle - outerEnd / outerEndAdjustedRadius;
+  const outerStartAdjustedAngle = outerStartAngle + outerStart / outerStartAdjustedRadius;
+  const outerEndAdjustedAngle = outerEndAngle - outerEnd / outerEndAdjustedRadius;
   const innerStartAdjustedRadius = innerRadius + innerStart;
   const innerEndAdjustedRadius = innerRadius + innerEnd;
-  const innerStartAdjustedAngle = startAngle + innerStart / innerStartAdjustedRadius;
-  const innerEndAdjustedAngle = endAngle - innerEnd / innerEndAdjustedRadius;
+  const innerStartAdjustedAngle = innerStartAngle + innerStart / innerStartAdjustedRadius;
+  const innerEndAdjustedAngle = innerEndAngle - innerEnd / innerEndAdjustedRadius;
   ctx.beginPath();
   if (circular) {
     const outerMidAdjustedAngle = (outerStartAdjustedAngle + outerEndAdjustedAngle) / 2;
@@ -24197,26 +26501,26 @@ function pathArc(ctx, element, offset, spacing, end, circular) {
     ctx.arc(x2, y2, outerRadius, outerMidAdjustedAngle, outerEndAdjustedAngle);
     if (outerEnd > 0) {
       const pCenter = rThetaToXY(outerEndAdjustedRadius, outerEndAdjustedAngle, x2, y2);
-      ctx.arc(pCenter.x, pCenter.y, outerEnd, outerEndAdjustedAngle, endAngle + HALF_PI);
+      ctx.arc(pCenter.x, pCenter.y, outerEnd, outerEndAdjustedAngle, outerEndAngle + HALF_PI);
     }
-    const p4 = rThetaToXY(innerEndAdjustedRadius, endAngle, x2, y2);
+    const p4 = rThetaToXY(innerEndAdjustedRadius, innerEndAngle, x2, y2);
     ctx.lineTo(p4.x, p4.y);
     if (innerEnd > 0) {
       const pCenter = rThetaToXY(innerEndAdjustedRadius, innerEndAdjustedAngle, x2, y2);
-      ctx.arc(pCenter.x, pCenter.y, innerEnd, endAngle + HALF_PI, innerEndAdjustedAngle + Math.PI);
+      ctx.arc(pCenter.x, pCenter.y, innerEnd, innerEndAngle + HALF_PI, innerEndAdjustedAngle + Math.PI);
     }
-    const innerMidAdjustedAngle = (endAngle - innerEnd / innerRadius + (startAngle + innerStart / innerRadius)) / 2;
-    ctx.arc(x2, y2, innerRadius, endAngle - innerEnd / innerRadius, innerMidAdjustedAngle, true);
-    ctx.arc(x2, y2, innerRadius, innerMidAdjustedAngle, startAngle + innerStart / innerRadius, true);
+    const innerMidAdjustedAngle = (innerEndAngle - innerEnd / innerRadius + (innerStartAngle + innerStart / innerRadius)) / 2;
+    ctx.arc(x2, y2, innerRadius, innerEndAngle - innerEnd / innerRadius, innerMidAdjustedAngle, true);
+    ctx.arc(x2, y2, innerRadius, innerMidAdjustedAngle, innerStartAngle + innerStart / innerRadius, true);
     if (innerStart > 0) {
       const pCenter = rThetaToXY(innerStartAdjustedRadius, innerStartAdjustedAngle, x2, y2);
-      ctx.arc(pCenter.x, pCenter.y, innerStart, innerStartAdjustedAngle + Math.PI, startAngle - HALF_PI);
+      ctx.arc(pCenter.x, pCenter.y, innerStart, innerStartAdjustedAngle + Math.PI, innerStartAngle - HALF_PI);
     }
-    const p8 = rThetaToXY(outerStartAdjustedRadius, startAngle, x2, y2);
+    const p8 = rThetaToXY(outerStartAdjustedRadius, outerStartAngle, x2, y2);
     ctx.lineTo(p8.x, p8.y);
     if (outerStart > 0) {
       const pCenter = rThetaToXY(outerStartAdjustedRadius, outerStartAdjustedAngle, x2, y2);
-      ctx.arc(pCenter.x, pCenter.y, outerStart, startAngle - HALF_PI, outerStartAdjustedAngle);
+      ctx.arc(pCenter.x, pCenter.y, outerStart, outerStartAngle - HALF_PI, outerStartAdjustedAngle);
     }
   } else {
     ctx.moveTo(x2, y2);
@@ -24262,6 +26566,7 @@ function drawBorder(ctx, element, offset, spacing, circular) {
     ctx.lineJoin = borderJoinStyle || "bevel";
   }
   let endAngle = element.endAngle;
+  const isFullCircle = Math.abs(endAngle - startAngle) >= TAU - 1e-4;
   if (fullCircles) {
     pathArc(ctx, element, offset, spacing, endAngle, circular);
     for (let i2 = 0; i2 < fullCircles; ++i2) {
@@ -24274,7 +26579,8 @@ function drawBorder(ctx, element, offset, spacing, circular) {
   if (inner) {
     clipArc(ctx, element, endAngle);
   }
-  if (options.selfJoin && endAngle - startAngle >= PI && borderRadius === 0 && borderJoinStyle !== "miter") {
+  const skipSelfClip = isFullCircle && element.innerRadius > 0;
+  if (!skipSelfClip && options.selfJoin && endAngle - startAngle >= PI && borderRadius === 0 && borderJoinStyle !== "miter") {
     clipSelf(ctx, element, endAngle);
   }
   if (!fullCircles) {
@@ -24292,6 +26598,7 @@ var ArcElement = class extends Element {
     __publicField(this, "outerRadius");
     __publicField(this, "pixelMargin");
     __publicField(this, "startAngle");
+    __publicField(this, "circular");
     this.options = void 0;
     this.circumference = void 0;
     this.startAngle = void 0;
@@ -24300,6 +26607,7 @@ var ArcElement = class extends Element {
     this.outerRadius = void 0;
     this.pixelMargin = 0;
     this.fullCircles = 0;
+    this.circular = false;
     if (cfg) {
       Object.assign(this, cfg);
     }
@@ -24380,6 +26688,7 @@ __publicField(ArcElement, "defaults", {
   borderWidth: 2,
   offset: 0,
   spacing: 0,
+  spacingMode: "angular",
   angle: void 0,
   circular: true,
   selfJoin: false
@@ -24961,7 +27270,7 @@ var Legend = class extends Element {
     if (!isListened(e2.type, opts)) {
       return;
     }
-    const hoveredItem = this._getLegendItemAt(e2.x, e2.y);
+    const hoveredItem = e2.type === "mouseout" ? null : this._getLegendItemAt(e2.x, e2.y);
     if (e2.type === "mousemove" || e2.type === "mouseout") {
       const previous = this._hoveredItem;
       const sameItem = itemsEqual(previous, hoveredItem);
@@ -24998,11 +27307,9 @@ function calculateItemSize(boxWidth, labelFont, ctx, legendItem, _itemHeight) {
   };
 }
 function calculateItemWidth(legendItem, boxWidth, labelFont, ctx) {
-  let legendItemText = legendItem.text;
-  if (legendItemText && typeof legendItemText !== "string") {
-    legendItemText = legendItemText.reduce((a2, b2) => a2.length > b2.length ? a2 : b2);
-  }
-  return boxWidth + labelFont.size / 2 + ctx.measureText(legendItemText).width;
+  const legendItemText = legendItem.text;
+  const textWidth = legendItemText && typeof legendItemText !== "string" ? legendItemText.reduce((width, line) => Math.max(width, ctx.measureText(line).width), 0) : ctx.measureText(legendItemText).width;
+  return boxWidth + labelFont.size / 2 + textWidth;
 }
 function calculateItemHeight(_itemHeight, legendItem, fontLineHeight) {
   let itemHeight = _itemHeight;
@@ -25085,18 +27392,20 @@ var plugin_legend = {
         return chart._getSortedDatasetMetas().map((meta) => {
           const style = meta.controller.getStyle(usePointStyle ? 0 : void 0);
           const borderWidth = toPadding(style.borderWidth);
+          const itemPointStyle = pointStyle || style.pointStyle;
+          const dashStyle = usePointStyle && itemPointStyle === "line" ? meta.controller.getStyle(void 0) : style;
           return {
             text: datasets[meta.index].label,
             fillStyle: style.backgroundColor,
             fontColor: color2,
             hidden: !meta.visible,
             lineCap: style.borderCapStyle,
-            lineDash: style.borderDash,
-            lineDashOffset: style.borderDashOffset,
+            lineDash: dashStyle.borderDash,
+            lineDashOffset: dashStyle.borderDashOffset,
             lineJoin: style.borderJoinStyle,
             lineWidth: (borderWidth.width + borderWidth.height) / 4,
             strokeStyle: style.borderColor,
-            pointStyle: pointStyle || style.pointStyle,
+            pointStyle: itemPointStyle,
             rotation: style.rotation,
             textAlign: textAlign || style.textAlign,
             borderRadius: useBorderRadius && (borderRadius || style.borderRadius),
@@ -26104,7 +28413,7 @@ var Tooltip = class extends Element {
         element: meta.data[index],
         index
       };
-    });
+    }).filter(({ element }) => element);
     const changed = !_elementsEqual(lastActive, active);
     const positionChanged = this._positionChanged(active, eventPosition);
     if (changed || positionChanged) {
@@ -26142,7 +28451,10 @@ var Tooltip = class extends Element {
       return [];
     }
     if (!inChartArea) {
-      return lastActive.filter((i2) => this.chart.data.datasets[i2.datasetIndex] && this.chart.getDatasetMeta(i2.datasetIndex).controller.getParsed(i2.index) !== void 0);
+      return lastActive.filter((i2) => {
+        const controller = this.chart.data.datasets[i2.datasetIndex] && this.chart.getDatasetMeta(i2.datasetIndex).controller;
+        return controller && controller.getParsed(i2.index) !== void 0;
+      });
     }
     const active = this.chart.getElementsAtEventForMode(e2, options.mode, options, replay);
     if (options.reverse) {
@@ -26331,6 +28643,11 @@ var CategoryScale = class extends Scale {
     }
     super.init(scaleOptions);
   }
+  beforeLayout() {
+    super.beforeLayout();
+    this._userMin = this.parse(this.options.min);
+    this._userMax = this.parse(this.options.max);
+  }
   parse(raw, index) {
     if (isNullOrUndef(raw)) {
       return null;
@@ -26436,8 +28753,9 @@ function generateTicks$1(generationOptions, dataRange) {
     spacing = Math.ceil(spacing * factor) / factor;
   }
   if (bounds === "ticks") {
-    niceMin = Math.floor(rmin / spacing) * spacing;
-    niceMax = Math.ceil(rmax / spacing) * spacing;
+    const spacingFactor = Math.pow(10, _decimalPlaces(spacing));
+    niceMin = Math.round(Math.floor(rmin / spacing) * spacing * spacingFactor) / spacingFactor;
+    niceMax = Math.round(Math.ceil(rmax / spacing) * spacing * spacingFactor) / spacingFactor;
   } else {
     niceMin = rmin;
     niceMax = rmax;
@@ -27659,7 +29977,7 @@ var TimeScale = class extends Scale {
   }
   getValueForPixel(pixel) {
     const offsets = this._offsets;
-    const pos = this.getDecimalForPixel(pixel) / offsets.factor - offsets.end;
+    const pos = this.getDecimalForPixel(pixel) / offsets.factor - offsets.start;
     return this.min + pos * (this.max - this.min);
   }
   _getLabelSize(label) {
@@ -27838,7 +30156,7 @@ var TimeSeriesScale = class extends TimeScale {
   }
   getValueForPixel(pixel) {
     const offsets = this._offsets;
-    const decimal = this.getDecimalForPixel(pixel) / offsets.factor - offsets.end;
+    const decimal = this.getDecimalForPixel(pixel) / offsets.factor - offsets.start;
     return interpolate2(this._table, decimal * this._tableRange + this._minPos, true);
   }
 };
@@ -30410,6 +32728,8 @@ var SRSettingTab = class extends import_obsidian29.PluginSettingTab {
 var Card = class extends RepetitionItem {
   constructor(init) {
     super("Card" /* Card */, 0 /* New */, null, null);
+    // Suspended cards are excluded from all decks, and therefore from review and cram sessions
+    this.isSuspended = false;
     // visuals
     this.front = "";
     this.back = "";
@@ -30926,8 +33246,12 @@ var RepItemOrder = /* @__PURE__ */ ((RepItemOrder2) => {
   RepItemOrder2[RepItemOrder2["DueFirstSequential"] = 2] = "DueFirstSequential";
   RepItemOrder2[RepItemOrder2["DueFirstRandom"] = 3] = "DueFirstRandom";
   RepItemOrder2[RepItemOrder2["EveryCardRandomDeckAndCard"] = 4] = "EveryCardRandomDeckAndCard";
+  RepItemOrder2[RepItemOrder2["DueFirstRandomDeckAndCard"] = 5] = "DueFirstRandomDeckAndCard";
   return RepItemOrder2;
 })(RepItemOrder || {});
+function isRandomDeckAndCardOrder(order) {
+  return order === 4 /* EveryCardRandomDeckAndCard */ || order === 5 /* DueFirstRandomDeckAndCard */;
+}
 var DeckOrder = /* @__PURE__ */ ((DeckOrder2) => {
   DeckOrder2[DeckOrder2["PrevDeckComplete_Sequential"] = 0] = "PrevDeckComplete_Sequential";
   DeckOrder2[DeckOrder2["PrevDeckComplete_Random"] = 1] = "PrevDeckComplete_Random";
@@ -30967,12 +33291,24 @@ var SingleDeckIterator = class _SingleDeckIterator {
     }
     this.setCardListType(cardListType, index);
   }
+  /**
+   * Selects the card at `cardIndex` within the list for `cardListType`.
+   *
+   * Unlike {@link setNewOrDueCardIdx}, the index is relative to that one list, which is what a
+   * draw restricted to new-only or due-only cards produces.
+   *
+   * @param cardListType - Which list the index refers to
+   * @param cardIndex - Index within that list
+   */
+  setRepItemIdx(cardListType, cardIndex) {
+    this.setCardListType(cardListType, cardIndex);
+  }
   setCardListType(cardListType, cardIdx = null) {
     this.cardListType = cardListType;
     this.cardIdx = cardIdx;
   }
   nextCard() {
-    if (this.iteratorOrder.repItemOrder === 4 /* EveryCardRandomDeckAndCard */) {
+    if (isRandomDeckAndCardOrder(this.iteratorOrder.repItemOrder)) {
       this.nextRandomCard();
     } else {
       if (this.cardListType === null) {
@@ -30996,8 +33332,10 @@ var SingleDeckIterator = class _SingleDeckIterator {
     const dueCount = this.deck.dueRepItems.length;
     if (newCount + dueCount > 0) {
       const weights = {};
-      if (newCount > 0) weights[0 /* NewItem */] = newCount;
+      const dueFirst = this.iteratorOrder.repItemOrder === 5 /* DueFirstRandomDeckAndCard */;
       if (dueCount > 0) weights[1 /* DueItem */] = dueCount;
+      if (newCount > 0 && !(dueFirst && dueCount > 0))
+        weights[0 /* NewItem */] = newCount;
       const [cardListType, index] = this.weightedRandomNumber.getRandomValues(weights);
       this.setCardListType(cardListType, index);
     } else {
@@ -31108,7 +33446,7 @@ var DeckTreeIterator = class _DeckTreeIterator {
     if (this.hasCurrentCard) {
       this.baseDeckTree.deleteCardFromAllDecks(this.currentRepItem, true);
     }
-    if (this.iteratorOrder.repItemOrder === 4 /* EveryCardRandomDeckAndCard */) {
+    if (isRandomDeckAndCardOrder(this.iteratorOrder.repItemOrder)) {
       result = this.nextCardEveryCardRandomDeck();
     } else {
       if (this.deckIdx === null || this.deckIdx === void 0) {
@@ -31153,21 +33491,26 @@ var DeckTreeIterator = class _DeckTreeIterator {
     }
   }
   nextCardEveryCardRandomDeck() {
-    const weights = {};
-    for (let i2 = 0; i2 < this.deckArray.length; i2++) {
-      const cardCount = this.deckArray[i2].getRepItemCount(
-        2 /* AnyItem */,
-        false
-      );
-      if (cardCount) {
-        weights[i2] = cardCount;
+    const states = this.iteratorOrder.repItemOrder === 5 /* DueFirstRandomDeckAndCard */ ? [1 /* DueItem */, 0 /* NewItem */] : [2 /* AnyItem */];
+    for (const state of states) {
+      const weights = {};
+      for (let i2 = 0; i2 < this.deckArray.length; i2++) {
+        const cardCount = this.deckArray[i2].getRepItemCount(state, false);
+        if (cardCount) {
+          weights[i2] = cardCount;
+        }
       }
+      if (Object.keys(weights).length === 0) continue;
+      const [deckIdx, cardIdx] = this.weightedRandomNumber.getRandomValues(weights);
+      this.setDeckIdx(deckIdx);
+      if (state === 2 /* AnyItem */) {
+        this.singleDeckIterator.setNewOrDueCardIdx(cardIdx);
+      } else {
+        this.singleDeckIterator.setRepItemIdx(state, cardIdx);
+      }
+      return true;
     }
-    if (Object.keys(weights).length === 0) return false;
-    const [deckIdx, cardIdx] = this.weightedRandomNumber.getRandomValues(weights);
-    this.setDeckIdx(deckIdx);
-    this.singleDeckIterator.setNewOrDueCardIdx(cardIdx);
-    return true;
+    return false;
   }
   deleteCurrentQuestionFromAllDecks() {
     this.singleDeckIterator.ensureCurrentCard();
@@ -31347,7 +33690,10 @@ var ReviewQueueListView = class extends import_obsidian30.ItemView {
       deckKey,
       deckCollapsed,
       false,
-      deck
+      deck,
+      {
+        treeItem: ["sr-folder", "sr-folder--deck"]
+      }
     ).getElementsByClassName("tree-item-children nav-folder-children")[0];
     if (deck.newNotes.length > 0) {
       this.createNewNotesFolder(deckFolderEl, deck, deckCollapsed);
@@ -31363,7 +33709,10 @@ var ReviewQueueListView = class extends import_obsidian30.ItemView {
       t("NEW"),
       !deck.activeFolders.has(t("NEW")),
       deckCollapsed,
-      deck
+      deck,
+      {
+        treeItem: ["sr-folder", "sr-folder--schedule"]
+      }
     );
     for (const newFile of deck.newNotes) {
       const fileIsOpen = activeFile !== void 0 && activeFile !== null && newFile.path === activeFile.path;
@@ -31378,7 +33727,10 @@ var ReviewQueueListView = class extends import_obsidian30.ItemView {
         newFile.tfile,
         fileIsOpen,
         !deck.activeFolders.has(t("NEW")),
-        deck
+        deck,
+        {
+          treeItemSelf: ["sr-file", "sr-file--new"]
+        }
       );
     }
   }
@@ -31389,8 +33741,8 @@ var ReviewQueueListView = class extends import_obsidian30.ItemView {
     let scheduleFolderEl = null, folderTitle = "";
     const maxDaysToRender = this.settings.maxNDaysNotesReviewQueue;
     for (const sNote of deck.scheduledNotes) {
+      const nDays = Math.ceil((sNote.dueUnix - now2) / TICKS_PER_DAY);
       if (sNote.dueUnix !== currUnix) {
-        const nDays = Math.ceil((sNote.dueUnix - now2) / TICKS_PER_DAY);
         if (nDays > maxDaysToRender) {
           break;
         }
@@ -31411,7 +33763,8 @@ var ReviewQueueListView = class extends import_obsidian30.ItemView {
           folderTitle,
           !deck.activeFolders.has(folderTitle),
           deckCollapsed,
-          deck
+          deck,
+          { treeItem: ["sr-folder", "sr-folder--schedule"] }
         );
         currUnix = sNote.dueUnix;
       }
@@ -31423,18 +33776,36 @@ var ReviewQueueListView = class extends import_obsidian30.ItemView {
         this.changeFolderFolding(parentEl);
       }
       if (scheduleFolderEl) {
+        let fileDueStatusClassName;
+        switch (this.getDueStatus(nDays)) {
+          case "DUE_TODAY":
+            fileDueStatusClassName = "sr-file--due-today";
+            break;
+          case "DUE_OVER":
+            fileDueStatusClassName = "sr-file--due-over";
+            break;
+          case "DUE_NONE":
+            fileDueStatusClassName = "sr-file--due-none";
+            break;
+        }
         this.createFile(
           scheduleFolderEl,
           sNote.note.tfile,
           fileIsOpen,
           !deck.activeFolders.has(folderTitle),
-          deck
+          deck,
+          {
+            treeItemSelf: ["sr-file", fileDueStatusClassName]
+          }
         );
       }
     }
   }
-  createFolder(parentEl, folderTitle, collapsed, hidden, deck) {
+  createFolder(parentEl, folderTitle, collapsed, hidden, deck, classes) {
     const folderEl = parentEl.createDiv("tree-item nav-folder");
+    if (classes == null ? void 0 : classes.treeItem) {
+      folderEl.classList.add(...classes.treeItem);
+    }
     const folderTitleEl = folderEl.createDiv("tree-item-self nav-folder-title");
     folderTitleEl.classList.add("is-clickable");
     const childrenEl = folderEl.createDiv(
@@ -31469,7 +33840,7 @@ var ReviewQueueListView = class extends import_obsidian30.ItemView {
     });
     return folderEl;
   }
-  createFile(folderEl, file, fileElActive, hidden, deck) {
+  createFile(folderEl, file, fileElActive, hidden, deck, classes) {
     const childrenEl = folderEl.getElementsByClassName(
       "tree-item-children nav-folder-children"
     )[0];
@@ -31483,6 +33854,9 @@ var ReviewQueueListView = class extends import_obsidian30.ItemView {
     navFileTitle.addClass("is-clickable");
     if (fileElActive) {
       navFileTitle.addClass("is-active");
+    }
+    if (classes == null ? void 0 : classes.treeItemSelf) {
+      navFileTitle.classList.add(...classes.treeItemSelf);
     }
     const navFileTitleInner = navFileTitle.createDiv(
       "tree-item-inner nav-file-title-content"
@@ -31578,6 +33952,9 @@ var ReviewQueueListView = class extends import_obsidian30.ItemView {
       folderEl.removeClass("is-collapsed");
       if (childEl) childEl.classList.remove("is-collapsed");
     }
+  }
+  getDueStatus(nDays) {
+    return nDays < 0 ? "DUE_OVER" : nDays === 0 ? "DUE_TODAY" : "DUE_NONE";
   }
 };
 
@@ -31800,8 +34177,10 @@ var StatusBarItemTypesArray = [
   "note-review",
   "update-available"
 ];
+var UPDATE_CHECK_TIMEOUT_MS = 1e4;
 var StatusBarManager = class {
   constructor(plugin, settingsManager) {
+    this.updateCheck = null;
     this.plugin = plugin;
     this.settingsManager = settingsManager;
     this.statusBarItems = [];
@@ -31828,6 +34207,7 @@ var StatusBarManager = class {
     for (const statusBarItem of this.statusBarItems) {
       if (showItems) {
         if (statusBarItem.getStatusBarItemType() === "update-available" && statusBarItem.getText() === "") {
+          if (showUpdateAvailableItem) this.checkForUpdate();
           statusBarItem.hide();
           return;
         }
@@ -31848,9 +34228,7 @@ var StatusBarManager = class {
             break;
           case "update-available":
             if (showItems && showUpdateAvailableItem) {
-              await this.checkAndUpdatePluginVersion().then((_2) => {
-                statusBarItem.show();
-              });
+              statusBarItem.show();
             } else {
               statusBarItem.hide();
             }
@@ -31921,10 +34299,15 @@ var StatusBarManager = class {
       this.statusBarItems.push(statusBarItem);
     }
     if (this.settingsManager.settings.showStatusBar && this.settingsManager.settings.showUpdateAvailableStatusBarItem) {
-      await this.checkAndUpdatePluginVersion();
+      this.checkForUpdate();
     }
   }
-  async checkAndUpdatePluginVersion() {
+  // Runs in the background and only once, so a slow network never holds up startup or a sync.
+  checkForUpdate() {
+    var _a2;
+    (_a2 = this.updateCheck) != null ? _a2 : this.updateCheck = this.showUpdateWhenAvailable();
+  }
+  async showUpdateWhenAvailable() {
     const newestVersion = await this.getNewestVersion();
     if (this.plugin.manifest.version === newestVersion) return;
     const updateItem = this.statusBarItems.find(
@@ -31932,17 +34315,33 @@ var StatusBarManager = class {
     );
     if (updateItem !== void 0) {
       updateItem.setText("Spaced Repetition: new Update!");
+      const settings = this.settingsManager.settings;
+      if (settings.showStatusBar && settings.showUpdateAvailableStatusBarItem) {
+        updateItem.show();
+      }
     }
   }
   async getNewestVersion() {
+    let timer;
     try {
-      const response = await (0, import_obsidian32.request)({
-        url: "https://api.github.com/repos/st3v3nmw/obsidian-spaced-repetition/releases/latest"
+      const timeout = new Promise((_2, reject) => {
+        timer = window.setTimeout(
+          () => reject(new Error("The update check timed out")),
+          UPDATE_CHECK_TIMEOUT_MS
+        );
       });
+      const response = await Promise.race([
+        (0, import_obsidian32.request)({
+          url: "https://api.github.com/repos/st3v3nmw/obsidian-spaced-repetition/releases/latest"
+        }),
+        timeout
+      ]);
       return (await JSON.parse(response)).tag_name;
     } catch (e2) {
       console.warn(e2);
       return this.plugin.manifest.version;
+    } finally {
+      window.clearTimeout(timer);
     }
   }
 };
@@ -32024,6 +34423,7 @@ var TabViewManager = class {
 };
 
 // src/ui/ui-manager.tsx
+var METADATA_CACHE_TIMEOUT_MS = 15e3;
 var UIManager2 = class {
   constructor(plugin, settingsManager) {
     this.uiState = 0 /* Closed */;
@@ -32058,10 +34458,26 @@ var UIManager2 = class {
   async onLayoutReady() {
     this.tabViewManager.closeAllTabViews();
     await this.sidebarManager.activateReviewQueueViewPanel();
+    await this.whenMetadataCacheReady();
     await this.plugin.dataManager.sync();
     await this.statusBarManager.createStatusBarItems();
     this.sidebarManager.init();
     this.registerSRFocusListener();
+  }
+  // A note that is not indexed yet looks like a note without tags, so a scan before that skips it.
+  async whenMetadataCacheReady() {
+    const { vault, metadataCache } = this.plugin.app;
+    const indexed = () => vault.getMarkdownFiles().every((f2) => metadataCache.getFileCache(f2));
+    if (indexed()) return;
+    await new Promise((resolve2) => {
+      const done = () => {
+        metadataCache.offref(ref);
+        window.clearTimeout(timer);
+        resolve2();
+      };
+      const ref = metadataCache.on("resolved", () => indexed() && done());
+      const timer = window.setTimeout(done, METADATA_CACHE_TIMEOUT_MS);
+    });
   }
   destroy() {
     this.removeSRFocusListener();
@@ -32442,8 +34858,10 @@ var CommandManager = class {
     this.plugin.removeCommand("srs-card-review-good");
     this.plugin.removeCommand("srs-card-review-easy");
     this.plugin.removeCommand("srs-card-review-show-answer");
-    this.plugin.removeCommand("srs-card-review-reset");
+    this.plugin.removeCommand("srs-card-review-reset-progress");
+    this.plugin.removeCommand("srs-card-review-open-in-background");
     this.plugin.removeCommand("srs-card-review-skip");
+    this.plugin.removeCommand("srs-card-review-suspend");
   }
   /**
    * add all the hotkeys
@@ -32547,7 +34965,22 @@ var CommandManager = class {
       }
     });
     this.plugin.addCommand({
-      id: "srs-card-review-reset",
+      id: "srs-card-review-suspend",
+      name: t("SUSPEND_CARD"),
+      repeatable: false,
+      checkCallback: (checking) => {
+        if (this.plugin.isInitialized && (this.uiManager.uiState === 3 /* CardBack */ || this.uiManager.uiState === 2 /* CardFront */) && this.uiManager.isSRInFocus && this.uiManager.contentManager !== null && !(import_obsidian34.Platform.isMobile || // No keyboard events on mobile
+        EmulatedPlatform().isMobile) && !(activeDocument.activeElement !== null && (activeDocument.activeElement.nodeName === "TEXTAREA" || activeDocument.activeElement.nodeName === "INPUT"))) {
+          if (!checking) {
+            void this.uiManager.contentManager._suspendCurrentCard();
+          }
+          return true;
+        }
+        return false;
+      }
+    });
+    this.plugin.addCommand({
+      id: "srs-card-review-reset-progress",
       name: t("RESET_CARD_PROGRESS"),
       repeatable: false,
       checkCallback: (checking) => {
@@ -32562,7 +34995,7 @@ var CommandManager = class {
       }
     });
     this.plugin.addCommand({
-      id: "srs-card-review-reset",
+      id: "srs-card-review-open-in-background",
       name: t("OPEN_IN_BACKGROUND"),
       repeatable: false,
       checkCallback: (checking) => {
@@ -32693,6 +35126,22 @@ var CommandManager = class {
       }
     });
     this.plugin.addCommand({
+      id: "srs-unsuspend-flashcards-in-note",
+      name: t("UNSUSPEND_CARDS_IN_NOTE"),
+      repeatable: false,
+      checkCallback: (checking) => {
+        const openFile = this.plugin.app.workspace.getActiveFile();
+        if (openFile === null || openFile.extension !== "md" || !this.plugin.isInitialized)
+          return false;
+        if (!checking) {
+          void this.plugin.dataManager.unsuspendCardsInNote(openFile).then((unsuspendedCount) => {
+            new import_obsidian34.Notice(t("CARDS_UNSUSPENDED", { count: unsuspendedCount }));
+          });
+        }
+        return true;
+      }
+    });
+    this.plugin.addCommand({
       id: "srs-open-review-queue-view",
       name: t("OPEN_REVIEW_QUEUE_VIEW"),
       callback: async () => {
@@ -32787,9 +35236,28 @@ var Note = class {
   appendCardsToDeck(deck) {
     for (const question of this.questionList) {
       for (const card of question.cards) {
+        if (card.isSuspended) continue;
         deck.appendRepItem(question.topicPathList, card);
       }
     }
+  }
+  /**
+   * Unsuspends every suspended card within this note.
+   * The change is only in memory; call writeNoteFile() to persist it.
+   *
+   * @returns {number} - The number of cards that were unsuspended.
+   */
+  unsuspendAllCards() {
+    let unsuspendedCount = 0;
+    for (const question of this.questionList) {
+      for (const card of question.cards) {
+        if (!card.isSuspended) continue;
+        card.isSuspended = false;
+        question.hasChanged = true;
+        unsuspendedCount++;
+      }
+    }
+    return unsuspendedCount;
   }
   debugLogToConsole(desc = "") {
     var _a2;
@@ -32966,6 +35434,15 @@ var SRTFile = class {
     return await this.vault.read(this.file);
   }
   /**
+   * Reads the file content from Obsidian's in-memory cache (no disk read when the
+   * file is unchanged). See {@link ISRFile.cachedRead} for when to use this vs. {@link read}.
+   *
+   * @returns {Promise<string>} - A promise that resolves with the content of the file.
+   */
+  async cachedRead() {
+    return await this.vault.cachedRead(this.file);
+  }
+  /**
    * Writes the content to the file in the Obsidian vault.
    *
    * @param {string} content - The content to write to the file.
@@ -32986,7 +35463,7 @@ var NoteQuestionParser = class {
     const tagCacheList = noteFile.getAllTagsFromCache();
     const hasTopicPaths = tagCacheList.some((item) => SettingsUtil.isFlashcardTag(this.settings, item)) || folderTopicPath.hasPath;
     if (hasTopicPaths) {
-      const noteText = await noteFile.read();
+      const noteText = await noteFile.cachedRead();
       const tagCompleteList = noteFile.getAllTagsFromText();
       [this.frontmatterText, this.contentText] = splitNoteIntoFrontmatterAndContent(noteText);
       let textDirection = noteFile.getTextDirection();
@@ -33032,7 +35509,14 @@ var NoteQuestionParser = class {
         question.hasChanged = true;
         cardScheduleInfoList = cardScheduleInfoList.slice(0, correctLength);
       }
-      const cardList = this.createCardList(cardFrontBackList, cardScheduleInfoList);
+      const cardSuspendedList = DataStore.getInstance().createSuspendedList(
+        question.questionText.original
+      );
+      const cardList = this.createCardList(
+        cardFrontBackList,
+        cardScheduleInfoList,
+        cardSuspendedList
+      );
       question.setCardList(cardList);
       result.push(question);
     }
@@ -33064,7 +35548,7 @@ var NoteQuestionParser = class {
     );
     return result;
   }
-  createCardList(cardFrontBackList, cardScheduleInfoList) {
+  createCardList(cardFrontBackList, cardScheduleInfoList, cardSuspendedList) {
     const siblings = [];
     for (let i2 = 0; i2 < cardFrontBackList.length; i2++) {
       const { front, back } = cardFrontBackList[i2];
@@ -33076,6 +35560,7 @@ var NoteQuestionParser = class {
         cardIdx: i2
       });
       cardObj.scheduleInfo = hasScheduleInfo ? schedule : null;
+      cardObj.isSuspended = i2 < cardSuspendedList.length && cardSuspendedList[i2];
       siblings.push(cardObj);
     }
     return siblings;
@@ -33531,18 +36016,32 @@ var OsrCore = class {
    * @returns {Promise<void>} - A promise that resolves when the note file is processed.
    */
   async processFile(noteFile) {
+    const isFlashcardFolderIgnored = SettingsUtil.isPathInFlashcardFoldersToIgnore(
+      this.settings,
+      noteFile.path
+    );
+    const isNoteFolderIgnored = SettingsUtil.isPathInNoteFoldersToIgnore(
+      this.settings,
+      noteFile.path
+    );
+    if (isFlashcardFolderIgnored && isNoteFolderIgnored) {
+      return;
+    }
     const schedule = await this.readNoteSchedule(noteFile);
     let note = null;
     if (this.osrNoteGraph !== null) this.osrNoteGraph.processLinks(noteFile.path);
     const tags = noteFile.getAllTagsFromCache();
     const topicPath = this.findTopicPath(noteFile);
-    if (topicPath.hasPath && !SettingsUtil.isAnyTagIgnoredForFlashcards(this.settings, tags)) {
+    if (topicPath.hasPath && !isFlashcardFolderIgnored && !SettingsUtil.isAnyTagIgnoredForFlashcards(this.settings, tags)) {
       note = await this.loadNote(noteFile, topicPath);
       if (note !== null && this.fullDeckTree !== null)
         note.appendCardsToDeck(this.fullDeckTree);
     }
     if (schedule !== null) {
       SRAlgorithm.getInstance().noteOnLoadedNote(noteFile.path, note, schedule.latestEase);
+    }
+    if (isNoteFolderIgnored) {
+      return;
     }
     const matchedNoteTags = SettingsUtil.filterForNoteReviewTag(this.settings, tags);
     if (matchedNoteTags.length === 0) {
@@ -33551,8 +36050,7 @@ var OsrCore = class {
     if (SettingsUtil.isAnyTagIgnoredForNotes(this.settings, tags)) {
       return;
     }
-    const noteSchedule = await this.readNoteSchedule(noteFile);
-    this._noteReviewQueue.addNoteToQueue(noteFile, noteSchedule, matchedNoteTags);
+    this._noteReviewQueue.addNoteToQueue(noteFile, schedule, matchedNoteTags);
   }
   /**
    * Reads the scheduling information for a note file.
@@ -33703,19 +36201,23 @@ var NoteDataFileModifier = class {
   async migrateCommentsToCalloutsInFile(file, vault) {
     await vault.process(file, (data) => {
       let newData = "";
-      const srCommentWithinMetadataRegex = /.*<!--SR:!.*-->/gm;
+      const srCommentWithinMetadataRegex = /^(.*?)\s*(<!--SR:!.*?-->)(.*)$/gm;
       const matches = data.matchAll(srCommentWithinMetadataRegex);
       let index = 0;
       for (const match2 of matches) {
-        if (!match2[0].startsWith("> <!--SR:")) {
-          const srComment = match2[0];
-          const newText = `${match2.index !== 0 && data[match2.index - 1] === "\n" ? "" : "\n"}${SR_METADATA_CALLOUT}
+        const [line, textBefore, srComment, textAfter] = match2;
+        const isInCallout = /^>\s*$/.test(textBefore);
+        if (!isInCallout) {
+          const cardText = textBefore + textAfter;
+          const separator = cardText === "" ? "" : "\n";
+          const leadingNewline = match2.index === 0 && cardText === "" ? "\n" : "";
+          const newText = `${leadingNewline}${cardText}${separator}${SR_METADATA_CALLOUT}
 > ${srComment}`;
           if (match2.index > index) {
             newData += data.substring(index, match2.index);
           }
           newData += newText;
-          index = match2.index + srComment.length;
+          index = match2.index + line.length;
         }
       }
       if (index < data.length) {
@@ -33745,32 +36247,33 @@ var NoteDataFileModifier = class {
   }
   async removeTagsFromFile(vault, file, tagsToDelete) {
     await this.removeTagsFromFrontmatter(vault, file, tagsToDelete);
+    const names3 = tagsToDelete.filter((tag) => tag.startsWith("#") && tag.length > 1).map((tag) => escapeRegexString(tag.substring(1)));
+    if (names3.length === 0) return;
+    const regex = new RegExp(
+      `(^[ \\t>]*(?:(?:[-*+]|\\d+[.)])[ \\t]+)?(\`{3,}(?![^\`\\n]*\`)|~{3,})[\\s\\S]*?(?:\\n[ \\t>]*\\2|(?![\\s\\S]))|\`[^\`\\n]*\`)|(^|\\s)#(?:${names3.join("|")})(?:/${OBSIDIAN_TAG_CHAR}*)?(?!${OBSIDIAN_TAG_CHAR})`,
+      "gm"
+    );
     await vault.process(file, (data) => {
-      let newData = data;
-      for (const tagToDelete of tagsToDelete.sort((a2, b2) => b2.length - a2.length)) {
-        const regex = new RegExp(
-          // eslint-disable-next-line no-useless-escape
-          `(${tagToDelete}[/[a-zA-z-[0-9]*]*/]*[a-zA-z-[0-9]*]*)`,
-          "gm"
-        );
-        newData = newData.replace(regex, "");
-        newData = newData.replace(tagToDelete, "");
-      }
-      return newData;
+      var _a2, _b;
+      const frontmatter = (_b = (_a2 = data.match(YAML_FRONT_MATTER_REGEX)) == null ? void 0 : _a2[0]) != null ? _b : "";
+      const body = data.substring(frontmatter.length);
+      return frontmatter + body.replace(
+        regex,
+        (_2, code, _fence, space) => code != null ? code : space
+      );
     });
   }
   async removeTagsFromFrontmatter(vault, file, tagsToDelete) {
     await this.plugin.app.fileManager.processFrontMatter(file, (frontmatter) => {
-      frontmatter["tags"] = frontmatter["tags"].filter((tag) => {
-        let deleteTag = false;
-        for (const tagToDelete of tagsToDelete.sort((a2, b2) => b2.length - a2.length)) {
-          if (tag.startsWith(tagToDelete.replace("#", ""))) {
-            deleteTag = true;
-            break;
-          }
-        }
-        return !deleteTag;
-      });
+      const value = frontmatter["tags"];
+      const tags = typeof value === "string" ? value.split(/[\s,]+/) : value;
+      if (!Array.isArray(tags)) return;
+      const keptTags = tags.filter(
+        (tag) => typeof tag !== "string" || !SettingsUtil.isTagInList(tagsToDelete, "#" + tag.replace(/^#/, ""))
+      );
+      if (keptTags.length !== tags.length) {
+        frontmatter["tags"] = keptTags;
+      }
     });
   }
   /**
@@ -33998,17 +36501,18 @@ var NoteDataStoreAlgorithmOsr = class {
    * @returns {string} - The formatted card schedule.
    */
   formatCardSchedule(card) {
-    if (card.hasSchedule && card.scheduleInfo) {
-      return card.scheduleInfo.formatScheduleAsSRHtmlComment();
-    }
-    return `!${RepItemScheduleInfoOsr.dummyDueDateForNewCard},${RepItemScheduleInfoOsr.initialInterval},${this.settings.baseEase}`;
+    const schedule = card.hasSchedule && card.scheduleInfo ? card.scheduleInfo.formatScheduleAsSRHtmlComment() : (
+      // TODO: Provide a default schedule for the FSRS algorithm
+      `!${RepItemScheduleInfoOsr.dummyDueDateForNewCard},${RepItemScheduleInfoOsr.initialInterval},${this.settings.baseEase}`
+    );
+    return card.isSuspended ? `${schedule},${SR_SUSPENDED_FLAG}` : schedule;
   }
 };
 
 // src/scheduling/algorithms/fsrs/fsrs-helpers.ts
 var import_moment5 = __toESM(require_moment());
 
-// node_modules/.pnpm/ts-fsrs@5.4.1/node_modules/ts-fsrs/dist/index.mjs
+// node_modules/.pnpm/ts-fsrs@5.4.2/node_modules/ts-fsrs/dist/index.mjs
 var FSRSError = class _FSRSError extends Error {
   constructor(message = "FSRS Error") {
     var _a2;
@@ -34025,13 +36529,13 @@ var FSRSValidationError = class _FSRSValidationError extends FSRSError {
     (_a2 = Error.captureStackTrace) == null ? void 0 : _a2.call(Error, this, _FSRSValidationError);
   }
 };
-var State = /* @__PURE__ */ ((State2) => {
-  State2[State2["New"] = 0] = "New";
-  State2[State2["Learning"] = 1] = "Learning";
-  State2[State2["Review"] = 2] = "Review";
-  State2[State2["Relearning"] = 3] = "Relearning";
-  return State2;
-})(State || {});
+var State2 = /* @__PURE__ */ ((State22) => {
+  State22[State22["New"] = 0] = "New";
+  State22[State22["Learning"] = 1] = "Learning";
+  State22[State22["Review"] = 2] = "Review";
+  State22[State22["Relearning"] = 3] = "Relearning";
+  return State22;
+})(State2 || {});
 var Rating = /* @__PURE__ */ ((Rating2) => {
   Rating2[Rating2["Manual"] = 0] = "Manual";
   Rating2[Rating2["Again"] = 1] = "Again";
@@ -34067,7 +36571,7 @@ var TypeConvert = class _TypeConvert {
     if (typeof value === "string") {
       const firstLetter = value.charAt(0).toUpperCase();
       const restOfString = value.slice(1).toLowerCase();
-      const ret = State[`${firstLetter}${restOfString}`];
+      const ret = State2[`${firstLetter}${restOfString}`];
       if (ret === void 0) {
         throw new FSRSValidationError(`Invalid state:[${value}]`);
       }
@@ -34254,7 +36758,7 @@ var ConvertStepUnitToMinutes = (step) => {
   }
 };
 var BasicLearningStepsStrategy = (params, state, cur_step) => {
-  const learning_steps = state === State.Relearning || state === State.Review ? params.relearning_steps : params.learning_steps;
+  const learning_steps = state === State2.Relearning || state === State2.Review ? params.relearning_steps : params.learning_steps;
   const steps_length = learning_steps.length;
   if (steps_length === 0 || cur_step >= steps_length) return {};
   const firstStep = learning_steps[0];
@@ -34279,7 +36783,7 @@ var BasicLearningStepsStrategy = (params, state, cur_step) => {
   };
   const result = {};
   const step_info = getStepInfo(Math.max(0, cur_step));
-  if (state === State.Review) {
+  if (state === State2.Review) {
     result[Rating.Again] = {
       scheduled_minutes: toMinutes(step_info),
       next_step: 0
@@ -34344,7 +36848,7 @@ var AbstractScheduler = class {
   init() {
     const { state, last_review } = this.current;
     let interval = 0;
-    if (state !== State.New && last_review) {
+    if (state !== State2.New && last_review) {
       interval = dateDiffInDays(last_review, this.review_time);
     }
     this.current.last_review = this.review_time;
@@ -34379,14 +36883,14 @@ var AbstractScheduler = class {
     let item;
     this.checkGrade(grade);
     switch (state) {
-      case State.New:
+      case State2.New:
         item = this.newState(grade);
         break;
-      case State.Learning:
-      case State.Relearning:
+      case State2.Learning:
+      case State2.Relearning:
         item = this.learningState(grade);
         break;
-      case State.Review:
+      case State2.Review:
         item = this.reviewState(grade);
         break;
     }
@@ -34479,7 +36983,7 @@ function alea(seed) {
   };
   return prng;
 }
-var version2 = "5.4.1";
+var version2 = "5.4.2";
 var default_request_retention = 0.9;
 var default_maximum_interval = 36500;
 var default_enable_fuzz = false;
@@ -34633,7 +37137,7 @@ function createEmptyCard(now2, afterHandler) {
     reps: 0,
     lapses: 0,
     learning_steps: 0,
-    state: State.New,
+    state: State2.New,
     last_review: void 0
   };
   if (afterHandler && typeof afterHandler === "function") {
@@ -34656,6 +37160,15 @@ var FSRSAlgorithm = class {
     __publicField(this, "param");
     __publicField(this, "intervalModifier");
     __publicField(this, "_seed");
+    __publicField(this, "prepare_parameters", (params) => {
+      const generated = generatorParameters(params);
+      generated.w = clipParameters(
+        Array.from(generated.w),
+        generated.relearning_steps.length,
+        generated.enable_short_term
+      );
+      return generated;
+    });
     /**
      * The formula used is :
      * $$R(t,S) = (1 + \text{FACTOR} \times \frac{t}{9 \cdot S})^{\text{DECAY}}$$
@@ -34665,7 +37178,7 @@ var FSRSAlgorithm = class {
      */
     __publicField(this, "forgetting_curve");
     this.param = new Proxy(
-      generatorParameters(params),
+      this.prepare_parameters(params),
       this.params_handler_proxy()
     );
     this.intervalModifier = this.calculate_interval_modifier(
@@ -34722,6 +37235,11 @@ var FSRSAlgorithm = class {
             target.relearning_steps.length,
             target.enable_short_term
           );
+          value = clipParameters(
+            Array.from(value),
+            target.relearning_steps.length,
+            target.enable_short_term
+          );
           _this.forgetting_curve = forgetting_curve.bind(this, value);
           _this.intervalModifier = _this.calculate_interval_modifier(
             Number(target.request_retention)
@@ -34733,7 +37251,7 @@ var FSRSAlgorithm = class {
     };
   }
   update_parameters(params) {
-    const _params = generatorParameters(params);
+    const _params = this.prepare_parameters(params);
     for (const key in _params) {
       const paramKey = key;
       this.param[paramKey] = _params[paramKey];
@@ -34992,7 +37510,7 @@ var BasicScheduler = class extends AbstractScheduler {
         /** true:days false: minute */
       );
     } else {
-      nextCard.state = State.Review;
+      nextCard.state = State2.Review;
       if (scheduled_minutes >= 1440) {
         nextCard.learning_steps = next_steps;
         nextCard.due = date_scheduler(
@@ -35019,7 +37537,7 @@ var BasicScheduler = class extends AbstractScheduler {
       return exist;
     }
     const next = this.next_ds(this.elapsed_days, grade);
-    this.applyLearningSteps(next, grade, State.Learning);
+    this.applyLearningSteps(next, grade, State2.Learning);
     const item = {
       card: next,
       log: this.buildLog(grade)
@@ -35062,7 +37580,7 @@ var BasicScheduler = class extends AbstractScheduler {
     const next_easy = this.next_ds(interval, Rating.Easy, retrievability);
     this.next_interval(next_hard, next_good, next_easy, interval);
     this.next_state(next_hard, next_good, next_easy);
-    this.applyLearningSteps(next_again, Rating.Again, State.Relearning);
+    this.applyLearningSteps(next_again, Rating.Again, State2.Relearning);
     next_again.lapses += 1;
     const item_again = {
       card: next_again,
@@ -35128,11 +37646,11 @@ var BasicScheduler = class extends AbstractScheduler {
    * Review next_state
    */
   next_state(next_hard, next_good, next_easy) {
-    next_hard.state = State.Review;
+    next_hard.state = State2.Review;
     next_hard.learning_steps = 0;
-    next_good.state = State.Review;
+    next_good.state = State2.Review;
     next_good.learning_steps = 0;
-    next_easy.state = State.Review;
+    next_easy.state = State2.Review;
     next_easy.learning_steps = 0;
   }
 };
@@ -35230,13 +37748,13 @@ var LongTermScheduler = class extends AbstractScheduler {
    * Review/New next_state
    */
   next_state(next_again, next_hard, next_good, next_easy) {
-    next_again.state = State.Review;
+    next_again.state = State2.Review;
     next_again.learning_steps = 0;
-    next_hard.state = State.Review;
+    next_hard.state = State2.Review;
     next_hard.learning_steps = 0;
-    next_good.state = State.Review;
+    next_good.state = State2.Review;
     next_good.learning_steps = 0;
-    next_easy.state = State.Review;
+    next_easy.state = State2.Review;
     next_easy.learning_steps = 0;
   }
   update_next(next_again, next_hard, next_good, next_easy) {
@@ -35301,7 +37819,7 @@ var Reschedule = class {
     }
     let log;
     let next_card;
-    if (state === State.New) {
+    if (state === State2.New) {
       log = {
         rating: Rating.Manual,
         state,
@@ -35364,7 +37882,7 @@ var Reschedule = class {
       review.review = TypeConvert.time(review.review);
       if (review.rating === Rating.Manual) {
         let interval = 0;
-        if (cur_card.state !== State.New && cur_card.last_review) {
+        if (cur_card.state !== State2.New && cur_card.last_review) {
           interval = date_diff(review.review, cur_card.last_review, "days");
         }
         item = this.handleManualRating(
@@ -35433,6 +37951,11 @@ var FSRS = class extends FSRSAlgorithm {
         } else if (prop === "w") {
           value = migrateParameters(
             value,
+            target.relearning_steps.length,
+            target.enable_short_term
+          );
+          value = clipParameters(
+            Array.from(value),
             target.relearning_steps.length,
             target.enable_short_term
           );
@@ -35602,8 +38125,8 @@ var FSRS = class extends FSRSAlgorithm {
   get_retrievability(card, now2, format = true) {
     const processedCard = TypeConvert.card(card);
     now2 = now2 ? TypeConvert.time(now2) : /* @__PURE__ */ new Date();
-    const t3 = processedCard.state !== State.New ? Math.max(date_diff(now2, processedCard.last_review, "days"), 0) : 0;
-    const r2 = processedCard.state !== State.New ? this.forgetting_curve(t3, +processedCard.stability.toFixed(8)) : 0;
+    const t3 = processedCard.state !== State2.New ? Math.max(date_diff(now2, processedCard.last_review, "days"), 0) : 0;
+    const r2 = processedCard.state !== State2.New ? this.forgetting_curve(t3, +processedCard.stability.toFixed(8)) : 0;
     return format ? `${(r2 * 100).toFixed(2)}%` : r2;
   }
   /**
@@ -35641,17 +38164,17 @@ var FSRS = class extends FSRSAlgorithm {
     let last_review;
     let last_lapses;
     switch (processedLog.state) {
-      case State.New:
+      case State2.New:
         last_due = processedLog.due;
         last_review = void 0;
         last_lapses = 0;
         break;
-      case State.Learning:
-      case State.Relearning:
-      case State.Review:
+      case State2.Learning:
+      case State2.Relearning:
+      case State2.Review:
         last_due = processedLog.review;
         last_review = processedLog.due;
-        last_lapses = processedCard.lapses - (processedLog.rating === Rating.Again && processedLog.state === State.Review ? 1 : 0);
+        last_lapses = processedCard.lapses - (processedLog.rating === Rating.Again && processedLog.state === State2.Review ? 1 : 0);
         break;
     }
     const prevCard = {
@@ -35723,7 +38246,7 @@ var FSRS = class extends FSRSAlgorithm {
   forget(card, now2, reset_count = false, afterHandler) {
     const processedCard = TypeConvert.card(card);
     now2 = TypeConvert.time(now2);
-    const scheduled_days = processedCard.state === State.New ? 0 : date_diff(now2, processedCard.due, "days");
+    const scheduled_days = processedCard.state === State2.New ? 0 : date_diff(now2, processedCard.due, "days");
     const forget_log = {
       rating: Rating.Manual,
       state: processedCard.state,
@@ -35746,7 +38269,7 @@ var FSRS = class extends FSRSAlgorithm {
       reps: reset_count ? 0 : processedCard.reps,
       lapses: reset_count ? 0 : processedCard.lapses,
       learning_steps: 0,
-      state: State.New,
+      state: State2.New,
       last_review: processedCard.last_review
     };
     const recordLogItem = { card: forget_card, log: forget_log };
@@ -35879,7 +38402,7 @@ function sm2ScheduleToFsrsCard(schedule, now2) {
     ["learning_steps"]: 0,
     reps: Math.max(1, Math.round(Math.log2(interval + 1))),
     lapses: 0,
-    state: State.Review,
+    state: State2.Review,
     ["last_review"]: lastReview.toDate()
   };
 }
@@ -35997,10 +38520,29 @@ var RepItemScheduleInfoFsrs = class _RepItemScheduleInfoFsrs extends RepItemSche
 // src/utils/comment-parser.ts
 var CommentParser = class {
   static parseMultiScheduleComment(comment) {
-    const segments = comment.split("!").map((segment) => segment.trim()).filter((segment) => segment.length > 0).map((segment) => this.parseScheduleSegment(segment));
-    return segments;
+    return this.splitScheduleSegments(comment).map(
+      (segment) => this.parseScheduleSegment(segment)
+    );
   }
-  static parseScheduleSegment(segment) {
+  /**
+   * Determines for each card schedule segment within the comment whether the card is suspended.
+   *
+   * @param {string} comment - The content of the SR comment, e.g. "!2023-09-02,4,270,suspended!2023-09-02,5,270"
+   * @returns {boolean[]} - One entry per segment, in the same order as parseMultiScheduleComment()
+   */
+  static parseMultiSuspendedComment(comment) {
+    return this.splitScheduleSegments(comment).map(
+      (segment) => this.isSegmentSuspended(segment)
+    );
+  }
+  static isSegmentSuspended(segment) {
+    return segment.endsWith("," + SR_SUSPENDED_FLAG);
+  }
+  static splitScheduleSegments(comment) {
+    return comment.split("!").map((segment) => segment.trim()).filter((segment) => segment.length > 0);
+  }
+  static parseScheduleSegment(segmentWithFlags) {
+    const segment = this.isSegmentSuspended(segmentWithFlags) ? segmentWithFlags.slice(0, -("," + SR_SUSPENDED_FLAG).length) : segmentWithFlags;
     if (segment.startsWith(FSRS_COMMENT_PREFIX + ",")) {
       const fields = segment.split(",");
       const [
@@ -36032,7 +38574,7 @@ var CommentParser = class {
       );
     }
     const [dueDateStr, intervalStr, easeStr] = segment.split(",");
-    return this.parseSM2Schedule(dueDateStr, parseInt(intervalStr), parseInt(easeStr));
+    return this.parseSM2Schedule(dueDateStr, parseFloat(intervalStr), parseInt(easeStr));
   }
   static parseSM2Schedule(dueDateStr, interval, ease) {
     const dueDate = DateUtil.dateStrToMoment(dueDateStr);
@@ -36087,6 +38629,20 @@ var NotesDataStore = class {
       }
     }
     return result;
+  }
+  /**
+   * Reads which cards of a question are suspended.
+   *
+   * @param originalQuestionText
+   * @returns
+   */
+  createSuspendedList(originalQuestionText) {
+    var _a2;
+    const schedulingComment = (_a2 = originalQuestionText.match(/<!--SR:(.+?)-->/m)) == null ? void 0 : _a2[1];
+    if (schedulingComment === void 0) {
+      return [];
+    }
+    return CommentParser.parseMultiSuspendedComment(schedulingComment);
   }
   /**
    * Removes scheduling information from a question text.
@@ -36543,7 +39099,7 @@ var SrsAlgorithmFsrs = class {
   cardGetResetSchedule() {
     const now2 = globalDateProvider.now.toDate();
     const emptyCard = createEmptyCard(now2);
-    emptyCard.state = State.New;
+    emptyCard.state = State2.New;
     emptyCard["scheduled_days"] = 0;
     emptyCard["learning_steps"] = 0;
     emptyCard.due = now2;
@@ -36665,11 +39221,6 @@ var DataManager = class {
       this.osrCore.loadInitialStateOfCore();
       const notes = this.plugin.app.vault.getMarkdownFiles();
       for (const noteFile of notes) {
-        if (SettingsUtil.isPathInFoldersToIgnore(
-          this.settingsManager.settings,
-          noteFile.path
-        ))
-          continue;
         const file = this.createSRNoteTFile(noteFile);
         await this.osrCore.processFile(file);
       }
@@ -36755,6 +39306,22 @@ var DataManager = class {
     return note;
   }
   /**
+   * Unsuspends all suspended flashcards in a note and resyncs, so that they show up for review again.
+   *
+   * @param {TFile} noteFile - The note file.
+   * @returns {Promise<number>} - The number of cards that were unsuspended.
+   */
+  async unsuspendCardsInNote(noteFile) {
+    const note = await this.loadNote(noteFile);
+    if (note === null) throw new Error(`Could not load note: ${noteFile.path}`);
+    const unsuspendedCount = note.unsuspendAllCards();
+    if (unsuspendedCount > 0) {
+      await note.writeNoteFile(this.settingsManager.settings);
+      await this.sync();
+    }
+    return unsuspendedCount;
+  }
+  /**
    * Saves the review response for a note.
    *
    * @param {TFile} note - The note file.
@@ -36766,7 +39333,7 @@ var DataManager = class {
     if (this.plugin.nextNoteReviewHandler === null)
       throw new Error("Next note review handler not initialized!!!");
     const noteSrTFile = this.createSRNoteTFile(note);
-    if (SettingsUtil.isPathInFoldersToIgnore(this.settingsManager.settings, note.path)) {
+    if (SettingsUtil.isPathInNoteFoldersToIgnore(this.settingsManager.settings, note.path)) {
       new import_obsidian37.Notice(t("NOTE_IN_IGNORED_FOLDER"));
       return;
     }
@@ -37244,8 +39811,53 @@ var ReminderManager = class {
   }
 };
 
+// src/ui/cloze-math-macro.ts
+var import_obsidian40 = require("obsidian");
+async function registerClozeMathMacro() {
+  await (0, import_obsidian40.loadMathJax)();
+  try {
+    if (registerClozeCommand(window.MathJax)) return;
+  } catch (e2) {
+    console.warn("SR: failed to register the \\cloze MathJax command", e2);
+  }
+  try {
+    (0, import_obsidian40.renderMath)("\\newcommand{\\cloze}[3][]{#2}", false);
+    await (0, import_obsidian40.finishRenderMath)();
+  } catch (e2) {
+    console.warn("SR: failed to register \\cloze MathJax macro", e2);
+  }
+}
+var MATHJAX_DOCUMENT = "document";
+var MAP_NAME = "sr-cloze";
+var PRIORITY = -100;
+function registerClozeCommand(mathJax) {
+  var _a2, _b, _c, _d, _e, _f, _g, _h, _i, _j, _k, _l, _m;
+  const tex = (_b = (_a2 = mathJax == null ? void 0 : mathJax._) == null ? void 0 : _a2.input) == null ? void 0 : _b.tex;
+  const CommandMap = (_e = (_c = tex == null ? void 0 : tex.SymbolMap) == null ? void 0 : _c.CommandMap) != null ? _e : (_d = tex == null ? void 0 : tex.TokenMap) == null ? void 0 : _d.CommandMap;
+  const parseUtil = (_h = (_f = tex == null ? void 0 : tex.ParseUtil) == null ? void 0 : _f.default) != null ? _h : (_g = tex == null ? void 0 : tex.ParseUtil) == null ? void 0 : _g.ParseUtil;
+  const handlers = (_m = (_l = (_k = (_j = (_i = mathJax == null ? void 0 : mathJax.startup) == null ? void 0 : _i[MATHJAX_DOCUMENT]) == null ? void 0 : _j.inputJax) == null ? void 0 : _k.find(
+    (jax) => jax.name === "TeX"
+  )) == null ? void 0 : _l.parseOptions) == null ? void 0 : _m.handlers;
+  if (!CommandMap || !parseUtil || !handlers) return false;
+  new CommandMap(
+    MAP_NAME,
+    { cloze: "Cloze" },
+    {
+      Cloze: (parser, name) => {
+        parser.GetBrackets(name, "");
+        const answer = parser.GetArgument(name);
+        if (parser.GetNext() === "{") parser.GetArgument(name);
+        parser.string = parseUtil.addArgs(parser, answer, parser.string.slice(parser.i));
+        parser.i = 0;
+      }
+    }
+  );
+  handlers.add({ macro: [MAP_NAME] }, {}, PRIORITY);
+  return true;
+}
+
 // src/main.ts
-var SRPlugin = class extends import_obsidian40.Plugin {
+var SRPlugin = class extends import_obsidian41.Plugin {
   constructor() {
     super(...arguments);
     this._uiManager = null;
@@ -37270,6 +39882,7 @@ var SRPlugin = class extends import_obsidian40.Plugin {
       this.uiManager = uiManager;
       this.commandManager = new CommandManager(this, settingsManager, uiManager);
       this.app.workspace.onLayoutReady(async () => {
+        void registerClozeMathMacro();
         this.dataManager.loadData();
         if (settingsManager.settings.preferredLocale !== "-") {
           LocaleManagerInstance.getInstance().currentLocale = settingsManager.settings.preferredLocale;
@@ -37372,25 +39985,25 @@ var SRPlugin = class extends import_obsidian40.Plugin {
 
 moment/moment.js:
   (*! moment.js *)
-  (*! version : 2.30.1 *)
+  (*! version : 2.31.0 *)
   (*! authors : Tim Wood, Iskren Chernev, Moment.js contributors *)
   (*! license : MIT *)
   (*! momentjs.com *)
 
 @kurkle/color/dist/color.esm.js:
   (*!
-   * @kurkle/color v0.3.4
+   * @kurkle/color v0.6.6
    * https://github.com/kurkle/color#readme
-   * (c) 2024 Jukka Kurkela
+   * (c) 2026 Jukka Kurkela
    * Released under the MIT License
    *)
 
 chart.js/dist/chunks/helpers.dataset.js:
 chart.js/dist/chart.js:
   (*!
-   * Chart.js v4.5.1
+   * Chart.js v4.6.2
    * https://www.chartjs.org
-   * (c) 2025 Chart.js Contributors
+   * (c) 2026 Chart.js Contributors
    * Released under the MIT License
    *)
 

@@ -8,10 +8,13 @@ Album: "[[ReZero 1 OST (📀 46)]]"
 CoverOf: ""
 Creators:
   - "[[Kenichiro Suehiro (🎙️ 746)]]"
+Genres:
+  - "[[Orchestral]]"
 ListenInSec: 1872
 Marks:
   - "[[Anime]]"
   - "[[OST]]"
+  - "[[Instrumental]]"
 NumberInAlbum: 36
 related: []
 SourceFile: "[[ReZero 1 OST - 36 Chain of Memories.mp3]]"

@@ -8,33 +8,40 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e8ba71f4dd2c93b3",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Note/_inbox/excalidraw/Music Player Scheme.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Music Player Scheme.excalidraw"
-            }
-          },
-          {
             "id": "567cfcd08569a20e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Music/Creators/Fairouz Ai (🎙️ 603).md",
-                "mode": "source",
-                "source": true
+                "file": "Music/Tracks/Chain of Memories - Kenichiro Suehiro (🎧️ 1824).md",
+                "mode": "preview",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Fairouz Ai (🎙️ 603)"
+              "title": "Chain of Memories - Kenichiro Suehiro (🎧️ 1824)"
+            }
+          },
+          {
+            "id": "7e98b8f14ea1d134",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Music/README.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -102,7 +109,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Music/Tracks/Knew day - (K)NoW_NAME (🎧️ 1623).md",
+                "file": "Music/Tracks/Chain of Memories - Kenichiro Suehiro (🎧️ 1824).md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -154,8 +161,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 371.58203125,
-    "collapsed": true
+    "width": 371.58203125
   },
   "right": {
     "id": "fa85d1514c56552d",
@@ -307,13 +313,34 @@
       "omnisearch:Omnisearch": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false,
+      "obsidian-local-images-plus:Local Images Plus  0.17.1\r\nLocalize attachments (plugin folder)": false,
       "cmdr:QuickAdd: смотреть позже": false,
       "cmdr:Track Edit": false,
-      "obsidian-local-images-plus:Local Images Plus  0.17.1\r\nLocalize attachments (plugin folder)": false
+      "obsidian-local-images-plus:Local Images Plus  0.20.8\r\nLocalize attachments (plugin folder)": false
     }
   },
   "active": "567cfcd08569a20e",
   "lastOpenFiles": [
+    "Music/README.md",
+    "Music/Playlists/Нет второй версии (💿 17).md",
+    "Music/Playlists/100% Шедевр (💿 3).md",
+    "Music/Playlists/Game (💿 19).md",
+    "Music/Playlists/Favorites (💿 1).md",
+    "Music/Playlists/Чилл (💿 11).md",
+    "Music/Playlists/Чайки (💿 8).md",
+    "Music/Playlists/Путешествие (💿 14).md",
+    "Music/Playlists/Нужно обрезать (💿 18).md",
+    "Music/Playlists/Багованый (💿 15).md",
+    "Music/Tracks/Chain of Memories - Kenichiro Suehiro (🎧️ 1824).md",
+    "Art/content/Silicon Valley (🇺🇸🎬 1248).md",
+    "Art/covers/silicon_valley_series_cover.jpg",
+    "Note/_inbox/excalidraw/Music Player Scheme.excalidraw.md",
+    "Music/Tracks/Takt of Heroes - Kenichiro Suehiro (🎧️ 1815).md",
+    "Music/Tracks/Ano Hi no mama no Bokura (TV Size) - Sora Amamiya (🎧️ 2435).md",
+    "Music/Tracks/Requiem of Silence - Kenichiro Suehiro (🎧️ 1827).md",
+    "Music/bases/albums.base",
+    "Note/home/homepage.md",
+    "Music/Creators/Fairouz Ai (🎙️ 603).md",
     "Note/Untitled.md",
     "Music/Tracks/Черепашки-Ниндзя 2003 (TV Size) - Jackie-O (🎧️ 1523).md",
     "Music/Tracks/Черепашки-Ниндзя 1987 (TV Size) - Jackie-O (🎧️ 1522).md",
@@ -322,24 +349,6 @@
     "Music/Tracks/en-counse ~guitar ver.~ - xaki (🎧️ 1956).md",
     "Music/Tracks/Watery Graves - InstrumentManiac (🎧️ 2257).md",
     "Music/Tracks/V.I.P (TV Size) - SID (🎧️ 2432).md",
-    "Music/Tracks/The Rumbling (TV Size) - Jackie-O (🎧️ 1121).md",
-    "Music/Tracks/TOP - Stray Kids (🎧️ 2430).md",
-    "Music/Tracks/TOP (TV Size) - Stray Kids (🎧️ 2429).md",
-    "Music/Tracks/Sweet Dreams (Are Made of This) - Eurythmics (🎧️ 748).md",
-    "Music/Tracks/Senritsu -Sirabe- ~guitar ver.~ - xaki (🎧️ 1949).md",
-    "Music/Tracks/Rokkenjima Bojou ~guitar ver.~ - xaki (🎧️ 1967).md",
-    "Music/Tracks/Re.Re. (TV Size) - ASIAN KUNG-FU GENERATION (🎧️ 2434).md",
-    "Music/Tracks/Peace Eases ~guitar ver.~ - xaki (🎧️ 1969).md",
-    "Music/Tracks/Ougon no Kiseki wo Kanaeru Made ～guitar ver.～ - xaki (🎧️ 1953).md",
-    "Music/Tracks/No Boy, No Cry (TV Size) - STANCE PUNKS (🎧️ 2433).md",
-    "Music/Tracks/My War (TV Size) - Shinsei Kamattechan (🎧️ 2427).md",
-    "Music/Tracks/Let Me Hear - Fear, and Loathing in Las Vegas (🎧️ 2428).md",
-    "Music/Tracks/Let Me Hear (TV Size) - Fear, and Loathing in Las Vegas (🎧️ 1068).md",
-    "Music/Tracks/Last Note ~guitar ver.~ - xaki (🎧️ 1975).md",
-    "Music/Tracks/Last Note ~Full piano ver.~ - xaki (🎧️ 1962).md",
-    "Music/Tracks/Kimi ga Yume wo Tsuretekita (TV Size) - Kayano Ai (🎧️ 2380).md",
-    "Music/Tracks/Just Awake (TV Size) - Fear, and Loathing in Las Vegas (🎧️ 1096).md",
-    "Music/Tracks/Higurashi Breakout! ~guitar ver.~ - xaki (🎧️ 1972).md",
     "Note/files/Pasted image 20261209134322.png",
     "Art/covers/sora_yori_mo_tooi_basho_anime_cover.jpg",
     "Music/Covers/Grimgar, Ashes and Illusions OST.jpg",
@@ -352,13 +361,11 @@
     "Art/covers/spider_noir_series_cover.jpg",
     "Art/covers/spider_man_brand_new_day_film_cover.jpg",
     "Art/covers/sarinjaui_gieokbeop_film_cover.jpg",
-    "Art/covers/mushoku_tensei_3_anime_cover.jpg",
     "Text/Art/covers",
     "Text/Art",
     "Text",
     "Books/Вводный курс для участников молодежной команды.pdf",
     "Books/Niklas Luhmann’s Card Index.pdf",
-    "Personal/Snake.pdf",
-    "Books/cpp_lectures.pdf"
+    "Personal/Snake.pdf"
   ]
 }

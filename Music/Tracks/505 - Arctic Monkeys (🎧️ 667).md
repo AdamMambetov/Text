@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[Arctic Monkeys (🎙️ 187)]]"
 Genres: "[[Pop rock]]"
-ListenInSec: 1228
+ListenInSec: 1481
 Marks:
   - "[[Indie]]"
 NumberInAlbum: 0

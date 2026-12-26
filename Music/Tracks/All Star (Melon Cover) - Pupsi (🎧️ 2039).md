@@ -5,10 +5,10 @@ aliases:
 Cover: "[[Pupsi - All Star (Melon Cover).jpg]]"
 Year: 0
 Album: ""
-CoverOf: "[[All Star - Smash Mouth (🎧️ 25)]]"
+CoverOf: ""
 Creators:
   - "[[Pupsi (🎙️ 800)]]"
-ListenInSec: 1040
+ListenInSec: 1130
 NumberInAlbum: 0
 related: []
 source: ""

@@ -9,7 +9,7 @@ CoverOf: ""
 Creators:
   - "[[RADIO TAPOK (🎙️ 418)]]"
 Genres: []
-ListenInSec: 1625
+ListenInSec: 1948
 Marks:
   - "[[Cover]]"
 NumberInAlbum: 0
