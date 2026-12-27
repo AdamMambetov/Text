@@ -9,10 +9,11 @@ CoverOf: ""
 Creators:
   - "[[Creepy Nuts (🎙️ 266)]]"
 Genres: []
-ListenInSec: 1204
+ListenInSec: 1208
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Daten (TV Size) - Creepy Nuts (🎧️ 2443)]]"
 SourceFile: "[[Creepy Nuts - DATEN.mp3]]"
 sources:
   - "[[Yofukashi no Uta (🇯🇵📺 58)|Yofukashi no Uta|opening:1]]"

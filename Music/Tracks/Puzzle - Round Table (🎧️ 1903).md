@@ -13,7 +13,8 @@ Genres: []
 ListenInSec: 9433
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Puzzle (TV Size) - Round Table feat. Nino (🎧️ 2445)]]"
 SourceFile: "[[Round Table - Puzzle.mp3]]"
 sources:
   - "[[NHK ni Youkoso! (🇯🇵📺 292)|NHK ni Youkoso!|opening:1]]"

@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 1062
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Snow fairy (TV Size) - FUNKIST (🎧️ 2448)]]"
 source: ""
 SourceFile: "[[FUNKIST - Snow fairy.mp3]]"
 sources:

@@ -1709,6 +1709,20 @@ tracklist:
   - "[[for the love of life - David Sylvian (🎧️ 2404)]]"
   - "[[Netsujou no Spectrum (TV Size) - Ikimonogakari (🎧️ 1698)]]"
   - "[[BIG SHOT - InstrumentManiac (🎧️ 2303)]]"
+  - "[[ADAMAS (TV Size) - LiSA (🎧️ 2436)]]"
+  - "[[Pre-Parade (TV Size) - Kugimiya Rie, Horie Yui, Kitamura Eri (🎧️ 2437)]]"
+  - "[[Knew day (TV Size) - (K)NoW_NAME (🎧️ 2438)]]"
+  - "[[SATSUGAI (TV Size) - K.A.Z (🎧️ 2439)]]"
+  - "[[Realize (TV Size) - Konomi Suzuki (🎧️ 2440)]]"
+  - "[[KABANERI OF THE IRON FORTRESS (TV Size) - Egoist (🎧️ 2441)]]"
+  - "[[Daremo Karemo Dokomo Nanimo Shiranai (TV Size) - ASOBI (🎧️ 2442)]]"
+  - "[[Daten (TV Size) - Creepy Nuts (🎧️ 2443)]]"
+  - "[[Yuusha (TV Size) - YOASOBI (🎧️ 2444)]]"
+  - "[[Puzzle (TV Size) - Round Table feat. Nino (🎧️ 2445)]]"
+  - "[[Driver's High (TV Size) - L'Arc-en-Ciel (🎧️ 2446)]]"
+  - "[[last cross (TV Size) - Masami Mitsuoka (🎧️ 2447)]]"
+  - "[[Snow fairy (TV Size) - FUNKIST (🎧️ 2448)]]"
+  - "[[MUKANJYO (TV Size) - Survive Said the Prophet (🎧️ 2449)]]"
 ---
 
 # Favorites

@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 1056
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[MUKANJYO (TV Size) - Survive Said the Prophet (🎧️ 2449)]]"
 source: ""
 SourceFile: "[[Survive Said the Prophet - MUKANJYO.mp3]]"
 sources:

@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 2284
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Daremo Karemo Dokomo Nanimo Shiranai (TV Size) - ASOBI (🎧️ 2442)]]"
 SourceFile: "[[ASOBI - Daremo Karemo Dokomo Nanimo Shiranai.mp3]]"
 sources:
   - "[[Tengoku Daimakyou (🇯🇵📺 35)|Tengoku Daimakyou|ending:1]]"

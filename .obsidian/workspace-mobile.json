@@ -58,15 +58,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
-                "mode": "preview",
+                "file": "Music/Tracks/Pre-Parade - Kugimiya Rie (🎧️ 1711).md",
+                "mode": "source",
                 "source": true,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Guimi Zhi Zhu (🇨🇳📘 1230)"
+              "title": "Pre-Parade - Kugimiya Rie (🎧️ 1711)"
             }
           }
         ],
@@ -223,6 +223,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-local-images-plus:Local Images Plus  0.20.8\r\nLocalize attachments (plugin folder)": false,
       "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": true,
       "graph:Open graph view": true,
@@ -242,8 +243,9 @@
   },
   "active": "155c13bfd29c18a0",
   "lastOpenFiles": [
-    "Note/content/@Адам Мамбетов.md",
+    "Music/Tracks/Приготовься! - Radiant Records (🎧️ 1710).md",
     "Art/content/Guimi Zhi Zhu (🇨🇳📘 1230).md",
+    "Note/content/@Адам Мамбетов.md",
     "Art/content/Мир отомэ-игр - это тяжёлый мир для мобов (🇯🇵📺 43).md",
     "Music/logs/postgresql.log",
     "Music/logs",
@@ -270,7 +272,6 @@
     "Note/Untitled.md",
     "Music/Creators/Hiroyuki Sawano (🎙️ 326).md",
     "Music/Tracks/SONO CHI NO SADAME (TV Size) - TOMMY (🎧️ 403).md",
-    "Music/Tracks/SONO CHI NO SADAME - Coconut Dog (🎧️ 1428).md",
     "Music/logs/2026-12-07-postgresql.log",
     "Music/bases/creators.base",
     "Art/covers/sora_yori_mo_tooi_basho_anime_cover.jpg",

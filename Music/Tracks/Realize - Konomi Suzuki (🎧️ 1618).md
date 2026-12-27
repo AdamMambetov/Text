@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 1608
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Realize (TV Size) - Konomi Suzuki (🎧️ 2440)]]"
 source: ""
 SourceFile: "[[Konomi Suzuki - Realize.mp3]]"
 sources:

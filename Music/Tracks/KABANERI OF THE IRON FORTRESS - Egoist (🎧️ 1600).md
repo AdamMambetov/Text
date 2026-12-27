@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 4907
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[KABANERI OF THE IRON FORTRESS (TV Size) - Egoist (🎧️ 2441)]]"
 SourceFile: "[[Egoist - Kabaneri of the Iron Fortress.mp3]]"
 sources:
   - "[[Kabaneri of the Iron Fortress (🇯🇵📺 662)|Kabaneri of the Iron Fortress|opening:1]]"

@@ -392,8 +392,6 @@
 
 - 2026-12-04T16:50:29.212501Z — [Ground Zero — Go Sakabe](Tracks/Ground%20Zero%20-%20Go%20Sakabe%20%28%F0%9F%8E%A7%EF%B8%8F%201240%29.md)
 
-- 2026-12-04T16:55:48.885840Z — [Daten — Creepy Nuts](Tracks/Daten%20-%20Creepy%20Nuts%20%28%F0%9F%8E%A7%EF%B8%8F%201242%29.md)
-
 - 2026-12-04T16:58:39.068369Z — [Rhapsody Rage (Kurumi Battle Theme) — Go Sakabe](Tracks/Rhapsody%20Rage%20%28Kurumi%20Battle%20Theme%29%20-%20Go%20Sakabe%20%28%F0%9F%8E%A7%EF%B8%8F%201241%29.md)
 
 - 2026-12-04T17:08:09.744372Z — [Wolf in Sheep's Clothing — Set It Off, William Beckett](Tracks/Wolf%20in%20Sheep%27s%20Clothing%20-%20Set%20It%20Off%20%28%F0%9F%8E%A7%EF%B8%8F%20270%29.md)
@@ -441,8 +439,6 @@
 - 2026-12-05T10:20:05.928445Z — [Colors (Orchestral Version) — AVIAND](Tracks/Colors%20%28Orchestral%20Version%29%20-%20AVIAND%20%28%F0%9F%8E%A7%EF%B8%8F%202095%29.md)
 
 - 2026-12-05T11:09:37.067500Z — [ReawakeR (TV Size) — LiSA, Felix](ReawakeR%20(TV%20Size)%20-%20LiSA%20(🎧️%202394).md)
-
-- 2026-12-05T12:58:09.308101Z — [Happy\! Lucky\! Dochy\! — Tamura Yukari, Kanai Mika, Horie Yui](Tracks/Happy%21%20Lucky%21%20Dochy%21%20-%20Tamura%20Yukari%20%28%F0%9F%8E%A7%EF%B8%8F%202083%29.md)
 
 - 2026-12-05T13:03:21.552164Z — [Happy\! Lucky\! Dochy\! (TV Size) — Tamura Yukari, Kanai Mika, Horie Yui](Tracks/Happy%21%20Lucky%21%20Dochy%21%20%28TV%20Size%29%20-%20Tamura%20Yukari%2C%20Kanai%20Mika%2C%20Horie%20Yui%20%28%F0%9F%8E%A7%EF%B8%8F%202396%29.md)
 
@@ -1585,8 +1581,6 @@
 - 2026-12-14T05:55:39.318816Z — [Watery Graves — InstrumentManiac, Moisés Niet](Watery%20Graves%20-%20InstrumentManiac%20(🎧️%202257).md)
 
 - 2026-12-14T05:55:39.907072Z — [The Journey Begins — The Blasting Company](Tracks/The%20Journey%20Begins%20-%20The%20Blasting%20Company%20%28%F0%9F%8E%A7%EF%B8%8F%201393%29.md)
-
-- 2026-12-14T05:56:31.948779Z — [Головоломка — Roro Ai, Ryrynoli](Tracks/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BE%D0%BB%D0%BE%D0%BC%D0%BA%D0%B0%20-%20Roro%20Ai%20%28%F0%9F%8E%A7%EF%B8%8F%201701%29.md)
 
 - 2026-12-14T05:56:54.989781Z — [La Divina Tragedia\~Makyoku\~ — Игорь Куликов](Tracks/La%20Divina%20Tragedia%7EMakyoku%7E%20-%20%D0%98%D0%B3%D0%BE%D1%80%D1%8C%20%D0%9A%D1%83%D0%BB%D0%B8%D0%BA%D0%BE%D0%B2%20%28%F0%9F%8E%A7%EF%B8%8F%202044%29.md)
 
@@ -2755,3 +2749,41 @@
 - 2026-12-26T00:08:25.473747Z — [Врата — Radiant Records, Hono](Tracks/%D0%92%D1%80%D0%B0%D1%82%D0%B0%20-%20Radiant%20Records%20%28%F0%9F%8E%A7%EF%B8%8F%201328%29.md)
 
 - 2026-12-26T00:12:40.980265Z — [Сердце дракона — ЭРМАРИЛ](Tracks/%D0%A1%D0%B5%D1%80%D0%B4%D1%86%D0%B5%20%D0%B4%D1%80%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0%20-%20%D0%AD%D0%A0%D0%9C%D0%90%D0%A0%D0%98%D0%9B%20%28%F0%9F%8E%A7%EF%B8%8F%20842%29.md)
+
+- 2026-12-26T21:43:55.702143Z — [ADAMAS (TV Size) — LiSA](Tracks/ADAMAS%20%28TV%20Size%29%20-%20LiSA%20%28%F0%9F%8E%A7%EF%B8%8F%202436%29.md)
+
+- 2026-12-26T22:04:33.613255Z — [Pre-Parade (TV Size) — Kugimiya Rie, Horie Yui, Kitamura Eri](Tracks/Pre-Parade%20%28TV%20Size%29%20-%20Kugimiya%20Rie%2C%20Horie%20Yui%2C%20Kitamura%20Eri%20%28%F0%9F%8E%A7%EF%B8%8F%202437%29.md)
+
+- 2026-12-26T22:06:05.128706Z — [Knew day (TV Size) — (K)NoW\_NAME](Tracks/Knew%20day%20%28TV%20Size%29%20-%20%28K%29NoW_NAME%20%28%F0%9F%8E%A7%EF%B8%8F%202438%29.md)
+
+- 2026-12-26T22:17:31.240334Z — [SATSUGAI (TV Size) — K.A.Z](Tracks/SATSUGAI%20%28TV%20Size%29%20-%20K.A.Z%20%28%F0%9F%8E%A7%EF%B8%8F%202439%29.md)
+
+- 2026-12-26T22:22:31.668047Z — [Realize (TV Size) — Konomi Suzuki](Tracks/Realize%20%28TV%20Size%29%20-%20Konomi%20Suzuki%20%28%F0%9F%8E%A7%EF%B8%8F%202440%29.md)
+
+- 2026-12-26T22:34:47.297437Z — [KABANERI OF THE IRON FORTRESS (TV Size) — Egoist](Tracks/KABANERI%20OF%20THE%20IRON%20FORTRESS%20%28TV%20Size%29%20-%20Egoist%20%28%F0%9F%8E%A7%EF%B8%8F%202441%29.md)
+
+- 2026-12-26T22:53:56.782272Z — [Daremo Karemo Dokomo Nanimo Shiranai (TV Size) — ASOBI](Tracks/Daremo%20Karemo%20Dokomo%20Nanimo%20Shiranai%20%28TV%20Size%29%20-%20ASOBI%20%28%F0%9F%8E%A7%EF%B8%8F%202442%29.md)
+
+- 2026-12-26T23:03:32.117921Z — [Yuusha (TV Size) — YOASOBI](Tracks/Yuusha%20%28TV%20Size%29%20-%20YOASOBI%20%28%F0%9F%8E%A7%EF%B8%8F%202444%29.md)
+
+- 2026-12-26T23:04:33.438031Z — [Happy\! Lucky\! Dochy\! — Tamura Yukari, Kanai Mika, Horie Yui](Tracks/Happy%21%20Lucky%21%20Dochy%21%20-%20Tamura%20Yukari%20%28%F0%9F%8E%A7%EF%B8%8F%202083%29.md)
+
+- 2026-12-26T23:16:24.224894Z — [Головоломка — Roro Ai, Ryrynoli](Tracks/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BE%D0%BB%D0%BE%D0%BC%D0%BA%D0%B0%20-%20Roro%20Ai%20%28%F0%9F%8E%A7%EF%B8%8F%201701%29.md)
+
+- 2026-12-26T23:34:53.376462Z — [Driver's High (TV Size) — L'Arc-en-Ciel](Tracks/Driver%27s%20High%20%28TV%20Size%29%20-%20L%27Arc-en-Ciel%20%28%F0%9F%8E%A7%EF%B8%8F%202446%29.md)
+
+- 2026-12-26T23:37:39.903014Z — [Puzzle (TV Size) — Round Table, Nino](Tracks/Puzzle%20%28TV%20Size%29%20-%20Round%20Table%20feat.%20Nino%20%28%F0%9F%8E%A7%EF%B8%8F%202445%29.md)
+
+- 2026-12-26T23:46:19.780260Z — [last cross (TV Size) — Masami Mitsuoka](Tracks/last%20cross%20%28TV%20Size%29%20-%20Masami%20Mitsuoka%20%28%F0%9F%8E%A7%EF%B8%8F%202447%29.md)
+
+- 2026-12-26T23:52:07.668101Z — [Snow fairy (TV Size) — FUNKIST](Tracks/Snow%20fairy%20%28TV%20Size%29%20-%20FUNKIST%20%28%F0%9F%8E%A7%EF%B8%8F%202448%29.md)
+
+- 2026-12-26T23:54:56.776831Z — [Red Fraction — MELL](Tracks/Red%20Fraction%20-%20MELL%20%28%F0%9F%8E%A7%EF%B8%8F%201560%29.md)
+
+- 2026-12-27T00:05:46.612565Z — [MUKANJYO (TV Size) — Survive Said the Prophet](Tracks/MUKANJYO%20%28TV%20Size%29%20-%20Survive%20Said%20the%20Prophet%20%28%F0%9F%8E%A7%EF%B8%8F%202449%29.md)
+
+- 2026-12-27T00:08:07.184935Z — [Let Me Hear (TV Size) — Fear, and Loathing in Las Vegas](Tracks/Let%20Me%20Hear%20%28TV%20Size%29%20-%20Fear%2C%20and%20Loathing%20in%20Las%20Vegas%20%28%F0%9F%8E%A7%EF%B8%8F%201068%29.md)
+
+- 2026-12-27T00:11:37.802881Z — [Daten — Creepy Nuts](Tracks/Daten%20-%20Creepy%20Nuts%20%28%F0%9F%8E%A7%EF%B8%8F%201242%29.md)
+
+- 2026-12-27T00:11:42.829233Z — [Daten (TV Size) — Creepy Nuts](Tracks/Daten%20%28TV%20Size%29%20-%20Creepy%20Nuts%20%28%F0%9F%8E%A7%EF%B8%8F%202443%29.md)

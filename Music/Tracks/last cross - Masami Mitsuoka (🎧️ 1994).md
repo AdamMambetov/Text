@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 1806
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[last cross (TV Size) - Masami Mitsuoka (🎧️ 2447)]]"
 source: ""
 SourceFile: "[[Masami Mitsuoka - last cross.mp3]]"
 sources:

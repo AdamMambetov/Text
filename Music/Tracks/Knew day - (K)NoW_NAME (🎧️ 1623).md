@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 1873
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Knew day (TV Size) - (K)NoW_NAME (🎧️ 2438)]]"
 source: ""
 SourceFile: "[[Grimgar, Ashes and Illusions OST - 01 Knew day.mp3]]"
 sources:

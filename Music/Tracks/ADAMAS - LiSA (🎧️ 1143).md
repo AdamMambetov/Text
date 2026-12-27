@@ -12,7 +12,8 @@ Genres: []
 ListenInSec: 1217
 Marks: []
 NumberInAlbum: 2
-related: []
+related:
+  - "[[ADAMAS (TV Size) - LiSA (🎧️ 2436)]]"
 source: ""
 SourceFile: "[[LiSA - ADAMAS.mp3]]"
 sources:

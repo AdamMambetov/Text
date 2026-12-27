@@ -13,7 +13,8 @@ Genres: []
 ListenInSec: 1770
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[SATSUGAI (TV Size) - K.A.Z (🎧️ 2439)]]"
 source: ""
 SourceFile: "[[Detroit Metal City OST - SATSUGAI.mp3]]"
 sources:

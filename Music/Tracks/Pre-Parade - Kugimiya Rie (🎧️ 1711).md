@@ -14,7 +14,8 @@ Genres: []
 ListenInSec: 8101
 Marks: []
 NumberInAlbum: 0
-related: []
+related:
+  - "[[Pre-Parade (TV Size) - Kugimiya Rie, Horie Yui, Kitamura Eri (🎧️ 2437)]]"
 SourceFile: "[[Kugimiya Rie, Horie Yui, Kitamura Eri - Pre-Parade.mp3]]"
 sources:
   - "[[Toradora! (🇯🇵📺 528)|Toradora!|opening:1]]"
